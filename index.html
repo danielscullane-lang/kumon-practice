@@ -1379,6 +1379,11 @@
               <div class="chooser-label">Science</div>
               <div class="chooser-desc" id="chooser-science-count"></div>
             </button>
+            <button class="chooser-btn" onclick="chooseSubject('Leaves')">
+              <div class="chooser-icon">🍃</div>
+              <div class="chooser-label">Leaves</div>
+              <div class="chooser-desc" id="chooser-leaves-count"></div>
+            </button>
             <button class="chooser-btn" onclick="chooseSubject('Mix')">
               <div class="chooser-icon">🎲</div>
               <div class="chooser-label">Pick &amp; Mix</div>
@@ -1854,6 +1859,108 @@ var ANIMAL_NAMES = {
 };
 
 var allQuestions = [];
+var LEAVES_QUESTIONS = [
+{subject:'Leaves',age:'8',paper:'1',qnum:'1',topic:'Parts',question:'What is the flat, wide part of a leaf called?',answer:'blade',marks:'1',notes:'Also called the lamina'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'2',topic:'Parts',question:'What is the stalk that attaches a leaf to the stem called?',answer:'petiole',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'3',topic:'Parts',question:'What are the thin lines you can see running through a leaf called?',answer:'veins',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'4',topic:'Parts',question:'What is the thick central vein running down the middle of a leaf called?',answer:'midrib',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'5',topic:'Parts',question:'What is the edge of a leaf called?',answer:'margin',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'6',topic:'Parts',question:'What are the tiny holes on the underside of a leaf that let gases in and out? A) Pores B) Stomata C) Veins D) Roots',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'7',topic:'Parts',question:'True or false: a leaf has an upper surface and a lower surface.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'8',topic:'Parts',question:'What do veins carry through a leaf? A) Only water B) Water and food C) Air D) Seeds',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'9',topic:'Parts',question:'What waxy layer covers the top of many leaves to stop them drying out?',answer:'cuticle',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'10',topic:'Parts',question:'Which part of a leaf holds it out to catch the sunlight?',answer:'petiole',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'11',topic:'Parts',question:'What do guard cells control? A) The colour of the leaf B) The opening of stomata C) How big the leaf grows D) When the leaf falls',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'12',topic:'Parts',question:'What shape is the network of veins in most broad leaves? A) Parallel lines B) Circles C) A branching net D) Zigzag',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'13',topic:'Photosynthesis',question:'What is the process called when leaves use sunlight to make food?',answer:'photosynthesis',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'14',topic:'Photosynthesis',question:'What gas do leaves take in from the air during photosynthesis?',answer:'carbon dioxide',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'15',topic:'Photosynthesis',question:'What gas do leaves release during photosynthesis?',answer:'oxygen',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'16',topic:'Photosynthesis',question:'What green substance in leaves captures sunlight?',answer:'chlorophyll',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'17',topic:'Photosynthesis',question:'Besides sunlight and carbon dioxide, what else do leaves need to make food?',answer:'water',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'18',topic:'Photosynthesis',question:'Where does the water used in photosynthesis come from? A) The air B) The roots C) The flowers D) The bark',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'19',topic:'Photosynthesis',question:'True or false: photosynthesis happens during the night.',answer:'False',marks:'1',notes:'It needs sunlight'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'20',topic:'Photosynthesis',question:'What type of sugar do leaves make during photosynthesis?',answer:'glucose',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'21',topic:'Photosynthesis',question:'Which part of a plant cell contains chlorophyll? A) Nucleus B) Cell wall C) Chloroplast D) Vacuole',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'22',topic:'Photosynthesis',question:'Why are most leaves green?',answer:'because of chlorophyll',marks:'1',notes:'Accept: they contain chlorophyll'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'23',topic:'Photosynthesis',question:'True or false: leaves are like tiny food factories for the plant.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'24',topic:'Photosynthesis',question:'What would happen to a plant if all its leaves were removed? A) It would grow faster B) It could not make food C) It would flower D) Nothing',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'25',topic:'Photosynthesis',question:'Which side of a leaf has more stomata, the top or the bottom?',answer:'bottom',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'26',topic:'Types',question:'A leaf made of one single blade is called what type? A) Compound B) Simple C) Double D) Complex',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'27',topic:'Types',question:'A leaf made up of several smaller leaflets is called what type?',answer:'compound',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'28',topic:'Types',question:'What shape of leaf does an oak tree have? A) Heart-shaped B) Needle C) Lobed D) Round',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'29',topic:'Types',question:'Pine trees have what type of leaves?',answer:'needles',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'30',topic:'Types',question:'True or false: a clover leaf is a compound leaf.',answer:'True',marks:'1',notes:'It has three leaflets'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'31',topic:'Types',question:'A leaf with smooth edges is called what? A) Serrated B) Lobed C) Entire D) Toothed',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'32',topic:'Types',question:'What does serrated mean when describing a leaf edge?',answer:'jagged or toothed',marks:'1',notes:'Accept: saw-like, toothed, jagged'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'33',topic:'Types',question:'Which tree has heart-shaped leaves? A) Oak B) Pine C) Lime (linden) D) Holly',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'34',topic:'Types',question:'What shape are holly leaves?',answer:'spiky',marks:'1',notes:'Accept: pointed, prickly, spiny'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'35',topic:'Types',question:'Grass blades have veins that run in which pattern? A) Branching net B) Parallel lines C) Spiral D) Random',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'36',topic:'Types',question:'What is a frond?',answer:'the leaf of a fern',marks:'1',notes:'Accept: a fern leaf, a palm leaf'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'37',topic:'Types',question:'Which of these has the smallest leaves? A) Oak B) Moss C) Banana D) Horse chestnut',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'38',topic:'Types',question:'True or false: cacti have leaves.',answer:'False',marks:'1',notes:'Their spines are modified leaves'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'39',topic:'Seasons',question:'What season do most deciduous trees lose their leaves?',answer:'autumn',marks:'1',notes:'Accept: fall'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'40',topic:'Seasons',question:'What does deciduous mean?',answer:'loses its leaves in autumn',marks:'1',notes:'Accept: drops leaves each year'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'41',topic:'Seasons',question:'What does evergreen mean?',answer:'keeps its leaves all year',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'42',topic:'Seasons',question:'Why do leaves change colour in autumn? A) It gets too hot B) Chlorophyll breaks down C) They get painted D) Rain washes the green off',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'43',topic:'Seasons',question:'What colour pigments are hidden in leaves all summer but show in autumn?',answer:'yellow and orange',marks:'1',notes:'Accept: yellow, orange, red'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'44',topic:'Seasons',question:'Name one colour that leaves can turn in autumn.',answer:'red',marks:'1',notes:'Accept: yellow, orange, brown, red, gold'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'45',topic:'Seasons',question:'True or false: holly is an evergreen tree.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'46',topic:'Seasons',question:'True or false: pine trees are deciduous.',answer:'False',marks:'1',notes:'They are evergreen'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'47',topic:'Seasons',question:'What is the layer of cells that forms where a leaf meets the branch before it falls off called?',answer:'abscission layer',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'48',topic:'Seasons',question:'Why do trees drop their leaves in autumn? A) To save water in winter B) Because they are dying C) To make compost D) Because of wind',answer:'A',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'49',topic:'Seasons',question:'What happens to fallen leaves on the forest floor?',answer:'they decompose',marks:'1',notes:'Accept: they rot, break down, become soil, compost'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'50',topic:'Seasons',question:'Which of these trees keeps its leaves in winter? A) Oak B) Beech C) Scots pine D) Ash',answer:'C',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'51',topic:'Seasons',question:'In which season do new leaves usually appear on deciduous trees?',answer:'spring',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'52',topic:'Seasons',question:'True or false: conifer needles last forever and never fall off.',answer:'False',marks:'1',notes:'They are replaced gradually'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'53',topic:'Tree ID',question:'Which tree has leaves shaped like a hand with five pointed lobes?',answer:'maple',marks:'1',notes:'Accept: sycamore'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'54',topic:'Tree ID',question:'Which tree has small, round, shiny leaves that tremble in the breeze?',answer:'aspen',marks:'1',notes:'Accept: poplar'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'55',topic:'Tree ID',question:'The leaf on the Canadian flag comes from which tree?',answer:'maple',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'56',topic:'Tree ID',question:'Which tree has conkers and large compound leaves with 5-7 leaflets?',answer:'horse chestnut',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'57',topic:'Tree ID',question:'Which tree has long, thin leaves that hang down near water? A) Oak B) Willow C) Ash D) Elm',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'58',topic:'Tree ID',question:'Which tree has triangular leaves with toothed edges and white bark?',answer:'birch',marks:'1',notes:'Accept: silver birch'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'59',topic:'Tree ID',question:'Ash trees have compound leaves. How many leaflets does each leaf usually have? A) 3-5 B) 7-13 C) 15-20 D) Just 1',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'60',topic:'Tree ID',question:'Which tree has tiny, scale-like leaves and produces red berries?',answer:'yew',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'61',topic:'Tree ID',question:'Which tree has large, broad leaves and produces beechnuts?',answer:'beech',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'62',topic:'Tree ID',question:'True or false: you can identify a tree by looking at its leaves.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'63',topic:'Tree ID',question:'Which tree has dark green, spiky leaves and red berries at Christmas?',answer:'holly',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'64',topic:'Tree ID',question:'Rowan trees are also known as what? A) Mountain ash B) River oak C) Valley elm D) Hill pine',answer:'A',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'65',topic:'Tree ID',question:'Which common hedge plant has small, dark green, oval leaves?',answer:'privet',marks:'1',notes:'Accept: box, laurel'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'66',topic:'Functions',question:'What is transpiration?',answer:'water loss through leaves',marks:'1',notes:'Accept: when water evaporates from leaves'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'67',topic:'Functions',question:'Which two gases are exchanged through the stomata of a leaf?',answer:'carbon dioxide and oxygen',marks:'1',notes:'Accept in either order'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'68',topic:'Functions',question:'Why are leaves usually flat and thin? A) So they snap easily B) To catch as much sunlight as possible C) So rain slides off D) To weigh less',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'69',topic:'Functions',question:'What happens to the sugar made in leaves?',answer:'it is used as energy by the plant',marks:'1',notes:'Accept: transported to other parts, stored, used for growth'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'70',topic:'Functions',question:'True or false: leaves help cool the plant through transpiration.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'71',topic:'Functions',question:'Do leaves take in water from rain through their surface? A) Yes, that is their main water source B) No, water comes up through the roots C) Only in winter D) Only tropical leaves',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'72',topic:'Functions',question:'What carries water from the roots up to the leaves?',answer:'xylem',marks:'1',notes:'Accept: the veins, tubes in the stem'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'73',topic:'Functions',question:'What carries the food made in leaves to the rest of the plant?',answer:'phloem',marks:'1',notes:'Accept: the veins'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'74',topic:'Functions',question:'Do leaves respire (breathe) at night? A) Yes B) No, only in the day C) Only in summer D) Only evergreen leaves',answer:'A',marks:'1',notes:'Plants respire all the time'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'75',topic:'Functions',question:'True or false: without leaves, most plants would starve.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'76',topic:'Adaptations',question:'Why do desert plants often have very small or no leaves?',answer:'to reduce water loss',marks:'1',notes:'Accept: to save water'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'77',topic:'Adaptations',question:'What are the spines on a cactus? A) Thorns B) Modified leaves C) Roots D) Dead flowers',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'78',topic:'Adaptations',question:'Why do rainforest leaves often have a pointed tip called a drip tip?',answer:'to let rainwater run off quickly',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'79',topic:'Adaptations',question:'Why are conifer needles good for cold, dry winters?',answer:'they have a small surface area and thick coating to reduce water loss',marks:'1',notes:'Accept: less water loss, waxy coating'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'80',topic:'Adaptations',question:'What is a tendril? A) A root B) A modified leaf that helps a plant climb C) A type of flower D) A seed pod',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'81',topic:'Adaptations',question:'The Venus flytrap has leaves that can do what?',answer:'catch insects',marks:'1',notes:'Accept: trap flies, snap shut'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'82',topic:'Adaptations',question:'True or false: some water plants have leaves that float on the surface.',answer:'True',marks:'1',notes:'e.g. water lily'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'83',topic:'Adaptations',question:'Why do some leaves have a hairy surface?',answer:'to trap moisture or protect from cold',marks:'1',notes:'Accept: warmth, reduce water loss'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'84',topic:'Adaptations',question:'What do sundew leaves use their sticky droplets for? A) Catching sunlight B) Trapping insects C) Collecting rain D) Sticking to rocks',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'85',topic:'Adaptations',question:'Why do some leaves have a strong smell when crushed?',answer:'to keep animals from eating them',marks:'1',notes:'Accept: defence, to repel insects/animals'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'86',topic:'Fun facts',question:'What is the largest leaf in the world from? A) Oak B) Giant water lily C) Banana D) Palm',answer:'B',marks:'1',notes:'Victoria amazonica'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'87',topic:'Fun facts',question:'True or false: some leaves can be wider than a bed.',answer:'True',marks:'1',notes:'Giant water lily leaves can be over 2 metres'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'88',topic:'Fun facts',question:'What common drink is made from dried leaves?',answer:'tea',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'89',topic:'Fun facts',question:'Bay leaves are used in cooking. True or false?',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'90',topic:'Fun facts',question:'What herb with fragrant leaves is often used on pizza?',answer:'basil',marks:'1',notes:'Accept: oregano'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'91',topic:'Fun facts',question:'Mint leaves are used to flavour which popular sweet?',answer:'mint humbugs',marks:'1',notes:'Accept: chewing gum, toothpaste, mint chocolate, any mint sweet'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'92',topic:'Fun facts',question:'What is a pressed leaf collection called?',answer:'a herbarium',marks:'1',notes:'Accept: leaf collection, leaf press'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'93',topic:'Fun facts',question:'True or false: you can make a print by rubbing a crayon over a leaf under paper.',answer:'True',marks:'1',notes:'Called leaf rubbing'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'94',topic:'Fun facts',question:'Which animal eats mainly eucalyptus leaves?',answer:'koala',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'95',topic:'Fun facts',question:'Silkworms eat the leaves of which tree? A) Oak B) Mulberry C) Apple D) Elm',answer:'B',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'96',topic:'Fun facts',question:'What leaf-shaped fossil tells scientists about ancient climates?',answer:'a leaf fossil',marks:'1',notes:'Accept: fossil leaf, leaf impression'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'97',topic:'Fun facts',question:'True or false: the colour of autumn leaves depends on what type of tree it is.',answer:'True',marks:'1',notes:''},
+{subject:'Leaves',age:'8',paper:'1',qnum:'98',topic:'Fun facts',question:'About how many leaves does a large oak tree have? A) 1,000 B) 20,000 C) 200,000 D) 2 million',answer:'C',marks:'1',notes:'Approximately 200,000-500,000'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'99',topic:'Fun facts',question:'What Japanese art form involves viewing beautiful autumn leaves?',answer:'momijigari',marks:'1',notes:'Accept: leaf viewing'},
+{subject:'Leaves',age:'8',paper:'1',qnum:'100',topic:'Fun facts',question:'True or false: leaves produce the oxygen that humans and animals breathe.',answer:'True',marks:'1',notes:'Through photosynthesis'}
+];
 var sessionQueue = [];
 var sessionIndex = 0;
 var correct = 0;
@@ -2296,6 +2403,8 @@ async function loadData() {
       return { subject: r[0], age: r[1], paper: r[2], qnum: r[3], topic: r[4], question: r[5], answer: r[6], marks: r[7], notes: r[8] };
     }).filter(function(q) { return q.question && q.answer; });
 
+    allQuestions = allQuestions.concat(LEAVES_QUESTIONS);
+
     populateFilters();
     document.getElementById('loading').style.display = 'none';
     showChooser();
@@ -2330,6 +2439,8 @@ function showChooser() {
   document.getElementById('chooser-computing-count').textContent = computingCount > 0 ? computingCount + ' questions' : 'Coming soon!';
   var scienceCount = allQuestions.filter(function(q) { return q.subject === 'Science'; }).length;
   document.getElementById('chooser-science-count').textContent = scienceCount > 0 ? scienceCount + ' questions' : 'Coming soon!';
+  var leavesCount = allQuestions.filter(function(q) { return q.subject === 'Leaves'; }).length;
+  document.getElementById('chooser-leaves-count').textContent = leavesCount > 0 ? leavesCount + ' questions' : 'Coming soon!';
   document.getElementById('chooser-mix-count').textContent = allQuestions.length + ' questions';
   document.getElementById('greeting').textContent = 'Welcome back, Alannah! ' + allQuestions.length + ' questions ready.';
   document.getElementById('chooser').style.display = 'block';
@@ -11172,7 +11283,8 @@ var LESSON_SUBJECT_META = {
   'Music':      { icon: '🎵', order: 7 },
   '11+':        { icon: '🎓', order: 8 },
   'Decisions':  { icon: '⚖️', order: 9 },
-  'PE':         { icon: '⚽', order: 10 }
+  'PE':         { icon: '⚽', order: 10 },
+  'Leaves':     { icon: '🍃', order: 11 }
 };
 
 function buildSubjectButtons() {

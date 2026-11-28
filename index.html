@@ -964,6 +964,151 @@
   }
   .banner-deep:hover { box-shadow: 0 8px 24px rgba(124, 58, 237, 0.4); }
 
+  /* ── Weekly Challenge ── */
+  @keyframes wc-gradient { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+  @keyframes wc-sparkle { 0%,100%{opacity:0;transform:scale(0)} 50%{opacity:1;transform:scale(1)} }
+  @keyframes wc-float { 0%{transform:translateY(100vh) rotate(0deg);opacity:0} 10%{opacity:.7} 90%{opacity:.7} 100%{transform:translateY(-100vh) rotate(720deg);opacity:0} }
+  @keyframes wc-pulse { 0%,100%{box-shadow:0 0 8px rgba(255,215,0,.4)} 50%{box-shadow:0 0 24px rgba(255,215,0,.8),0 0 48px rgba(255,100,100,.3)} }
+  @keyframes wc-pop { 0%{transform:scale(0)} 60%{transform:scale(1.2)} 100%{transform:scale(1)} }
+  @keyframes wc-shake { 0%,100%{transform:rotate(0)} 25%{transform:rotate(-5deg)} 75%{transform:rotate(5deg)} }
+  @keyframes wc-confetti-fall { 0%{transform:translateY(-10px) rotate(0);opacity:1} 100%{transform:translateY(120px) rotate(720deg);opacity:0} }
+  @keyframes wc-glow-border { 0%{border-color:#ff6b6b} 25%{border-color:#ffd93d} 50%{border-color:#6bcb77} 75%{border-color:#4d96ff} 100%{border-color:#ff6b6b} }
+
+  .wc-banner {
+    background: linear-gradient(270deg,#ff6b6b,#ffd93d,#6bcb77,#4d96ff,#9b59b6,#ff6b6b);
+    background-size: 600% 600%;
+    animation: wc-gradient 6s ease infinite, wc-pulse 2s ease infinite;
+    position: relative; overflow: hidden;
+  }
+  .wc-banner:hover { box-shadow: 0 8px 32px rgba(255,215,0,0.5); }
+  .wc-banner-sparkle {
+    position:absolute; width:8px; height:8px; border-radius:50%; background:#fff; pointer-events:none;
+    animation: wc-sparkle 2s ease-in-out infinite;
+  }
+  #wc-sparkle-1 { top:20%; left:15%; animation-delay:0s; }
+  #wc-sparkle-2 { top:60%; left:75%; animation-delay:.7s; }
+  #wc-sparkle-3 { top:30%; left:90%; animation-delay:1.4s; }
+
+  .wc {
+    position:fixed; inset:0; z-index:10000; display:flex; align-items:center; justify-content:center;
+    overflow-y:auto; padding:16px;
+  }
+  .wc-bg {
+    position:fixed; inset:0;
+    background: linear-gradient(270deg,#667eea,#764ba2,#f093fb,#f5576c,#ffd93d,#6bcb77,#667eea);
+    background-size:1200% 1200%;
+    animation: wc-gradient 12s ease infinite;
+  }
+  .wc-particles { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .wc-particle {
+    position:absolute; bottom:-40px;
+    animation: wc-float linear infinite;
+    pointer-events:none; user-select:none; opacity:.6;
+  }
+  .wc-close {
+    position:fixed; top:12px; right:16px; z-index:10002;
+    background:rgba(0,0,0,.4); color:#fff; border:none; border-radius:50%;
+    width:40px; height:40px; font-size:24px; cursor:pointer; line-height:1;
+  }
+  .wc-close:hover { background:rgba(0,0,0,.7); }
+  .wc-screen { position:relative; z-index:1; width:100%; max-width:520px; margin:auto; }
+  .wc-card {
+    background:rgba(255,255,255,.95); border-radius:24px; padding:32px 24px;
+    box-shadow:0 20px 60px rgba(0,0,0,.2); text-align:center;
+    border:3px solid transparent; animation: wc-glow-border 4s linear infinite;
+  }
+  .wc-trophy-big { font-size:72px; margin-bottom:8px; animation:wc-shake 1s ease infinite; }
+  .wc-title { font-size:28px; font-weight:800; margin:0 0 4px; color:#1a1a2e;
+    background:linear-gradient(90deg,#ff6b6b,#ffd93d,#6bcb77,#4d96ff);
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+    background-clip:text;
+  }
+  .wc-subtitle { font-size:18px; color:#555; font-weight:600; margin:0 0 20px; }
+  .wc-rules-list { text-align:left; margin:0 auto 20px; max-width:400px; }
+  .wc-rule { padding:8px 0; font-size:15px; color:#333; border-bottom:1px solid #eee; display:flex; align-items:center; gap:8px; }
+  .wc-rule-icon { flex-shrink:0; font-size:20px; }
+  .wc-rule-timer { color:#e63946; font-weight:700; }
+  .wc-warning {
+    background:linear-gradient(135deg,#fff3cd,#ffeeba); border:2px solid #ffc107;
+    border-radius:12px; padding:12px 16px; margin:16px 0; font-weight:700;
+    color:#856404; font-size:15px;
+  }
+  .wc-go-btn {
+    background:linear-gradient(135deg,#ff6b6b,#ee5a24); color:#fff; border:none;
+    border-radius:50px; padding:16px 48px; font-size:20px; font-weight:800;
+    cursor:pointer; margin:16px 0 8px; transition:transform .15s;
+    box-shadow:0 6px 20px rgba(238,90,36,.4);
+  }
+  .wc-go-btn:hover { transform:scale(1.05); }
+  .wc-back-link { background:none; border:none; color:#888; font-size:14px; cursor:pointer; margin-top:4px; }
+  .wc-back-link:hover { color:#333; }
+
+  .wc-topbar { position:relative; z-index:1; margin-bottom:12px; }
+  .wc-progress { height:12px; background:rgba(255,255,255,.3); border-radius:6px; overflow:hidden; }
+  .wc-progress-fill {
+    height:100%; border-radius:6px; transition:width .4s ease;
+    background:linear-gradient(90deg,#ff6b6b,#ffd93d,#6bcb77,#4d96ff);
+    background-size:400% 400%; animation:wc-gradient 3s ease infinite;
+  }
+  .wc-qinfo { display:flex; justify-content:space-between; margin-top:6px; color:#fff; font-weight:700; font-size:14px; text-shadow:0 1px 4px rgba(0,0,0,.3); }
+  .wc-score-live { color:#ffd93d; }
+  .wc-q-card { padding:28px 20px; }
+  .wc-ctx-icon { font-size:48px; margin-bottom:4px; animation:wc-pop .5s ease; }
+  .wc-topic-tag {
+    display:inline-block; background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#fff; padding:4px 14px; border-radius:20px; font-size:12px; font-weight:700;
+    text-transform:uppercase; letter-spacing:1px; margin-bottom:12px;
+  }
+  .wc-q-text { font-size:18px; color:#1a1a2e; font-weight:600; line-height:1.5; margin-bottom:16px; }
+  .wc-input {
+    width:120px; text-align:center; font-size:28px; font-weight:800; border:3px solid #ddd;
+    border-radius:16px; padding:8px; margin:0 auto 12px; display:block;
+    background:#fafafa; color:#1a1a2e; outline:none; caret-color:transparent;
+  }
+  .wc-input:focus { border-color:#667eea; }
+  .wc-pad { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; max-width:220px; margin:0 auto 16px; }
+  .wc-pb {
+    width:100%; aspect-ratio:1; border-radius:50%; border:2px solid #ddd;
+    background:#fff; font-size:22px; font-weight:700; cursor:pointer;
+    transition:all .1s; color:#333;
+  }
+  .wc-pb:active { transform:scale(.9); background:#667eea; color:#fff; border-color:#667eea; }
+  .wc-pdel { font-size:18px; }
+  .wc-acts { display:flex; justify-content:center; gap:12px; }
+  .wc-check-btn {
+    background:linear-gradient(135deg,#6bcb77,#2d9f3e); color:#fff; border:none;
+    border-radius:50px; padding:12px 36px; font-size:17px; font-weight:700; cursor:pointer;
+    box-shadow:0 4px 12px rgba(45,159,62,.3);
+  }
+  .wc-check-btn:hover { transform:scale(1.03); }
+  .wc-next-btn {
+    background:linear-gradient(135deg,#4d96ff,#3a7bd5); color:#fff; border:none;
+    border-radius:50px; padding:12px 36px; font-size:17px; font-weight:700; cursor:pointer;
+  }
+  .wc-fb {
+    margin-top:12px; padding:12px 16px; border-radius:12px; font-size:16px; font-weight:700;
+    animation: wc-pop .3s ease;
+  }
+  .wc-fb.ok { background:#d4edda; color:#155724; border:2px solid #28a745; }
+  .wc-fb.no { background:#f8d7da; color:#721c24; border:2px solid #dc3545; }
+
+  .wc-results-card { padding:36px 24px; }
+  .wc-confetti { position:absolute; top:0; left:0; right:0; height:120px; overflow:hidden; pointer-events:none; }
+  .wc-confetti-piece {
+    position:absolute; top:-8px; width:8px; height:8px; border-radius:2px;
+    animation:wc-confetti-fall 2s ease-out forwards;
+  }
+  .wc-results-trophy { font-size:64px; margin-bottom:8px; animation:wc-pop .6s ease; }
+  .wc-results-title { font-size:24px; font-weight:800; color:#1a1a2e; margin:0 0 12px; }
+  .wc-results-score { font-size:48px; font-weight:900; color:#1a1a2e; margin:8px 0;
+    background:linear-gradient(90deg,#ff6b6b,#ffd93d,#6bcb77);
+    -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+  }
+  .wc-results-stars { font-size:36px; margin:8px 0; }
+  .wc-results-msg { font-size:16px; color:#555; margin:12px 0; }
+  .wc-att-msg { font-size:16px; color:#555; margin:12px 0; }
+  .wc-att-next { font-size:14px; color:#888; margin:8px 0; }
+
   /* ── Deep Learning Library ───────────────────────────────────── */
   .deep-library { display: none; max-width: 720px; margin: 0 auto; padding: 0 16px; }
   .deep-library.active { display: block; }
@@ -1317,6 +1462,13 @@
           <span class="section-banner-icon">🔬</span> DEEP LEARNING IS HERE IF YOU DARE
           <span class="section-banner-sub">Immersive adventures that go deeper</span>
         </button>
+        <button class="section-banner wc-banner" onclick="showWeeklyChallenge()" id="wc-main-btn">
+          <span class="wc-banner-sparkle" id="wc-sparkle-1"></span>
+          <span class="wc-banner-sparkle" id="wc-sparkle-2"></span>
+          <span class="wc-banner-sparkle" id="wc-sparkle-3"></span>
+          <span class="section-banner-icon">🏆</span> WEEKLY CHALLENGE
+          <span class="section-banner-sub" id="wc-banner-sub">10 questions &bull; 1 attempt &bull; Can you beat it?</span>
+        </button>
         <button class="section-banner banner-test" onclick="showTestChooser()">
           <span class="section-banner-icon">🧠</span> TEST YOUR KNOWLEDGE
           <span class="section-banner-sub">Pick a subject and prove what you know</span>
@@ -1394,6 +1546,68 @@
         <div style="display:flex;justify-content:center;gap:24px;margin-top:20px">
           <a class="results-link" onclick="showResults()" style="margin:0">📊 My Results</a>
           <a class="results-link" onclick="showDiceGame()" style="margin:0">🎲 Dice Game</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weekly Challenge -->
+    <div id="weekly-challenge" class="wc" hidden>
+      <div class="wc-bg"></div>
+      <div class="wc-particles" id="wc-particles"></div>
+      <button class="wc-close" onclick="closeWeeklyChallenge()">&times;</button>
+      <div id="wc-rules" class="wc-screen">
+        <div class="wc-card wc-rules-card">
+          <div class="wc-trophy-big">🏆</div>
+          <h1 class="wc-title">WEEKLY CHALLENGE</h1>
+          <h2 class="wc-subtitle" id="wc-challenge-name"></h2>
+          <div class="wc-rules-list">
+            <div class="wc-rule"><span class="wc-rule-icon">⏰</span> This challenge is available for <strong>7 days only</strong></div>
+            <div class="wc-rule"><span class="wc-rule-icon">☝️</span> You get <strong>ONE attempt only</strong> — no retakes!</div>
+            <div class="wc-rule"><span class="wc-rule-icon">📝</span> <strong>10 questions</strong> that get progressively harder</div>
+            <div class="wc-rule"><span class="wc-rule-icon">🧮</span> Addition → Subtraction → Multiplication → Division → Fractions → Ratios → Percentages</div>
+            <div class="wc-rule"><span class="wc-rule-icon">🛒</span> All questions set in real-life contexts: shopping, baking and drinks</div>
+            <div class="wc-rule wc-rule-timer"><span class="wc-rule-icon">⏳</span> <span id="wc-days-left"></span> days remaining this week</div>
+          </div>
+          <div class="wc-warning">⚠️ Once you press Start, your attempt begins. There are NO do-overs!</div>
+          <button class="wc-go-btn" onclick="startWeeklyChallenge()">I am Ready! 🚀</button>
+          <button class="wc-back-link" onclick="closeWeeklyChallenge()">← Back to menu</button>
+        </div>
+      </div>
+      <div id="wc-quiz" class="wc-screen" hidden>
+        <div class="wc-topbar">
+          <div class="wc-progress"><div class="wc-progress-fill" id="wc-progress-fill"></div></div>
+          <div class="wc-qinfo"><span id="wc-qnum">1 / 10</span> <span class="wc-score-live" id="wc-score-live">✓ 0</span></div>
+        </div>
+        <div class="wc-card wc-q-card">
+          <div class="wc-ctx-icon" id="wc-ctx-icon">🛒</div>
+          <div class="wc-topic-tag" id="wc-topic-tag">Addition</div>
+          <div class="wc-q-text" id="wc-q-text"></div>
+          <input class="wc-input" type="text" id="wc-input" readonly placeholder="?">
+          <div class="wc-pad" id="wc-pad"><button class="wc-pb" type="button">7</button><button class="wc-pb" type="button">8</button><button class="wc-pb" type="button">9</button><button class="wc-pb" type="button">4</button><button class="wc-pb" type="button">5</button><button class="wc-pb" type="button">6</button><button class="wc-pb" type="button">1</button><button class="wc-pb" type="button">2</button><button class="wc-pb" type="button">3</button><button class="wc-pb" type="button">.</button><button class="wc-pb" type="button">0</button><button class="wc-pb wc-pdel" type="button">⌫</button></div>
+          <div class="wc-acts"><button class="wc-check-btn" type="button" id="wc-check-btn">Check ✓</button><button class="wc-next-btn" type="button" id="wc-next-btn" hidden>Next →</button></div>
+          <div class="wc-fb" id="wc-fb" hidden></div>
+        </div>
+      </div>
+      <div id="wc-results" class="wc-screen" hidden>
+        <div class="wc-card wc-results-card">
+          <div class="wc-confetti" id="wc-confetti"></div>
+          <div class="wc-results-trophy" id="wc-results-trophy"></div>
+          <h1 class="wc-results-title">Challenge Complete!</h1>
+          <div class="wc-results-score" id="wc-results-score"></div>
+          <div class="wc-results-stars" id="wc-results-stars"></div>
+          <p class="wc-results-msg" id="wc-results-msg"></p>
+          <button class="wc-go-btn" onclick="closeWeeklyChallenge()">Back to Menu 🏠</button>
+        </div>
+      </div>
+      <div id="wc-attempted" class="wc-screen" hidden>
+        <div class="wc-card wc-rules-card">
+          <div class="wc-trophy-big">✅</div>
+          <h1 class="wc-title">Already Done!</h1>
+          <p class="wc-att-msg">You have already completed this week's challenge.</p>
+          <div class="wc-results-score" id="wc-prev-score"></div>
+          <div class="wc-results-stars" id="wc-prev-stars"></div>
+          <p class="wc-att-next" id="wc-next-msg"></p>
+          <button class="wc-go-btn" onclick="closeWeeklyChallenge()">Back to Menu 🏠</button>
         </div>
       </div>
     </div>
@@ -1961,6 +2175,133 @@ var LEAVES_QUESTIONS = [
 {subject:'Leaves',age:'8',paper:'1',qnum:'99',topic:'Fun facts',question:'What Japanese art form involves viewing beautiful autumn leaves?',answer:'momijigari',marks:'1',notes:'Accept: leaf viewing'},
 {subject:'Leaves',age:'8',paper:'1',qnum:'100',topic:'Fun facts',question:'True or false: leaves produce the oxygen that humans and animals breathe.',answer:'True',marks:'1',notes:'Through photosynthesis'}
 ];
+
+var WEEKLY_CHALLENGES = [
+[
+{q:'You buy a teddy bear for £27 and a jigsaw for £14. How much do you spend altogether?',a:'41',topic:'Addition',ctx:'🛒'},
+{q:'A book costs £18 and a colouring set costs £23. What is the total?',a:'41',topic:'Addition',ctx:'🛒'},
+{q:'You have £50 and buy a board game for £26. How much change do you get?',a:'24',topic:'Subtraction',ctx:'🛒'},
+{q:'A toy costs £45. You have saved £17. How much more do you need?',a:'28',topic:'Subtraction',ctx:'🛒'},
+{q:'Each pack of felt tips costs £3. You buy 8 packs. How much is that?',a:'24',topic:'Multiplication',ctx:'🛒'},
+{q:'Stickers cost £5 a sheet. You buy 7 sheets. What is the total cost?',a:'35',topic:'Multiplication',ctx:'🛒'},
+{q:'You share £48 equally between 6 friends. How much does each friend get?',a:'8',topic:'Division',ctx:'🛒'},
+{q:'A pizza costs £16. You eat 1/4 of it. How much was the slice you ate worth?',a:'4',topic:'Fractions',ctx:'🛒'},
+{q:'For every 2 pens you buy, you get 1 free. You take home 9 pens. How many did you pay for?',a:'6',topic:'Ratio',ctx:'🛒'},
+{q:'A £40 backpack is 25% off in a sale. How much do you save?',a:'10',topic:'Percentage',ctx:'🛒'}
+],
+[
+{q:'You weigh out 125g of flour and 75g of sugar. How many grams altogether?',a:'200',topic:'Addition',ctx:'🧁'},
+{q:'A recipe needs 150g of butter and 85g of cocoa. What is the total weight in grams?',a:'235',topic:'Addition',ctx:'🧁'},
+{q:'You have a 500g bag of flour and use 175g. How much flour is left in grams?',a:'325',topic:'Subtraction',ctx:'🧁'},
+{q:'There were 300g of icing sugar. After decorating, 128g remain. How much did you use?',a:'172',topic:'Subtraction',ctx:'🧁'},
+{q:'Each fairy cake needs 15g of sugar. You make 6 cakes. How many grams of sugar?',a:'90',topic:'Multiplication',ctx:'🧁'},
+{q:'You put 8g of butter in each cake. You make 9 cakes. How much butter in total?',a:'72',topic:'Multiplication',ctx:'🧁'},
+{q:'You split 180g of icing equally between 6 cakes. How many grams on each?',a:'30',topic:'Division',ctx:'🧁'},
+{q:'You use 3/4 of a 200g bar of chocolate. How many grams do you use?',a:'150',topic:'Fractions',ctx:'🧁'},
+{q:'The recipe uses flour and sugar in a 2:1 ratio. You use 160g of flour. How much sugar in grams?',a:'80',topic:'Ratio',ctx:'🧁'},
+{q:'You eat 20% of the 10 fairy cakes you made. How many did you eat?',a:'2',topic:'Percentage',ctx:'🧁'}
+],
+[
+{q:'You pour 175ml of milk on your cereal and 150ml in a hot chocolate. How much milk in ml?',a:'325',topic:'Addition',ctx:'🥛'},
+{q:'Dad uses 200ml of milk for his coffee and 125ml for porridge. What is the total in ml?',a:'325',topic:'Addition',ctx:'🥛'},
+{q:'A 1 litre bottle of milk has 650ml left. How much has been used in ml?',a:'350',topic:'Subtraction',ctx:'🥛'},
+{q:'You started with 800ml of milk. After breakfast, there are 315ml left. How much was used?',a:'485',topic:'Subtraction',ctx:'🥛'},
+{q:'Each bowl of porridge needs 150ml of milk. You make 4 bowls. How much milk in ml?',a:'600',topic:'Multiplication',ctx:'🥛'},
+{q:'Each cup of hot chocolate uses 200ml of milk. You make 3 cups. How much milk in ml?',a:'600',topic:'Multiplication',ctx:'🥛'},
+{q:'You share 900ml of milk equally into 6 cups for cereal. How much in each cup in ml?',a:'150',topic:'Division',ctx:'🥛'},
+{q:'You drink 1/2 of your 250ml glass of milk. How many ml did you drink?',a:'125',topic:'Fractions',ctx:'🥛'},
+{q:'For every 3 bowls of cereal, you make 2 cups of hot chocolate. If you make 6 bowls of cereal, how many hot chocolates?',a:'4',topic:'Ratio',ctx:'🥛'},
+{q:'A 2 litre bottle of milk is 75% full. How many ml of milk are in it?',a:'1500',topic:'Percentage',ctx:'🥛'}
+],
+[
+{q:'Apples cost £12 and oranges cost £19. How much for both?',a:'31',topic:'Addition',ctx:'🛒'},
+{q:'You buy cheese for £34 and bread for £28. What is the total?',a:'62',topic:'Addition',ctx:'🛒'},
+{q:'You pay with £50 for shopping that costs £33. What change do you get?',a:'17',topic:'Subtraction',ctx:'🛒'},
+{q:'Granny gives you £75. You spend £48 at the market. How much is left?',a:'27',topic:'Subtraction',ctx:'🛒'},
+{q:'Each box of eggs costs £4. You buy 9 boxes. What is the total?',a:'36',topic:'Multiplication',ctx:'🛒'},
+{q:'Jam jars cost £3 each. You buy 7. How much do you spend?',a:'21',topic:'Multiplication',ctx:'🛒'},
+{q:'You buy 42 strawberries and share them equally into 7 punnets. How many in each?',a:'6',topic:'Division',ctx:'🛒'},
+{q:'You buy a £24 cake and eat 1/3 of it at the market. How much was the piece you ate worth?',a:'8',topic:'Fractions',ctx:'🛒'},
+{q:'You buy red and green apples in a 3:2 ratio. If you get 15 red, how many green?',a:'10',topic:'Ratio',ctx:'🛒'},
+{q:'A £30 bunch of flowers is 10% off. How much do you pay?',a:'27',topic:'Percentage',ctx:'🛒'}
+],
+[
+{q:'You need 200g of dark chocolate and 95g of milk chocolate. How many grams total?',a:'295',topic:'Addition',ctx:'🧁'},
+{q:'The recipe calls for 175g of butter and 65g of cocoa powder. Total weight in grams?',a:'240',topic:'Addition',ctx:'🧁'},
+{q:'You have 400g of sugar and use 225g. How much is left?',a:'175',topic:'Subtraction',ctx:'🧁'},
+{q:'A 1kg bag of flour had 630g taken out. How much remains in grams?',a:'370',topic:'Subtraction',ctx:'🧁'},
+{q:'Each brownie square uses 25g of mixture. You cut 8 squares. How much mixture in grams?',a:'200',topic:'Multiplication',ctx:'🧁'},
+{q:'You add 6 chocolate drops to each brownie. You make 9 brownies. How many drops total?',a:'54',topic:'Multiplication',ctx:'🧁'},
+{q:'You divide 240g of walnuts equally among 8 brownies. How many grams each?',a:'30',topic:'Division',ctx:'🧁'},
+{q:'You eat 2/5 of the 10 brownies. How many did you eat?',a:'4',topic:'Fractions',ctx:'🧁'},
+{q:'The recipe uses chocolate and butter in a 3:2 ratio. If you use 120g of chocolate, how much butter in grams?',a:'80',topic:'Ratio',ctx:'🧁'},
+{q:'You give away 50% of your 12 brownies. How many do you give away?',a:'6',topic:'Percentage',ctx:'🧁'}
+],
+[
+{q:'You pour 125ml of tea and 75ml of milk into a cup. How much liquid in the cup in ml?',a:'200',topic:'Addition',ctx:'🥛'},
+{q:'You make 350ml of hot chocolate and 180ml of coffee. How much in total in ml?',a:'530',topic:'Addition',ctx:'🥛'},
+{q:'A teapot holds 1 litre. After pouring 4 cups you have 280ml left. How much did you pour in ml?',a:'720',topic:'Subtraction',ctx:'🥛'},
+{q:'You started with 650ml of milk for the tea party. 385ml was used. How much is left?',a:'265',topic:'Subtraction',ctx:'🥛'},
+{q:'Each cup needs 125ml of water. You fill 6 cups. How much water in ml?',a:'750',topic:'Multiplication',ctx:'🥛'},
+{q:'You put 2 sugar cubes in each of 7 cups. How many sugar cubes?',a:'14',topic:'Multiplication',ctx:'🥛'},
+{q:'You share 500ml of juice equally among 5 glasses. How much in each in ml?',a:'100',topic:'Division',ctx:'🥛'},
+{q:'You drink 3/4 of your 200ml cup of tea. How many ml did you drink?',a:'150',topic:'Fractions',ctx:'🥛'},
+{q:'For every 2 cups of tea, you serve 1 cup of coffee. You serve 8 cups of tea. How many coffees?',a:'4',topic:'Ratio',ctx:'🥛'},
+{q:'15% of the 20 biscuits at the tea party are chocolate. How many are chocolate?',a:'3',topic:'Percentage',ctx:'🥛'}
+],
+[
+{q:'Jelly beans cost £15 and fudge costs £27. How much for both?',a:'42',topic:'Addition',ctx:'🛒'},
+{q:'You buy a lollipop for £12 and toffees for £29. What is the total?',a:'41',topic:'Addition',ctx:'🛒'},
+{q:'You have £60 pocket money and spend £38 at the sweet shop. How much is left?',a:'22',topic:'Subtraction',ctx:'🛒'},
+{q:'A box of chocolates costs £55. You have £37. How much more do you need?',a:'18',topic:'Subtraction',ctx:'🛒'},
+{q:'Each bag of sweets costs £4. You buy 8 bags. How much do you spend?',a:'32',topic:'Multiplication',ctx:'🛒'},
+{q:'Lollipops cost £3 each. You buy 9. What is the total?',a:'27',topic:'Multiplication',ctx:'🛒'},
+{q:'You share 56 sweets equally between 8 party bags. How many in each bag?',a:'7',topic:'Division',ctx:'🛒'},
+{q:'You eat 1/5 of a bag of 30 sweets. How many did you eat?',a:'6',topic:'Fractions',ctx:'🛒'},
+{q:'You put toffees and mints in a bag in a 4:1 ratio. If there are 20 sweets, how many are toffees?',a:'16',topic:'Ratio',ctx:'🛒'},
+{q:'A £20 box of chocolates has 30% off. How much do you save?',a:'6',topic:'Percentage',ctx:'🛒'}
+],
+[
+{q:'You use 250g of flour and 85g of sugar for pancakes. How many grams total?',a:'335',topic:'Addition',ctx:'🧁'},
+{q:'The batter needs 300ml of milk and 150ml of water. How much liquid in ml?',a:'450',topic:'Addition',ctx:'🧁'},
+{q:'A 750ml bottle of maple syrup has 480ml left. How much was used in ml?',a:'270',topic:'Subtraction',ctx:'🧁'},
+{q:'You started with 500g of flour. After making pancakes, 165g remains. How much did you use?',a:'335',topic:'Subtraction',ctx:'🧁'},
+{q:'Each pancake uses 50ml of batter. You make 8 pancakes. How much batter in ml?',a:'400',topic:'Multiplication',ctx:'🧁'},
+{q:'You put 3 blueberries on each of 7 pancakes. How many blueberries?',a:'21',topic:'Multiplication',ctx:'🧁'},
+{q:'You split 12 pancakes equally between 4 people. How many each?',a:'3',topic:'Division',ctx:'🧁'},
+{q:'You pour 2/3 of a 300ml jug of cream. How many ml did you pour?',a:'200',topic:'Fractions',ctx:'🧁'},
+{q:'You make pancakes and waffles in a 5:3 ratio. If you make 10 pancakes, how many waffles?',a:'6',topic:'Ratio',ctx:'🧁'},
+{q:'You eat 40% of the 15 pancakes. How many did you eat?',a:'6',topic:'Percentage',ctx:'🧁'}
+],
+[
+{q:'A sandwich costs £18 and a drink costs £14. How much altogether?',a:'32',topic:'Addition',ctx:'🛒'},
+{q:'Crisps cost £23 and fruit costs £19. What is the total?',a:'42',topic:'Addition',ctx:'🛒'},
+{q:'You have £45 for lunch. You spend £28. How much change?',a:'17',topic:'Subtraction',ctx:'🛒'},
+{q:'There are 72 grapes in a bag. You eat 35. How many are left?',a:'37',topic:'Subtraction',ctx:'🛒'},
+{q:'Each wrap costs £6. You buy 7 wraps for a picnic. How much?',a:'42',topic:'Multiplication',ctx:'🛒'},
+{q:'You pack 4 carrot sticks in each of 8 lunchboxes. How many carrots?',a:'32',topic:'Multiplication',ctx:'🛒'},
+{q:'You cut a 54cm baguette into 9 equal pieces. How long is each piece in cm?',a:'6',topic:'Division',ctx:'🛒'},
+{q:'You eat 3/8 of a pack of 24 crackers. How many did you eat?',a:'9',topic:'Fractions',ctx:'🛒'},
+{q:'In a lunchbox, sandwiches to fruit are in a 2:3 ratio. If there are 4 sandwiches, how many pieces of fruit?',a:'6',topic:'Ratio',ctx:'🛒'},
+{q:'A meal deal was £10 but is 20% cheaper today. How much do you pay?',a:'8',topic:'Percentage',ctx:'🛒'}
+],
+[
+{q:'Party hats cost £16 and balloons cost £25. How much for both?',a:'41',topic:'Addition',ctx:'🛒'},
+{q:'You spend £37 on a cake and £24 on decorations. What is the total?',a:'61',topic:'Addition',ctx:'🛒'},
+{q:'You have £80 for the party. You spend £53. How much is left?',a:'27',topic:'Subtraction',ctx:'🛒'},
+{q:'There were 48 party poppers. 29 have been pulled. How many remain?',a:'19',topic:'Subtraction',ctx:'🛒'},
+{q:'Each party bag costs £5. You make 9 bags. How much do you spend?',a:'45',topic:'Multiplication',ctx:'🛒'},
+{q:'You put 6 sweets in each of 8 party bags. How many sweets total?',a:'48',topic:'Multiplication',ctx:'🛒'},
+{q:'You share 63 stickers equally among 7 friends. How many each?',a:'9',topic:'Division',ctx:'🛒'},
+{q:'1/4 of the 32 guests are boys. How many boys are there?',a:'8',topic:'Fractions',ctx:'🛒'},
+{q:'Sandwiches and cupcakes are in a 3:1 ratio on the table. There are 12 sandwiches. How many cupcakes?',a:'4',topic:'Ratio',ctx:'🛒'},
+{q:'You have 50 party snacks. 60% are eaten. How many are left?',a:'20',topic:'Percentage',ctx:'🛒'}
+]
+];
+var WC_NAMES = ['Shopping Spree','Fairy Cake Kitchen','Breakfast Bonanza','Market Day','Baking Brownies','Tea Party','Sweet Shop','Pancake Morning','Lunchbox Maths','Birthday Party'];
+var WC_EPOCH = new Date('2024-12-02T00:00:00Z').getTime();
+var WC_WEEK_MS = 7*24*60*60*1000;
+
 var sessionQueue = [];
 var sessionIndex = 0;
 var correct = 0;
@@ -2449,6 +2790,7 @@ function showChooser() {
   document.getElementById('deep-library').className = 'deep-library';
   document.getElementById('lessons-library').className = 'lessons-library';
   document.getElementById('test-chooser').style.display = 'none';
+  wcUpdateBanner();
 }
 
 function chooseSubject(subj) {
@@ -11423,6 +11765,241 @@ flushResultQueue();
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js');
+}
+
+/* ── Weekly Challenge ── */
+var wcScore = 0;
+var wcIdx = 0;
+var wcQuestions = [];
+var wcAnswered = false;
+
+function wcGetWeekId() {
+  return Math.floor((Date.now() - WC_EPOCH) / WC_WEEK_MS);
+}
+function wcGetChallengeIndex() {
+  return ((wcGetWeekId() % WEEKLY_CHALLENGES.length) + WEEKLY_CHALLENGES.length) % WEEKLY_CHALLENGES.length;
+}
+function wcGetDaysLeft() {
+  var elapsed = (Date.now() - WC_EPOCH) % WC_WEEK_MS;
+  return Math.ceil((WC_WEEK_MS - elapsed) / (24*60*60*1000));
+}
+function wcHasAttempted() {
+  return localStorage.getItem('wc_week_' + wcGetWeekId()) !== null;
+}
+function wcSaveResult(score) {
+  var data = { score: score, total: 10, date: new Date().toISOString(), challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()] };
+  localStorage.setItem('wc_week_' + wcGetWeekId(), JSON.stringify(data));
+  var hist = JSON.parse(localStorage.getItem('wc_history') || '[]');
+  hist.push(data);
+  localStorage.setItem('wc_history', JSON.stringify(hist));
+}
+function wcGetResult() {
+  var d = localStorage.getItem('wc_week_' + wcGetWeekId());
+  return d ? JSON.parse(d) : null;
+}
+function wcStars(score) {
+  if (score === 10) return '⭐⭐⭐⭐⭐';
+  if (score >= 8) return '⭐⭐⭐⭐';
+  if (score >= 6) return '⭐⭐⭐';
+  if (score >= 4) return '⭐⭐';
+  if (score >= 2) return '⭐';
+  return '';
+}
+function wcTrophy(score) {
+  if (score === 10) return '🏆';
+  if (score >= 8) return '🥇';
+  if (score >= 6) return '🥈';
+  if (score >= 4) return '🥉';
+  return '💪';
+}
+function wcMessage(score) {
+  if (score === 10) return 'PERFECT SCORE! You are a maths superstar!';
+  if (score >= 8) return 'Brilliant work! So close to perfection!';
+  if (score >= 6) return 'Great effort! You really know your stuff!';
+  if (score >= 4) return 'Good try! Keep practising and you will smash it!';
+  return 'Nice effort! Every challenge makes you stronger!';
+}
+
+function wcUpdateBanner() {
+  var ci = wcGetChallengeIndex();
+  var days = wcGetDaysLeft();
+  var sub = document.getElementById('wc-banner-sub');
+  if (wcHasAttempted()) {
+    var r = wcGetResult();
+    sub.textContent = '✅ Done! You scored ' + r.score + '/10 • Next challenge in ' + days + ' day' + (days === 1 ? '' : 's');
+  } else {
+    sub.textContent = '10 questions • 1 attempt • ' + days + ' day' + (days === 1 ? '' : 's') + ' left';
+  }
+}
+
+function wcSpawnParticles() {
+  var c = document.getElementById('wc-particles');
+  c.innerHTML = '';
+  var emojis = ['🧁','🛒','🥛','🍰','☕','🍫','🎂','🧈','🥚','🍪','💰','🛍️','🍓','🥞','🎃'];
+  for (var i = 0; i < 25; i++) {
+    var p = document.createElement('div');
+    p.className = 'wc-particle';
+    p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDelay = Math.random() * 15 + 's';
+    p.style.animationDuration = (12 + Math.random() * 18) + 's';
+    p.style.fontSize = (18 + Math.random() * 22) + 'px';
+    c.appendChild(p);
+  }
+}
+
+function showWeeklyChallenge() {
+  var el = document.getElementById('weekly-challenge');
+  el.hidden = false;
+  wcSpawnParticles();
+
+  var ci = wcGetChallengeIndex();
+  document.getElementById('wc-challenge-name').textContent = 'Challenge #' + (ci + 1) + ': ' + WC_NAMES[ci];
+  document.getElementById('wc-days-left').textContent = wcGetDaysLeft();
+
+  if (wcHasAttempted()) {
+    document.getElementById('wc-rules').hidden = true;
+    document.getElementById('wc-quiz').hidden = true;
+    document.getElementById('wc-results').hidden = true;
+    document.getElementById('wc-attempted').hidden = false;
+    var r = wcGetResult();
+    document.getElementById('wc-prev-score').textContent = r.score + ' / 10';
+    document.getElementById('wc-prev-stars').textContent = wcStars(r.score);
+    var days = wcGetDaysLeft();
+    document.getElementById('wc-next-msg').textContent = 'Next challenge in ' + days + ' day' + (days === 1 ? '' : 's') + '!';
+  } else {
+    document.getElementById('wc-rules').hidden = false;
+    document.getElementById('wc-quiz').hidden = true;
+    document.getElementById('wc-results').hidden = true;
+    document.getElementById('wc-attempted').hidden = true;
+  }
+}
+
+function closeWeeklyChallenge() {
+  document.getElementById('weekly-challenge').hidden = true;
+  document.getElementById('wc-particles').innerHTML = '';
+  wcUpdateBanner();
+}
+
+function startWeeklyChallenge() {
+  wcScore = 0;
+  wcIdx = 0;
+  wcAnswered = false;
+  wcQuestions = WEEKLY_CHALLENGES[wcGetChallengeIndex()].slice();
+  document.getElementById('wc-rules').hidden = true;
+  document.getElementById('wc-quiz').hidden = false;
+  wcSetupPad();
+  wcShowQuestion();
+}
+
+function wcSetupPad() {
+  var btns = document.querySelectorAll('#wc-pad .wc-pb');
+  for (var i = 0; i < btns.length; i++) {
+    (function(b) {
+      b.onclick = function() {
+        if (wcAnswered) return;
+        var inp = document.getElementById('wc-input');
+        var txt = b.textContent.trim();
+        if (txt === '⌫') {
+          inp.value = inp.value.slice(0, -1);
+        } else {
+          if (inp.value.length < 8) inp.value += txt;
+        }
+      };
+    })(btns[i]);
+  }
+  document.getElementById('wc-check-btn').onclick = wcCheckAnswer;
+  document.getElementById('wc-next-btn').onclick = wcNextQuestion;
+}
+
+function wcShowQuestion() {
+  var q = wcQuestions[wcIdx];
+  document.getElementById('wc-qnum').textContent = (wcIdx + 1) + ' / 10';
+  document.getElementById('wc-score-live').textContent = '✓ ' + wcScore;
+  document.getElementById('wc-progress-fill').style.width = (wcIdx / 10 * 100) + '%';
+  document.getElementById('wc-ctx-icon').textContent = q.ctx;
+  document.getElementById('wc-ctx-icon').style.animation = 'none';
+  void document.getElementById('wc-ctx-icon').offsetHeight;
+  document.getElementById('wc-ctx-icon').style.animation = 'wc-pop .5s ease';
+  document.getElementById('wc-topic-tag').textContent = q.topic;
+  document.getElementById('wc-q-text').textContent = q.q;
+  document.getElementById('wc-input').value = '';
+  document.getElementById('wc-fb').hidden = true;
+  document.getElementById('wc-check-btn').hidden = false;
+  document.getElementById('wc-next-btn').hidden = true;
+  wcAnswered = false;
+}
+
+function wcCheckAnswer() {
+  if (wcAnswered) return;
+  var inp = document.getElementById('wc-input');
+  var userAns = inp.value.trim();
+  if (!userAns) return;
+  wcAnswered = true;
+
+  var q = wcQuestions[wcIdx];
+  var correct = userAns === q.a || parseFloat(userAns) === parseFloat(q.a);
+  var fb = document.getElementById('wc-fb');
+  fb.hidden = false;
+
+  if (correct) {
+    wcScore++;
+    fb.className = 'wc-fb ok';
+    fb.textContent = '✅ Correct! Well done!';
+    document.getElementById('wc-score-live').textContent = '✓ ' + wcScore;
+  } else {
+    fb.className = 'wc-fb no';
+    fb.textContent = '❌ The answer was ' + q.a;
+  }
+  document.getElementById('wc-check-btn').hidden = true;
+  document.getElementById('wc-next-btn').hidden = false;
+}
+
+function wcNextQuestion() {
+  wcIdx++;
+  if (wcIdx >= 10) {
+    wcFinish();
+  } else {
+    wcShowQuestion();
+  }
+}
+
+function wcSpawnConfetti() {
+  var c = document.getElementById('wc-confetti');
+  c.innerHTML = '';
+  var colors = ['#ff6b6b','#ffd93d','#6bcb77','#4d96ff','#9b59b6','#ff9ff3','#54a0ff','#ff6348'];
+  for (var i = 0; i < 40; i++) {
+    var p = document.createElement('div');
+    p.className = 'wc-confetti-piece';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.background = colors[Math.floor(Math.random() * colors.length)];
+    p.style.animationDelay = Math.random() * 1.5 + 's';
+    p.style.animationDuration = (1.5 + Math.random()) + 's';
+    p.style.width = (6 + Math.random() * 6) + 'px';
+    p.style.height = (6 + Math.random() * 6) + 'px';
+    p.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+    c.appendChild(p);
+  }
+}
+
+function wcFinish() {
+  wcSaveResult(wcScore);
+  document.getElementById('wc-quiz').hidden = true;
+  document.getElementById('wc-results').hidden = false;
+  document.getElementById('wc-results-trophy').textContent = wcTrophy(wcScore);
+  document.getElementById('wc-results-score').textContent = wcScore + ' / 10';
+  document.getElementById('wc-results-stars').textContent = wcStars(wcScore);
+  document.getElementById('wc-results-msg').textContent = wcMessage(wcScore);
+  document.getElementById('wc-progress-fill').style.width = '100%';
+  wcSpawnConfetti();
+
+  var hist = JSON.parse(localStorage.getItem('practiceHistory') || '{}');
+  if (!hist['Weekly Challenge']) hist['Weekly Challenge'] = { correct: 0, wrong: 0, total: 0, sessions: 0 };
+  hist['Weekly Challenge'].correct += wcScore;
+  hist['Weekly Challenge'].wrong += (10 - wcScore);
+  hist['Weekly Challenge'].total += 10;
+  hist['Weekly Challenge'].sessions += 1;
+  localStorage.setItem('practiceHistory', JSON.stringify(hist));
 }
 </script>
 </body>

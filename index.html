@@ -990,9 +990,10 @@
   #wc-sparkle-3 { top:30%; left:90%; animation-delay:1.4s; }
 
   .wc {
-    position:fixed; inset:0; z-index:10000; display:flex; align-items:center; justify-content:center;
+    position:fixed; inset:0; z-index:10000; display:none; align-items:center; justify-content:center;
     overflow-y:auto; padding:16px;
   }
+  .wc.wc-open { display:flex; }
   .wc-bg {
     position:fixed; inset:0;
     background: linear-gradient(270deg,#667eea,#764ba2,#f093fb,#f5576c,#ffd93d,#6bcb77,#667eea);
@@ -1551,7 +1552,7 @@
     </div>
 
     <!-- Weekly Challenge -->
-    <div id="weekly-challenge" class="wc" hidden>
+    <div id="weekly-challenge" class="wc">
       <div class="wc-bg"></div>
       <div class="wc-particles" id="wc-particles"></div>
       <button class="wc-close" onclick="closeWeeklyChallenge()">&times;</button>
@@ -11850,7 +11851,7 @@ function wcSpawnParticles() {
 
 function showWeeklyChallenge() {
   var el = document.getElementById('weekly-challenge');
-  el.hidden = false;
+  el.classList.add('wc-open');
   wcSpawnParticles();
 
   var ci = wcGetChallengeIndex();
@@ -11876,7 +11877,7 @@ function showWeeklyChallenge() {
 }
 
 function closeWeeklyChallenge() {
-  document.getElementById('weekly-challenge').hidden = true;
+  document.getElementById('weekly-challenge').classList.remove('wc-open');
   document.getElementById('wc-particles').innerHTML = '';
   wcUpdateBanner();
 }

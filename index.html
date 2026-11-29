@@ -1391,6 +1391,61 @@
     z-index: 0;
     opacity: 0.4;
   }
+
+  .whats-new-overlay {
+    position: fixed; inset: 0; z-index: 9999;
+    background: rgba(0,0,0,0.55);
+    display: flex; align-items: center; justify-content: center;
+    animation: wnFadeIn 0.3s ease;
+  }
+  @keyframes wnFadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes wnSlideUp { from { transform: translateY(40px) scale(0.95); opacity: 0; } to { transform: translateY(0) scale(1); opacity: 1; } }
+  @keyframes wnPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+  .whats-new-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 24px; padding: 32px 28px 24px;
+    max-width: 380px; width: 90%; text-align: center;
+    color: #fff; box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    animation: wnSlideUp 0.4s ease 0.1s both;
+    position: relative; overflow: hidden;
+  }
+  .whats-new-card::before {
+    content: ''; position: absolute; top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .whats-new-badge {
+    display: inline-block;
+    background: #ff6b6b; color: #fff; font-weight: 800;
+    font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase;
+    padding: 4px 14px; border-radius: 20px; margin-bottom: 10px;
+    animation: wnPulse 1.5s ease infinite;
+  }
+  .whats-new-title {
+    font-size: 1.5rem; font-weight: 800; margin: 6px 0 16px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  }
+  .whats-new-list {
+    list-style: none; padding: 0; margin: 0 0 20px; text-align: left;
+  }
+  .whats-new-list li {
+    background: rgba(255,255,255,0.15); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 8px;
+    font-size: 0.95rem; line-height: 1.4;
+    backdrop-filter: blur(4px);
+  }
+  .whats-new-list li .wn-emoji {
+    margin-right: 8px; font-size: 1.1rem;
+  }
+  .whats-new-dismiss {
+    background: #fff; color: #764ba2; border: none;
+    font-size: 1rem; font-weight: 700; padding: 12px 36px;
+    border-radius: 30px; cursor: pointer;
+    transition: transform 0.15s;
+  }
+  .whats-new-dismiss:hover { transform: scale(1.05); }
+  .whats-new-dismiss:active { transform: scale(0.97); }
 </style>
 </head>
 <body>
@@ -1447,6 +1502,7 @@
   </header>
 
   <div id="app">
+    <div id="whats-new-container"></div>
     <div class="loading" id="loading">
       <div class="spinner"></div>
       <p>Fetching question bank...</p>
@@ -1891,7 +1947,10 @@ function pinClear() {
 function enterApp() {
   var cover = document.getElementById('cover');
   cover.classList.add('exit');
-  setTimeout(function() { cover.style.display = 'none'; }, 600);
+  setTimeout(function() {
+    cover.style.display = 'none';
+    maybeShowWhatsNew();
+  }, 700);
 }
 
 var HUG_MESSAGES = [
@@ -2875,6 +2934,55 @@ async function loadData() {
   }
 }
 
+var WHATS_NEW_VERSION = '2024-11-29';
+var WHATS_NEW_ITEMS = [
+  { emoji: '✏️', text: '10 new Spelling lessons covering tricky patterns, silent letters, homophones and more!' },
+  { emoji: '✅', text: '100 Spelling test questions — touch the correct answer, no typing!' },
+  { emoji: '🏉', text: 'A massive Rugby League history lesson — England, France and beyond!' },
+];
+
+var whatsNewShownThisSession = false;
+function maybeShowWhatsNew() {
+  if (whatsNewShownThisSession) return;
+  var gate = document.getElementById('pin-gate');
+  if (gate && gate.style.display !== 'none') return;
+  var cover = document.getElementById('cover');
+  if (cover && cover.style.display !== 'none') return;
+  var lastSeen = localStorage.getItem('mb_whats_new_seen');
+  if (lastSeen === WHATS_NEW_VERSION) return;
+  var lastShown = localStorage.getItem('mb_whats_new_time');
+  if (lastShown) {
+    var diff = Date.now() - parseInt(lastShown, 10);
+    if (diff < 7 * 24 * 60 * 60 * 1000) return;
+  }
+  whatsNewShownThisSession = true;
+  var container = document.getElementById('whats-new-container');
+  var items = WHATS_NEW_ITEMS.map(function(it) {
+    return '<li><span class="wn-emoji">' + it.emoji + '</span>' + it.text + '</li>';
+  }).join('');
+  container.innerHTML =
+    '<div class="whats-new-overlay" onclick="dismissWhatsNew()">' +
+      '<div class="whats-new-card" onclick="event.stopPropagation()">' +
+        '<div class="whats-new-badge">New stuff!</div>' +
+        '<div class="whats-new-title">🌟 What\'s New 🌟</div>' +
+        '<ul class="whats-new-list">' + items + '</ul>' +
+        '<button class="whats-new-dismiss" onclick="dismissWhatsNew()">Cool, got it!</button>' +
+      '</div>' +
+    '</div>';
+}
+
+function dismissWhatsNew() {
+  localStorage.setItem('mb_whats_new_seen', WHATS_NEW_VERSION);
+  localStorage.setItem('mb_whats_new_time', String(Date.now()));
+  var container = document.getElementById('whats-new-container');
+  var overlay = container.querySelector('.whats-new-overlay');
+  if (overlay) {
+    overlay.style.opacity = '0';
+    overlay.style.transition = 'opacity 0.3s ease';
+    setTimeout(function() { container.innerHTML = ''; }, 300);
+  }
+}
+
 function showChooser() {
   var mathsCount = allQuestions.filter(function(q) { return q.subject === 'Maths'; }).length;
   var englishCount = allQuestions.filter(function(q) { return q.subject === 'English'; }).length;
@@ -2911,6 +3019,7 @@ function showChooser() {
   document.getElementById('lessons-library').className = 'lessons-library';
   document.getElementById('test-chooser').style.display = 'none';
   wcUpdateBanner();
+  maybeShowWhatsNew();
 }
 
 function chooseSubject(subj) {

@@ -1537,6 +1537,11 @@
               <div class="chooser-label">Leaves</div>
               <div class="chooser-desc" id="chooser-leaves-count"></div>
             </button>
+            <button class="chooser-btn" onclick="chooseSubject('Spellings')">
+              <div class="chooser-icon">✏️</div>
+              <div class="chooser-label">Spellings</div>
+              <div class="chooser-desc" id="chooser-spellings-count"></div>
+            </button>
             <button class="chooser-btn" onclick="chooseSubject('Mix')">
               <div class="chooser-icon">🎲</div>
               <div class="chooser-label">Pick &amp; Mix</div>
@@ -2056,6 +2061,14 @@ var GREETINGS_SCIENCE = [
   'Science superstar time!',
   'Ready to experiment and explore?',
   'Hypothesis: Alannah will smash this!',
+];
+
+var GREETINGS_SPELLINGS = [
+  'Spelling bee time, Alannah!',
+  'Can you spell your way to the top?',
+  'Every letter counts!',
+  'Sharp eyes, sharp speller!',
+  'Let\'s catch those tricky words!',
 ];
 
 var ANIMAL_EMOJI = {
@@ -2783,6 +2796,8 @@ function showChooser() {
   document.getElementById('chooser-science-count').textContent = scienceCount > 0 ? scienceCount + ' questions' : 'Coming soon!';
   var leavesCount = allQuestions.filter(function(q) { return q.subject === 'Leaves'; }).length;
   document.getElementById('chooser-leaves-count').textContent = leavesCount > 0 ? leavesCount + ' questions' : 'Coming soon!';
+  var spellingsCount = allQuestions.filter(function(q) { return q.subject === 'Spellings'; }).length;
+  document.getElementById('chooser-spellings-count').textContent = spellingsCount > 0 ? spellingsCount + ' questions' : 'Coming soon!';
   document.getElementById('chooser-mix-count').textContent = allQuestions.length + ' questions';
   document.getElementById('greeting').textContent = 'Welcome back, Alannah! ' + allQuestions.length + ' questions ready.';
   document.getElementById('chooser').style.display = 'block';
@@ -2796,7 +2811,7 @@ function showChooser() {
 
 function chooseSubject(subj) {
   chosenSubject = subj;
-  var greetings = subj === 'English' ? GREETINGS_ENGLISH : subj === 'Humanities' ? GREETINGS_HUMANITIES : subj === 'French' ? GREETINGS_FRENCH : subj === 'Music' ? GREETINGS_MUSIC : subj === '11+' ? GREETINGS_11PLUS : subj === 'Decisions' ? GREETINGS_DECISIONS : subj === 'African Animals' ? GREETINGS_AFRICAN_ANIMALS : subj === 'County Clare & Ireland' ? GREETINGS_CLARE_IRELAND : subj === 'Computing' ? GREETINGS_COMPUTING : subj === 'Science' ? GREETINGS_SCIENCE : subj === 'Mix' ? GREETINGS_MIX : GREETINGS_MATHS;
+  var greetings = subj === 'English' ? GREETINGS_ENGLISH : subj === 'Humanities' ? GREETINGS_HUMANITIES : subj === 'French' ? GREETINGS_FRENCH : subj === 'Music' ? GREETINGS_MUSIC : subj === '11+' ? GREETINGS_11PLUS : subj === 'Decisions' ? GREETINGS_DECISIONS : subj === 'African Animals' ? GREETINGS_AFRICAN_ANIMALS : subj === 'County Clare & Ireland' ? GREETINGS_CLARE_IRELAND : subj === 'Computing' ? GREETINGS_COMPUTING : subj === 'Science' ? GREETINGS_SCIENCE : subj === 'Spellings' ? GREETINGS_SPELLINGS : subj === 'Mix' ? GREETINGS_MIX : GREETINGS_MATHS;
   var pool = subj === 'Mix' ? allQuestions : (subj === 'African Animals' || subj === 'County Clare & Ireland') ? allQuestions.filter(function(q) { return q.topic === subj; }) : allQuestions.filter(function(q) { return q.subject === subj; });
   if (pool.length === 0) {
     document.getElementById('greeting').textContent = 'No ' + subj + ' questions yet — try another subject!';

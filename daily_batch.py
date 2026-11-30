@@ -101,11 +101,21 @@ def main():
     all_questions = load_questions(subject)
     print(f"Found {len(all_questions)} questions for {subject}")
 
+    if not all_questions:
+        print(f"No questions found for {subject} in question_bank.csv — skipping")
+        return
+
     selected = pick_questions(all_questions, QUESTIONS_PER_DAY)
     print(f"Selected {len(selected)} questions")
 
-    creds = get_credentials()
-    service = build('sheets', 'v4', credentials=creds)
+    try:
+        creds = get_credentials()
+        service = build('sheets', 'v4', credentials=creds)
+    except Exception as e:
+        print(f"ERROR: Failed to authenticate with Google Sheets API: {e}")
+        print("Check that GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET and GOOGLE_REFRESH_TOKEN secrets are valid.")
+        print("Re-run generate_token.py locally to create new credentials.")
+        raise SystemExit(1)
 
     tab_name = get_tab_name(service)
     print(f"Appending to tab: {tab_name!r}")

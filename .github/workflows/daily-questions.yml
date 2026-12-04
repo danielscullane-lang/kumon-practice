@@ -24,3 +24,29 @@ jobs:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
         run: python daily_batch.py
+
+      - name: Send success email
+        if: success()
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.NOTIFY_EMAIL }}
+          password: ${{ secrets.NOTIFY_EMAIL_PASSWORD }}
+          to: danielscullane@gmail.com
+          from: Kumon Practice <${{ secrets.NOTIFY_EMAIL }}>
+          subject: "✅ Kumon daily batch succeeded"
+          body: "100 questions added to the sheet successfully. Subject rotation running as expected."
+
+      - name: Send failure email
+        if: failure()
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.NOTIFY_EMAIL }}
+          password: ${{ secrets.NOTIFY_EMAIL_PASSWORD }}
+          to: danielscullane@gmail.com
+          from: Kumon Practice <${{ secrets.NOTIFY_EMAIL }}>
+          subject: "❌ Kumon daily batch FAILED"
+          body: "The daily batch failed. Check the Actions log at https://github.com/danielscullane-lang/kumon-practice/actions"

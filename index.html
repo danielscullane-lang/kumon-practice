@@ -12788,6 +12788,7 @@ document.addEventListener('keydown', function(e) {
 
 loadHistory();
 fetchRemoteHistory();
+wcCheckRemoteCompletion();
 loadData();
 flushResultQueue();
 
@@ -12815,11 +12816,48 @@ function wcHasAttempted() {
   return localStorage.getItem('wc_week_' + wcGetWeekId()) !== null;
 }
 function wcSaveResult(score) {
-  var data = { score: score, total: 10, date: new Date().toISOString(), challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()] };
-  localStorage.setItem('wc_week_' + wcGetWeekId(), JSON.stringify(data));
+  var weekId = wcGetWeekId();
+  var data = { score: score, total: 10, date: new Date().toISOString(), challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()], weekId: weekId };
+  localStorage.setItem('wc_week_' + weekId, JSON.stringify(data));
   var hist = JSON.parse(localStorage.getItem('wc_history') || '[]');
   hist.push(data);
   localStorage.setItem('wc_history', JSON.stringify(hist));
+  // Push to Google Sheet so other devices can see this week is done
+  var now = new Date();
+  saveToSheet({
+    date: now.toISOString().substring(0, 10),
+    time: now.toTimeString().substring(0, 8),
+    mode: 'Weekly Challenge',
+    correct: score,
+    wrong: 10 - score,
+    score: Math.round(score / 10 * 100),
+    badges: score === 10 ? 1 : 0,
+    questions: 10,
+    rating: 'wk' + weekId
+  });
+}
+
+async function wcCheckRemoteCompletion() {
+  if (wcHasAttempted()) return; // already know locally
+  if (!RESULTS_CSV_URL) return;
+  try {
+    var weekId = wcGetWeekId();
+    var res = await fetch(RESULTS_CSV_URL + '&t=' + Date.now());
+    if (!res.ok) return;
+    var text = await res.text();
+    var rows = parseCSV(text);
+    for (var r = 1; r < rows.length; r++) {
+      var row = rows[r];
+      // mode is col 2, rating (col 8) encodes weekId as 'wk<n>'
+      if (row[2] === 'Weekly Challenge' && row[8] === 'wk' + weekId) {
+        // Reconstruct local record from sheet row
+        var data = { score: parseInt(row[3]) || 0, total: 10, date: row[0], challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()], weekId: weekId };
+        localStorage.setItem('wc_week_' + weekId, JSON.stringify(data));
+        wcUpdateBanner();
+        break;
+      }
+    }
+  } catch(e) {}
 }
 function wcGetResult() {
   var d = localStorage.getItem('wc_week_' + wcGetWeekId());

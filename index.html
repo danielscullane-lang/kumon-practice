@@ -13028,6 +13028,20 @@ function wcFinish() {
   hist['Weekly Challenge'].total += 10;
   hist['Weekly Challenge'].sessions += 1;
   localStorage.setItem('practiceHistory', JSON.stringify(hist));
+
+  // Also log into the main session history so My Results shows weekly challenges
+  var pct = Math.round(wcScore / 10 * 100);
+  var challengeName = WC_NAMES[wcGetChallengeIndex()];
+  practiceHistory.push({
+    date: new Date().toISOString().substring(0, 10),
+    mode: 'Weekly Challenge (' + challengeName + ')',
+    score: pct,
+    correct: wcScore,
+    wrong: 10 - wcScore,
+    badges: wcScore === 10 ? 1 : 0
+  });
+  saveHistory();
+  updateAlltimeStats();
 }
 </script>
 </body>

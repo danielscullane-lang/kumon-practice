@@ -1598,6 +1598,11 @@
               <div class="chooser-label">Spellings</div>
               <div class="chooser-desc" id="chooser-spellings-count"></div>
             </button>
+            <button class="chooser-btn" onclick="chooseSubject('Thinking')">
+              <div class="chooser-icon">🧠</div>
+              <div class="chooser-label">Thinking</div>
+              <div class="chooser-desc" id="chooser-thinking-count"></div>
+            </button>
             <button class="chooser-btn" onclick="chooseSubject('Mix')">
               <div class="chooser-icon">🎲</div>
               <div class="chooser-label">Pick &amp; Mix</div>
@@ -2130,6 +2135,14 @@ var GREETINGS_SPELLINGS = [
   'Let\'s catch those tricky words!',
 ];
 
+var GREETINGS_THINKING = [
+  'Time to think carefully, Alannah!',
+  'Read every part before you answer!',
+  'What do you think happened — and why?',
+  'Take your time, Alannah. The story is worth reading!',
+  'Think it through — you\'ve got this!',
+];
+
 var ANIMAL_EMOJI = {
   giraffe: '🦒', elephant: '🐘', zebra: '🦓', lion: '🦁', cheetah: '🐆',
   hippo: '🦛', rhino: '🦏', gorilla: '🦍', flamingo: '🦩', meerkat: '🐾',
@@ -2350,6 +2363,19 @@ var SPELLINGS_QUESTIONS = [
 {subject:'Spellings',age:'Year 3-6',paper:'Spelling Test 10',qnum:'8',topic:'Ultimate Challenge',question:'Which word is spelled correctly? A) onomatopoeia B) onomatapeia C) onomatopeea D) onomatopea',answer:'A',marks:'1',notes:''},
 {subject:'Spellings',age:'Year 3-6',paper:'Spelling Test 10',qnum:'9',topic:'Ultimate Challenge',question:'Which word is spelled correctly? A) pharoah B) pharaoh C) pharoh D) pharouh',answer:'B',marks:'1',notes:''},
 {subject:'Spellings',age:'Year 3-6',paper:'Spelling Test 10',qnum:'10',topic:'Ultimate Challenge',question:'Which word is spelled correctly? A) silhouette B) silouhette C) sillouhette D) silohette',answer:'A',marks:'1',notes:''}
+];
+
+var THINKING_QUESTIONS = [
+{subject:'Thinking',age:'9-11',paper:'TQ1',qnum:'1',topic:'The Leaky Tap',question:'Part A: A family goes on holiday for two weeks. Before they leave, they notice a tap dripping at about one drip per second. They are in a rush and decide to fix it when they return. Part B: The tap drips all day, every day, for 14 days. Part C: When they return, their water bill is higher than expected. Their neighbour, who collects rainwater in a water butt, has a much lower bill. A dripping tap wastes around 10,000 litres of water per year. Part D: Which of the following best explains why the neighbour had a lower water bill? A) The neighbour used more water than the family B) The neighbour collected and reused rainwater instead of relying on the mains supply C) The neighbour\'s taps never drip D) Water bills are always lower in summer',answer:'B',marks:'1',notes:'Water conservation; cause and effect in resource use'},
+{subject:'Thinking',age:'9-11',paper:'TQ2',qnum:'1',topic:'The Shortcut',question:'Part A: A school sets a maths challenge. Every pupil must complete 20 questions on their own and hand in answers the next morning. Part B: Liam finishes quickly by copying his older sister\'s answers. His friend Priya spends an hour working through every question herself, getting 15 out of 20. Liam hands in all 20 correct. Part C: The teacher gives Liam a gold star. The next week, there is a surprise test on the same topics. Liam scores 4 out of 20. Priya scores 14 out of 20. Part D: What does the surprise test result most clearly show? A) Liam is better at maths than Priya B) The homework was too easy C) Priya benefited more from doing the work herself D) Gold stars are not a good reward',answer:'C',marks:'1',notes:'Learning through effort; consequences of shortcuts'},
+{subject:'Thinking',age:'9-11',paper:'TQ3',qnum:'1',topic:'The Vending Machine',question:'Part A: A school replaces its vending machine, which sold crisps and fizzy drinks, with one selling fruit, water, and nuts. Some pupils are unhappy about the change. Part B: Over the next term, the school nurse records fewer pupils visiting with headaches and stomach aches. Teachers notice pupils seem more focused after lunch. Part C: A local newspaper runs a story. One parent says the school is being controlling. The headteacher says the school has a duty to support pupils\' health. Part D: Which statement best describes the headteacher\'s view? A) Pupils should be able to eat whatever they like at school B) Schools have no role in what pupils eat C) Supporting pupils\' wellbeing is part of the school\'s responsibility D) Fizzy drinks should be banned everywhere',answer:'C',marks:'1',notes:'Health choices; role of institutions; balanced argument'},
+{subject:'Thinking',age:'9-11',paper:'TQ4',qnum:'1',topic:'The Raffle',question:'Part A: A school fair sells raffle tickets at 50p each. There is one prize: a £10 book token. 40 tickets are sold in total. Part B: Aisha buys 4 tickets. Her friend buys 1 ticket. Aisha says she is four times more likely to win. Part C: Aisha\'s friend wins the prize. Aisha is surprised because she spent more money and expected to win. Part D: Which of the following is correct? A) Aisha was guaranteed to win because she bought more tickets B) Buying more tickets increases your chance of winning but does not guarantee it C) The result proves the raffle was unfair D) Aisha\'s friend won because she was luckier as a person',answer:'B',marks:'1',notes:'Probability; chance vs guarantee; misconceptions about luck'},
+{subject:'Thinking',age:'9-11',paper:'TQ5',qnum:'1',topic:'The New Road',question:'Part A: A town needs a new road to ease traffic. Route 1 goes through the edge of a woodland home to deer, owls, and rare wildflowers. Route 2 is longer and more expensive but avoids the woodland. Part B: The council holds a public vote. Most residents choose Route 1 because it is cheaper and quicker to build. Part C: Construction begins. The woodland is cleared. Within two years, the deer have moved away, the owl population has dropped, and the wildflowers have not returned. Part D: What does this situation best illustrate? A) Roads should never be built near towns B) The majority vote is always the right decision C) Short-term convenience can have long-term environmental consequences D) Owls and deer are not important to ecosystems',answer:'C',marks:'1',notes:'Environment vs development; consequences of decisions; ecology'},
+{subject:'Thinking',age:'9-11',paper:'TQ6',qnum:'1',topic:'The Evacuee',question:'Part A: It is 1940. The government decides to evacuate children from cities to the countryside to protect them from bombing. Eight-year-old Thomas is sent from London to live with a farming family in Wales. Part B: Thomas is homesick and frightened. The family speak Welsh at home, eat different food, and have different routines. Thomas feels like an outsider. Part C: By spring 1941, Thomas has learned a few Welsh words, made a friend at school, and begun helping on the farm. Letters from his mother reveal their London street was badly bombed. Part D: Which statement best describes Thomas\'s experience as a whole? A) Evacuation was a bad idea because it made children unhappy B) Thomas adapted to a difficult situation, and evacuation likely kept him safe C) Thomas should have stayed in London with his family D) The Welsh family were wrong to speak Welsh at home Part E: Why might historians describe the evacuation programme as difficult but necessary? A) Because the government enjoyed separating families B) Because it caused hardship for children but protected many lives during the Blitz C) Because most evacuees never returned home D) Because Wales was never bombed',answer:'B',marks:'2',notes:'WWII evacuation; empathy; weighing hardship against outcome. Answer B for both Part D and Part E'},
+{subject:'Thinking',age:'9-11',paper:'TQ7',qnum:'1',topic:'The Hedgehog Garden',question:'Part A: A street has 12 gardens separated by solid wooden fences that reach to the ground. Local hedgehogs used to roam freely across all the gardens, feeding on slugs and beetles. Part B: Over five years, hedgehog sightings on the street fall from around 20 to just 2. A wildlife charity says hedgehog numbers are declining across the UK. Part C: One resident cuts a small 13cm gap at the bottom of her fence — a hedgehog highway. Within six months, hedgehog sightings in her garden increase. She encourages her neighbours to do the same. Part D: What is the most likely reason hedgehog numbers fell on the street? A) Hedgehogs moved away because of noise B) The solid fences blocked hedgehogs from moving between gardens to find food and mates C) There were fewer slugs and beetles than before D) Hedgehogs do not like gardens',answer:'B',marks:'1',notes:'Habitat fragmentation; wildlife corridors; cause and effect in ecology'},
+{subject:'Thinking',age:'9-11',paper:'TQ8',qnum:'1',topic:'The Group Chat',question:'Part A: A class has a group chat. Someone posts a mocking comment about something Ella said in a lesson. Several people react with laughing emojis. Part B: Ella sees the messages. She stops contributing in class and seems upset. Jay feels uncomfortable but says nothing because he does not want to seem different from the group. Part C: A week later, Ella tells a trusted teacher. The teacher speaks to the class about online behaviour. Jay later apologises to Ella privately and says he wished he had spoken up sooner. Part D: What does Jay\'s regret most clearly show? A) Jay should have left the group chat immediately B) Saying nothing when you witness unkind behaviour can make things worse C) The teacher should not have got involved D) Ella was wrong to report it',answer:'B',marks:'1',notes:'Bystander effect; online behaviour; moral courage'},
+{subject:'Thinking',age:'9-11',paper:'TQ9',qnum:'1',topic:'The Plastic Bag',question:'Part A: A supermarket introduces a 10p charge for plastic carrier bags. Before the charge, it gave out around 500 bags a day for free. Part B: In the first month after the charge, bag use drops by 80%. Many customers bring their own reusable bags. Some customers are annoyed by the charge. Part C: A local river-cleanup group reports finding significantly fewer plastic bags along the riverbank compared to previous years. The supermarket donates the money raised to an environmental charity. Part D: Which conclusion is best supported by the evidence? A) People only stopped using bags because they had to, so nothing really changed B) A small charge can significantly change behaviour and have a positive environmental effect C) Plastic bags should be made illegal immediately D) The river was cleaned up by charity volunteers, not the charge',answer:'B',marks:'1',notes:'Behavioural economics; environmental impact; evidence-based reasoning'},
+{subject:'Thinking',age:'9-11',paper:'TQ10',qnum:'1',topic:'The Savings Jar',question:'Part A: Mia wants to buy a book that costs £7.50. She gets £1.50 pocket money each week and earns an extra 50p a week doing chores. Part B: Mia saves all her pocket money and chore money for four weeks without spending any of it. Part C: After four weeks, Mia counts her jar. She has exactly enough to buy the book and has 50p left over. Part D: How much did Mia save in total over the four weeks? A) £6.00 B) £7.50 C) £8.00 D) £8.50',answer:'C',marks:'1',notes:'£1.50 + 50p = £2/week x 4 = £8.00. Book costs £7.50, leaving 50p. Answer C.'}
 ];
 
 var WEEKLY_CHALLENGES = [
@@ -2775,7 +2801,7 @@ function renderHistory() {
 // ── Results dashboard ────────────────────────────────────────────────────────
 var SUBJECT_COLORS = {
   'Maths': '#8b5cf6', 'English': '#3b82f6', 'Humanities': '#10b981',
-  'French': '#002395', 'Music': '#ec4899', '11+': '#f59e0b', 'Decisions': '#14b8a6', 'Mix': '#6b7280'
+  'French': '#002395', 'Music': '#ec4899', '11+': '#f59e0b', 'Decisions': '#14b8a6', 'Thinking': '#7c3aed', 'Mix': '#6b7280'
 };
 
 function showResults() {
@@ -2922,6 +2948,7 @@ async function loadData() {
 
     allQuestions = allQuestions.concat(LEAVES_QUESTIONS);
     allQuestions = allQuestions.concat(SPELLINGS_QUESTIONS);
+    allQuestions = allQuestions.concat(THINKING_QUESTIONS);
 
     populateFilters();
     document.getElementById('loading').style.display = 'none';
@@ -3010,6 +3037,8 @@ function showChooser() {
   document.getElementById('chooser-leaves-count').textContent = leavesCount > 0 ? leavesCount + ' questions' : 'Coming soon!';
   var spellingsCount = allQuestions.filter(function(q) { return q.subject === 'Spellings'; }).length;
   document.getElementById('chooser-spellings-count').textContent = spellingsCount > 0 ? spellingsCount + ' questions' : 'Coming soon!';
+  var thinkingCount = allQuestions.filter(function(q) { return q.subject === 'Thinking'; }).length;
+  document.getElementById('chooser-thinking-count').textContent = thinkingCount > 0 ? thinkingCount + ' scenarios' : 'Coming soon!';
   document.getElementById('chooser-mix-count').textContent = allQuestions.length + ' questions';
   document.getElementById('greeting').textContent = 'Welcome back, Alannah! ' + allQuestions.length + ' questions ready.';
   document.getElementById('chooser').style.display = 'block';
@@ -3024,7 +3053,7 @@ function showChooser() {
 
 function chooseSubject(subj) {
   chosenSubject = subj;
-  var greetings = subj === 'English' ? GREETINGS_ENGLISH : subj === 'Humanities' ? GREETINGS_HUMANITIES : subj === 'French' ? GREETINGS_FRENCH : subj === 'Music' ? GREETINGS_MUSIC : subj === '11+' ? GREETINGS_11PLUS : subj === 'Decisions' ? GREETINGS_DECISIONS : subj === 'African Animals' ? GREETINGS_AFRICAN_ANIMALS : subj === 'County Clare & Ireland' ? GREETINGS_CLARE_IRELAND : subj === 'Computing' ? GREETINGS_COMPUTING : subj === 'Science' ? GREETINGS_SCIENCE : subj === 'Spellings' ? GREETINGS_SPELLINGS : subj === 'Mix' ? GREETINGS_MIX : GREETINGS_MATHS;
+  var greetings = subj === 'English' ? GREETINGS_ENGLISH : subj === 'Humanities' ? GREETINGS_HUMANITIES : subj === 'French' ? GREETINGS_FRENCH : subj === 'Music' ? GREETINGS_MUSIC : subj === '11+' ? GREETINGS_11PLUS : subj === 'Decisions' ? GREETINGS_DECISIONS : subj === 'African Animals' ? GREETINGS_AFRICAN_ANIMALS : subj === 'County Clare & Ireland' ? GREETINGS_CLARE_IRELAND : subj === 'Computing' ? GREETINGS_COMPUTING : subj === 'Science' ? GREETINGS_SCIENCE : subj === 'Spellings' ? GREETINGS_SPELLINGS : subj === 'Thinking' ? GREETINGS_THINKING : subj === 'Mix' ? GREETINGS_MIX : GREETINGS_MATHS;
   var pool = subj === 'Mix' ? allQuestions : (subj === 'African Animals' || subj === 'County Clare & Ireland') ? allQuestions.filter(function(q) { return q.topic === subj; }) : allQuestions.filter(function(q) { return q.subject === subj; });
   if (pool.length === 0) {
     document.getElementById('greeting').textContent = 'No ' + subj + ' questions yet — try another subject!';
@@ -3208,7 +3237,7 @@ function startSession() {
   } else {
     var pool = getFiltered();
     if (!pool.length) pool = allQuestions;
-    var batchSize = chosenSubject === 'Decisions' ? 5 : (chosenSubject === '11+' || chosenSubject === 'Humanities' || chosenSubject === 'African Animals' || chosenSubject === 'County Clare & Ireland' || chosenSubject === 'Computing' || chosenSubject === 'Science') ? 10 : 20;
+    var batchSize = chosenSubject === 'Decisions' ? 5 : (chosenSubject === '11+' || chosenSubject === 'Humanities' || chosenSubject === 'African Animals' || chosenSubject === 'County Clare & Ireland' || chosenSubject === 'Computing' || chosenSubject === 'Science' || chosenSubject === 'Thinking') ? 10 : 20;
     sessionQueue = smartSelect(pool, batchSize);
   }
 
@@ -12654,7 +12683,8 @@ var LESSON_SUBJECT_META = {
   'Decisions':  { icon: '⚖️', order: 9 },
   'PE':         { icon: '⚽', order: 10 },
   'Leaves':     { icon: '🍃', order: 11 },
-  'Spellings':  { icon: '✏️', order: 12 }
+  'Spellings':  { icon: '✏️', order: 12 },
+  'Thinking':   { icon: '🧠', order: 13 }
 };
 
 function buildSubjectButtons() {

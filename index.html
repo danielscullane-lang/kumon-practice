@@ -1114,6 +1114,38 @@
   .deep-library { display: none; max-width: 720px; margin: 0 auto; padding: 0 16px; }
   .deep-library.active { display: block; }
   .deep-grid { display: flex; flex-direction: column; gap: 10px; }
+
+  /* ── Rings, locks, diamonds, streak ── */
+  .ring-panel { display:flex; align-items:center; gap:16px; background:var(--card); border:2px solid var(--border); border-radius:var(--radius); padding:12px 16px; margin:0 auto 16px; max-width:520px; box-shadow:var(--shadow); }
+  .ring-svg { width:170px; height:170px; flex-shrink:0; }
+  .ring-seg { fill:#ece8f5; stroke:none; transition:fill 0.3s; }
+  .ring-seg-1 { fill:#a78bfa; }
+  .ring-seg-2 { fill:#5b21b6; }
+  .ring-ic { pointer-events:none; }
+  .ring-ic-off { opacity:0.45; filter:grayscale(1); }
+  .ring-centre { font-weight:800; fill:#5b21b6; font-size:17px; text-anchor:middle; dominant-baseline:central; }
+  .ring-info { text-align:left; }
+  .ring-title { font-weight:800; color:var(--primary-dark); font-size:1.05rem; margin-bottom:4px; }
+  .ring-sub { font-size:0.82rem; color:var(--muted); font-weight:600; line-height:1.35; }
+  .ring-done { margin-top:6px; font-weight:800; color:#15803d; font-size:0.9rem; }
+  .ring-key { margin-top:6px; font-size:0.75rem; color:var(--muted); font-weight:700; }
+  .ring-key i { display:inline-block; width:10px; height:10px; border-radius:3px; margin:0 3px 0 8px; vertical-align:middle; }
+  .chooser-btn, .lessons-subj-btn, .lesson-card { position:relative; }
+  .ring-ticked::after { content:'✓ one go left'; position:absolute; top:6px; right:8px; font-size:0.65rem; font-weight:800; color:#6d28d9; background:#ede9fe; border-radius:999px; padding:2px 7px; }
+  .lessons-subj-btn.ring-ticked::after { content:'✓'; top:2px; right:4px; padding:0 5px; }
+  .ring-locked { opacity:0.5; filter:grayscale(0.8); cursor:not-allowed !important; }
+  .ring-locked::after { content:'🔒 Locked'; position:absolute; top:6px; right:8px; font-size:0.65rem; font-weight:800; color:#fff; background:#6b7280; border-radius:999px; padding:2px 7px; }
+  .lessons-subj-btn.ring-locked::after { content:'🔒'; top:2px; right:4px; padding:0 4px; }
+  @media (hover: hover) { .chooser-btn.ring-locked:hover { transform:none; box-shadow:var(--shadow); border-color:var(--border); background:var(--card); } }
+  .ring-toast { position:fixed; left:50%; bottom:28px; transform:translate(-50%,20px); background:#1e1b4b; color:#fff; padding:12px 18px; border-radius:12px; font-weight:700; font-size:0.9rem; opacity:0; pointer-events:none; transition:opacity 0.25s, transform 0.25s; z-index:99999; max-width:90vw; text-align:center; }
+  .ring-toast.show { opacity:1; transform:translate(-50%,0); }
+  .deep-diamond { flex-shrink:0; width:34px; height:34px; margin:0 8px; transform:rotate(45deg); border-radius:6px; background:#ede9fe; border:2px solid #c4b5fd; display:flex; align-items:center; justify-content:center; }
+  .deep-diamond span { transform:rotate(-45deg); font-weight:800; font-size:0.95rem; color:#6d28d9; }
+  .deep-diamond.seen { background:linear-gradient(135deg,#8b5cf6,#6d28d9); border-color:#5b21b6; }
+  .deep-diamond.seen span { color:#fff; }
+  .deep-diamond.gold { background:linear-gradient(135deg,#fbbf24,#d97706); border-color:#b45309; }
+  .wc-streak { display:inline-block; background:#fff3e0; color:#e65100; font-weight:800; border-radius:999px; padding:6px 14px; margin:8px 0; font-size:15px; }
+  .wc-comfort { background:#ecfdf5; border:2px solid #86efac; color:#166534; border-radius:12px; padding:10px 12px; font-weight:600; font-size:14px; margin:12px 0; line-height:1.4; }
   .deep-card {
     display: flex; align-items: center; gap: 14px;
     background: #fff; border: 2px solid #e9d5ff; border-radius: 14px;
@@ -1532,6 +1564,7 @@
         </button>
         <div id="test-chooser" style="display:none">
           <p class="chooser-title">What would you like to practise today?</p>
+          <div id="test-ring"></div>
           <div class="chooser-grid">
             <button class="chooser-btn" onclick="chooseSubject('Maths')">
               <div class="chooser-icon">🔢</div>
@@ -1635,6 +1668,8 @@
             <div class="wc-rule"><span class="wc-rule-icon">🛒</span> All questions set in real-life contexts: shopping, baking and drinks</div>
             <div class="wc-rule wc-rule-timer"><span class="wc-rule-icon">⏳</span> <span id="wc-days-left"></span> days remaining this week</div>
           </div>
+          <div class="wc-streak" id="wc-streak-rules"></div>
+          <div class="wc-comfort">🌱 Stepping outside your comfort zone is a great thing to try. Have a go at these weird and wonderful tests!</div>
           <div class="wc-warning">⚠️ Once you press Start, your attempt begins. There are NO do-overs!</div>
           <button class="wc-go-btn" onclick="startWeeklyChallenge()">I am Ready! 🚀</button>
           <button class="wc-back-link" onclick="closeWeeklyChallenge()">← Back to menu</button>
@@ -1663,6 +1698,7 @@
           <div class="wc-results-score" id="wc-results-score"></div>
           <div class="wc-results-stars" id="wc-results-stars"></div>
           <p class="wc-results-msg" id="wc-results-msg"></p>
+          <div class="wc-streak" id="wc-streak-results"></div>
           <button class="wc-go-btn" onclick="closeWeeklyChallenge()">Back to Menu 🏠</button>
         </div>
       </div>
@@ -1673,6 +1709,7 @@
           <p class="wc-att-msg">You have already completed this week's challenge.</p>
           <div class="wc-results-score" id="wc-prev-score"></div>
           <div class="wc-results-stars" id="wc-prev-stars"></div>
+          <div class="wc-streak" id="wc-streak-attempted"></div>
           <p class="wc-att-next" id="wc-next-msg"></p>
           <button class="wc-go-btn" onclick="closeWeeklyChallenge()">Back to Menu 🏠</button>
         </div>
@@ -1747,6 +1784,7 @@
       <button class="btn-back" onclick="hideLessons()">&#8592; Back</button>
       <h2 style="font-size:1.6rem;font-weight:800;color:var(--primary-dark);margin:0 0 4px;text-align:center">📚 Learning Takes Place Here</h2>
       <p style="text-align:center;color:var(--muted);font-weight:600;margin:0 0 16px">Interactive lessons to explore and learn from</p>
+      <div id="lessons-ring"></div>
       <div class="lessons-search-box">
         <input type="text" class="lessons-search" id="lessons-search" placeholder="Search lessons..." oninput="filterLessons()">
       </div>
@@ -2000,6 +2038,10 @@ function maybeShowMonkeyHug() {
 function showTestChooser() {
   var el = document.getElementById('test-chooser');
   el.style.display = el.style.display === 'none' ? 'block' : 'none';
+  if (el.style.display === 'block') {
+    renderTestRing();
+    if (typeof fetchRemoteHistory === 'function') fetchRemoteHistory();
+  }
 }
 
 var CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vT_O1iVCN-GtZ1KHCPQSOlTLztUXeOFDddV2qq-R_veuosy4nUuDG1u_MnoDONRFCypCZa2Wj8q3UZ3/pub?output=csv';
@@ -2738,6 +2780,8 @@ async function fetchRemoteHistory() {
     for (var r = 1; r < rows.length; r++) {
       var row = rows[r];
       if (!row[0]) continue;
+      if (row[2] && row[2].indexOf('Activity:') === 0) { actMergeRemote(row); continue; }
+      if (row[2] && row[2].indexOf('Weekly Challenge') === 0 && /^wk\d+$/.test(row[8] || '')) wcNoteDoneWeek(parseInt(row[8].slice(2), 10));
       var exists = practiceHistory.some(function(h) {
         return h.date === row[0] && h.time === row[1] && h.mode === row[2];
       });
@@ -2751,6 +2795,7 @@ async function fetchRemoteHistory() {
         added++;
       }
     }
+    refreshRingViews();
     if (added > 0) {
       practiceHistory.sort(function(a, b) {
         return (a.date + a.time).localeCompare(b.date + b.time);
@@ -3052,6 +3097,12 @@ function showChooser() {
 }
 
 function chooseSubject(subj) {
+  if (subj !== 'Mix' && ringIsLocked('test', subj)) {
+    ringToast('🔒 ' + subj + ' is locked until the ring is complete or Monday 04:00 GMT. Try a different subject!');
+    renderTestRing();
+    return;
+  }
+  ringEntryCounted = false;
   chosenSubject = subj;
   var greetings = subj === 'English' ? GREETINGS_ENGLISH : subj === 'Humanities' ? GREETINGS_HUMANITIES : subj === 'French' ? GREETINGS_FRENCH : subj === 'Music' ? GREETINGS_MUSIC : subj === '11+' ? GREETINGS_11PLUS : subj === 'Decisions' ? GREETINGS_DECISIONS : subj === 'African Animals' ? GREETINGS_AFRICAN_ANIMALS : subj === 'County Clare & Ireland' ? GREETINGS_CLARE_IRELAND : subj === 'Computing' ? GREETINGS_COMPUTING : subj === 'Science' ? GREETINGS_SCIENCE : subj === 'Spellings' ? GREETINGS_SPELLINGS : subj === 'Thinking' ? GREETINGS_THINKING : subj === 'Mix' ? GREETINGS_MIX : GREETINGS_MATHS;
   var pool = subj === 'Mix' ? allQuestions : (subj === 'African Animals' || subj === 'County Clare & Ireland') ? allQuestions.filter(function(q) { return q.topic === subj; }) : allQuestions.filter(function(q) { return q.subject === subj; });
@@ -3543,6 +3594,10 @@ function updateStats() {
 }
 
 function showSummary() {
+  if (chosenSubject && chosenSubject !== 'Mix' && !ringEntryCounted && ringTestSubjects().indexOf(chosenSubject) !== -1) {
+    ringEntryCounted = true;
+    logActivity('test', chosenSubject);
+  }
   document.getElementById('question-card').style.display = 'none';
   var summary = document.getElementById('summary');
   summary.style.display = 'block';
@@ -12625,18 +12680,21 @@ function renderDeepCards() {
     var card = document.createElement('button');
     card.className = 'deep-card';
     card.onclick = function() { openDeepLesson(lesson.id); };
+    var dn = deepCount(lesson.id);
     card.innerHTML = '<span class="deep-card-icon">' + lesson.icon + '</span>' +
       '<div class="deep-card-info">' +
         '<div class="deep-card-title">' + lesson.title + '</div>' +
         '<div class="deep-card-subject">' + lesson.subject + '</div>' +
         '<div class="deep-card-desc">' + lesson.desc + '</div>' +
       '</div>' +
+      '<span class="deep-diamond' + (dn >= 5 ? ' gold' : dn > 0 ? ' seen' : '') + '" title="Done ' + dn + ' time' + (dn === 1 ? '' : 's') + '" aria-label="Done ' + dn + ' time' + (dn === 1 ? '' : 's') + '"><span>' + dn + '</span></span>' +
       '<span class="deep-card-arrow">›</span>';
     grid.appendChild(card);
   });
 }
 
 function openDeepLesson(id) {
+  logActivity('deep', id);
   document.getElementById('deep-library').className = 'deep-library';
   var viewer = document.getElementById('lesson-viewer');
   var content = document.getElementById('lesson-viewer-content');
@@ -12704,7 +12762,7 @@ function buildSubjectButtons() {
   subjects.forEach(function(s) {
     var meta = LESSON_SUBJECT_META[s] || { icon: '📋' };
     var btn = document.createElement('button');
-    btn.className = 'lessons-subj-btn';
+    btn.className = 'lessons-subj-btn' + ringChipClass(s);
     btn.setAttribute('data-subj', s);
     btn.innerHTML = '<span class="lessons-subj-icon">' + meta.icon + '</span><span class="lessons-subj-name">' + s + '</span><span class="lessons-subj-count">' + counts[s] + '</span>';
     btn.onclick = function() { pickSubject(s); };
@@ -12713,11 +12771,16 @@ function buildSubjectButtons() {
 }
 
 function pickSubject(subj) {
+  if (subj && ringIsLocked('lesson', subj)) {
+    ringToast('🔒 ' + subj + ' is locked until the ring is complete or Monday 04:00 GMT. Try a different subject!');
+    return;
+  }
   lessonSubjectFilter = subj;
   var btns = document.querySelectorAll('#lessons-subjects .lessons-subj-btn');
   for (var i = 0; i < btns.length; i++) {
     var b = btns[i];
-    b.className = 'lessons-subj-btn' + ((b.getAttribute('data-subj') === (subj || '')) ? ' active' : '');
+    var bs = b.getAttribute('data-subj');
+    b.className = 'lessons-subj-btn' + ((bs === (subj || '')) ? ' active' : '') + (bs ? ringChipClass(bs) : '');
   }
   filterLessons();
 }
@@ -12734,6 +12797,7 @@ function showLessons() {
   lessonSubjectFilter = null;
   buildSubjectButtons();
   renderLessonCards(LESSONS);
+  renderLessonRing();
 }
 
 function hideLessons() {
@@ -12753,7 +12817,7 @@ function renderLessonCards(list) {
   grid.innerHTML = '';
   list.forEach(function(lesson) {
     var card = document.createElement('button');
-    card.className = 'lesson-card';
+    card.className = 'lesson-card' + (ringIsLocked('lesson', lesson.subject) ? ' ring-locked' : '');
     card.onclick = function() { openLesson(lesson.id); };
     card.innerHTML = '<span class="lesson-card-icon">' + lesson.icon + '</span>' +
       '<div class="lesson-card-info">' +
@@ -12780,6 +12844,14 @@ function filterLessons() {
 }
 
 function openLesson(id) {
+  var lessonRec = LESSONS.filter(function(l) { return l.id === id; })[0];
+  if (lessonRec) {
+    if (ringIsLocked('lesson', lessonRec.subject)) {
+      ringToast('🔒 ' + lessonRec.subject + ' is locked until the ring is complete or Monday 04:00 GMT. Try a different subject!');
+      return;
+    }
+    logActivity('lesson', lessonRec.subject);
+  }
   document.getElementById('lessons-library').className = 'lessons-library';
   var viewer = document.getElementById('lesson-viewer');
   var content = document.getElementById('lesson-viewer-content');
@@ -12831,6 +12903,226 @@ var wcScore = 0;
 var wcIdx = 0;
 var wcQuestions = [];
 var wcAnswered = false;
+
+// ── Rings, limits and activity log ───────────────────────────────────────────
+// One "go" = one lesson opened, or one test/practice entry that reached its summary.
+// Each subject allows two goes per ring. The ring closes when every subject has one tick,
+// and everything resets on Monday 04:00 GMT (UTC).
+var ACT_KEY = 'mb_activity';
+var ringEntryCounted = false;
+var RING_SIZES_LESSON = [6, 3, 2];
+var RING_SIZES_TEST = [7, 4, 3];
+
+function actLoad() { try { return JSON.parse(localStorage.getItem(ACT_KEY) || '[]'); } catch(e) { return []; } }
+function actSave(a) { try { localStorage.setItem(ACT_KEY, JSON.stringify(a)); } catch(e) {} }
+function actKey(e) { return e.k + '|' + e.s + '|' + new Date(e.t).toISOString().slice(0, 16); }
+function actPost(record) {
+  if (!SCRIPT_URL) return;
+  var queue = function() { var l = getResultQueue(); l.push(record); setResultQueue(l); };
+  if (!navigator.onLine) { queue(); return; }
+  try {
+    fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(record) }).catch(queue);
+  } catch(e) { queue(); }
+}
+function logActivity(kind, subject) {
+  var ev = { t: Date.now(), k: kind, s: subject };
+  var a = actLoad();
+  var key = actKey(ev);
+  if (a.some(function(x) { return actKey(x) === key; })) return;
+  a.push(ev);
+  actSave(a);
+  var iso = new Date(ev.t).toISOString();
+  actPost({ date: iso.slice(0, 10), time: iso.slice(11, 16), mode: 'Activity:' + kind + ':' + subject,
+            correct: 0, wrong: 0, score: 0, badges: 0, questions: 0, rating: '' });
+}
+function actMergeRemote(row) {
+  var p = String(row[2]).split(':');
+  if (p.length < 3) return false;
+  var tm = /(\d{1,2}):(\d{2})/.exec(row[1] || '');
+  if (!tm || !/^\d{4}-\d{2}-\d{2}/.test(row[0])) return false;
+  var t = Date.parse(row[0].slice(0, 10) + 'T' + ('0' + tm[1]).slice(-2) + ':' + tm[2] + ':00Z');
+  if (isNaN(t)) return false;
+  var ev = { t: t, k: p[1], s: p.slice(2).join(':') };
+  var a = actLoad();
+  var key = actKey(ev);
+  if (a.some(function(x) { return actKey(x) === key; })) return false;
+  a.push(ev);
+  a.sort(function(x, y) { return x.t - y.t; });
+  actSave(a);
+  return true;
+}
+
+function ringPeriodStart(now) {
+  var d = new Date(now);
+  var back = (d.getUTCDay() + 6) % 7;
+  var start = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate() - back) + 4 * 3600000;
+  if (now < start) start -= 7 * 86400000;
+  return start;
+}
+function ringState(kind, subjects, now) {
+  var start = ringPeriodStart(now || Date.now());
+  var end = start + 7 * 86400000;
+  var ev = actLoad().filter(function(e) {
+    return e.k === kind && e.t >= start && e.t < end && subjects.indexOf(e.s) !== -1;
+  }).sort(function(a, b) { return a.t - b.t; });
+  var counts = {}, rings = 0;
+  subjects.forEach(function(x) { counts[x] = 0; });
+  ev.forEach(function(e) {
+    if (counts[e.s] >= 2) return;
+    counts[e.s]++;
+    if (subjects.every(function(x) { return counts[x] >= 1; })) {
+      rings++;
+      subjects.forEach(function(x) { counts[x] = 0; });
+    }
+  });
+  return { counts: counts, rings: rings, start: start };
+}
+
+function ringTestItems() {
+  var out = [];
+  var btns = document.querySelectorAll('#test-chooser .chooser-btn');
+  for (var i = 0; i < btns.length; i++) {
+    var m = /chooseSubject\('(.+)'\)/.exec(btns[i].getAttribute('onclick') || '');
+    if (!m || m[1] === 'Mix') continue;
+    var ic = btns[i].querySelector('.chooser-icon');
+    out.push({ s: m[1], icon: ic ? ic.textContent : '•', btn: btns[i] });
+  }
+  return out;
+}
+function ringTestSubjects() { return ringTestItems().map(function(i) { return i.s; }); }
+function ringLessonItems() {
+  var seen = {}, list = [];
+  LESSONS.forEach(function(l) { if (!seen[l.subject]) { seen[l.subject] = 1; list.push(l.subject); } });
+  list.sort(function(a, b) { return ((LESSON_SUBJECT_META[a] || {}).order || 99) - ((LESSON_SUBJECT_META[b] || {}).order || 99); });
+  return list.map(function(s) { return { s: s, icon: (LESSON_SUBJECT_META[s] || {}).icon || '📋' }; });
+}
+function ringIsLocked(kind, subj) {
+  var items = kind === 'test' ? ringTestItems() : ringLessonItems();
+  var names = items.map(function(i) { return i.s; });
+  if (names.indexOf(subj) === -1) return false;
+  return ringState(kind, names).counts[subj] >= 2;
+}
+function ringChipClass(subj) {
+  var names = ringLessonItems().map(function(i) { return i.s; });
+  var c = ringState('lesson', names).counts[subj] || 0;
+  return c >= 2 ? ' ring-locked' : c === 1 ? ' ring-ticked' : '';
+}
+
+function ringArc(cx, cy, ro, ri, a0, a1) {
+  var f = function(r, a) { return (cx + r * Math.cos(a)).toFixed(2) + ' ' + (cy + r * Math.sin(a)).toFixed(2); };
+  var large = (a1 - a0) > Math.PI ? 1 : 0;
+  return 'M' + f(ro, a0) + ' A' + ro + ' ' + ro + ' 0 ' + large + ' 1 ' + f(ro, a1) +
+         ' L' + f(ri, a1) + ' A' + ri + ' ' + ri + ' 0 ' + large + ' 0 ' + f(ri, a0) + ' Z';
+}
+function ringSvg(items, sizes, counts, label) {
+  var radii = [[94, 72], [68, 49], [45, 27]];
+  var svg = '<svg viewBox="0 0 200 200" class="ring-svg" role="img" aria-label="' + label + '">';
+  var idx = 0, ticked = 0;
+  sizes.forEach(function(n, ri) {
+    for (var i = 0; i < n; i++) {
+      var it = items[idx++];
+      if (!it) break;
+      var c = counts[it.s] || 0;
+      if (c >= 1) ticked++;
+      var gap = 0.05;
+      var a0 = -Math.PI / 2 + i * 2 * Math.PI / n + gap;
+      var a1 = -Math.PI / 2 + (i + 1) * 2 * Math.PI / n - gap;
+      svg += '<path class="ring-seg ring-seg-' + Math.min(c, 2) + '" d="' + ringArc(100, 100, radii[ri][0], radii[ri][1], a0, a1) + '"><title>' + it.s + '</title></path>';
+      var am = (a0 + a1) / 2, rm = (radii[ri][0] + radii[ri][1]) / 2;
+      svg += '<text class="ring-ic' + (c ? '' : ' ring-ic-off') + '" x="' + (100 + rm * Math.cos(am)).toFixed(1) + '" y="' + (100 + rm * Math.sin(am)).toFixed(1) +
+             '" text-anchor="middle" dominant-baseline="central" font-size="' + (ri === 0 ? 15 : ri === 1 ? 13 : 11) + '">' + it.icon + '</text>';
+    }
+  });
+  svg += '<text class="ring-centre" x="100" y="100">' + ticked + '/' + items.length + '</text></svg>';
+  return svg;
+}
+function ringPanel(kind, items, sizes) {
+  var names = items.map(function(i) { return i.s; });
+  var st = ringState(kind, names);
+  var ticked = names.filter(function(n) { return st.counts[n] >= 1; }).length;
+  return '<div class="ring-panel">' + ringSvg(items, sizes, st.counts, ticked + ' of ' + items.length + ' subjects ticked') +
+    '<div class="ring-info"><div class="ring-title">' + ticked + ' of ' + items.length + ' ticked</div>' +
+    '<div class="ring-sub">Do every subject once to close the ring. Each subject can be done twice, then it locks. Everything resets on Monday 04:00 GMT.</div>' +
+    '<div class="ring-key"><i style="background:#ece8f5"></i>not yet<i style="background:#a78bfa"></i>one go<i style="background:#5b21b6"></i>locked</div>' +
+    (st.rings ? '<div class="ring-done">🎉 Ring closed ' + st.rings + ' time' + (st.rings === 1 ? '' : 's') + ' this week</div>' : '') +
+    '</div></div>';
+}
+function renderTestRing() {
+  var host = document.getElementById('test-ring');
+  if (!host) return;
+  var items = ringTestItems();
+  var st = ringState('test', items.map(function(i) { return i.s; }));
+  host.innerHTML = ringPanel('test', items, RING_SIZES_TEST);
+  items.forEach(function(it) {
+    var c = st.counts[it.s] || 0;
+    it.btn.classList.toggle('ring-locked', c >= 2);
+    it.btn.classList.toggle('ring-ticked', c === 1);
+  });
+}
+function renderLessonRing() {
+  var host = document.getElementById('lessons-ring');
+  if (!host) return;
+  host.innerHTML = ringPanel('lesson', ringLessonItems(), RING_SIZES_LESSON);
+}
+function refreshRingViews() {
+  try {
+    var tc = document.getElementById('test-chooser');
+    if (tc && tc.style.display === 'block') renderTestRing();
+    var ll = document.getElementById('lessons-library');
+    if (ll && ll.className.indexOf('active') !== -1) { buildSubjectButtons(); filterLessons(); renderLessonRing(); }
+    var dl = document.getElementById('deep-library');
+    if (dl && dl.className.indexOf('active') !== -1) renderDeepCards();
+    wcUpdateStreakUI();
+  } catch(e) {}
+}
+function deepCount(id) {
+  return actLoad().filter(function(e) { return e.k === 'deep' && e.s === id; }).length;
+}
+function ringToast(msg) {
+  var t = document.getElementById('ring-toast');
+  if (!t) { t = document.createElement('div'); t.id = 'ring-toast'; t.className = 'ring-toast'; document.body.appendChild(t); }
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._h);
+  t._h = setTimeout(function() { t.classList.remove('show'); }, 3800);
+}
+
+// ── Weekly challenge streak ──────────────────────────────────────────────────
+// Weeks 104, 105 and 106 (30 Nov, 7 Dec, 14 Dec 2026) are seeded as done; later weeks are counted from results.
+var WC_SEED_WEEKS = [104, 105, 106];
+function wcNoteDoneWeek(n) {
+  if (isNaN(n)) return;
+  var l = [];
+  try { l = JSON.parse(localStorage.getItem('wc_done_weeks') || '[]'); } catch(e) {}
+  if (l.indexOf(n) === -1) { l.push(n); try { localStorage.setItem('wc_done_weeks', JSON.stringify(l)); } catch(e) {} }
+}
+function wcDoneWeeks() {
+  var set = {};
+  WC_SEED_WEEKS.forEach(function(w) { set[w] = true; });
+  try { JSON.parse(localStorage.getItem('wc_done_weeks') || '[]').forEach(function(w) { set[w] = true; }); } catch(e) {}
+  for (var i = 0; i < localStorage.length; i++) {
+    var k = localStorage.key(i);
+    var m = /^wc_week_(\d+)$/.exec(k || '');
+    if (m) set[parseInt(m[1], 10)] = true;
+  }
+  return set;
+}
+function wcStreak(weekNow) {
+  var set = wcDoneWeeks();
+  var w = (weekNow === undefined) ? wcGetWeekId() : weekNow;
+  if (!set[w]) w--;
+  var n = 0;
+  while (set[w]) { n++; w--; }
+  return n;
+}
+function wcUpdateStreakUI() {
+  var n = wcStreak();
+  var txt = n > 0 ? '🔥 ' + n + ' week' + (n === 1 ? '' : 's') + ' in a row' : '🔥 Start your streak by finishing this week\'s challenge';
+  ['wc-streak-rules', 'wc-streak-attempted', 'wc-streak-results'].forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = txt;
+  });
+}
 
 function wcGetWeekId() {
   return Math.floor((Date.now() - WC_EPOCH) / WC_WEEK_MS);
@@ -12926,6 +13218,8 @@ function wcUpdateBanner() {
   } else {
     sub.textContent = '10 questions • 1 attempt • ' + days + ' day' + (days === 1 ? '' : 's') + ' left';
   }
+  var sk = wcStreak();
+  if (sk > 0) sub.textContent += ' • 🔥 ' + sk + ' week' + (sk === 1 ? '' : 's') + ' in a row';
 }
 
 function wcSpawnParticles() {
@@ -12948,6 +13242,7 @@ function showWeeklyChallenge() {
   var el = document.getElementById('weekly-challenge');
   el.classList.add('wc-open');
   wcSpawnParticles();
+  wcUpdateStreakUI();
 
   var ci = wcGetChallengeIndex();
   document.getElementById('wc-challenge-name').textContent = 'Challenge #' + (ci + 1) + ': ' + WC_NAMES[ci];
@@ -13088,6 +13383,7 @@ function wcFinish() {
   document.getElementById('wc-results-msg').textContent = wcMessage(wcScore);
   document.getElementById('wc-progress-fill').style.width = '100%';
   wcSpawnConfetti();
+  wcUpdateStreakUI();
 
   var hist = JSON.parse(localStorage.getItem('practiceHistory') || '{}');
   if (!hist['Weekly Challenge']) hist['Weekly Challenge'] = { correct: 0, wrong: 0, total: 0, sessions: 0 };

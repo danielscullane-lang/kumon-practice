@@ -1115,6 +1115,50 @@
   .deep-library.active { display: block; }
   .deep-grid { display: flex; flex-direction: column; gap: 10px; }
 
+
+  /* ── Christmas challenge ── */
+  .xmas-banner { background:linear-gradient(135deg,#b91c1c,#15803d) !important; color:#fff; position:relative; overflow:hidden; box-shadow:0 4px 18px rgba(185,28,28,0.35); }
+  .xmas-banner:hover { box-shadow:0 8px 28px rgba(21,128,61,0.5); }
+  .xm { position:fixed; inset:0; z-index:10001; display:none; align-items:flex-start; justify-content:center; overflow-y:auto; padding:16px; }
+  .xm.xm-open { display:flex; }
+  .xm-bg { position:fixed; inset:0; background:linear-gradient(160deg,#7f1d1d 0%,#991b1b 35%,#14532d 100%); }
+  .xm-screen { position:relative; z-index:1; width:100%; max-width:520px; margin:24px auto; }
+  .xm-card { background:rgba(255,255,255,0.96); border-radius:24px; padding:24px 20px; text-align:center; box-shadow:0 10px 40px rgba(0,0,0,0.35); }
+  .xm-title { font-size:1.7rem; font-weight:900; color:#b91c1c; margin:0 0 4px; }
+  .xm-sub { color:#166534; font-weight:700; margin:0 0 14px; font-size:0.95rem; }
+  .xm-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
+  .xm-tile { background:none; border:none; padding:0; cursor:pointer; font-family:inherit; display:flex; flex-direction:column; align-items:center; gap:4px; }
+  .xm-badge { width:68px; height:68px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2rem; border:3px dashed #9ca3af; background:#e5e7eb; filter:grayscale(1); opacity:0.75; position:relative; }
+  .xm-tile.got .xm-badge { filter:none; opacity:1; border:3px solid #fbbf24; background:radial-gradient(circle at 30% 25%,#fff7ed,#fecaca 45%,#86efac); box-shadow:0 0 0 3px #fff, 0 4px 12px rgba(0,0,0,0.3); animation:xm-pop 0.5s ease-out; }
+  .xm-tile.got:nth-child(even) .xm-badge { transform:rotate(6deg); }
+  .xm-tile.got:nth-child(odd) .xm-badge { transform:rotate(-6deg); }
+  .xm-tile.today .xm-badge { border-color:#dc2626; border-style:solid; filter:none; opacity:1; background:#fff; animation:xm-pulse 1.6s ease-in-out infinite; }
+  .xm-tile.open .xm-badge { border-color:#16a34a; border-style:solid; filter:none; opacity:1; background:#f0fdf4; }
+  .xm-tile-date { font-size:0.72rem; font-weight:800; color:#374151; }
+  .xm-tile-name { font-size:0.65rem; font-weight:700; color:#6b7280; line-height:1.15; }
+  .xm-msg { font-weight:800; color:#14532d; margin:8px 0 12px; line-height:1.35; }
+  .xm-btn { display:block; width:100%; padding:14px; border:none; border-radius:14px; font-family:inherit; font-size:1.05rem; font-weight:800; color:#fff; background:linear-gradient(135deg,#dc2626,#b91c1c); cursor:pointer; box-shadow:0 4px 0 #7f1d1d; margin-top:10px; }
+  .xm-btn:active { transform:translateY(2px); box-shadow:0 2px 0 #7f1d1d; }
+  .xm-btn.green { background:linear-gradient(135deg,#16a34a,#15803d); box-shadow:0 4px 0 #14532d; }
+  .xm-btn.ghost { background:#fff; color:#b91c1c; border:2px solid #b91c1c; box-shadow:none; }
+  .xm-progress { height:10px; background:#e5e7eb; border-radius:999px; overflow:hidden; margin-bottom:12px; }
+  .xm-progress-fill { height:100%; background:linear-gradient(90deg,#16a34a,#dc2626); width:0; transition:width 0.3s; }
+  .xm-qnum { font-weight:800; color:#6b7280; font-size:0.85rem; margin-bottom:6px; }
+  .xm-q { font-size:1.3rem; font-weight:800; color:#1f2937; margin:6px 0 16px; line-height:1.3; }
+  .xm-opts { display:flex; flex-direction:column; gap:10px; }
+  .xm-opt { padding:14px; border:3px solid #d1d5db; border-radius:14px; background:#fff; font-family:inherit; font-size:1.1rem; font-weight:700; color:#1f2937; cursor:pointer; transition:transform 0.1s; }
+  .xm-opt:hover { border-color:#16a34a; }
+  .xm-opt.right { background:#bbf7d0; border-color:#16a34a; }
+  .xm-opt.wrong { background:#fecaca; border-color:#dc2626; animation:xm-shake 0.35s; }
+  .xm-opt:disabled { cursor:default; }
+  .xm-fb { min-height:26px; margin-top:12px; font-weight:800; color:#14532d; }
+  .xm-big { width:150px; height:150px; margin:10px auto; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:4.5rem; border:5px solid #fbbf24; background:radial-gradient(circle at 30% 25%,#fff7ed,#fecaca 45%,#86efac); box-shadow:0 0 0 5px #fff,0 8px 24px rgba(0,0,0,0.35); animation:xm-reveal 0.9s cubic-bezier(0.34,1.56,0.64,1); }
+  .xm-score { font-size:2.6rem; font-weight:900; color:#b91c1c; }
+  @keyframes xm-pop { 0% { transform:scale(0.4); } 70% { transform:scale(1.15); } 100% { transform:scale(1); } }
+  @keyframes xm-pulse { 0%,100% { box-shadow:0 0 0 0 rgba(220,38,38,0.5); } 50% { box-shadow:0 0 0 9px rgba(220,38,38,0); } }
+  @keyframes xm-shake { 0%,100% { transform:translateX(0); } 25% { transform:translateX(-7px); } 75% { transform:translateX(7px); } }
+  @keyframes xm-reveal { 0% { transform:scale(0) rotate(-200deg); } 100% { transform:scale(1) rotate(0); } }
+
   /* ── Rings, locks, diamonds, streak ── */
   .ring-panel { display:flex; align-items:center; gap:16px; background:var(--card); border:2px solid var(--border); border-radius:var(--radius); padding:12px 16px; margin:0 auto 16px; max-width:520px; box-shadow:var(--shadow); }
   .ring-svg { width:170px; height:170px; flex-shrink:0; }
@@ -1551,6 +1595,10 @@
           <span class="section-banner-icon">🔬</span> DEEP LEARNING IS HERE IF YOU DARE
           <span class="section-banner-sub">Immersive adventures that go deeper</span>
         </button>
+        <button class="section-banner xmas-banner" onclick="showXmas()" id="xm-main-btn" style="display:none">
+          <span class="section-banner-icon">🎄</span> CHRISTMAS CHALLENGE
+          <span class="section-banner-sub" id="xm-banner-sub">Collect a sticker every day</span>
+        </button>
         <button class="section-banner wc-banner" onclick="showWeeklyChallenge()" id="wc-main-btn">
           <span class="wc-banner-sparkle" id="wc-sparkle-1"></span>
           <span class="wc-banner-sparkle" id="wc-sparkle-2"></span>
@@ -1776,6 +1824,35 @@
       <div class="results-section">
         <h3>Recent Sessions</h3>
         <div id="results-log"></div>
+      </div>
+    </div>
+
+    <!-- Christmas Challenge -->
+    <div class="xm" id="xmas-challenge">
+      <div class="xm-bg"></div>
+      <div class="wc-particles" id="xm-particles"></div>
+      <button class="wc-close" onclick="closeXmas()">&times;</button>
+      <div class="xm-screen" id="xm-album">
+        <div class="xm-card">
+          <h1 class="xm-title">🎄 Christmas Sticker Album</h1>
+          <p class="xm-sub">Score 10/10 to win each day's sticker!</p>
+          <div class="xm-grid" id="xm-grid"></div>
+          <div class="xm-msg" id="xm-msg"></div>
+          <button class="xm-btn" id="xm-play-btn" onclick="xmPlayNext()">Play</button>
+          <button class="xm-btn ghost" onclick="closeXmas()">Back to menu</button>
+        </div>
+      </div>
+      <div class="xm-screen" id="xm-quiz" hidden>
+        <div class="xm-card">
+          <div class="xm-progress"><div class="xm-progress-fill" id="xm-prog"></div></div>
+          <div class="xm-qnum" id="xm-qnum"></div>
+          <div class="xm-q" id="xm-q"></div>
+          <div class="xm-opts" id="xm-opts"></div>
+          <div class="xm-fb" id="xm-fb"></div>
+        </div>
+      </div>
+      <div class="xm-screen" id="xm-result" hidden>
+        <div class="xm-card" id="xm-result-card"></div>
       </div>
     </div>
 
@@ -3132,6 +3209,7 @@ function showChooser() {
   document.getElementById('lessons-library').className = 'lessons-library';
   document.getElementById('test-chooser').style.display = 'none';
   wcUpdateBanner();
+  xmUpdateBanner();
   maybeShowWhatsNew();
 }
 
@@ -13112,6 +13190,9 @@ function refreshRingViews() {
     var dl = document.getElementById('deep-library');
     if (dl && dl.className.indexOf('active') !== -1) renderDeepCards();
     wcUpdateStreakUI();
+    xmUpdateBanner();
+    var xc = document.getElementById('xmas-challenge');
+    if (xc && xc.classList.contains('xm-open') && !document.getElementById('xm-album').hidden) renderXmasAlbum();
   } catch(e) {}
 }
 function deepCount(id) {
@@ -13125,6 +13206,296 @@ function ringToast(msg) {
   clearTimeout(t._h);
   t._h = setTimeout(function() { t.classList.remove('show'); }, 3800);
 }
+
+
+// ── Christmas challenge (21 to 31 Dec 2026) ─────────────────────────────────
+// One easy 10 question challenge on each of 8 dates. 10/10 wins that day's sticker.
+// Each question is [question, correct answer, wrong answer, wrong answer]; options are shuffled on screen.
+var XMAS_CATCH_UP = true;            // missed days stay playable until the end of 31 Dec
+var XMAS_LAST_PLAY = '2026-12-31';
+var XMAS_HIDE_AFTER = '2027-01-10';
+var XMAS_DAYS = [
+  { date:'2026-12-21', label:'21 Dec', emoji:'🎄', name:'Christmas Tree', qs:[
+    ['You hang 4 baubles on the tree and then 3 more. How many baubles?','7','6','8'],
+    ['What colour are holly berries?','Red','Blue','Green'],
+    ['What date is Christmas Day?','25 December','1 January','14 February'],
+    ['What do people hang on a Christmas tree?','Baubles','Saucepans','Shoes'],
+    ['There are 10 candy canes. You eat 2. How many are left?','8','7','9'],
+    ['Which one is spelt correctly?','Christmas','Chrismas','Christmus'],
+    ['What comes next? 🎄 🎁 🎄 🎁 🎄 ?','🎁','🎄','⭐'],
+    ['Father Christmas travels in a sleigh pulled by what?','Reindeer','Horses','Penguins'],
+    ['There are 5 presents under the tree. Someone adds 5 more. How many presents?','10','9','11'],
+    ['What falls from the sky in winter and is white and cold?','Snow','Sand','Leaves'] ]},
+  { date:'2026-12-22', label:'22 Dec', emoji:'🎅', name:'Father Christmas', qs:[
+    ['Father Christmas wears a hat. What colour is it?','Red','Blue','Yellow'],
+    ['Ho ho ho! How many times did he say "ho"?','3','2','4'],
+    ['On which night does he deliver presents?','Christmas Eve','Easter Sunday','Halloween'],
+    ['He has 10 presents in his sack and delivers 3. How many are left in the sack?','7','6','8'],
+    ['In stories, how does Father Christmas get into the house?','Down the chimney','Through the swimming pool','By bus'],
+    ['Which one is spelt correctly?','presents','prezents','presense'],
+    ['What do children leave out for him on Christmas Eve?','A mince pie','A football','An umbrella'],
+    ['Three elves each carry 2 presents. How many presents altogether?','6','5','8'],
+    ['What does he use to carry all the presents?','A big sack','A teapot','A bucket'],
+    ['What colour is his beard?','White','Green','Orange'] ]},
+  { date:'2026-12-23', label:'23 Dec', emoji:'☃️', name:'Snowman', qs:[
+    ['A snowman has 2 coal eyes and 3 coal buttons. How many pieces of coal?','5','4','6'],
+    ['What do you often use for a snowman\'s nose?','A carrot','A shoe','A spoon'],
+    ['What can melt a snowman?','The warm sun','A cold freezer','Snowflakes'],
+    ['Snow is made of tiny frozen drops of what?','Water','Milk','Sand'],
+    ['You roll 3 big snowballs and 4 small snowballs. How many snowballs?','7','6','8'],
+    ['Which one is spelt correctly?','snowman','snoman','snowmann'],
+    ['Which month is Christmas in?','December','June','March'],
+    ['A snowman has 12 buttons and 2 fall off. How many are left?','10','9','11'],
+    ['What do you wear on your hands in the snow?','Gloves','Sunglasses','Flip-flops'],
+    ['Snow is ...','Cold','Hot','Boiling'] ]},
+  { date:'2026-12-24', label:'24 Dec', emoji:'🎁', name:'Christmas Eve Present', qs:[
+    ['What is 24 December called?','Christmas Eve','Boxing Day','Easter'],
+    ['It is Christmas Eve. Tomorrow is 25 December. What is the date today?','24 December','26 December','20 December'],
+    ['You wrap 6 presents in the morning and 2 more in the afternoon. How many presents?','8','7','9'],
+    ['What do you hang by the fireplace for presents?','A stocking','A coat','A towel'],
+    ['There are 10 presents for Mum and 10 for Dad. How many presents altogether?','20','10','30'],
+    ['Which one is spelt correctly?','reindeer','reindear','rendeer'],
+    ['Which animal pulls the sleigh?','Reindeer','Cows','Sheep'],
+    ['What colours are the stripes on a candy cane?','Red and white','Blue and yellow','Pink and brown'],
+    ['There are 20 mince pies and 5 are eaten. How many are left?','15','14','16'],
+    ['What is often eaten for Christmas dinner?','Turkey','Jellyfish','Marshmallow'] ]},
+  { date:'2026-12-28', label:'28 Dec', emoji:'🦌', name:'Reindeer', qs:[
+    ['How many legs does a reindeer have?','4','2','6'],
+    ['Two reindeer each have 2 antlers. How many antlers altogether?','4','3','5'],
+    ['Where do reindeer live?','The snowy north','A hot desert','A tropical beach'],
+    ['Which season is Christmas in?','Winter','Summer','Spring'],
+    ['5 reindeer and 4 more reindeer. How many reindeer?','9','8','10'],
+    ['Which one is spelt correctly?','antlers','antlurs','antlerz'],
+    ['What do reindeer have on their heads that look like branches?','Antlers','Wheels','Feathers'],
+    ['There are 10 reindeer and 3 fall asleep. How many are awake?','7','6','8'],
+    ['What is the day after Christmas Day called?','Boxing Day','Easter Day','Pancake Day'],
+    ['Which is bigger?','A reindeer','A mouse','A ladybird'] ]},
+  { date:'2026-12-29', label:'29 Dec', emoji:'🍪', name:'Gingerbread', qs:[
+    ['Gingerbread gets its flavour from which spice?','Ginger','Mustard','Garlic'],
+    ['You bake 5 gingerbread men and then 5 more. How many gingerbread men?','10','9','11'],
+    ['A gingerbread man has 2 arms and 2 legs. How many arms and legs altogether?','4','3','5'],
+    ['What do you use to cut shapes out of dough?','A biscuit cutter','A hammer','A pillow'],
+    ['You have 12 biscuits and eat 2. How many are left?','10','9','11'],
+    ['Which one is spelt correctly?','gingerbread','gingerbred','ginjerbread'],
+    ['Each gingerbread man has 3 icing buttons. How many buttons on 2 gingerbread men?','6','5','7'],
+    ['What do you do to dough before cutting out shapes?','Roll it out','Wash it','Paint it'],
+    ['Biscuits fresh from the oven are ...','Warm','Frozen','Slimy'],
+    ['Which of these is sweet?','Sugar','Salt','Pepper'] ]},
+  { date:'2026-12-30', label:'30 Dec', emoji:'🔔', name:'Jingle Bell', qs:[
+    ['Ding ding ding ding ding. How many dings?','5','4','6'],
+    ['Which day comes after 30 December?','31 December','1 January','29 December'],
+    ['What sound do sleigh bells make?','Jingle','Roar','Splash'],
+    ['3 bells and 3 bells and 3 bells. How many bells?','9','6','8'],
+    ['Which one is spelt correctly?','jingle','jingel','jinggle'],
+    ['What do church bells do?','Ring','Sleep','Swim'],
+    ['There are 10 gold bells and 5 silver bells. How many bells?','15','14','16'],
+    ['What is the opposite of loud?','Quiet','Big','Fast'],
+    ['Which of these is shiny?','A gold bell','A mud puddle','A dusty sock'],
+    ['Today is 30 December. How many more days until 1 January?','2','3','1'] ]},
+  { date:'2026-12-31', label:'31 Dec', emoji:'⭐', name:'New Year Star', qs:[
+    ['What is the last day of the year?','31 December','1 January','25 December'],
+    ['How many months are there in a year?','12','10','7'],
+    ['What do people watch in the sky on New Year\'s Eve?','Fireworks','Dinosaurs','Washing machines'],
+    ['Which day comes after 31 December?','1 January','2 January','25 December'],
+    ['Count down: 3, 2, ... what comes next?','1','5','0'],
+    ['Which one is spelt correctly?','midnight','midnite','midnigt'],
+    ['At midnight everyone says "Happy New ..."','Year','Day','Cake'],
+    ['There are 10 red, 10 gold and 10 silver fireworks. How many fireworks?','30','20','40'],
+    ['Which is the first month of the year?','January','December','March'],
+    ['A traditional star shape has 5 points. How many points on 2 stars?','10','7','12'] ]}
+];
+var xmDay = null, xmIdx = 0, xmScore = 0, xmTried = false, xmQs = [];
+
+function xmToday() {
+  var d = new Date();
+  return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+}
+function xmCollected() {
+  var set = {};
+  try { JSON.parse(localStorage.getItem('xmas_stickers') || '[]').forEach(function(d) { set[d] = true; }); } catch(e) {}
+  actLoad().forEach(function(e) { if (e.k === 'xmas') set[e.s] = true; });
+  return set;
+}
+function xmCollect(date) {
+  var l = [];
+  try { l = JSON.parse(localStorage.getItem('xmas_stickers') || '[]'); } catch(e) {}
+  if (l.indexOf(date) === -1) { l.push(date); try { localStorage.setItem('xmas_stickers', JSON.stringify(l)); } catch(e) {} }
+  logActivity('xmas', date);
+}
+// 'future' = not open yet, 'open' = can be played now, 'closed' = missed and no longer playable
+function xmDayState(day) {
+  var t = xmToday();
+  if (day.date > t) return 'future';
+  if (t > XMAS_LAST_PLAY) return 'closed';
+  if (day.date === t || XMAS_CATCH_UP) return 'open';
+  return 'closed';
+}
+function xmShuffle(a) {
+  a = a.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function xmUpdateBanner() {
+  var btn = document.getElementById('xm-main-btn');
+  if (!btn) return;
+  var t = xmToday();
+  if (t > XMAS_HIDE_AFTER) { btn.style.display = 'none'; return; }
+  btn.style.display = '';
+  var got = xmCollected();
+  var n = XMAS_DAYS.filter(function(d) { return got[d.date]; }).length;
+  var sub = document.getElementById('xm-banner-sub');
+  var todayDay = XMAS_DAYS.filter(function(d) { return d.date === t; })[0];
+  if (n === XMAS_DAYS.length) sub.textContent = '🏆 Album complete! All 8 stickers collected';
+  else if (t < XMAS_DAYS[0].date) sub.textContent = '🎁 Starts Monday 21 December';
+  else if (todayDay && !got[todayDay.date]) sub.textContent = '🎁 Today\'s sticker is waiting • ' + n + ' of 8 collected';
+  else sub.textContent = '⭐ ' + n + ' of 8 stickers collected';
+}
+function xmSpawnSnow() {
+  var c = document.getElementById('xm-particles');
+  c.innerHTML = '';
+  var em = ['❄️', '❄️', '⭐', '🎄', '❄️', '🔔'];
+  for (var i = 0; i < 22; i++) {
+    var p = document.createElement('div');
+    p.className = 'wc-particle';
+    p.textContent = em[Math.floor(Math.random() * em.length)];
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDelay = Math.random() * 15 + 's';
+    p.style.animationDuration = (12 + Math.random() * 16) + 's';
+    p.style.fontSize = (16 + Math.random() * 20) + 'px';
+    c.appendChild(p);
+  }
+}
+function showXmas() {
+  document.getElementById('xmas-challenge').classList.add('xm-open');
+  xmSpawnSnow();
+  xmShowScreen('xm-album');
+  renderXmasAlbum();
+  if (typeof fetchRemoteHistory === 'function') fetchRemoteHistory();
+}
+function closeXmas() {
+  document.getElementById('xmas-challenge').classList.remove('xm-open');
+  document.getElementById('xm-particles').innerHTML = '';
+  xmUpdateBanner();
+}
+function xmShowScreen(id) {
+  ['xm-album', 'xm-quiz', 'xm-result'].forEach(function(x) { document.getElementById(x).hidden = (x !== id); });
+  var host = document.getElementById('xmas-challenge');
+  if (host) host.scrollTop = 0;
+}
+function xmNextPlayable() {
+  var got = xmCollected(), t = xmToday();
+  var today = XMAS_DAYS.filter(function(d) { return d.date === t && !got[d.date] && xmDayState(d) === 'open'; })[0];
+  if (today) return today;
+  return XMAS_DAYS.filter(function(d) { return !got[d.date] && xmDayState(d) === 'open'; })[0] || null;
+}
+function renderXmasAlbum() {
+  var got = xmCollected(), t = xmToday();
+  var grid = document.getElementById('xm-grid');
+  grid.innerHTML = '';
+  XMAS_DAYS.forEach(function(d) {
+    var st = xmDayState(d);
+    var tile = document.createElement('button');
+    tile.className = 'xm-tile' + (got[d.date] ? ' got' : d.date === t ? ' today' : st === 'open' ? ' open' : '');
+    tile.innerHTML = '<span class="xm-badge">' + (got[d.date] || st === 'open' ? d.emoji : '❔') + '</span>' +
+      '<span class="xm-tile-date">' + d.label + '</span><span class="xm-tile-name">' + (got[d.date] ? d.name : st === 'future' ? 'Coming soon' : 'Win me!') + '</span>';
+    tile.onclick = function() {
+      if (got[d.date]) { xmToast('⭐ You already collected the ' + d.name + ' sticker!'); }
+      else if (st === 'open') { xmStart(d); }
+      else if (st === 'future') { xmToast('🎁 This sticker opens on ' + d.label + '!'); }
+      else { xmToast('This sticker has gone back up the chimney.'); }
+    };
+    grid.appendChild(tile);
+  });
+  var n = XMAS_DAYS.filter(function(d) { return got[d.date]; }).length;
+  var next = xmNextPlayable();
+  var msg = document.getElementById('xm-msg'), btn = document.getElementById('xm-play-btn');
+  btn.style.display = '';
+  if (n === XMAS_DAYS.length) {
+    msg.textContent = '🏆 Amazing! Your album is complete. Happy New Year, Alannah!';
+    btn.style.display = 'none';
+  } else if (t < XMAS_DAYS[0].date) {
+    msg.textContent = 'The first sticker arrives on Monday 21 December. Get ready!';
+    btn.style.display = 'none';
+  } else if (next) {
+    var isToday = next.date === t;
+    msg.textContent = (isToday ? 'Today\'s sticker: ' : 'Catch up on: ') + next.emoji + ' ' + next.name + '. ' + n + ' of 8 collected.';
+    btn.textContent = (isToday ? 'Play today\'s challenge ' : 'Play the ' + next.label + ' challenge ') + next.emoji;
+  } else {
+    msg.textContent = t > XMAS_LAST_PLAY ? 'The challenge has finished. You collected ' + n + ' of 8 stickers. Well done!' : 'No new sticker today. The next one arrives soon! ' + n + ' of 8 collected.';
+    btn.style.display = 'none';
+  }
+}
+function xmToast(m) { if (typeof ringToast === 'function') ringToast(m); }
+function xmPlayNext() { var d = xmNextPlayable(); if (d) xmStart(d); }
+
+function xmStart(day) {
+  xmDay = day; xmIdx = 0; xmScore = 0;
+  xmQs = day.qs.map(function(q) { return { q: q[0], a: q[1], opts: xmShuffle(q.slice(1)) }; });
+  xmShowScreen('xm-quiz');
+  xmShowQ();
+}
+function xmShowQ() {
+  var q = xmQs[xmIdx];
+  xmTried = false;
+  document.getElementById('xm-prog').style.width = (xmIdx / xmQs.length * 100) + '%';
+  document.getElementById('xm-qnum').textContent = xmDay.emoji + ' ' + xmDay.label + ' • Question ' + (xmIdx + 1) + ' of ' + xmQs.length;
+  document.getElementById('xm-q').textContent = q.q;
+  document.getElementById('xm-fb').textContent = '';
+  var box = document.getElementById('xm-opts');
+  box.innerHTML = '';
+  q.opts.forEach(function(o) {
+    var b = document.createElement('button');
+    b.className = 'xm-opt';
+    b.textContent = o;
+    b.onclick = function() { xmAnswer(b, o === q.a); };
+    box.appendChild(b);
+  });
+}
+function xmAnswer(btn, ok) {
+  var fb = document.getElementById('xm-fb');
+  if (ok) {
+    btn.classList.add('right');
+    if (!xmTried) xmScore++;
+    fb.textContent = xmTried ? '👍 You got it!' : '🎉 Correct!';
+    Array.prototype.forEach.call(document.querySelectorAll('#xm-opts .xm-opt'), function(b) { b.disabled = true; });
+    setTimeout(function() { xmIdx++; if (xmIdx >= xmQs.length) xmFinish(); else xmShowQ(); }, 900);
+  } else {
+    xmTried = true;
+    btn.classList.add('wrong');
+    btn.disabled = true;
+    fb.textContent = 'Not quite. Have another look!';
+  }
+}
+function xmFinish() {
+  document.getElementById('xm-prog').style.width = '100%';
+  var card = document.getElementById('xm-result-card');
+  var already = !!xmCollected()[xmDay.date];
+  var pct = Math.round(xmScore / xmQs.length * 100);
+  var now = new Date();
+  var rec = { date: now.toISOString().split('T')[0], time: now.toTimeString().split(' ')[0].substring(0, 5), mode: 'Christmas Challenge',
+              correct: xmScore, wrong: xmQs.length - xmScore, score: pct, badges: xmScore === xmQs.length ? 1 : 0, questions: xmQs.length, rating: '' };
+  practiceHistory.push(rec);
+  saveHistory();
+  saveToSheet(rec);
+  updateAlltimeStats();
+  var html;
+  if (xmScore === xmQs.length) {
+    if (!already) xmCollect(xmDay.date);
+    var n = XMAS_DAYS.filter(function(d) { return xmCollected()[d.date]; }).length;
+    html = '<div class="xm-score">10 / 10 ⭐</div><div class="xm-big">' + xmDay.emoji + '</div>' +
+      '<h2 class="xm-title">' + (already ? 'Perfect again!' : 'Sticker won!') + '</h2>' +
+      '<p class="xm-sub">' + xmDay.name + ' sticker' + (already ? ' (already in your album)' : ' added to your album') + '. ' + n + ' of 8 collected.' +
+      (n === XMAS_DAYS.length ? ' 🏆 Album complete!' : '') + '</p>';
+  } else {
+    html = '<div class="xm-score">' + xmScore + ' / ' + xmQs.length + '</div><div class="xm-big" style="filter:grayscale(1);opacity:0.6">' + xmDay.emoji + '</div>' +
+      '<h2 class="xm-title">So close!</h2><p class="xm-sub">You need 10 out of 10 for the ' + xmDay.name + ' sticker. Have another go, you can do it!</p>' +
+      '<button class="xm-btn" onclick="xmStart(xmDay)">Try again 🔁</button>';
+  }
+  html += '<button class="xm-btn green" onclick="xmBackToAlbum()">See my album 📖</button>';
+  card.innerHTML = html;
+  xmShowScreen('xm-result');
+}
+function xmBackToAlbum() { xmShowScreen('xm-album'); renderXmasAlbum(); xmUpdateBanner(); }
 
 // ── Weekly challenge streak ──────────────────────────────────────────────────
 // Weeks 104, 105 and 106 (30 Nov, 7 Dec, 14 Dec 2026) are seeded as done; later weeks are counted from results.

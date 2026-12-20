@@ -1663,7 +1663,7 @@
           <div class="wc-rules-list">
             <div class="wc-rule"><span class="wc-rule-icon">⏰</span> This challenge is available for <strong>7 days only</strong></div>
             <div class="wc-rule"><span class="wc-rule-icon">☝️</span> You get <strong>ONE attempt only</strong> — no retakes!</div>
-            <div class="wc-rule"><span class="wc-rule-icon">📝</span> <strong>10 questions</strong> that get progressively harder</div>
+            <div class="wc-rule"><span class="wc-rule-icon">📝</span> <strong>10 questions</strong>: 3 easy wins to start, then they get harder</div>
             <div class="wc-rule"><span class="wc-rule-icon">🧮</span> Addition → Subtraction → Multiplication → Division → Fractions → Ratios → Percentages</div>
             <div class="wc-rule"><span class="wc-rule-icon">🛒</span> All questions set in real-life contexts: shopping, baking and drinks</div>
             <div class="wc-rule wc-rule-timer"><span class="wc-rule-icon">⏳</span> <span id="wc-days-left"></span> days remaining this week</div>
@@ -2543,6 +2543,45 @@ var WEEKLY_CHALLENGES = [
 ]
 ];
 var WC_NAMES = ['Shopping Spree','Fairy Cake Kitchen','Breakfast Bonanza','Market Day','Baking Brownies','Tea Party','Sweet Shop','Pancake Morning','Lunchbox Maths','Birthday Party'];
+
+// ── Weekly challenge v2 (from week 107, Monday 21 Dec 2026) ──────────────────
+// Q1 to Q3 are guaranteed wins (small numbers). Q4 to Q10 are the original questions, reordered to climb in difficulty.
+// Earlier weeks keep the original sets above.
+var WC_V2_FROM_WEEK = 107;
+var WC_EASY = [
+  [['You buy 2 sweets and then 3 more sweets. How many sweets do you have?','5'],['There are 10 stickers in a pack. You use 4. How many are left?','6'],['A comic costs £4. You pay with a £5 note. How much change do you get?','1']],
+  [['You bake 3 fairy cakes and then 4 more. How many cakes altogether?','7'],['There are 10 cakes on a tray. You eat 2. How many are left?','8'],['You put 5 cherries on one cake and 5 on another. How many cherries?','10']],
+  [['You eat 2 slices of toast and your brother eats 3. How many slices altogether?','5'],['There are 6 eggs in a box. You use 2. How many are left?','4'],['You have 4 strawberries and get 4 more. How many strawberries?','8']],
+  [['You buy 3 apples and 2 pears. How many pieces of fruit?','5'],['A bunch of carrots costs £2. You buy 2 bunches. How much do you spend?','4'],['You have 9 plums and sell 4. How many plums are left?','5']],
+  [['You bake 4 brownies on one tray and 4 on another. How many brownies?','8'],['There are 9 brownies and you eat 3. How many are left?','6'],['Each brownie has 2 chocolate chips. How many chips on 2 brownies?','4']],
+  [['There are 3 cups on the table and 3 more arrive. How many cups?','6'],['You have 8 biscuits and eat 3. How many are left?','5'],['You put 2 sugar cubes in one cup and 2 in another. How many sugar cubes?','4']],
+  [['You buy 4 lollipops and 3 chews. How many sweets?','7'],['You have 10 sweets and give 5 away. How many are left?','5'],['A chocolate bar costs £1. How much do 6 bars cost?','6']],
+  [['You flip 4 pancakes and then 3 more. How many pancakes?','7'],['There are 8 pancakes and you eat 2. How many are left?','6'],['You put 1 strawberry on each of 5 pancakes. How many strawberries?','5']],
+  [['You pack 5 grapes and then 4 more grapes. How many grapes?','9'],['You have 10 crackers and eat 4. How many are left?','6'],['There are 2 sandwiches in each lunchbox. How many sandwiches in 2 lunchboxes?','4']],
+  [['You blow up 6 balloons and then 3 more. How many balloons?','9'],['There are 10 party hats and 4 are worn. How many hats are left in the box?','6'],['Each guest gets 1 slice of cake. How many slices for 7 guests?','7']]
+];
+// Original question indexes for Q4 to Q10 of each challenge, easiest first.
+var WC_V2_ORDER = [
+  [0,2,4,6,7,9,8],
+  [0,2,4,6,7,8,9],
+  [0,2,4,7,6,8,9],
+  [0,2,4,6,7,8,9],
+  [0,2,4,6,9,7,8],
+  [0,3,5,6,8,7,9],
+  [0,2,4,6,7,8,9],
+  [0,2,6,4,8,7,9],
+  [0,2,4,6,8,7,9],
+  [0,2,4,6,7,8,9]
+];
+var WEEKLY_CHALLENGES_V2 = WEEKLY_CHALLENGES.map(function(set, i) {
+  var ctx = set[0].ctx;
+  var easy = WC_EASY[i].map(function(e) { return { q: e[0], a: e[1], topic: 'Warm-up', ctx: ctx }; });
+  return easy.concat(WC_V2_ORDER[i].map(function(j) { return set[j]; }));
+});
+function wcGetQuestionSet() {
+  var idx = wcGetChallengeIndex();
+  return wcGetWeekId() >= WC_V2_FROM_WEEK ? WEEKLY_CHALLENGES_V2[idx] : WEEKLY_CHALLENGES[idx];
+}
 var WC_EPOCH = new Date('2024-12-02T00:00:00Z').getTime();
 var WC_WEEK_MS = 7*24*60*60*1000;
 
@@ -13276,7 +13315,7 @@ function startWeeklyChallenge() {
   wcScore = 0;
   wcIdx = 0;
   wcAnswered = false;
-  wcQuestions = WEEKLY_CHALLENGES[wcGetChallengeIndex()].slice();
+  wcQuestions = wcGetQuestionSet().slice();
   document.getElementById('wc-rules').hidden = true;
   document.getElementById('wc-quiz').hidden = false;
   wcSetupPad();

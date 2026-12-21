@@ -3122,8 +3122,9 @@ async function loadData() {
   }
 }
 
-var WHATS_NEW_VERSION = '2026-12-05';
+var WHATS_NEW_VERSION = '2026-12-21';
 var WHATS_NEW_ITEMS = [
+  { emoji: '🔺', text: 'Secrets of the Pyramid! A giant Ancient Egypt adventure is waiting in Deep Learning. Can you find all 10 secrets?' },
   { emoji: '🌅', text: 'New questions every morning! Fresh practice questions arrive overnight while you sleep.' },
   { emoji: '🎯', text: '9 subjects to explore — Maths, Science, English, French and loads more!' },
   { emoji: '🍌', text: 'MonkeyBananas keeps getting better — keep practising every day!' },
@@ -3138,11 +3139,6 @@ function maybeShowWhatsNew() {
   if (cover && cover.style.display !== 'none') return;
   var lastSeen = localStorage.getItem('mb_whats_new_seen');
   if (lastSeen === WHATS_NEW_VERSION) return;
-  var lastShown = localStorage.getItem('mb_whats_new_time');
-  if (lastShown) {
-    var diff = Date.now() - parseInt(lastShown, 10);
-    if (diff < 7 * 24 * 60 * 60 * 1000) return;
-  }
   whatsNewShownThisSession = true;
   var container = document.getElementById('whats-new-container');
   var items = WHATS_NEW_ITEMS.map(function(it) {

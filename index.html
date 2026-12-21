@@ -738,6 +738,33 @@
     100% { opacity: 0; transform: translateY(100vh) rotate(720deg) scale(0.3); }
   }
 
+  /* End-of-test and end-of-lesson celebration */
+  .cel-overlay { position: fixed; inset: 0; z-index: 900; background: rgba(30,27,75,0.72); display: flex; align-items: flex-start; justify-content: center; padding: 16px; overflow-y: auto; animation: celFade 0.25s ease; }
+  .cel-card { position: relative; margin: auto; width: 100%; max-width: 440px; background: #fff; color: #1e1b4b; border-radius: 26px; padding: 20px 18px; text-align: center; box-shadow: 0 20px 60px rgba(0,0,0,0.35); animation: celUp 0.45s cubic-bezier(.2,1.3,.4,1); }
+  .cel-sound { position: absolute; top: 10px; right: 10px; min-width: 46px; min-height: 46px; border: 0; border-radius: 50%; background: #ede9fe; font-size: 1.25rem; cursor: pointer; }
+  .cel-top { display: flex; align-items: center; justify-content: center; gap: 12px; margin-right: 34px; }
+  .cel-monkey { width: 128px; height: 128px; flex: none; }
+  .cel-monkey .cel-arms { transform-origin: 80px 104px; animation: celWave 0.7s ease-in-out 4 alternate; }
+  .cel-ring { width: 122px; height: 122px; flex: none; }
+  .cel-ring .cel-arc { transition: stroke-dashoffset 1.3s ease-out; }
+  .cel-card h2 { font-size: 1.55rem; font-weight: 800; line-height: 1.2; margin: 10px 0 4px; color: #6d28d9; }
+  .cel-say { font-size: 1.08rem; font-weight: 600; margin: 0 0 12px; line-height: 1.4; }
+  .cel-effort { background: #fffbeb; border: 2px solid #fcd34d; border-radius: 18px; padding: 12px 14px; text-align: left; }
+  .cel-effort h3 { margin: 0 0 6px; font-size: 1.05rem; font-weight: 800; color: #92400e; }
+  .cel-effort div { display: flex; gap: 10px; align-items: flex-start; padding: 5px 0; font-weight: 600; font-size: 1rem; line-height: 1.35; opacity: 0; animation: celIn 0.4s ease forwards; }
+  .cel-effort span { flex: none; width: 26px; text-align: center; }
+  .cel-tip { margin: 12px 0 0; font-size: 0.98rem; color: #4b5563; font-weight: 600; }
+  .cel-go { display: block; width: 100%; margin-top: 16px; min-height: 54px; border: 0; border-radius: 16px; background: linear-gradient(135deg,#7c3aed,#db2777); color: #fff; font-size: 1.15rem; font-weight: 800; font-family: inherit; cursor: pointer; }
+  .cel-finish { display: block; width: 100%; max-width: 420px; margin: 22px auto 8px; min-height: 58px; border: 0; border-radius: 16px; background: #047857; color: #fff; font-size: 1.15rem; font-weight: 800; font-family: inherit; cursor: pointer; padding: 10px 16px; }
+  .cel-finish.wait { background: #ede9fe; color: #5b21b6; }
+  .cel-go:focus-visible, .cel-finish:focus-visible, .cel-sound:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }
+  @keyframes celFade { from { opacity: 0; } }
+  @keyframes celUp { from { transform: translateY(40px) scale(0.92); opacity: 0; } }
+  @keyframes celIn { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
+  @keyframes celWave { from { transform: translateY(5px); } to { transform: translateY(-6px); } }
+  @media (max-width: 360px) { .cel-monkey, .cel-ring { width: 104px; height: 104px; } }
+  @media (prefers-reduced-motion: reduce) { .cel-overlay, .cel-card, .cel-monkey .cel-arms { animation: none; } .cel-effort div { animation: none; opacity: 1; } .cel-ring .cel-arc { transition: none; } }
+
   /* Badge popup */
   .badge-popup {
     position: fixed;
@@ -3383,6 +3410,7 @@ function getBadgeThresholds(total) {
 function startSession() {
   correct = 0; wrong = 0; streak = 0; answered = false; sessionSaved = false;
   skipsUsed = 0;
+  effStart();
   resetBadges();
   updateStreak();
 
@@ -3624,6 +3652,7 @@ function checkAnswer() {
 
   answered = true;
   recordMastery(q, isCorrect);
+  effAnswer(isCorrect);
   var inp = document.getElementById('answer-input');
   inp.className = 'answer-input ' + (isCorrect ? 'correct' : 'incorrect');
   inp.disabled = true;
@@ -3762,6 +3791,7 @@ function showSummary() {
     document.getElementById('btn-go-again').textContent = 'Go Again!';
     document.getElementById('btn-go-again').onclick = function() { startSession(); };
   }
+  celTestSummary();
 }
 
 // ── Dice Game ────────────────────────────────────────────────────────────────
@@ -13381,6 +13411,7 @@ LESSON_SCRIPT['ancient-egypt'] = function() {
 };
 function openDeepLesson(id) {
   logActivity('deep', id);
+  celLessonOpen(id, true);
   document.getElementById('deep-library').className = 'deep-library';
   var viewer = document.getElementById('lesson-viewer');
   var content = document.getElementById('lesson-viewer-content');
@@ -13538,6 +13569,7 @@ function openLesson(id) {
     }
     logActivity('lesson', lessonRec.subject);
   }
+  celLessonOpen(id, false);
   document.getElementById('lessons-library').className = 'lessons-library';
   var viewer = document.getElementById('lesson-viewer');
   var content = document.getElementById('lesson-viewer-content');
@@ -13998,6 +14030,7 @@ function xmToast(m) { if (typeof ringToast === 'function') ringToast(m); }
 function xmPlayNext() { var d = xmNextPlayable(); if (d) xmStart(d); }
 
 function xmStart(day) {
+  effStart();
   xmDay = day; xmIdx = 0; xmScore = 0;
   xmQs = day.qs.map(function(q) { return { q: q[0], a: q[1], opts: xmShuffle(q.slice(1)) }; });
   xmShowScreen('xm-quiz');
@@ -14025,6 +14058,7 @@ function xmAnswer(btn, ok) {
   if (ok) {
     btn.classList.add('right');
     if (!xmTried) xmScore++;
+    effAnswer(!xmTried);
     fb.textContent = xmTried ? '👍 You got it!' : '🎉 Correct!';
     Array.prototype.forEach.call(document.querySelectorAll('#xm-opts .xm-opt'), function(b) { b.disabled = true; });
     setTimeout(function() { xmIdx++; if (xmIdx >= xmQs.length) xmFinish(); else xmShowQ(); }, 900);
@@ -14063,6 +14097,8 @@ function xmFinish() {
   html += '<button class="xm-btn green" onclick="xmBackToAlbum()">See my album 📖</button>';
   card.innerHTML = html;
   xmShowScreen('xm-result');
+  celTest({ score: xmScore, total: xmQs.length, skips: 0, before: null, week: effWeekTests(),
+            tip: xmScore === xmQs.length ? 'Your ' + xmDay.name + ' sticker is in the album!' : 'Get 10 out of 10 for the sticker. You can try as many times as you like.' });
 }
 function xmBackToAlbum() { xmShowScreen('xm-album'); renderXmasAlbum(); xmUpdateBanner(); }
 
@@ -14252,6 +14288,7 @@ function closeWeeklyChallenge() {
 }
 
 function startWeeklyChallenge() {
+  effStart();
   wcScore = 0;
   wcIdx = 0;
   wcAnswered = false;
@@ -14312,6 +14349,7 @@ function wcCheckAnswer() {
   var fb = document.getElementById('wc-fb');
   fb.hidden = false;
 
+  effAnswer(correct);
   if (correct) {
     wcScore++;
     fb.className = 'wc-fb ok';
@@ -14385,7 +14423,261 @@ function wcFinish() {
   });
   saveHistory();
   updateAlltimeStats();
+  var weeks = wcStreak();
+  celTest({ score: wcScore, total: 10, skips: 0, before: null, week: effWeekTests(), quiet: true,
+            extra: ['🔥', weeks > 1 ? 'That is ' + weeks + ' weekly challenges in a row.' : 'You tried something new and different.'] });
 }
+
+// ── Celebrations: sounds and a card at the end of a whole test or lesson ─────
+// Sounds are made in the browser (Web Audio), so there are no files to load and they work offline.
+// Every finished test gets a happy sound. The tune changes with the score but is never a sad one.
+var celCtx = null;
+var celMaster = null;
+function celSoundOn() { try { return localStorage.getItem('mb_sound') !== 'off'; } catch(e) { return true; } }
+function celWake() {
+  try {
+    if (!celCtx) {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      celCtx = new AC();
+    }
+    if (celCtx.state !== 'running') celCtx.resume();
+  } catch(e) { return null; }
+  return celCtx;
+}
+// Phones only allow sound after a tap, so wake it up on the taps that lead to the end
+document.addEventListener('pointerup', function() { if (celSoundOn()) celWake(); }, true);
+
+function celNote(ctx, out, freq, at, len, vol, soft) {
+  [[1, vol, soft ? 'sine' : 'triangle'], [2, vol * 0.28, 'sine'], [3, vol * 0.08, 'sine']].forEach(function(p) {
+    var o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = p[2]; o.frequency.value = freq * p[0];
+    g.gain.setValueAtTime(0.0001, at);
+    g.gain.exponentialRampToValueAtTime(Math.max(0.0002, p[1]), at + (soft ? 0.05 : 0.012));
+    g.gain.exponentialRampToValueAtTime(0.0001, at + len);
+    o.connect(g); g.connect(out); o.start(at); o.stop(at + len + 0.05);
+  });
+}
+// Each tune is a list of [note, start, length, loudness, soft]
+var CEL_TUNES = {
+  perfect: [[523,0,.3,.3],[659,.13,.3,.3],[784,.26,.3,.3],[1047,.39,.55,.34],[784,.72,.25,.26],[1047,.88,1.5,.3],[1319,.88,1.5,.24],[1568,.88,1.5,.2],[262,.88,1.5,.26,1],[2093,1.2,.4,.1],[2637,1.32,.4,.09],[3136,1.44,.6,.08]],
+  great:   [[392,0,.3,.3],[523,.15,.3,.3],[659,.3,.3,.3],[784,.45,1.2,.3],[523,.62,1.2,.24],[659,.62,1.2,.22],[262,.62,1.2,.22,1]],
+  good:    [[440,0,.35,.28],[523,.18,.35,.28],[698,.36,1.1,.28],[349,.36,1.2,.24,1],[880,.6,.9,.18]],
+  brave:   [[349,0,.7,.26,1],[440,.25,.7,.26,1],[523,.5,.8,.28,1],[587,.8,.5,.24,1],[698,1.02,1.4,.28,1],[349,1.02,1.4,.2,1],[440,1.02,1.4,.18,1]],
+  lesson:  [[659,0,.35,.24],[784,.14,.35,.24],[988,.28,.45,.24],[1319,.46,1.3,.22],[330,.46,1.3,.22,1],[494,.46,1.3,.18,1]],
+  deep:    [[196,0,2.6,.3,1],[294,.12,2.4,.2,1],[392,.35,.6,.26],[494,.55,.6,.26],[587,.75,.6,.26],[784,.95,1.7,.28],[988,1.15,1.5,.2],[1175,1.35,1.4,.16],[1568,1.55,1.2,.1]]
+};
+function celSchedule(ctx, out, name, at) {
+  CEL_TUNES[name].forEach(function(n) { celNote(ctx, out, n[0], at + n[1], n[2], n[3], n[4]); });
+}
+function celPlay(name) {
+  if (!celSoundOn()) return;
+  var ctx = celWake();
+  if (!ctx) return;
+  try {
+    if (celMaster) celMaster.gain.setTargetAtTime(0, ctx.currentTime, 0.03);
+    celMaster = ctx.createGain(); celMaster.gain.value = 0.55;
+    var squash = ctx.createDynamicsCompressor();
+    celMaster.connect(squash); squash.connect(ctx.destination);
+    celSchedule(ctx, celMaster, name, ctx.currentTime + 0.06);
+  } catch(e) {}
+}
+
+var CEL_PROP = {
+  banana: '<path d="M126 26q20 14 8 40q-3 5 -7 1q4 -22 -7 -34z" fill="#fcd34d" stroke="#a16207" stroke-width="2.5" stroke-linejoin="round"/>',
+  book: '<path d="M104 30l19 6l19 -6v28l-19 6l-19 -6z" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/><path d="M123 36v28" stroke="#1e3a8a" stroke-width="2.5"/>'
+};
+function celMonkey(prop) {
+  return '<svg class="cel-monkey" viewBox="0 0 160 160" aria-hidden="true">' +
+    '<path d="M108 138q36 6 34 -22q-1 -12 -12 -10" fill="none" stroke="#8b5a2b" stroke-width="7" stroke-linecap="round"/>' +
+    '<g class="cel-arms"><path d="M58 112Q28 96 32 62M102 112Q132 98 126 62" fill="none" stroke="#8b5a2b" stroke-width="13" stroke-linecap="round"/><circle cx="32" cy="58" r="9" fill="#f3cfa0"/><circle cx="126" cy="60" r="9" fill="#f3cfa0"/>' + CEL_PROP[prop] + '</g>' +
+    '<ellipse cx="80" cy="122" rx="30" ry="30" fill="#8b5a2b"/><ellipse cx="80" cy="126" rx="19" ry="21" fill="#f3cfa0"/>' +
+    '<path d="M62 150h-14M98 150h14" stroke="#8b5a2b" stroke-width="12" stroke-linecap="round"/>' +
+    '<circle cx="44" cy="66" r="12" fill="#8b5a2b"/><circle cx="116" cy="66" r="12" fill="#8b5a2b"/><circle cx="44" cy="66" r="6" fill="#f3cfa0"/><circle cx="116" cy="66" r="6" fill="#f3cfa0"/>' +
+    '<circle cx="80" cy="62" r="35" fill="#8b5a2b"/><path d="M80 48q10 -12 21 -2q9 10 0 22q6 8 -1 16q-20 14 -40 0q-7 -8 -1 -16q-9 -12 0 -22q11 -10 21 2z" fill="#f3cfa0"/>' +
+    '<path d="M62 60q5 -8 10 0M88 60q5 -8 10 0" fill="none" stroke="#1e1b4b" stroke-width="4" stroke-linecap="round"/><path d="M66 74q14 17 28 0z" fill="#be123c" stroke="#1e1b4b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="59" cy="70" r="4" fill="#fda4af"/><circle cx="101" cy="70" r="4" fill="#fda4af"/></svg>';
+}
+function celTimes(n, one, many) { return n + ' ' + (n === 1 ? one : many); }
+
+var celBack = null;
+var celNow = null;
+function celShow(o) {
+  celClose(true);
+  celBack = document.activeElement;
+  celNow = o.tune;
+  var ring = '';
+  if (o.total) {
+    var L = 2 * Math.PI * 50, off = L * (1 - o.score / o.total);
+    ring = '<svg class="cel-ring" viewBox="0 0 122 122" role="img" aria-label="' + o.score + ' out of ' + o.total + '"><circle cx="61" cy="61" r="50" fill="none" stroke="#ede9fe" stroke-width="13"/><circle class="cel-arc" cx="61" cy="61" r="50" fill="none" stroke="#7c3aed" stroke-width="13"' + (o.score ? ' stroke-linecap="round"' : ' style="visibility:hidden"') + ' transform="rotate(-90 61 61)" stroke-dasharray="' + L + '" stroke-dashoffset="' + L + '" data-off="' + off + '"/><text x="61" y="66" text-anchor="middle" font-size="34" font-weight="800" fill="#1e1b4b">' + o.score + '</text><text x="61" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#4b5563">out of ' + o.total + '</text></svg>';
+  }
+  var el = document.createElement('div');
+  el.className = 'cel-overlay'; el.id = 'cel-overlay';
+  el.innerHTML = '<div class="cel-card" role="dialog" aria-modal="true" aria-labelledby="cel-title">' +
+    '<button type="button" class="cel-sound" id="cel-sound"></button>' +
+    '<div class="cel-top">' + celMonkey(o.prop || 'banana') + ring + '</div>' +
+    '<h2 id="cel-title">' + o.title + '</h2><p class="cel-say">' + o.say + '</p>' +
+    '<div class="cel-effort"><h3>💪 Look at the effort you put in</h3>' + o.effort.map(function(e, i) { return '<div style="animation-delay:' + (0.5 + i * 0.3) + 's"><span>' + e[0] + '</span>' + e[1] + '</div>'; }).join('') + '</div>' +
+    (o.tip ? '<p class="cel-tip">' + o.tip + '</p>' : '') +
+    '<button type="button" class="cel-go" id="cel-go">' + (o.button || 'Carry on ▶') + '</button></div>';
+  document.body.appendChild(el);
+  var arc = el.querySelector('.cel-arc');
+  if (arc) setTimeout(function() { arc.setAttribute('stroke-dashoffset', arc.getAttribute('data-off')); }, 200);
+  celSoundLabel();
+  document.getElementById('cel-sound').onclick = function() {
+    var turnOn = !celSoundOn();
+    try { localStorage.setItem('mb_sound', turnOn ? 'on' : 'off'); } catch(e) {}
+    if (turnOn) celPlay(celNow);
+    else if (celMaster && celCtx) celMaster.gain.setTargetAtTime(0, celCtx.currentTime, 0.03);
+    celSoundLabel();
+  };
+  document.getElementById('cel-go').onclick = function() { celClose(); };
+  el.addEventListener('keydown', function(e) {
+    e.stopPropagation();
+    if (e.key === 'Escape') celClose();
+    if (e.key === 'Tab') { e.preventDefault(); document.getElementById(document.activeElement.id === 'cel-go' ? 'cel-sound' : 'cel-go').focus(); }
+  });
+  document.getElementById('cel-go').focus({ preventScroll: true });
+  if (typeof spawnConfetti === 'function' && !o.quiet && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) spawnConfetti();
+  celPlay(o.tune);
+}
+function celSoundLabel() {
+  var b = document.getElementById('cel-sound');
+  if (b) { b.textContent = celSoundOn() ? '🔊' : '🔇'; b.setAttribute('aria-label', celSoundOn() ? 'Turn sounds off' : 'Turn sounds on'); }
+}
+function celClose(quiet) {
+  var el = document.getElementById('cel-overlay');
+  if (!el) return;
+  el.remove();
+  if (!quiet && celBack && document.body.contains(celBack) && celBack.offsetParent) celBack.focus({ preventScroll: true });
+}
+
+// What she did during the test, so the praise is about real things
+var eff = { start: 0, run: 0, best: 0, back: 0, lastWrong: false };
+function effStart() { eff = { start: Date.now(), run: 0, best: 0, back: 0, lastWrong: false }; }
+function effAnswer(ok) {
+  if (ok) { eff.run++; eff.best = Math.max(eff.best, eff.run); if (eff.lastWrong) eff.back++; }
+  else eff.run = 0;
+  eff.lastWrong = !ok;
+}
+function effMinutes(from) { var m = Math.round((Date.now() - from) / 60000); return m >= 1 && m <= 90 ? m : 0; }
+function effWeekTests() {
+  var from = new Date(ringPeriodStart(Date.now())).toISOString().slice(0, 10);
+  var seen = {};
+  practiceHistory.forEach(function(h) {
+    var m = h.mode || '';
+    if (!(h.date >= from)) return;
+    if (/^Weekly Challenge/.test(m)) seen.weekly = 1;
+    else if (/^(test|Christmas Challenge)/.test(m)) seen[[h.date, String(h.time || '').slice(0, 5), m, h.correct, h.wrong].join('|')] = 1;
+  });
+  return Object.keys(seen).length;
+}
+
+function celTest(o) {
+  var pct = Math.round(o.score / o.total * 100), wrongN = o.total - o.score, e = [];
+  var tune = pct === 100 ? 'perfect' : pct >= 80 ? 'great' : pct >= 50 ? 'good' : 'brave';
+  if (o.skips) e.push(['🏁', 'You kept going right to the end.']);
+  else e.push(['🏁', 'You answered all ' + o.total + ' questions and did not skip any.']);
+  if (o.before !== null && o.before !== undefined && pct > o.before) e.push(['📈', 'You went up from ' + o.before + '% last time to ' + pct + '%.']);
+  if (eff.back) e.push(['🌱', eff.back === 1 ? 'After a wrong answer, you bounced back and got the next one right.' : 'You bounced back from a wrong answer ' + eff.back + ' times.']);
+  if (eff.best >= 3) e.push(['🔥', 'You got ' + eff.best + ' in a row.']);
+  var m = effMinutes(eff.start);
+  if (m) e.push(['⏱️', 'You worked at it for ' + celTimes(m, 'minute', 'minutes') + '.']);
+  if (o.extra) e.push(o.extra);
+  if (o.week > 1) e.push(['📅', 'That is ' + o.week + ' tests finished this week.']);
+  celShow({
+    tune: tune, score: o.score, total: o.total, effort: e.slice(0, 4),
+    title: o.title || { perfect: 'Every single one!', great: 'Brilliant work, Alannah!', good: 'Good going, Alannah!', brave: 'You did it, Alannah!' }[tune],
+    say: { perfect: 'You got full marks. All that care paid off.', great: celTimes(o.score, 'right answer', 'right answers') + ', and only ' + wrongN + ' to work on.', good: 'You got ' + o.score + ' right. The others are ones you are still learning.', brave: 'That was a tricky one and you finished it. ' + (o.score ? 'You got ' + o.score + ' right, and now you know which ones to work on.' : 'Now you know which ones to work on.') }[tune],
+    tip: o.tip || '', quiet: o.quiet
+  });
+}
+// Called by showSummary when a test (not practice, not Review Errors) is finished
+function celTestSummary() {
+  var total = correct + wrong;
+  if (mode !== 'test' || !total || eff.done) return;
+  eff.done = true;
+  var name = 'test (' + chosenSubject + ')';
+  var last = practiceHistory.filter(function(h) { return h.mode === name; }).sort(function(a, b) { return (a.date + (a.time || '')) < (b.date + (b.time || '')) ? -1 : 1; }).pop();
+  celTest({ score: correct, total: total, skips: skipsUsed, before: last ? Number(last.score) : null, week: effWeekTests() + 1, quiet: badgesEarned >= 3,
+            tip: wrong ? 'The tricky ones are waiting in Review Errors when you are ready.' : '' });
+}
+
+// ── Finished lessons ─────────────────────────────────────────────────────────
+var LESSONS_DONE_KEY = 'mb_lessons_finished';
+var celLesson = null;
+function celLessonDone(extra) {
+  if (!celLesson || celLesson.done) return;
+  celLesson.done = true;
+  var d = {};
+  try { d = JSON.parse(localStorage.getItem(LESSONS_DONE_KEY) || '{}'); } catch(e) {}
+  d[celLesson.id] = (d[celLesson.id] || 0) + 1;
+  try { localStorage.setItem(LESSONS_DONE_KEY, JSON.stringify(d)); } catch(e) {}
+  var times = d[celLesson.id], kinds = Object.keys(d).length, m = effMinutes(celLesson.start), e = [];
+  extra = extra || {};
+  if (extra.effort) e.push(extra.effort);
+  else if (celLesson.parts) e.push(['🗺️', 'You explored all ' + celLesson.parts + ' parts.']);
+  if (m) e.push(['⏱️', 'You spent ' + celTimes(m, 'minute', 'minutes') + ' learning.']);
+  if (!extra.effort && celLesson.taps >= 5) e.push(['👆', 'You tried things out ' + celLesson.taps + ' times along the way.']);
+  if (times > 1) e.push(['🔁', 'You came back to this one. That is ' + times + ' times now, and it helps you remember.']);
+  e.push(['📚', kinds === 1 ? 'This is the first lesson on your finished list!' : 'You have now finished ' + kinds + ' different lessons.']);
+  celShow({ tune: celLesson.deep ? 'deep' : 'lesson', prop: 'book', effort: e.slice(0, 4), score: extra.score, total: extra.total,
+            title: celLesson.deep ? 'Deep lesson complete!' : 'Lesson complete!', say: 'You finished <strong>' + celLesson.title + '</strong>. Can you tell someone one thing you learned?' });
+}
+function celLessonOpen(id, deep) {
+  var list = deep ? DEEP_LESSONS : LESSONS;
+  var rec = list.filter(function(l) { return l.id === id; })[0];
+  celLesson = { id: id, deep: deep, title: rec ? rec.title : 'this lesson', start: Date.now(), seen: {}, parts: 0, taps: 0, done: false };
+}
+function celLessonCheck() {
+  var box = document.getElementById('lesson-viewer-content');
+  if (!celLesson || celLesson.done || !box || !box.firstChild) return;
+  var vis = function(el) { return !!el && el.getClientRects().length > 0; };
+  // Ancient Egypt finishes at the capstone certificate
+  var cert = box.querySelector('.ae-cert');
+  if (vis(cert)) {
+    var b = cert.textContent.match(/(\d+) out of (\d+)/);
+    celLessonDone({ effort: ['🔺', 'You found all 10 secrets and opened the capstone.'], score: b ? +b[1] : 0, total: b ? +b[2] : 0 });
+    return;
+  }
+  // The column drills finish on their own score page
+  var drill = box.querySelector('#aal-ca-done, #aal-cs-done');
+  if (drill) {
+    if (vis(drill)) {
+      var s = drill.textContent.match(/(\d+) \/ (\d+)/);
+      if (s) celLessonDone({ effort: ['🏁', 'You worked through all ' + s[2] + ' sums.'], score: +s[1], total: +s[2] });
+    }
+    return;
+  }
+  // Everything else is a set of screens: finished means every screen seen, then the button pressed
+  var scr = Array.prototype.slice.call(box.querySelectorAll('[data-screen]'));
+  if (scr.length < 2) return;
+  celLesson.parts = scr.length;
+  scr.forEach(function(x, i) { if (vis(x)) celLesson.seen[i] = 1; });
+  var last = scr[scr.length - 1], left = scr.length - Object.keys(celLesson.seen).length;
+  if (!vis(last)) return;
+  var btn = last.querySelector('.cel-finish');
+  if (!btn) {
+    btn = document.createElement('button'); btn.type = 'button'; btn.className = 'cel-finish';
+    btn.onclick = function() {
+      if (btn.classList.contains('wait')) return;
+      celLessonDone(); btn.textContent = '⭐ Lesson finished'; btn.classList.add('wait');
+    };
+    last.appendChild(btn);
+  }
+  var text = left ? 'You have ' + celTimes(left, 'part', 'parts') + ' left to look at first' : '🎉 I have finished this lesson!';
+  if (btn.textContent !== text) btn.textContent = text;
+  btn.classList.toggle('wait', left > 0);
+}
+(function() {
+  var box = document.getElementById('lesson-viewer-content'), due = null;
+  if (!box || !window.MutationObserver) return;
+  new MutationObserver(function() { if (!due) due = setTimeout(function() { due = null; celLessonCheck(); }, 60); })
+    .observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'class', 'style'] });
+  box.addEventListener('click', function(e) {
+    var b = e.target.closest('button, [role="button"]');
+    if (celLesson && b && !b.classList.contains('cel-finish') && !b.hasAttribute('data-goto') && !/-(next|prev)$/.test(b.id)) celLesson.taps++;
+  });
+})();
 </script>
 </body>
 </html>

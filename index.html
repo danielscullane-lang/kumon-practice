@@ -4726,6 +4726,14 @@ var DEEP_LESSONS = [
     subject: 'Humanities',
     desc: 'Climb through 10 chambers, weigh the evidence, crack the code and decide the big questions for yourself',
     tags: ['humanities', 'history', 'ancient egypt', 'pyramids', 'pharaohs', 'hieroglyphs', 'mummies', 'nile', 'slavery', 'greeks', 'romans', 'vikings', 'persians', 'maya', 'map']
+  },
+  {
+    id: 'bottle-to-bag',
+    title: 'Bottle to Bag: Recycling Adventure',
+    icon: '\u267B\uFE0F',
+    subject: 'Science',
+    desc: 'Follow 4 plastic bottles on their journey into a cool bag. Sort, melt, spin, weave and solve bottle maths',
+    tags: ['science', 'recycling', 'plastic', 'pet', 'rpet', 'bottles', 'materials', 'cool bag', 'insulation', 'waitrose', 'reduce reuse recycle']
   }
 ];
 
@@ -13410,6 +13418,174 @@ LESSON_SCRIPT['ancient-egypt'] = function() {
   for (var n = 1; n <= 10; n++) paintSecret(n);
   count(); $('ae-prev').disabled = true;
 };
+LESSON_CONTENT['bottle-to-bag'] = "<link href=\"https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap\" rel=\"stylesheet\">\n<div class=\"aal-bb\" id=\"aal-bb-root\">\n<div class=\"bb-header\"><h1>Bottle to Bag 🍼➡️👜</h1><p>The amazing journey from a drinks bottle to a cool bag</p>\n<div class=\"bb-badges\"><span>🔬 Science</span><span>Deep Learning</span><span>About 20 minutes</span></div>\n<div class=\"bb-bar\"><div class=\"bb-fill\"></div></div><div class=\"bb-step\">Part 1 of 10</div></div>\n\n<section class=\"bb-screen\" data-screen><div class=\"bb-card\">\n<h2>Your mission 🎒</h2>\n<p>Welcome, <strong>Bottle Detective</strong>! Here is a mystery for you.</p>\n<p>Waitrose makes some of its reusable bags from <strong>4 old plastic drinks bottles</strong>. 🤯 Today we follow the journey that turns bottles into a bag like a fridge cool bag, which keeps your lunch cold, and is strong and zips shut.</p>\n<p>But bottles are hard and see-through. <strong>How can bottles turn into cloth?</strong></p>\n<p class=\"bb-q\">Make a guess. How do you think it happens?</p>\n<div class=\"bb-opts\" id=\"bb-pred\">\n<button type=\"button\">🧴 The bottles are glued together</button>\n<button type=\"button\">🔥 The plastic is melted and stretched into thin threads</button>\n<button type=\"button\">🎨 The bottles are painted to look like cloth</button></div>\n<div class=\"bb-fb\" id=\"bb-pred-fb\"></div>\n<p class=\"bb-muted\">Whatever you guessed, great thinking! Follow the bottle's journey to test your idea.</p>\n<button class=\"bb-cta\" type=\"button\" data-goto=\"1\">Start the mission ➤</button></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Meet the plastic: PET 🧪</h2>\n<p>Most clear drinks bottles are made of a plastic called <strong>PET</strong>. Its long name is polyethylene terephthalate. Try saying it: <em>pol-ee-ETH-ill-een ter-eff-THAL-ate</em>. 😄</p>\n<p>PET is light, clear and strong. And it has a clever secret: <strong>it can be melted and made into something new</strong>.</p>\n<p>When PET has been recycled, it gets a little <strong>r</strong> at the front and is called <strong>rPET</strong>. The <strong>r</strong> stands for <strong>recycled</strong>.</p>\n<div class=\"bb-box\">🔎 <strong>Go and look!</strong> Many plastic bottles have a little triangle on the bottom, with a number <strong>1</strong> and the letters <strong>PET</strong>. See if you can find one at home.</div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"0\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"2\">Next ➤</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Station 1: The sorting machine 🏭</h2>\n<p>Old bottles are collected and taken to a recycling factory. There, machines sort the bottles so only the right plastic carries on.</p>\n<p class=\"bb-q\">Your job: should each thing <strong>KEEP</strong> going, or be <strong>REMOVED</strong>?</p>\n<div id=\"bb-sort\"></div>\n<div class=\"bb-fb\" id=\"bb-sort-fb\"></div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"1\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"3\" disabled data-ready=\"Next ➤\">Sort everything to carry on 🔒</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Station 2: Wash, chop, melt, squeeze! ⚙️</h2>\n<p>Now the clean PET bottles go on a big adventure. <strong>You</strong> are in charge of the machine! Press the button on each step.</p>\n<div class=\"bb-belt\" id=\"bb-belt\">🍼</div>\n<div class=\"bb-pips\" id=\"bb-pips\"></div>\n<div class=\"bb-say\" id=\"bb-say\">Ready? The bottles are waiting on the belt.</div>\n<button class=\"bb-big\" type=\"button\" id=\"bb-press\">Wash! 🫧</button>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"2\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"4\" disabled data-ready=\"Next ➤\">Run the machine to carry on 🔒</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Station 3: Spin and weave 🧶</h2>\n<p>Lots of the thin plastic threads are twisted together, which is called <strong>spinning</strong>. That makes strong <strong>yarn</strong>.</p>\n<p>Then the yarn is <strong>woven</strong> into fabric. Weaving means going <strong>over, under, over, under</strong>. Press the button to weave 6 rows!</p>\n<svg viewBox=\"0 0 240 144\" class=\"bb-weave\" id=\"bb-weave\" role=\"img\" aria-label=\"Woven fabric being made\"></svg>\n<button class=\"bb-big\" type=\"button\" id=\"bb-weave-btn\">Weave a row 🧶</button>\n<div class=\"bb-fb\" id=\"bb-weave-fb\"></div>\n<p class=\"bb-muted\">The finished fabric is called <strong>rPET fabric</strong>. Then it is cut out and sewn into a bag.</p>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"3\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"5\" disabled data-ready=\"Next ➤\">Weave all 6 rows to carry on 🔒</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Put the journey in order 🧩</h2>\n<p>You have seen the whole journey! Can you put it in the right order? Tap the steps one at a time, <strong>starting with step 1</strong>.</p>\n<div class=\"bb-order\" id=\"bb-order\"></div>\n<p class=\"bb-q\">Your journey:</p>\n<ol class=\"bb-line\" id=\"bb-line\"></ol>\n<div class=\"bb-fb\" id=\"bb-order-fb\"></div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"4\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"6\" disabled data-ready=\"Next ➤\">Finish the journey to carry on 🔒</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Why does the bag keep food cool? ❄️</h2>\n<p>Heat always moves from warm things to cooler things. On a hot day, heat tries to sneak into your lunch! A cool bag <strong>slows the sneaky heat down</strong>.</p>\n<p>Cool bags usually have layers. Can you work out each layer's job?</p>\n<div class=\"bb-layer\"><div class=\"bb-lname\">🟢 Outside: tough fabric, which can be rPET (the bottles!)</div><p class=\"bb-q\">What is its job?</p>\n<div class=\"bb-mc\" data-correct=\"0\" data-why=\"Yes! Tough fabric protects the bag from knocks and scrapes.\"><button type=\"button\">It is tough and protects the bag</button><button type=\"button\">It makes ice</button><button type=\"button\">It plays music</button></div></div>\n<div class=\"bb-layer\"><div class=\"bb-lname\">🟡 Middle: soft padding full of tiny pockets of air</div><p class=\"bb-q\">What is its job?</p>\n<div class=\"bb-mc\" data-correct=\"1\" data-why=\"Yes! Trapped air is very bad at letting heat through, so it slows heat down.\"><button type=\"button\">It glows in the dark</button><button type=\"button\">It traps air, which slows heat down</button><button type=\"button\">It tastes nice</button></div></div>\n<div class=\"bb-layer\"><div class=\"bb-lname\">⚪ Inside: a shiny lining, like foil</div><p class=\"bb-q\">What is its job?</p>\n<div class=\"bb-mc\" data-correct=\"2\" data-why=\"Yes! Shiny surfaces bounce heat away, like a mirror bounces light.\"><button type=\"button\">It makes heat</button><button type=\"button\">It eats crumbs</button><button type=\"button\">It bounces heat away</button></div></div>\n<div class=\"bb-box\">🧊 <strong>Try it at home!</strong> Put one ice cube in a bowl, wrap one in a woolly sock, and wrap one in kitchen foil. Which do you think will melt last? Make your guess, then check after an hour. Scientists always test their guesses.</div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"5\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"7\">Next ➤</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Bottle maths 🔢</h2>\n<p>Our cool bag uses <strong>4 bottles</strong>. Let's do some counting in fours!</p>\n<div class=\"bb-math\" data-answer=\"8\"><p>🍼🍼🍼🍼 + 🍼🍼🍼🍼<br>How many bottles make <strong>2 cool bags</strong>?</p><input type=\"number\" inputmode=\"numeric\" aria-label=\"Answer\"><button type=\"button\">Check</button><div class=\"bb-fb\"></div></div>\n<div class=\"bb-math\" data-answer=\"20\"><p>How many bottles make <strong>5 cool bags</strong>?<br><span class=\"bb-muted\">Hint: count in 4s: 4, 8, 12 ...</span></p><input type=\"number\" inputmode=\"numeric\" aria-label=\"Answer\"><button type=\"button\">Check</button><div class=\"bb-fb\"></div></div>\n<div class=\"bb-math\" data-answer=\"10\"><p>A recycling bin has <strong>40 bottles</strong>. How many cool bags can be made?<br><span class=\"bb-muted\">Hint: how many 4s are in 40?</span></p><input type=\"number\" inputmode=\"numeric\" aria-label=\"Answer\"><button type=\"button\">Check</button><div class=\"bb-fb\"></div></div>\n<div class=\"bb-math\" data-answer=\"120\"><p>⭐ <strong>Stretch:</strong> A class of 30 children each makes one cool bag. How many bottles do they need altogether?<br><span class=\"bb-muted\">Hint: 30 groups of 4. Try 10 fours first, then triple it!</span></p><input type=\"number\" inputmode=\"numeric\" aria-label=\"Answer\"><button type=\"button\">Check</button><div class=\"bb-fb\"></div></div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"6\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"8\" disabled data-ready=\"Next ➤\">Answer all 4 to carry on 🔒</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>The big idea 💡</h2>\n<p>Tap each card to flip it.</p>\n<div class=\"bb-flips\">\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">♻️ Reduce</span><span class=\"bb-back2\">Use less stuff, so less needs to be made.</span></button>\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">🔁 Reuse</span><span class=\"bb-back2\">Use things again and again, like a cool bag you take on every picnic.</span></button>\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">🔄 Recycle</span><span class=\"bb-back2\">Turn old things into something new, like bottles into bag fabric.</span></button></div>\n<p class=\"bb-q\">Old PET bottles can become lots of other things too. Tap to find out:</p>\n<div class=\"bb-flips\">\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">👕 ?</span><span class=\"bb-back2\">Clothes and bags, made from the fibres.</span></button>\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">📦 ?</span><span class=\"bb-back2\">New packaging for things in shops.</span></button>\n<button type=\"button\" class=\"bb-flip\"><span class=\"bb-front\">🎀 ?</span><span class=\"bb-back2\">Strong straps for wrapping up boxes.</span></button></div>\n<p class=\"bb-q\">🤔 Big question: if you are given a cool bag, is it better to use it lots of times, or use it once and get another?</p>\n<button type=\"button\" class=\"bb-big\" id=\"bb-think-btn\">Show the idea</button>\n<div class=\"bb-box\" id=\"bb-think-ans\" hidden>Using it lots of times is best. Every time you reuse it, you do not need a new one to be made. And a bag made from old bottles means those bottles got a second life!</div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"7\">⬅ Back</button><button class=\"bb-cta\" type=\"button\" data-goto=\"9\">Final challenge ➤</button></div></div></section>\n\n<section class=\"bb-screen\" data-screen hidden><div class=\"bb-card\">\n<h2>Bottle Boss challenge 🏆</h2>\n<p>Six questions to earn your badge. If you get one wrong, have another try.</p>\n<div class=\"bb-quiz\">\n<div class=\"bb-layer\"><p class=\"bb-q\">1. What is the plastic in most drinks bottles called?</p><div class=\"bb-mc\" data-score data-correct=\"1\" data-why=\"PET!\"><button type=\"button\">PVC</button><button type=\"button\">PET</button><button type=\"button\">PIG</button></div></div>\n<div class=\"bb-layer\"><p class=\"bb-q\">2. Why are lids and labels taken off?</p><div class=\"bb-mc\" data-score data-correct=\"0\" data-why=\"Yes! They are made of different materials from the bottle.\"><button type=\"button\">They are made of different materials</button><button type=\"button\">They are too tasty</button><button type=\"button\">They are too heavy</button></div></div>\n<div class=\"bb-layer\"><p class=\"bb-q\">3. What are the tiny chopped pieces of bottle called?</p><div class=\"bb-mc\" data-score data-correct=\"2\" data-why=\"Flakes, like plastic confetti!\"><button type=\"button\">Crumbs</button><button type=\"button\">Bubbles</button><button type=\"button\">Flakes</button></div></div>\n<div class=\"bb-layer\"><p class=\"bb-q\">4. What are the very thin strings made from melted plastic called?</p><div class=\"bb-mc\" data-score data-correct=\"0\" data-why=\"Filaments, thinner than hair!\"><button type=\"button\">Filaments</button><button type=\"button\">Bricks</button><button type=\"button\">Bubbles</button></div></div>\n<div class=\"bb-layer\"><p class=\"bb-q\">5. Which layer of a cool bag traps air to slow heat down?</p><div class=\"bb-mc\" data-score data-correct=\"1\" data-why=\"The soft padding!\"><button type=\"button\">The zip</button><button type=\"button\">The soft padding</button><button type=\"button\">The handle</button></div></div>\n<div class=\"bb-layer\"><p class=\"bb-q\">6. How many bottles make 3 cool bags, if each bag uses 4?</p><div class=\"bb-mc\" data-score data-correct=\"2\" data-why=\"3 × 4 = 12 bottles!\"><button type=\"button\">7</button><button type=\"button\">10</button><button type=\"button\">12</button></div></div>\n</div>\n<div class=\"bb-final\" id=\"bb-final\" hidden></div>\n<div class=\"bb-nav\"><button class=\"bb-back\" type=\"button\" data-goto=\"8\">⬅ Back</button></div></div></section>\n</div>\n";
+LESSON_STYLE['bottle-to-bag'] = ".aal-bb{--g:#0d9488;--gd:#115e59;--o:#f97316;--bg:#f0fdfa;font-family:\"Nunito\",\"Segoe UI\",Arial,sans-serif;color:#1e293b;background:var(--bg);border-radius:16px;padding:4px;line-height:1.55;font-size:17px;width:100%;max-width:820px}\n.aal-bb *{box-sizing:border-box}\n.bb-header{background:linear-gradient(135deg,#0d9488,#2563eb);border-radius:14px;padding:22px 18px 16px;text-align:center;color:#fff;margin-bottom:12px}\n.bb-header h1{margin:0 0 6px;font-size:28px;font-weight:800}.bb-header p{margin:0;font-weight:700;opacity:.95}\n.bb-badges{margin-top:10px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.bb-badges span{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800}\n.bb-bar{margin:14px auto 4px;height:10px;max-width:420px;background:rgba(255,255,255,.3);border-radius:999px;overflow:hidden}.bb-fill{height:100%;width:10%;background:#fde047;border-radius:999px;transition:width .3s}\n.bb-step{font-size:13px;font-weight:800}\n.bb-card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:12px}\n.bb-card h2{margin:0 0 10px;font-size:23px;font-weight:800;color:var(--gd)}.bb-card p{margin:0 0 12px}\n.bb-screen[hidden],.aal-bb [hidden]{display:none!important}\n.bb-q{font-weight:800;color:var(--gd)}.bb-muted{color:#64748b;font-weight:700;font-size:15px}\n.bb-box{background:#ecfeff;border:2px solid #67e8f9;border-radius:12px;padding:12px 14px;margin:12px 0}\n.bb-opts,.bb-mc{display:flex;flex-direction:column;gap:8px;margin:8px 0}\n.bb-opts button,.bb-mc button,.bb-math button{border:3px solid #cbd5e1;background:#fff;border-radius:12px;padding:12px 14px;font-family:inherit;font-size:16px;font-weight:700;color:#1e293b;cursor:pointer;text-align:left}\n.bb-opts button:hover,.bb-mc button:hover{border-color:var(--g)}\n.bb-opts button.chosen{border-color:var(--g);background:#ccfbf1}\n.bb-mc button.right,.bb-item.done{background:#bbf7d0;border-color:#16a34a}.bb-mc button.wrong{background:#fecaca;border-color:#dc2626;animation:bbshake .35s}\n.bb-fb{min-height:24px;font-weight:800;color:var(--gd);margin:6px 0}.bb-fb.bad{color:#b91c1c}\n.bb-cta,.bb-big{display:block;border:none;border-radius:999px;padding:13px 24px;font-family:inherit;font-size:17px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--g),#2563eb);cursor:pointer;margin:10px 0 0}\n.bb-big{background:linear-gradient(135deg,var(--o),#ef4444);margin:12px auto;font-size:19px;box-shadow:0 4px 0 #9a3412}\n.bb-cta:disabled{background:#cbd5e1;color:#475569;cursor:default}.bb-cta.bb-ready{animation:bbpulse 1.4s ease-in-out infinite}\n.bb-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap}.bb-nav .bb-cta{margin:0}\n.bb-back{border:2px solid var(--g);background:#fff;color:var(--g);border-radius:999px;padding:9px 16px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}\n.bb-item{display:flex;align-items:center;gap:10px;border:3px solid #e2e8f0;border-radius:12px;padding:8px 10px;margin:8px 0;flex-wrap:wrap}\n.bb-item .em{font-size:28px}.bb-item .nm{flex:1;min-width:140px;font-weight:800}.bb-item button{border:none;border-radius:999px;padding:8px 14px;font-family:inherit;font-size:15px;font-weight:800;color:#fff;cursor:pointer}\n.bb-keep{background:#16a34a}.bb-rem{background:#dc2626}.bb-item.done button{display:none}.bb-item .why{width:100%;font-size:15px;font-weight:700;color:#166534}.bb-item.shake{animation:bbshake .35s}\n.bb-belt{font-size:54px;text-align:center;background:#e2e8f0;border-radius:14px;padding:14px;margin:10px 0;letter-spacing:6px;min-height:92px}\n.bb-pips{display:flex;justify-content:center;gap:8px;margin:6px 0}.bb-pips i{width:14px;height:14px;border-radius:50%;background:#cbd5e1}.bb-pips i.on{background:var(--o)}\n.bb-say{text-align:center;font-weight:800;min-height:56px;color:var(--gd)}\n.bb-weave{display:block;margin:10px auto;max-width:300px;width:100%;background:#f1f5f9;border-radius:10px}\n.bb-order{display:flex;flex-direction:column;gap:8px}.bb-order button{display:flex;align-items:center;gap:10px;border:3px solid #cbd5e1;background:#fff;border-radius:12px;padding:10px 12px;font-family:inherit;font-size:16px;font-weight:700;text-align:left;cursor:pointer;color:#1e293b}\n.bb-order button:disabled{opacity:.35}.bb-order button.shake{animation:bbshake .35s;border-color:#dc2626}.bb-order .em{font-size:26px}\n.bb-line{margin:6px 0 0;padding-left:22px;font-weight:800;color:var(--gd)}.bb-line li{margin:4px 0}\n.bb-layer{margin:12px 0;padding:10px 12px;background:#f8fafc;border-radius:12px}.bb-lname{font-weight:800}\n.bb-math{background:#f8fafc;border-radius:12px;padding:10px 12px;margin:10px 0}.bb-math input{width:110px;font-family:inherit;font-size:20px;font-weight:800;padding:8px;border:3px solid #cbd5e1;border-radius:10px;margin-right:8px}\n.bb-math button{background:var(--g);color:#fff;border-color:var(--g);text-align:center}.bb-math.done{background:#dcfce7}\n.bb-flips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}\n.bb-flip{border:3px solid #99f6e4;background:#f0fdfa;border-radius:14px;min-height:96px;padding:8px;font-family:inherit;font-weight:800;color:#134e4a;cursor:pointer;font-size:15px}\n.bb-flip .bb-back2{display:none;font-size:13px}.bb-flip.open{background:#fef9c3;border-color:#facc15}.bb-flip.open .bb-front{display:none}.bb-flip.open .bb-back2{display:block}.bb-front{font-size:18px}\n.bb-final{background:linear-gradient(135deg,#fde047,#fb923c);border-radius:14px;padding:18px;text-align:center;margin-top:14px;animation:bbpop .6s}.bb-final .big{font-size:56px}.bb-final h3{margin:4px 0;font-size:24px;color:#7c2d12}\n@keyframes bbshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}\n@keyframes bbpulse{0%,100%{box-shadow:0 0 0 0 rgba(13,148,136,.5)}50%{box-shadow:0 0 0 9px rgba(13,148,136,0)}}\n@keyframes bbpop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}\n";
+LESSON_SCRIPT['bottle-to-bag'] = function() {
+  var root = document.getElementById('aal-bb-root');
+  if (!root) return;
+  var screens = Array.prototype.slice.call(root.querySelectorAll('[data-screen]'));
+  var fill = root.querySelector('.bb-fill'), stepEl = root.querySelector('.bb-step');
+  function go(n) {
+    screens.forEach(function(s, i) { s.hidden = (i !== n); });
+    fill.style.width = Math.round((n + 1) / screens.length * 100) + '%';
+    stepEl.textContent = 'Part ' + (n + 1) + ' of ' + screens.length;
+    root.scrollIntoView({ block: 'start' });
+    window.scrollTo(0, 0);
+  }
+  function unlock(btn) { btn.disabled = false; btn.textContent = btn.getAttribute('data-ready'); btn.classList.add('bb-ready'); }
+  function nextBtn(el) { return el.closest('[data-screen]').querySelector('.bb-cta[data-ready]'); }
+  root.addEventListener('click', function(e) {
+    var g = e.target.closest('[data-goto]');
+    if (g && !g.disabled) go(parseInt(g.getAttribute('data-goto'), 10));
+  });
+  function shake(el) { el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); }
+
+  // 1. Prediction
+  var pred = root.querySelectorAll('#bb-pred button');
+  Array.prototype.forEach.call(pred, function(b) {
+    b.addEventListener('click', function() {
+      Array.prototype.forEach.call(pred, function(x) { x.classList.remove('chosen'); });
+      b.classList.add('chosen');
+      document.getElementById('bb-pred-fb').textContent = 'Good guess! Hold on to it. Scientists make a guess first, then test it.';
+    });
+  });
+
+  // 2. Sorting
+  var sortItems = [
+    ['🧴', 'Clear PET drinks bottle', 'keep', 'Yes! This is the plastic we want.'],
+    ['🔴', 'Plastic bottle cap', 'remove', 'The cap is a different material from the bottle.'],
+    ['🏷️', 'Paper label', 'remove', 'Labels are not PET, so they come off.'],
+    ['🫙', 'Glass jar', 'remove', 'Glass is not plastic. It is recycled a different way.'],
+    ['🥫', 'Metal tin can', 'remove', 'Metal is not plastic. It is recycled a different way.'],
+    ['🍼', 'Another clear PET bottle', 'keep', 'Yes! More PET for our bag.']
+  ];
+  var sortBox = document.getElementById('bb-sort'), sortDone = 0;
+  sortItems.forEach(function(it) {
+    var d = document.createElement('div'); d.className = 'bb-item';
+    d.innerHTML = '<span class="em">' + it[0] + '</span><span class="nm">' + it[1] + '</span><button type="button" class="bb-keep">KEEP</button><button type="button" class="bb-rem">REMOVE</button>';
+    sortBox.appendChild(d);
+    Array.prototype.forEach.call(d.querySelectorAll('button'), function(b) {
+      b.addEventListener('click', function() {
+        var choice = b.classList.contains('bb-keep') ? 'keep' : 'remove';
+        var fb = document.getElementById('bb-sort-fb');
+        if (choice === it[2]) {
+          d.classList.add('done'); var w = document.createElement('span'); w.className = 'why'; w.textContent = '✅ ' + it[3]; d.appendChild(w);
+          fb.className = 'bb-fb'; fb.textContent = ''; sortDone++;
+          if (sortDone === sortItems.length) { fb.textContent = '🎉 All sorted! Only PET goes on to the next station.'; unlock(nextBtn(sortBox)); }
+        } else { shake(d); fb.className = 'bb-fb bad'; fb.textContent = 'Not quite. Think about what the thing is made of, then try the other button.'; }
+      });
+    });
+  });
+
+  // 3. Machine
+  var steps = [
+    ['Wash! 🫧', 'Washing... the bottles are cleaned, and caps and labels are taken off.', '🫧🍼🫧', 'Chop! 🔪'],
+    ['Chop! 🔪', 'Chop chop! A grinder cuts the bottles into tiny pieces called flakes, like plastic confetti.', '🔹🔹🔹🔹🔹', 'Melt! 🔥'],
+    ['Melt! 🔥', 'Hot hot hot! The flakes are heated until they melt into a thick, runny liquid.', '🫠🫠🫠', 'Squeeze! 🪡'],
+    ['Squeeze! 🪡', 'The runny plastic is pushed through lots of tiny holes. Out come very thin threads, called filaments. They are finer than a human hair!', '〰️〰️〰️〰️', 'Spin! 🌀'],
+    ['Spin! 🌀', 'Many thin threads are twisted together, which is called spinning. That makes strong yarn.', '🧶🧶🧶', null]
+  ];
+  var mi = 0, press = document.getElementById('bb-press'), say = document.getElementById('bb-say'), belt = document.getElementById('bb-belt'), pips = document.getElementById('bb-pips');
+  steps.forEach(function() { pips.appendChild(document.createElement('i')); });
+  press.addEventListener('click', function() {
+    var st = steps[mi];
+    say.textContent = st[1]; belt.textContent = st[2];
+    pips.children[mi].className = 'on'; mi++;
+    if (st[3]) { press.textContent = st[3]; }
+    else { press.hidden = true; say.textContent += ' 🎉 The bottles have become yarn!'; unlock(nextBtn(press)); }
+  });
+
+  // 4. Weave
+  var svg = document.getElementById('bb-weave'), rows = 0, NS = 'http://www.w3.org/2000/svg';
+  function rect(x, y, w, h, c) { var r = document.createElementNS(NS, 'rect'); r.setAttribute('x', x); r.setAttribute('y', y); r.setAttribute('width', w); r.setAttribute('height', h); r.setAttribute('rx', 3); r.setAttribute('fill', c); svg.appendChild(r); }
+  for (var c = 0; c < 8; c++) rect(8 + c * 28, 6, 18, 132, '#5eead4');
+  document.getElementById('bb-weave-btn').addEventListener('click', function() {
+    if (rows >= 6) return;
+    var y = 10 + rows * 21;
+    for (var c2 = 0; c2 < 8; c2++) {
+      var x = 8 + c2 * 28;
+      if ((rows + c2) % 2 === 0) rect(x - 5, y, 28, 14, '#f97316'); // across, over
+    }
+    for (var c3 = 0; c3 < 8; c3++) {
+      var x3 = 8 + c3 * 28;
+      if ((rows + c3) % 2 === 1) { rect(x3 - 5, y, 28, 14, '#f97316'); rect(x3, y - 2, 18, 18, '#14b8a6'); } // across, under
+    }
+    rows++;
+    var fb = document.getElementById('bb-weave-fb');
+    fb.textContent = rows < 6 ? 'Row ' + rows + ': over, under, over, under...' : '🎉 You made fabric! Over, under, over, under, row after row.';
+    if (rows === 6) { unlock(nextBtn(svg)); document.getElementById('bb-weave-btn').hidden = true; }
+  });
+
+  // 5. Order
+  var journey = [
+    ['🚛', 'Collect and sort the bottles'],
+    ['🫧', 'Wash and chop into flakes'],
+    ['🔥', 'Melt and squeeze into thin threads'],
+    ['🌀', 'Spin the threads into yarn'],
+    ['🧶', 'Weave the yarn into fabric'],
+    ['✂️', 'Cut and sew into a bag']
+  ];
+  var orderBox = document.getElementById('bb-order'), line = document.getElementById('bb-line'), nextIdx = 0;
+  var idx = journey.map(function(_, i) { return i; });
+  [3, 0, 5, 2, 4, 1].forEach(function(k, pos) { idx[pos] = k; });
+  idx.forEach(function(k) {
+    var b = document.createElement('button'); b.type = 'button';
+    b.innerHTML = '<span class="em">' + journey[k][0] + '</span><span>' + journey[k][1] + '</span>';
+    b.addEventListener('click', function() {
+      var fb = document.getElementById('bb-order-fb');
+      if (k === nextIdx) {
+        var li = document.createElement('li'); li.textContent = journey[k][1]; line.appendChild(li);
+        b.disabled = true; nextIdx++; fb.className = 'bb-fb'; fb.textContent = '';
+        if (nextIdx === journey.length) { fb.textContent = '🎉 Perfect! From bottle to bag!'; unlock(nextBtn(orderBox)); }
+      } else { shake(b); fb.className = 'bb-fb bad'; fb.textContent = 'Not that one yet. What happens first?'; }
+    });
+    orderBox.appendChild(b);
+  });
+
+  // 6 + 10. Multiple choice
+  var firstTry = 0, answered = 0, totalQ = root.querySelectorAll('.bb-mc[data-score]').length;
+  Array.prototype.forEach.call(root.querySelectorAll('.bb-mc'), function(mc) {
+    var correct = parseInt(mc.getAttribute('data-correct'), 10), btns = mc.querySelectorAll('button'), tried = false, solved = false;
+    var note = document.createElement('div'); note.className = 'bb-fb'; mc.parentNode.insertBefore(note, mc.nextSibling);
+    Array.prototype.forEach.call(btns, function(b, i) {
+      b.addEventListener('click', function() {
+        if (solved) return;
+        if (i === correct) {
+          solved = true; b.classList.add('right'); note.className = 'bb-fb'; note.textContent = '✅ ' + (mc.getAttribute('data-why') || 'Correct!');
+          if (mc.hasAttribute('data-score')) { if (!tried) firstTry++; answered++; if (answered === totalQ) finish(); }
+        } else { tried = true; b.classList.add('wrong'); note.className = 'bb-fb bad'; note.textContent = 'Not quite. Have another go!'; }
+      });
+    });
+  });
+  function finish() {
+    var f = document.getElementById('bb-final'); f.hidden = false;
+    var big = firstTry === totalQ ? '🏆' : (firstTry >= 4 ? '🥇' : '⭐');
+    f.innerHTML = '<div class="big">' + big + '</div><h3>Bottle Boss!</h3><p>You got <strong>' + firstTry + ' out of ' + totalQ + '</strong> on your first try. You know how bottles become bags!</p>';
+    f.scrollIntoView({ block: 'center' });
+  }
+
+  // 7. Maths
+  var mathDone = 0, maths = root.querySelectorAll('.bb-math');
+  Array.prototype.forEach.call(maths, function(m) {
+    var ans = parseInt(m.getAttribute('data-answer'), 10), inp = m.querySelector('input'), fb = m.querySelector('.bb-fb');
+    function check() {
+      if (m.classList.contains('done')) return;
+      if (parseInt(inp.value, 10) === ans) {
+        m.classList.add('done'); fb.className = 'bb-fb'; fb.textContent = '✅ Yes, ' + ans + '!'; inp.disabled = true; mathDone++;
+        if (mathDone === maths.length) unlock(nextBtn(m));
+      } else { fb.className = 'bb-fb bad'; fb.textContent = 'Not quite. Try again!'; }
+    }
+    m.querySelector('button').addEventListener('click', check);
+    inp.addEventListener('keydown', function(e) { if (e.key === 'Enter') check(); });
+  });
+
+  // 8. Flips and think
+  Array.prototype.forEach.call(root.querySelectorAll('.bb-flip'), function(f) { f.addEventListener('click', function() { f.classList.toggle('open'); }); });
+  document.getElementById('bb-think-btn').addEventListener('click', function() { document.getElementById('bb-think-ans').hidden = false; this.hidden = true; });
+
+  go(0);
+};
+
 function openDeepLesson(id) {
   logActivity('deep', id);
   celLessonOpen(id, true);

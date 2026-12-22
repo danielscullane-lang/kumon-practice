@@ -1,0 +1,81 @@
+{
+ "id": "maths-2026-12-23",
+ "title": "Rounding Numbers",
+ "icon": "🎯",
+ "subject": "Maths",
+ "date": "2026-12-23",
+ "desc": "Round numbers to the nearest 10 and 100 to make quick, sensible estimates.",
+ "subtitle": "Make tricky numbers friendlier",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "rounding",
+  "nearest 10",
+  "nearest 100",
+  "estimate",
+  "place value",
+  "number line",
+  "maths"
+ ],
+ "visual": "🎯🔢",
+ "intro": {
+  "heading": "Friendly numbers",
+  "text": "Sometimes an exact number is not needed. If 48 children come to a party, you might say about 50. That is **rounding**. Today you will learn how to round to the nearest 10 and the nearest 100."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "A jar of sweets is labelled about 30. The label was made by rounding the real number to the nearest 10. What is the smallest and the largest number of sweets that could really be in the jar?",
+  "reveal": "The smallest is 25 and the largest is 34. Numbers from 25 to 34 are all closest to 30. Numbers 35 and above are closer to 40, and 24 and below are closer to 20."
+ },
+ "steps": [
+  {
+   "heading": "1. Find the two neighbours",
+   "text": "To round 47 to the nearest 10, ask which tens it sits between. 47 is between 40 and 50. Picture a hill with 40 at the bottom on one side and 50 at the bottom on the other. 45 is the very top, exactly halfway."
+  },
+  {
+   "heading": "2. Look at the ones digit",
+   "text": "Look at the digit in the ones place. If it is 0, 1, 2, 3 or 4, the number rolls back down to the lower ten. If it is 5, 6, 7, 8 or 9, it rolls up to the higher ten. So 42 rounds to 40, and 47 rounds to 50. The number 45 is halfway, and we always round it up to 50."
+  },
+  {
+   "heading": "3. Rounding to the nearest 100",
+   "text": "Now look at the tens digit instead. 638 is between 600 and 700. The tens digit is 3, so it rolls back to 600. 350 has a tens digit of 5, so it rolls up to 400. And 349 has a tens digit of 4, so it rounds down to 300."
+  },
+  {
+   "heading": "4. Stretch: the nearest 1000",
+   "text": "The same idea works for bigger numbers. To round to the nearest 1000, look at the hundreds digit. 4,620 has 6 hundreds, so it rounds up to 5,000. 4,499 has 4 hundreds, so it rounds down to 4,000. Rounding helps you estimate, for example 4,620 plus 3,180 is about 5,000 plus 3,000, which is 8,000."
+  }
+ ],
+ "words": [
+  {
+   "word": "round",
+   "meaning": "To change a number to a nearby friendlier number, such as the nearest 10 or 100."
+  },
+  {
+   "word": "nearest",
+   "meaning": "The closest one. 47 is nearest to 50 out of the tens."
+  },
+  {
+   "word": "halfway",
+   "meaning": "Exactly in the middle of two numbers. 45 is halfway between 40 and 50."
+  },
+  {
+   "word": "estimate",
+   "meaning": "A sensible guess that is close to the exact answer."
+  }
+ ],
+ "think": [
+  {
+   "q": "What is 63 rounded to the nearest 10?",
+   "a": "60, because the ones digit is 3, so it rounds down."
+  },
+  {
+   "q": "What is 750 rounded to the nearest 100?",
+   "a": "800, because the tens digit is 5, so it rounds up."
+  },
+  {
+   "q": "Stretch: What is the smallest whole number that rounds to 500 when rounded to the nearest 100?",
+   "a": "450. It has 5 tens, so it rounds up to 500. 449 would round down to 400."
+  }
+ ],
+ "closing": "Nicely rounded! Time to try the Maths questions!"
+}

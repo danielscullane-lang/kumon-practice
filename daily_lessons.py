@@ -19,7 +19,7 @@ MANIFEST = os.path.join(DIR, 'manifest.json')
 
 # Fixed rotation order. Each subject gets one new lesson per 15 days.
 SUBJECTS = ['Science', 'Maths', 'English', 'Humanities', 'Computing', 'French', 'Music', '11+',
-            'Decisions', 'PE', 'Leaves', 'Spellings', 'Thinking', 'African Animals', 'County Clare & Ireland']
+            'Decisions', 'PE', 'Plants', 'Spellings', 'Thinking', 'African Animals', 'County Clare & Ireland']
 
 BAD_CHARS = re.compile(r'[<>\u2014\u0000-\u0008\u000b-\u001f]')  # tags, em dashes, control characters
 
@@ -49,6 +49,11 @@ def existing_titles(subject):
     for m in load_manifest():
         if m['subject'] == subject and m['title'] not in out:
             out.append(m['title'])
+    if subject == 'Plants':  # plant topics already taught in Science
+        for m in re.finditer(r"id: '([^']+)',\s*title: '((?:[^'\\]|\\.)*)',\s*icon: [^\n]+,\s*subject: 'Science'", s):
+            t = m.group(2).replace("\\'", "'")
+            if re.search(r'plant|seed|flower|leaf|leaves|tree|photosynth|life cycle', t, re.I) and t not in out:
+                out.append(t)
     return out
 
 

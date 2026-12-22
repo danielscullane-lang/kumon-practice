@@ -20,7 +20,7 @@ so every subject gets a new lesson every 15 days.
 4. `python3 daily_lessons.py validate` must report 0 problems.
 5. Commit only the new `daily-lessons/<id>.json` and `daily-lessons/manifest.json`, then push to `main`.
 
-Subject order (fixed): Science, Maths, English, Humanities, Computing, French, Music, 11+, Decisions, PE, Leaves,
+Subject order (fixed): Science, Maths, English, Humanities, Computing, French, Music, 11+, Decisions, PE, Plants,
 Spellings, Thinking, African Animals, County Clare & Ireland.
 
 ## Lesson shape
@@ -70,7 +70,7 @@ Subject notes:
 - 11+: a technique for verbal, non-verbal or numerical reasoning, with a worked example.
 - Decisions: weighing up choices, fairness, consequences, kindness. Never preachy.
 - PE: a sport, skill or healthy habit, with something she can try.
-- Leaves: tree and leaf identification, parts of a leaf, why leaves change colour, using UK trees.
+- Plants: plants in general. Roots, stems, seeds, flowers, trees, how plants grow and spread, crops and garden plants, leaves and why they change colour. Use UK plants where possible. Vary the topic each time and avoid plant topics already taught in Science.
 - Spellings: one spelling pattern or rule with example words and a memory trick.
 - Thinking: reasoning, patterns, puzzles, spotting what matters in a story.
 - African Animals: one animal or habitat, with real facts about how it lives.

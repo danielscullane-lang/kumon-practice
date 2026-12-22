@@ -1,0 +1,84 @@
+{
+ "id": "science-2026-12-22",
+ "title": "Day and Night",
+ "icon": "🌍",
+ "subject": "Science",
+ "date": "2026-12-22",
+ "desc": "Why it gets light and dark, and what is really spinning",
+ "subtitle": "How the Earth's spin gives us day and night",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "science",
+  "earth",
+  "sun",
+  "day",
+  "night",
+  "spin",
+  "rotation",
+  "axis",
+  "space",
+  "24 hours"
+ ],
+ "visual": "☀️ 🌍 🌙",
+ "intro": {
+  "heading": "Day and Night!",
+  "text": "When you wake up it is light. When you go to bed it is dark. Why? Our planet is spinning! In this lesson you will find out how **the Earth's spin** gives us **day** and **night**, and why the Sun seems to move across the sky."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "Every morning the Sun seems to rise, and every evening it seems to set. Is the Sun really moving around us? Think about it, then reveal what scientists know.",
+  "reveal": "No! It only looks that way. It is **the Earth that moves**. The Earth turns round like a spinning top, so different places face the Sun at different times."
+ },
+ "steps": [
+  {
+   "heading": "1. The Earth spins",
+   "text": "The Earth spins round and round on an invisible line called its **axis**. One whole spin takes about **24 hours**, which is one day. Picture a ball on a stick, turning slowly. That is how the Earth turns."
+  },
+  {
+   "heading": "2. Day: facing the Sun",
+   "text": "The Sun is a star that gives out light. Only the half of the Earth that faces the Sun gets **daylight**. As your part of the world turns towards the Sun, the Sun seems to **rise** in the east. At midday it seems high in the sky."
+  },
+  {
+   "heading": "3. Night: facing away",
+   "text": "When your part of the Earth has turned away from the Sun, it is in shadow and it is **night**. The Sun seems to **set** in the west. At the same time, the other side of the world is having daytime."
+  },
+  {
+   "heading": "4. Time zones and the Moon",
+   "text": "Because the Earth spins, midday happens at different times around the world, so we have **time zones**. The Moon makes no light of its own. It shines because it **reflects** sunlight, and you can sometimes spot it in the daytime."
+  }
+ ],
+ "words": [
+  {
+   "word": "day",
+   "meaning": "The time when your part of the Earth faces the Sun and it is light."
+  },
+  {
+   "word": "night",
+   "meaning": "The time when your part of the Earth faces away from the Sun and it is dark."
+  },
+  {
+   "word": "axis",
+   "meaning": "An invisible line through the middle of the Earth that it spins around."
+  },
+  {
+   "word": "rotate",
+   "meaning": "To turn around and around, like the Earth does once every 24 hours."
+  }
+ ],
+ "think": [
+  {
+   "q": "How long does the Earth take to spin round once?",
+   "a": "About 24 hours, which is one whole day."
+  },
+  {
+   "q": "It is midday in the UK. What time of day is it on the opposite side of the world, and why?",
+   "a": "It is night time. The opposite side of the Earth is facing away from the Sun."
+  },
+  {
+   "q": "Stretch: A friend says the Sun moves around the Earth to make day and night. What would you tell them?",
+   "a": "It only looks that way. The Earth spins once every 24 hours, so the Sun seems to cross the sky. We are the ones moving."
+  }
+ ],
+ "closing": "You now know why we have day and night. Time to try the Science questions!"
+}

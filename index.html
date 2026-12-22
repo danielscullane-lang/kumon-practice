@@ -1186,6 +1186,7 @@
   @keyframes xm-shake { 0%,100% { transform:translateX(0); } 25% { transform:translateX(-7px); } 75% { transform:translateX(7px); } }
   @keyframes xm-reveal { 0% { transform:scale(0) rotate(-200deg); } 100% { transform:scale(1) rotate(0); } }
 
+  .dl-new { background:#f43f5e; color:#fff; font-size:0.62rem; font-weight:800; border-radius:999px; padding:2px 8px; margin-left:6px; vertical-align:middle; letter-spacing:0.04em; }
   /* ── Rings, locks, diamonds, streak ── */
   .ring-panel { display:flex; align-items:center; gap:16px; background:var(--card); border:2px solid var(--border); border-radius:var(--radius); padding:12px 16px; margin:0 auto 16px; max-width:520px; box-shadow:var(--shadow); }
   .ring-svg { width:170px; height:170px; flex-shrink:0; }
@@ -13459,7 +13460,9 @@ var LESSON_SUBJECT_META = {
   'PE':         { icon: '⚽', order: 10 },
   'Leaves':     { icon: '🍃', order: 11 },
   'Spellings':  { icon: '✏️', order: 12 },
-  'Thinking':   { icon: '🧠', order: 13 }
+  'Thinking':   { icon: '🧠', order: 13 },
+  'African Animals': { icon: '🦁', order: 14 },
+  'County Clare & Ireland': { icon: '☘️', order: 15 }
 };
 
 function buildSubjectButtons() {
@@ -13538,7 +13541,7 @@ function renderLessonCards(list) {
     card.onclick = function() { openLesson(lesson.id); };
     card.innerHTML = '<span class="lesson-card-icon">' + lesson.icon + '</span>' +
       '<div class="lesson-card-info">' +
-        '<div class="lesson-card-title">' + lesson.title + '</div>' +
+        '<div class="lesson-card-title">' + lesson.title + (dailyLessonIsNew(lesson) ? ' <span class="dl-new">NEW</span>' : '') + '</div>' +
         '<div class="lesson-card-subject">' + lesson.subject + '</div>' +
         '<div class="lesson-card-desc">' + lesson.desc + '</div>' +
       '</div>' +
@@ -13561,6 +13564,10 @@ function filterLessons() {
 }
 
 function openLesson(id) {
+  if (DAILY_META[id] && !LESSON_CONTENT[id]) {
+    dailyLessonLoad(id, function() { openLesson(id); });
+    return;
+  }
   var lessonRec = LESSONS.filter(function(l) { return l.id === id; })[0];
   if (lessonRec) {
     if (ringIsLocked('lesson', lessonRec.subject)) {
@@ -13607,6 +13614,7 @@ document.addEventListener('keydown', function(e) {
 });
 
 loadHistory();
+dailyLessonsInit();
 fetchRemoteHistory();
 wcCheckRemoteCompletion();
 loadData();
@@ -13628,7 +13636,10 @@ var wcAnswered = false;
 // and everything resets on Monday 04:00 GMT (UTC).
 var ACT_KEY = 'mb_activity';
 var ringEntryCounted = false;
-var RING_SIZES_LESSON = [6, 3, 2];
+function ringLessonSizes(n) {
+  var inner = Math.max(1, Math.round(n * 0.2)), mid = Math.round(n * 0.3);
+  return [n - inner - mid, mid, inner];
+}
 var RING_SIZES_TEST = [7, 4, 3];
 
 function actLoad() { try { return JSON.parse(localStorage.getItem(ACT_KEY) || '[]'); } catch(e) { return []; } }
@@ -13703,7 +13714,7 @@ function ringTestItems() {
     var m = /chooseSubject\('(.+)'\)/.exec(btns[i].getAttribute('onclick') || '');
     if (!m || m[1] === 'Mix') continue;
     var ic = btns[i].querySelector('.chooser-icon');
-    out.push({ s: m[1], icon: ic ? ic.textContent : '•', btn: btns[i] });
+    out.push({ s: m[1], icon: (ic && ic.textContent.trim()) || ({ 'French': '🥖', 'County Clare & Ireland': '☘️' }[m[1]] || '•'), btn: btns[i] });
   }
   return out;
 }
@@ -13780,7 +13791,8 @@ function renderTestRing() {
 function renderLessonRing() {
   var host = document.getElementById('lessons-ring');
   if (!host) return;
-  host.innerHTML = ringPanel('lesson', ringLessonItems(), RING_SIZES_LESSON);
+  var li = ringLessonItems();
+  host.innerHTML = ringPanel('lesson', li, ringLessonSizes(li.length));
 }
 function refreshRingViews() {
   try {
@@ -14101,6 +14113,133 @@ function xmFinish() {
             tip: xmScore === xmQs.length ? 'Your ' + xmDay.name + ' sticker is in the album!' : 'Get 10 out of 10 for the sticker. You can try as many times as you like.' });
 }
 function xmBackToAlbum() { xmShowScreen('xm-album'); renderXmasAlbum(); xmUpdateBanner(); }
+
+// ── Daily lessons ────────────────────────────────────────────────────────────
+// One new lesson a day is written as a small JSON file in daily-lessons/ (see daily-lessons/README.md).
+// manifest.json lists them so they appear in the library; the lesson itself is fetched when opened.
+var DAILY_META = {};
+var DL_THEMES = {
+  'Science': ['#0ea5e9', '#6366f1'], 'Maths': ['#8b5cf6', '#ec4899'], 'English': ['#f59e0b', '#ef4444'],
+  'Humanities': ['#10b981', '#0ea5e9'], 'Computing': ['#06b6d4', '#6366f1'], 'French': ['#3b82f6', '#ef4444'],
+  'Music': ['#ec4899', '#f59e0b'], '11+': ['#6366f1', '#8b5cf6'], 'Decisions': ['#14b8a6', '#6366f1'],
+  'PE': ['#22c55e', '#0ea5e9'], 'Leaves': ['#16a34a', '#84cc16'], 'Spellings': ['#f97316', '#ec4899'],
+  'Thinking': ['#7c3aed', '#2563eb'], 'African Animals': ['#f59e0b', '#b45309'], 'County Clare & Ireland': ['#16a34a', '#f59e0b']
+};
+var DAILY_LESSON_CSS = '.aal-dl{--dl-text:#1e1b4b;--dl-muted:#6b7280;font-family:"Nunito","Segoe UI",Arial,sans-serif;color:var(--dl-text);background:#faf5ff;border-radius:16px;padding:4px;line-height:1.55;font-size:17px;width:100%;max-width:820px}' +
+  '.aal-dl *{box-sizing:border-box}.aal-dl-header{background:linear-gradient(135deg,var(--dl-a),var(--dl-b));border-radius:14px;padding:24px;text-align:center;color:#fff;margin-bottom:12px}' +
+  '.aal-dl-header h1{margin:0 0 6px;font-size:30px;font-weight:800}.aal-dl-header p{margin:0;font-weight:700;opacity:.95}' +
+  '.aal-dl-badges{margin-top:12px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.aal-dl-badge{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:800}' +
+  '.aal-dl-card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:12px}.aal-dl-card h2{margin:0 0 10px;font-size:24px;font-weight:800;color:var(--dl-a)}' +
+  '.aal-dl-card p{margin:0 0 12px}.aal-dl-visual{font-size:40px;text-align:center;margin:6px 0 12px;letter-spacing:8px}' +
+  '.aal-dl-btn{display:inline-block;border:none;border-radius:999px;padding:12px 24px;font-family:inherit;font-size:17px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--dl-a),var(--dl-b));cursor:pointer;margin:6px 8px 0 0}' +
+  '.aal-dl-btn[hidden],.aal-dl-card [hidden]{display:none!important}.aal-dl-reveal{background:#f0fdf4;border:2px solid #86efac;border-radius:12px;padding:12px 14px;margin:8px 0}.aal-dl-reveal p{margin:0}' +
+  '.aal-dl-step h3{margin:0 0 8px;font-size:20px;font-weight:800}.aal-dl-stretch{display:inline-block;background:#fef3c7;color:#b45309;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:800;margin-bottom:8px}' +
+  '.aal-dl-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.aal-dl-nav button{border:2px solid var(--dl-a);background:#fff;color:var(--dl-a);border-radius:999px;padding:8px 16px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}' +
+  '.aal-dl-nav button:disabled{opacity:.35;cursor:default}.aal-dl-dots{display:flex;gap:8px}.aal-dl-dot{width:12px;height:12px;border-radius:50%;background:#e9d5ff}.aal-dl-dot.active{background:var(--dl-a);transform:scale(1.25)}.aal-dl-dot.done{background:var(--dl-b)}' +
+  '.aal-dl-word{display:block;width:100%;text-align:left;border:2px solid #e9d5ff;background:#fff;border-radius:12px;padding:12px 14px;margin:8px 0 0;font-family:inherit;font-size:18px;font-weight:800;color:var(--dl-text);cursor:pointer}' +
+  '.aal-dl-word.open{border-color:var(--dl-a);background:#faf5ff}.aal-dl-meaning{padding:8px 14px 2px;font-weight:700;color:var(--dl-muted)}' +
+  '.aal-dl-q{border-left:5px solid var(--dl-a);padding:4px 0 4px 14px;margin:14px 0}.aal-dl-q p{margin:0 0 6px;font-weight:800}.aal-dl-q button{border:2px solid var(--dl-a);background:#fff;color:var(--dl-a);border-radius:999px;padding:6px 14px;font-family:inherit;font-size:15px;font-weight:800;cursor:pointer}' +
+  '.aal-dl-ans{background:#f0fdf4;border-radius:10px;padding:8px 12px;margin-top:8px;font-weight:700}.aal-dl-closing{font-weight:800;text-align:center;margin-top:14px;color:var(--dl-a)}';
+
+function dlEsc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+function dlMd(s) { return dlEsc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
+
+function dailyLessonIsNew(l) {
+  if (!l.date) return false;
+  var age = (Date.now() - Date.parse(l.date + 'T00:00:00Z')) / 86400000;
+  return age < 3;
+}
+function dailyLessonsInit() {
+  try {
+    fetch('daily-lessons/manifest.json', { cache: 'no-cache' }).then(function(r) { return r.ok ? r.json() : []; }).then(function(list) {
+      if (!Array.isArray(list)) return;
+      var fresh = [];
+      list.forEach(function(m) {
+        if (!m || !m.id || !m.title || !m.subject || DAILY_META[m.id] || LESSONS.some(function(l) { return l.id === m.id; })) return;
+        DAILY_META[m.id] = m;
+        fresh.push({ id: m.id, title: dlEsc(m.title), icon: dlEsc(m.icon || '📘'), subject: String(m.subject), desc: dlEsc(m.desc || ''),
+                     tags: (m.tags || []).map(function(t) { return String(t).toLowerCase(); }), date: m.date });
+      });
+      if (!fresh.length) return;
+      fresh.sort(function(a, b) { return a.date < b.date ? 1 : -1; });
+      LESSONS.unshift.apply(LESSONS, fresh);
+      refreshRingViews();
+    }).catch(function() {});
+  } catch(e) {}
+}
+function dailyLessonLoad(id, done) {
+  fetch('daily-lessons/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' })
+    .then(function(r) { if (!r.ok) throw new Error('missing'); return r.json(); })
+    .then(function(spec) { dailyLessonBuild(spec); done(); })
+    .catch(function() { ringToast('This lesson could not load. Check your internet and try again.'); });
+}
+function dailyLessonBuild(spec) {
+  var id = spec.id, th = DL_THEMES[spec.subject] || ['#8b5cf6', '#ec4899'];
+  var steps = spec.steps || [], words = spec.words || [], think = spec.think || [], i;
+  var intro = spec.intro || {}, pz = spec.puzzle || {};
+  var h = '<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">' +
+    '<div class="aal-dl" id="aal-dl-root" style="--dl-a:' + th[0] + ';--dl-b:' + th[1] + '">' +
+    '<div class="aal-dl-header"><h1>' + dlEsc(spec.title) + ' ' + dlEsc(spec.icon) + '</h1><p>' + dlEsc(spec.subtitle) + '</p><div class="aal-dl-badges">' +
+    '<span class="aal-dl-badge">' + dlEsc((LESSON_SUBJECT_META[spec.subject] || {}).icon || spec.icon) + ' ' + dlEsc(spec.subject) + '</span><span class="aal-dl-badge">' + dlEsc(spec.level) + '</span><span class="aal-dl-badge">' + dlEsc(spec.badge) + '</span></div></div>';
+  h += '<div data-screen><div class="aal-dl-card"><h2>' + dlEsc(intro.heading) + '</h2>' + (spec.visual ? '<div class="aal-dl-visual">' + dlEsc(spec.visual) + '</div>' : '') +
+    '<p>' + dlMd(intro.text) + '</p><button class="aal-dl-btn" data-dl-go="1">Let\u2019s start! \u27A4</button></div></div>';
+  h += '<div data-screen hidden><div class="aal-dl-card"><h2>\uD83E\uDDE9 ' + dlEsc(pz.heading) + '</h2><p>' + dlMd(pz.text) + '</p>' +
+    '<div class="aal-dl-reveal" hidden><p>' + dlMd(pz.reveal) + '</p></div>' +
+    '<button class="aal-dl-btn" data-dl-reveal>Reveal the answer</button><button class="aal-dl-btn" data-dl-go="2" hidden>Learn more \u25B6</button></div></div>';
+  h += '<div data-screen hidden><div class="aal-dl-card"><h2>How it works</h2>';
+  for (i = 0; i < steps.length; i++) {
+    h += '<div class="aal-dl-step"' + (i ? ' hidden' : '') + '>' + (i === steps.length - 1 ? '<span class="aal-dl-stretch">\u2B50 Year 4 stretch</span>' : '') +
+      '<h3>' + dlEsc(steps[i].heading) + '</h3><p>' + dlMd(steps[i].text) + '</p></div>';
+  }
+  h += '<div class="aal-dl-nav"><button data-dl-prev disabled>\u2B05 Back</button><span class="aal-dl-dots">';
+  for (i = 0; i < steps.length; i++) h += '<span class="aal-dl-dot' + (i ? '' : ' active') + '"></span>';
+  h += '</span><button data-dl-next>Next \u25B6</button></div><button class="aal-dl-btn" data-dl-go="3" hidden>I understand! \u25B6</button></div></div>';
+  h += '<div data-screen hidden><div class="aal-dl-card"><h2>Words to know</h2><p>Tap a word to check what it means.</p>';
+  for (i = 0; i < words.length; i++) h += '<button class="aal-dl-word" data-dl-word>' + dlEsc(words[i].word) + '</button><div class="aal-dl-meaning" hidden>' + dlEsc(words[i].meaning) + '</div>';
+  h += '<button class="aal-dl-btn" data-dl-go="4">One last challenge \u25B6</button></div></div>';
+  h += '<div data-screen hidden><div class="aal-dl-card"><h2>Think about it</h2><p>Answer in your head, then check.</p>';
+  for (i = 0; i < think.length; i++) h += '<div class="aal-dl-q"><p>' + dlMd(think[i].q) + '</p><button data-dl-show>Show the idea</button><div class="aal-dl-ans" hidden>' + dlMd(think[i].a) + '</div></div>';
+  h += '<p class="aal-dl-closing">' + dlMd(spec.closing) + '</p></div></div></div>';
+  LESSON_CONTENT[id] = h;
+  LESSON_STYLE[id] = DAILY_LESSON_CSS;
+  LESSON_SCRIPT[id] = function() {
+    var root = document.getElementById('aal-dl-root');
+    if (!root) return;
+    var screens = root.querySelectorAll('[data-screen]');
+    var stepEls = root.querySelectorAll('.aal-dl-step'), dots = root.querySelectorAll('.aal-dl-dot');
+    var prev = root.querySelector('[data-dl-prev]'), next = root.querySelector('[data-dl-next]'), understand = root.querySelector('[data-dl-go="3"]');
+    var si = 0;
+    function go(n) {
+      for (var k = 0; k < screens.length; k++) screens[k].hidden = (k !== n);
+      window.scrollTo(0, 0);
+    }
+    function showStep(n) {
+      si = n;
+      for (var k = 0; k < stepEls.length; k++) {
+        stepEls[k].hidden = (k !== n);
+        dots[k].className = 'aal-dl-dot' + (k === n ? ' active' : k < n ? ' done' : '');
+      }
+      prev.disabled = (n === 0);
+      next.hidden = (n === stepEls.length - 1);
+      understand.hidden = (n !== stepEls.length - 1);
+    }
+    Array.prototype.forEach.call(root.querySelectorAll('[data-dl-go]'), function(b) { b.onclick = function() { go(parseInt(b.getAttribute('data-dl-go'), 10)); }; });
+    root.querySelector('[data-dl-reveal]').onclick = function() {
+      root.querySelector('.aal-dl-reveal').hidden = false;
+      this.hidden = true;
+      root.querySelector('[data-dl-go="2"]').hidden = false;
+    };
+    prev.onclick = function() { if (si > 0) showStep(si - 1); };
+    next.onclick = function() { if (si < stepEls.length - 1) showStep(si + 1); };
+    Array.prototype.forEach.call(root.querySelectorAll('[data-dl-word]'), function(b) {
+      b.onclick = function() { var m = b.nextElementSibling; m.hidden = !m.hidden; b.classList.toggle('open', !m.hidden); };
+    });
+    Array.prototype.forEach.call(root.querySelectorAll('[data-dl-show]'), function(b) {
+      b.onclick = function() { b.nextElementSibling.hidden = false; b.hidden = true; };
+    });
+    showStep(0);
+  };
+}
 
 // ── Weekly challenge streak ──────────────────────────────────────────────────
 // Weeks 104, 105 and 106 (30 Nov, 7 Dec, 14 Dec 2026) are seeded as done; later weeks are counted from results.

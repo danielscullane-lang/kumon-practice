@@ -12907,27 +12907,113 @@ LESSON_SCRIPT['ancient-egypt'] = function() {
   on($('ae-next'), 'click', function() { show(order[Math.min(order.length - 1, order.indexOf(current) + 1)]); });
   all('[data-go]').forEach(function(b) { on(b, 'click', function() { show(b.getAttribute('data-go')); }); });
 
-  // Read aloud
-  var talking = false, queue = [];
-  function stopTalking() { queue = []; if (talking && window.speechSynthesis) window.speechSynthesis.cancel(); talking = false; $('ae-say').textContent = '🔊 Read to me'; }
-  function talkNext() {
-    if (!talking) return;
-    if (!document.body.contains(root)) { window.speechSynthesis.cancel(); return; }
-    if (!queue.length) { stopTalking(); return; }
-    var u = new SpeechSynthesisUtterance(queue.shift());
-    u.lang = 'en-GB'; u.rate = 0.92;
-    u.onend = talkNext; u.onerror = stopTalking;
-    window.speechSynthesis.speak(u);
+  // Read aloud. Every sentence has a recorded clip in lesson-audio/ancient-egypt, named after a code made from its
+  // words. A sentence with no clip (or no connection) falls back to the voice on the device.
+  var CLIPS = '000qx5y 004dclr 004iqj3 00815mx 00eagwh 00mdamg 00nboen 00q2jil 00zlll1 015cbw3 015re8h 01a9u40 01ab3js 01c2bia 01c4sk7 01db6on 01fdvyi 01il3yj 01kcgiv 01myovc 01ppqmh 01umq98 01w6t8t 020cg60 0238d9h 025j9dr 026ftvv 0278ocq 02df0jf 02g3l27 02itkjj 02l411t 02qk9ql 030dfcm 032k935 0334ha7 033cwbh 034wkhu 036nhch 03dr4xn 03f90qf 03hjde1 03kgtnz 03m5rbx 03o4jn1 03s6t2w 03tmah6 03u51pu 03vchwm 03vslwz 03x3bud 0431epp 043fyo1 044eksc 048blog 04bz77i 04hsxf5 04idije 04j2he6 04lyxcp 04ph94p 04w3b7w 04xa14p 04ygpuz 04ztcjt 050jsv6 053j5ls 0556w7s 057a87h 05fr39g 05mg527 05otcdd 05pn6z3 05qvd02 05uw8e4 060978c 064qq79 065x4zw 06dkvgg 06dn4f5 06gnasb 06jbg6p 06lba9r 06ms46r 06oi3s5 06op3aw 06op51o 06pfxjo 06q1ny9 06rm4kp 06tnl31 06v6psf 06vnzbw 06xk2ue 071ay9j 0720lsn 0738ltc 075amb1 075sd11 0764jd0 07cwuvg 07f5iuj 07jh34p 07lm3ec 07qqsne 07uvczi 07v6zka 07xh1fb 082dths 083vfz7 0855cvy 089372k 089mbrx 08enluz 08mkw0c 08mnzwt 08noomb 08nx8wj 08r0yhd 08r9pis 08to8sj 08tqych 08yeeq8 093m76z 09773k5 09alp7e 09cxtnw 09gpy4g 09gvosm 09i6k3b 09jb1dx 09jhoaz 09nr8on 09p7h90 09qf7gt 09r2th7 09roky4 09x2am2 09z8r6e 09zox54 09zue5s 0a3gvox 0a7jmr1 0a7un0c 0actpyz 0ad5tyi 0ade1kp 0ah16zm 0aihxvz 0aledi3 0alvxhy 0am9jq1 0amjehz 0amnkbk 0amuyvj 0arokfz 0as02a9 0at3k0t 0at7fvj 0atkmxq 0atn8s6 0b2g9lo 0b39t7r 0b743q7 0bbw2ey 0bgcthp 0bj9b5j 0bqmhje 0brombv 0bv2ny2 0bvr4vt 0bzhzp6 0c38dx7 0c5q9qq 0c88bet 0cc041x 0cdlwmh 0cdx7a5 0cqixsl 0cy3z7w 0d0ap5w 0d0orad 0d2evo0 0d2hvgs 0d4ass8 0d60irm 0d9q15i 0dby8y8 0dgk10w 0dhg0xp 0dlxun7 0dr2ctm 0dugdgp 0duge39 0dwja3m 0e0p4ra 0e0r4w4 0e408rz 0e572iz 0e7osxa 0ebnke3 0ec1hdf 0eezxbt 0efwnq4 0ehqk8i 0ei0nex 0ekec46 0ena0h3 0etglvk 0ewvkkb 0eyixce 0ezvv42 0f2ghee 0f60mul 0f9vgt1 0fikqnz 0flumbx 0fmcksr 0fpb8kh 0ftnay7 0fzyvvh 0g68lu7 0ge37xx 0gg0lyz 0giahmy 0gj6i5h 0gl4opc 0grq505 0gs8qr3 0gsaedu 0gsf4uh 0gt6fw8 0gyq1v3 0h2en1y 0ha7hzw 0hgjbjd 0hjzmvd 0hncj3v 0hnoyt4 0hrp6tt 0ht98kw 0i623dc 0ibe1mm 0ic33x5 0idz9y8 0ie4isl 0if5o2z 0ifcfpc 0igchaj 0iknw4t 0im4m1g 0inlwn5 0ipdlly 0iq1ux4 0irjfgb 0iv7r8x 0ix2409 0j1qcwc 0j1vuvo 0j5nyyw 0j8xaw7 0jci6c1 0jgqyng 0jhix0m 0jhiz76 0ji1rks 0jj2s2a 0jp4oof 0jres9f 0k1arxn 0k2s13o 0k3wqjt 0k60vk1 0k7lmg5 0k87iao 0k9irvj 0kc6hv9 0kdmz8i 0kgiqme 0kljrpy 0kmypby 0kpryun 0kqjgxc 0ksxv6u 0ktsuz6 0ku341w 0kuv8qm 0kvtkwa 0kyyalq 0kz0hat 0kzsczb 0l1va31 0l35m9m 0l3shlr 0ldtf1m 0ldyvfk 0le1cvh 0le6lt0 0lqhhov 0ltbyq8 0ltcgv2 0ltsdhc 0luvk4n 0lvpvw9 0lxu4gy 0lytz2o 0m0q1b6 0m4e9yx 0m50xyg 0m7jc0m 0m7m852 0m7tq5x 0md120l 0mftwam 0mh338c 0mhtbuw 0mit6gm 0mkz7es 0ml219y 0mlkg0l 0mlpcag 0mn8k9e 0mpe1lw 0mrsxjv 0my37u2 0n1etev 0n1ru80 0n8lp8p 0nid4jk 0nk0plj 0np5mxm 0npv7mn 0nslh8k 0nxhx5z 0o3ysl5 0oc8bm7 0oe1q6k 0oe2cka 0oi0wzg 0oken8w 0okozzi 0osko2q 0osse0l 0oue8xv 0ovaanz 0oxp968 0oydyjr 0ozyvil 0p3luzx 0p4dumu 0p4vofu 0p4zaov 0p6fip6 0p6slsu 0p8c5qi 0p8xxnp 0p9jcv1 0pa45hz 0paghro 0pbxrp6 0pck67h 0pex2b9 0pi92a8 0pj7jjy 0pk29q4 0pod20s 0pp4rw5 0pqm0nk 0pqyk9l 0prlymm 0pv37z2 0pxdroz 0pycnpr 0q43rvb 0q8c9eq 0q8ky63 0qekd2k 0qh06nc 0qibv3p 0qkyw9c 0qlx7km 0qm1kkf 0qurg0w 0qv0qro 0qvo8cj 0qwu01w 0r90oai 0rbccnc 0rcao6m 0rfa6om 0rfxx10 0rhy9u5 0rma9vl 0rmtja8 0rojuuz 0rs419h 0rtj40y 0ruf013 0ry04u4 0s4nshv 0sead26 0seppb4 0spev3n 0srp9br 0stw7jq 0swqh44 0syj5xs 0t11bxu 0t2tl0m 0t8z5mt 0tchgyy 0te2llt 0tjd7ns 0tmmzbx 0tn0geo 0toy9d5 0tr9ut7 0tzwqe8 0u381gz 0u497er 0u6ugjy 0ucg4hq 0uewk4c 0uip19q 0ul4s8f 0umlmzd 0un78ux 0uogluh 0up5ec9 0uw7wps 0uz17t4 0v6i869 0vab606 0vdcm7o 0vewofr 0vm5h2e 0vq19q2 0vvhpxc 0vxn3od 0w1byoy 0w2dk19 0wa149o 0we9fjk 0wittd1 0wiwtqn 0wknkw7 0wkqq0f 0wltaps 0wm33bx 0wmzdlv 0wpryp8 0wst694 0x0sy9g 0x6bo3d 0x6xm19 0x7bs1w 0xbvw4u 0xdb2z0 0xg4934 0xlg8k0 0xpwvdi 0xw4n7v 0xzqd9h 0y0pzmq 0y1lnim 0y35wes 0y6umcq 0yay6ln 0ydnzc0 0ye0g5z 0yhp0er 0yi05je 0ypz1gz 0yqskk6 0yqxg1a 0yu1rob 0yugkzr 0yuh2pw 0z23nsw 0z62ljx 0z8xuz7 0z959iq 0zbvyai 0zec0px 0zja7bd 0zjjqbm 0zphl00 0zr7hc1 0zujkg3 0zutsfa 0zvteip 101ei6n 1090ld7 10e5bjq 10fsyw4 10pjb3v 10rgyxz 10ruhus 10zg8e8 1124n05 1131e96 11fsl86 11hy2st 11lpihq 11ml699 11r3g5q 11rsv27 11ti9a8 11w9qp0 11yhz35 11zydnz 123huz7 12dhgo6 12i6gm3 12icxf7 12pj6j3 12rp0oe 12t1woo 12talcm 12wk4wt 12xpkul 12yojrw 12zt4aw 1375tr7 138lma7 138sh4w 13ache0 13akfnn 13bev1b 13f3lze 13htw43 13mywuf 13ojgtt 13qdkz7 13r57u4 13s6c7v 13zzo2u 143gtya 144mzdw 144zz15 146r90i 147546a 147ng84 149xkia 14by8m1 14dcqi3 14eealz 14hwpb5 14tirlv 14y0ebq 14zg2y4 150wzkk 151b6vk 151tszs 1547b2l 155cqnx 15aof93 15e1a5q 15eyey0 15fmw4a 15kgorp 15n3x62 15oq4s3 15py1li 15sa2of 15vdylq 15w8384 15xrljf 168hwxq 16ae1ub 16c8n5p 16djrdv 16gc1qr 16jo7jy 16juz50 16k0dlb 172abfe 172iadm 1761l19 17f4lbf 17fi78g 17ha22d 17htqp8 17k4h28 17t2m2g 17vuve8 17z645e 1837wd1 1853q9l 185skii 18bniqq 18gxxvb 18hwng2 18jv5u1 18kflms 18ocp6g 18qeb01 18s77qd 18yth6f 190v9ml 195vgyr 1979eex 198g5ii 19909it 199lcit 199ryjj 19hlj8v 19ik25y 19js235 19lhp1i 19oso1h 19r0u56 19ry4mw 19vjmfk 19x310r 1a8cwbm 1a916of 1a9xs03 1ac1ecl 1aflflc 1agfl0j 1aldxik 1amismu 1anikqf 1az0goe 1azjt7h 1b0co9n 1baq1mp 1bemch9 1bid4jy 1bptvsg 1bw0uwk 1c15z7j 1c28k7f 1c3li7i 1ccs2uu 1cgbpwj 1cjrscc 1cjy07s 1ck537l 1ctn4we 1cuwblx 1cvlqdm 1cwyjs0 1d04a41 1d5a9es 1d6cdls 1d7cpq3 1d9o9k4 1datk1g 1dd1jk4 1dero4n 1dfn8rv 1dfoqac 1dgyl0b 1dh6aci 1dhn901 1dj7jx9 1dll8jn 1dlzny2 1dn94dj 1do0xxm 1dpv9ud 1drwrmk 1dt4m3v 1dvbdp6 1dvuf63 1dx623n 1dxoxag 1dxsuo4 1e4qmiy 1eemsov 1ejq15i 1en4kex 1eppbmt 1er7l76 1erswoi 1f48g3s 1f8vyrr 1f8wnu1 1ffflxm 1fhy74h 1fs0nzk 1fst657 1fst73q 1ft4rwp 1ftnhmu 1fuc2yi 1fwxc7m 1g2lt57 1g40vrx 1g6ugxx 1gbim17 1geqezd 1gfn8xo 1grz33w 1gsszph 1gu6uhi 1h2170x 1h43uov 1h4vmlg 1h7udzn 1h82vwq 1h8kf4u 1hagg3d 1hbd7hv 1hdqefd 1hdzx5h 1hlg3f9 1hlp7eg 1hmupq0 1honvgu 1htd2th 1hx0vna 1i019ci 1i4djyf 1i677am 1i6bnba 1i71ak2 1i7x76u 1iaoe4o 1ice0p0 1idzat5 1ih01i6 1ihdv84 1ihpui6 1iok7u7 1iolunn 1is5w0c 1j1i1hf 1j1ixzt 1j2vm5q 1j56roi 1j9z4lg 1jhbjwk 1jnem02 1jtiel0 1jtzvbw 1jvuqw5 1jw5n81 1k79bmd 1kb62lg 1kdbi1q 1kecq36 1ken85m 1kna32c 1kqabj6 1kw0pvg 1l836gt 1l8onjp 1lj0lng 1m2j00x 1m74hkt 1m863l8 1mcgp1e 1mg86qf 1mgkaj3 1mhfuwv 1mizjfb 1mp17zk 1my9hq4 1n443te 1n6ua62 1nbc1tl 1nbku8w 1nop5mf 1noxxhn 1nqphah 1nqr6s0 1nu2k5g 1nua510 1nw3pf9 1nxt5z3 1ny7h8l 1o3lka8 1o7hstw 1ob46gl 1odk308 1ojz7o2 1omp043 1osk6yt 1oyb94e 1ozw6uf 1p2cw5e 1pd1b3v 1peh38s 1pekh3z 1pf855p 1pku93x 1plmiqb 1pno1pt 1pqbfek 1pr0yb5 1py59ot 1pzhiz3 1q0j1xx 1q728to 1q7elvx 1q7po5n 1q81kea 1q91qhn 1qat9lt 1qc1j22 1qi5t72 1qm8qd5 1qnmgdr 1qo51rd 1qo83mf 1qoh47p 1qp7rlc 1qx8a01 1qyuyln 1r030en 1r1o7ac 1r5mhkk 1rayhn7 1rctb0r 1reu44n 1rg9a6b 1rh4oqt 1ri8xe6 1rjn3fq 1rmgbl7 1rqlrqj 1ry9sv8 1rzw24g 1s4urpx 1s6r7dq 1s70x72 1sa0c0p 1scyjtb 1sjj33t 1snqf8l 1sp801n 1sqg9t6 1ssdgcd 1ssp8vb 1sx82n3 1syakyc 1t3esp6 1t4vbba 1t5blnt 1t5rcun 1t8vi9d 1tagiue 1tbobpp 1tbtqm7 1tip3xd 1tjjimv 1tl9v7d 1tnt21v 1tnztkd 1topno6 1tsxv04 1tzn4rq 1tznrmq 1tzwv4i 1u35zsd 1u5vhfc 1u8e810 1ub1c5u 1umid6v 1un4ckl 1unupsh 1upvyav 1uq4pnf 1uqdf5y 1use1fg 1usmu8t 1ut6ryj 1uz9chr 1v299f4 1v2pq7a 1v3zge5 1v3ztcd 1v5xewd 1v8km50 1vfty3q 1vlj118 1vo2ob3 1vq3cg7 1vrpmi9 1vskdqr 1vy6iou 1vytuu4 1w07ch5 1w0gmpv 1w5ln5w 1w9zh0m 1wavbx5 1wcmyzc 1weoyn2 1weydo3 1wmqyq8 1wpb8ph 1wsetd3 1x3d190 1x4bek3 1x6yuca 1xc5119 1xhc0gt 1xj8t4m 1xnx8tq 1xo32rh 1xt59gh 1xwtvj9 1xx31yc 1xxinbj 1xz7z4t 1y1d2si 1y286u9 1y6ld7n 1ycfa1d 1ygk6zr 1ynthua 1ynwaqo 1yo5krj 1ypwi6k 1yrg1sq 1yrvqkf 1ysdot3 1ywtmqa 1yymmth', CLIP_DIR = 'lesson-audio/ancient-egypt/';
+  var synth = window.SpeechSynthesisUtterance ? window.speechSynthesis : null;
+  var talking = false, queue = [], talkRun = 0, talkTimer = null, talkNow = null, spoke = false, player = null, ahead = null;
+  function clipCode(t) {
+    var h = 2166136261;
+    t = t.toLowerCase().replace(/[^a-z0-9\u00C0-\u024F?!]+/g, ' ').trim();
+    for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return ('000000' + (h >>> 0).toString(36)).slice(-7);
   }
-  if (!('speechSynthesis' in window) || !window.SpeechSynthesisUtterance) $('ae-say').hidden = true;
+  function hasClip(t) { return CLIPS.indexOf(clipCode(t)) >= 0; }
+  function clipUrl(t) { return CLIP_DIR + clipCode(t) + '.mp3'; }
+  function talkLines() {
+    var sec = all('[data-s="' + current + '"]')[0], lines = [];
+    all('h2,h3,p,li,figcaption,.ae-say,.ae-think,.ae-flip.on,.ae-person,.ae-secret.open,.ae-sides strong,#ae-bio h4,.ae-vs h4,.ae-vs strong,.ae-vs div,#ae-steps .ae-chip,.ae-deed .ae-chip,.ae-opt', sec)
+      .filter(function(e) { return e.offsetParent !== null && !e.parentNode.closest('.ae-think,.ae-say,.ae-secret,button'); })
+      .forEach(function(e) {
+        // innerText leaves out answers that are still hidden
+        e.innerText.replace(/[\u{1F000}-\u{1FFFF}\u2300-\u23FF\u2600-\u27BF\uFE0F]/gu, '\n').replace(/^(\d+)\. /, '$1: ').replace(/( of \d+:|Try again:|might say:|Who am I\?) /g, '$1\n').split(/\n+/).forEach(function(part) {
+          part = part.replace(/\s+/g, ' ').trim();
+          lines = lines.concat(part.match(/.+?(?:[.!?]+[”’)]*(?=\s|$)|$)/g) || []);
+        });
+      });
+    return lines.map(function(t) { return t.trim(); }).filter(function(t) { return /[a-z0-9]/i.test(t); });
+  }
+  root.talkLines = talkLines; root.clipCode = clipCode;
+  function endTalk() {
+    talkRun++; clearInterval(talkTimer); queue = []; talkNow = null;
+    if (player) player.pause();
+    if (spoke && synth) synth.cancel();
+    talking = spoke = false;
+  }
+  function stopTalking() { endTalk(); $('ae-say').textContent = '🔊 Read to me'; }
+  function talkFailed() { stopTalking(); toast('Reading aloud did not work. Check the sound and the internet, then try again.'); }
+  function talkNext(run) {
+    if (run !== talkRun) return;
+    clearInterval(talkTimer);
+    if (!document.body.contains(root)) { endTalk(); return; }
+    if (!queue.length) { stopTalking(); return; }
+    var text = queue.shift();
+    if (hasClip(text)) talkClip(run, text); else talkSay(run, text, false);
+  }
+  function talkClip(run, text) {
+    var done = false;
+    function live() { return !done && run === talkRun; }
+    function fail() { if (live()) { done = true; talkSay(run, text, false); } }
+    // One player is reused, because an iPad only lets a player carry on by itself once a tap has started it.
+    if (!player) player = new Audio();
+    player.onended = function() { if (live()) { done = true; setTimeout(function() { talkNext(run); }, 180); } };
+    player.onerror = fail;
+    player.src = clipUrl(text);
+    var p = player.play();
+    if (p && p.catch) p.catch(fail);
+    // Give up on a clip that makes no progress for 8 seconds
+    var last = -1, stuck = 0;
+    clearInterval(talkTimer);
+    talkTimer = setInterval(function() {
+      if (!live()) return;
+      if (player.currentTime !== last) { last = player.currentTime; stuck = 0; } else if (++stuck >= 16) { player.pause(); fail(); }
+    }, 500);
+    var next = queue.filter(hasClip)[0];
+    if (next) { ahead = new Audio(); ahead.preload = 'auto'; ahead.src = clipUrl(next); }
+  }
+  function talkVoice() {
+    var v = (synth.getVoices() || []).filter(function(x) { return /^en/i.test(x.lang); });
+    function best(re) { var m = v.filter(function(x) { return re.test(x.lang); }); return m.filter(function(x) { return x.localService; })[0] || m[0]; }
+    return best(/^en[-_]GB/i) || best(/^en/i) || null;
+  }
+  function talkSay(run, text, retry) {
+    if (run !== talkRun) return;
+    if (!synth) { talkFailed(); return; }
+    var u = talkNow = new SpeechSynthesisUtterance(text), started = false, quiet = 0, done = false;
+    var voice = retry ? null : talkVoice();
+    if (voice) { u.voice = voice; u.lang = voice.lang; } else if (!retry) u.lang = 'en-GB';
+    u.rate = 0.92; spoke = true;
+    function live() { return !done && run === talkRun; }
+    function next() { if (live()) { done = true; talkNext(run); } }
+    function fail() {
+      if (!live()) return;
+      done = true; clearInterval(talkTimer);
+      if (retry) { talkFailed(); return; }
+      synth.cancel();
+      setTimeout(function() { talkSay(run, text, true); }, 150);
+    }
+    u.onstart = function() { started = true; quiet = 0; };
+    u.onend = next; u.onerror = fail;
+    synth.resume();
+    synth.speak(u);
+    clearInterval(talkTimer);
+    talkTimer = setInterval(function() {
+      if (!live()) return;
+      if (synth.paused) synth.resume();
+      if (started && (synth.speaking || synth.pending)) { quiet = 0; return; }
+      quiet++;
+      if (started && quiet >= 3) next();
+      else if (!started && quiet >= (synth.speaking ? 16 : 8)) fail();
+    }, 500);
+  }
   on($('ae-say'), 'click', function() {
     if (talking) { stopTalking(); return; }
-    var sec = all('[data-s="' + current + '"]')[0];
-    queue = all('h2,h3,p,figcaption,.ae-say,.ae-think', sec).filter(function(e) { return e.offsetParent !== null && !e.parentNode.closest('.ae-think,.ae-debate button'); })
-      .map(function(e) { return e.textContent.replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF\uFE0F]/gu, ' ').trim(); }).filter(Boolean);
-    talking = true; this.textContent = '⏹ Stop reading'; talkNext();
+    queue = talkLines();
+    if (!queue.length) return;
+    talking = true; this.textContent = '⏹ Stop reading';
+    talkNext(++talkRun);
   });
-  var watch = setInterval(function() { if (!document.body.contains(root)) { clearInterval(watch); if (talking) { queue = []; talking = false; window.speechSynthesis.cancel(); } } }, 700);
+  var watch = setInterval(function() { if (!document.body.contains(root)) { clearInterval(watch); endTalk(); } }, 700);
 
   // Secrets
   function toast(t) { var el = $('ae-toast'); el.textContent = t; el.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(function() { el.hidden = true; }, 3200); }

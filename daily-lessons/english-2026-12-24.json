@@ -1,0 +1,81 @@
+{
+ "id": "english-2026-12-24",
+ "title": "Joining Words: Conjunctions",
+ "icon": "🔗",
+ "subject": "English",
+ "date": "2026-12-24",
+ "desc": "Learn how little joining words link ideas and make sentences richer.",
+ "subtitle": "Because, when, if and although: tiny words with big jobs",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "conjunctions",
+  "joining words",
+  "because",
+  "although",
+  "sentences",
+  "grammar",
+  "clauses"
+ ],
+ "visual": "🔗📝",
+ "intro": {
+  "heading": "Words that join",
+  "text": "A conjunction is a word that joins two ideas together. Today you will meet and, but, so, because, when, if and although, and learn how each one changes what a sentence means."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "Here are two short sentences: 'I took my umbrella.' 'It was raining.' Which small word could join them so the reader knows WHY you took the umbrella?",
+  "reveal": "Because. 'I took my umbrella because it was raining.' The word because gives the reason."
+ },
+ "steps": [
+  {
+   "heading": "1. And, but, so",
+   "text": "These three are the easy joiners. **And** adds an idea: 'I packed my bag and put on my coat.' **But** shows a change: 'I wanted to play, but it was dark.' **So** shows a result: 'It was dark, so we went inside.'"
+  },
+  {
+   "heading": "2. Because gives a reason",
+   "text": "**Because** answers the question why. 'Alannah wore wellies because the path was muddy.' You can also start with it: 'Because the path was muddy, Alannah wore wellies.' When it comes first, put a comma after the first part."
+  },
+  {
+   "heading": "3. When and if",
+   "text": "**When** is about time: 'When the bell rings, we line up.' **If** is about a possibility: 'If it snows tomorrow, we will build a snowman.' Notice that the snowman only happens if the snow comes. The little word sets the condition."
+  },
+  {
+   "heading": "4. Stretch: although",
+   "text": "**Although** joins two ideas that seem to pull against each other. 'Although it was cold, we had a lovely walk.' You never use but as well in the same sentence. Say 'Although it was cold, we had a lovely walk', not 'Although it was cold, but we had a lovely walk'."
+  }
+ ],
+ "words": [
+  {
+   "word": "conjunction",
+   "meaning": "A word that joins two parts of a sentence together."
+  },
+  {
+   "word": "clause",
+   "meaning": "A group of words with a verb in it, like 'the dog barked'."
+  },
+  {
+   "word": "subordinating",
+   "meaning": "A joining word such as because, when, if or although that begins a clause which depends on the main one."
+  },
+  {
+   "word": "comma",
+   "meaning": "A punctuation mark (,) that gives a small pause, often after a clause that starts a sentence."
+  }
+ ],
+ "think": [
+  {
+   "q": "Which joining word fits? 'I love swimming, ___ I am not allowed in the sea alone.'",
+   "a": "But. It shows a change of direction after the first idea."
+  },
+  {
+   "q": "Join these with because: 'The picnic was cancelled.' 'It poured with rain.'",
+   "a": "The picnic was cancelled because it poured with rain. (Or: Because it poured with rain, the picnic was cancelled.)"
+  },
+  {
+   "q": "Stretch: Write a sentence about your favourite food using although.",
+   "a": "Any correct sentence works, for example: Although I was full, I had one more slice of pizza. Check that it has a comma after the first part and no but."
+  }
+ ],
+ "closing": "Brilliant joining! Time to try the English questions!"
+}

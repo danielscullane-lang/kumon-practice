@@ -1,0 +1,82 @@
+{
+ "id": "humanities-2026-12-25",
+ "title": "Hadrian's Wall: A Roman Border",
+ "icon": "🧱",
+ "subject": "Humanities",
+ "date": "2026-12-25",
+ "desc": "Find out why Roman soldiers built a huge stone wall across northern England.",
+ "subtitle": "Walking along the wall with a Roman soldier",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "romans",
+  "hadrian",
+  "wall",
+  "history",
+  "britain",
+  "england",
+  "soldiers",
+  "border"
+ ],
+ "visual": "🧱🏛️🚶",
+ "intro": {
+  "heading": "A wall across the country",
+  "text": "Almost 1,900 years ago, Roman soldiers built a long wall across the north of England. Today you can still walk beside it. Let us find out who built it, why, and how the soldiers kept watch."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "A Roman soldier counted his paces. One pace was two steps, left then right. A Roman mile was 1,000 paces. How many steps did he take to walk one Roman mile?",
+  "reveal": "2,000 steps. Two steps in each pace, and 1,000 paces in a mile. The word mile comes from the Latin words for a thousand paces."
+ },
+ "steps": [
+  {
+   "heading": "1. Who built it and when?",
+   "text": "The Roman Empire controlled much of Britain. Emperor **Hadrian** visited Britain around AD 122, and building work on the wall began at about that time. Roman soldiers did the building, not slaves or farmers. The wall marked the northern edge of the Roman part of Britain."
+  },
+  {
+   "heading": "2. How long is it?",
+   "text": "The wall runs for about 73 miles, which is around 118 kilometres. It stretches from Wallsend, near Newcastle, on the east coast to Bowness-on-Solway on the west coast. In the east it was built of stone. In the west it began as turf and was later rebuilt in stone."
+  },
+  {
+   "heading": "3. Forts and milecastles",
+   "text": "Every Roman mile along the wall there was a small gatehouse called a **milecastle**. Soldiers lived there and checked people crossing the border. Bigger **forts**, such as Housesteads, held hundreds of soldiers. Between the milecastles stood lookout towers called turrets, so someone was always watching."
+  },
+  {
+   "heading": "4. Stretch: a living border",
+   "text": "The wall was a place where people travelled, traded and lived, not just a barrier. Near it, at Vindolanda, archaeologists found thin wooden writing leaves with ink messages from Roman times. One is an invitation to a birthday party. Today the wall is a World Heritage Site, which means the world agrees it must be protected."
+  }
+ ],
+ "words": [
+  {
+   "word": "frontier",
+   "meaning": "the edge of a country or area, where one land meets another"
+  },
+  {
+   "word": "emperor",
+   "meaning": "the ruler of a large empire"
+  },
+  {
+   "word": "milecastle",
+   "meaning": "a small Roman gatehouse built every Roman mile along the wall"
+  },
+  {
+   "word": "fort",
+   "meaning": "a strong building where soldiers live and keep guard"
+  }
+ ],
+ "think": [
+  {
+   "q": "Which emperor is the wall named after?",
+   "a": "Hadrian."
+  },
+  {
+   "q": "Why might the Romans have put a lookout turret between each pair of milecastles?",
+   "a": "So that guards could see further along the border and spot trouble early. Any sensible reason about watching and warning is a good answer."
+  },
+  {
+   "q": "Stretch: The wall was planned as 80 Roman miles long, with a milecastle at each mile. How many paces is 80 Roman miles?",
+   "a": "80,000 paces, because 80 times 1,000 is 80,000. That is 160,000 steps."
+  }
+ ],
+ "closing": "Time to try the Humanities questions!"
+}

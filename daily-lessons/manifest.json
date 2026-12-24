@@ -1,5 +1,23 @@
 [
  {
+  "id": "humanities-2026-12-25",
+  "title": "Hadrian's Wall: A Roman Border",
+  "icon": "🧱",
+  "subject": "Humanities",
+  "date": "2026-12-25",
+  "desc": "Find out why Roman soldiers built a huge stone wall across northern England.",
+  "tags": [
+   "romans",
+   "hadrian",
+   "wall",
+   "history",
+   "britain",
+   "england",
+   "soldiers",
+   "border"
+  ]
+ },
+ {
   "id": "english-2026-12-24",
   "title": "Joining Words: Conjunctions",
   "icon": "🔗",

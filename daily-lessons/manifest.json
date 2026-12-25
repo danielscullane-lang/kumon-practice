@@ -1,5 +1,23 @@
 [
  {
+  "id": "computing-2026-12-26",
+  "title": "Loops: Doing Things Again",
+  "icon": "🔁",
+  "subject": "Computing",
+  "date": "2026-12-26",
+  "desc": "Learn how a loop lets a computer repeat steps without writing them out again and again.",
+  "tags": [
+   "loop",
+   "repeat",
+   "programming",
+   "code",
+   "count",
+   "instructions",
+   "scratch",
+   "bug"
+  ]
+ },
+ {
   "id": "humanities-2026-12-25",
   "title": "Hadrian's Wall: A Roman Border",
   "icon": "🧱",

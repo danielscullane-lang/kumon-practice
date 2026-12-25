@@ -1,0 +1,82 @@
+{
+ "id": "computing-2026-12-26",
+ "title": "Loops: Doing Things Again",
+ "icon": "🔁",
+ "subject": "Computing",
+ "date": "2026-12-26",
+ "desc": "Learn how a loop lets a computer repeat steps without writing them out again and again.",
+ "subtitle": "How computers repeat things without getting bored",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "loop",
+  "repeat",
+  "programming",
+  "code",
+  "count",
+  "instructions",
+  "scratch",
+  "bug"
+ ],
+ "visual": "🔁🖥️",
+ "intro": {
+  "heading": "Say it once, do it many times",
+  "text": "Imagine telling a robot to clap ten times. You could write the word clap ten times, or you could write it once and say repeat 10. That shortcut is called a **loop**, and today you will learn how it works."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "A robot must draw a square. Each side needs the same two steps: move forward, then turn right. How many times must the robot do those two steps?",
+  "reveal": "Four times, because a square has four sides. So the program can say repeat 4: move forward, turn right."
+ },
+ "steps": [
+  {
+   "heading": "1. What is a loop?",
+   "text": "A **loop** is a set of instructions that a computer does again and again. It saves time because the programmer writes the steps once. The computer does the hard work of repeating them."
+  },
+  {
+   "heading": "2. Counting loops",
+   "text": "Some loops repeat a set number of times, like repeat 4 for the square. The computer keeps count for you. When the count reaches 4, it stops and moves on to the next instruction in the program."
+  },
+  {
+   "heading": "3. Loops in daily life",
+   "text": "You already use loops. Brushing your teeth means moving the brush back and forth again and again. Skipping with a rope is a loop too: jump, swing, jump, swing, until you decide to stop."
+  },
+  {
+   "heading": "4. Stretch: loops that wait",
+   "text": "Some loops do not have a number. They say repeat until something happens, such as repeat walking until you reach the door. The computer checks each time round. If the loop never has a way to stop, it is called an **infinite loop**."
+  }
+ ],
+ "words": [
+  {
+   "word": "loop",
+   "meaning": "A set of instructions that is repeated."
+  },
+  {
+   "word": "repeat",
+   "meaning": "To do something again."
+  },
+  {
+   "word": "infinite loop",
+   "meaning": "A loop that never stops."
+  },
+  {
+   "word": "program",
+   "meaning": "A list of instructions for a computer to follow."
+  }
+ ],
+ "think": [
+  {
+   "q": "A robot must jump 5 times. Which is shorter: writing jump five times, or repeat 5: jump?",
+   "a": "Repeat 5: jump is shorter, and it is easier to change later."
+  },
+  {
+   "q": "Think of one thing you do every day that is a loop.",
+   "a": "Any repeated action works, such as stirring a cake mix, climbing stairs one step at a time or brushing your hair."
+  },
+  {
+   "q": "Stretch: a program says repeat until the light is green: wait. What happens if the light is never green?",
+   "a": "The robot waits forever, because the loop never gets a reason to stop. That is an infinite loop."
+  }
+ ],
+ "closing": "Time to try the Computing questions!"
+}

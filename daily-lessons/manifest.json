@@ -1,5 +1,24 @@
 [
  {
+  "id": "french-2026-12-27",
+  "title": "My Family in French",
+  "icon": "👨‍👩‍👧",
+  "subject": "French",
+  "date": "2026-12-27",
+  "desc": "Learn the French words for family members and how to say who is in your family.",
+  "tags": [
+   "french",
+   "family",
+   "la famille",
+   "mon",
+   "ma",
+   "mother",
+   "father",
+   "sister",
+   "brother"
+  ]
+ },
+ {
   "id": "computing-2026-12-26",
   "title": "Loops: Doing Things Again",
   "icon": "🔁",

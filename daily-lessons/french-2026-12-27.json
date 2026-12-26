@@ -1,0 +1,83 @@
+{
+ "id": "french-2026-12-27",
+ "title": "My Family in French",
+ "icon": "👨‍👩‍👧",
+ "subject": "French",
+ "date": "2026-12-27",
+ "desc": "Learn the French words for family members and how to say who is in your family.",
+ "subtitle": "La famille: mon frère, ma sœur and more",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "french",
+  "family",
+  "la famille",
+  "mon",
+  "ma",
+  "mother",
+  "father",
+  "sister",
+  "brother"
+ ],
+ "visual": "👩👨👧👦",
+ "intro": {
+  "heading": "Meet la famille",
+  "text": "In French, your family is called **la famille**. Today you will learn the words for the people at home and how to say who is in your family. By the end you can introduce them to a French friend."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "In English we say my mum and my dad, and the word my never changes. In French the word for my changes depending on the person. Why might that be?",
+  "reveal": "French words for things and people are either masculine or feminine, and small words like my change to match them. So you say mon for a masculine word and ma for a feminine one."
+ },
+ "steps": [
+  {
+   "heading": "1. The main family words",
+   "text": "Mother is **la mère** and father is **le père**. A brother is **un frère** and a sister is **une sœur**. Grandmother is **la grand-mère** and grandfather is **le grand-père**. Notice that mère, père and frère all have a little accent on the first e."
+  },
+  {
+   "heading": "2. Saying my",
+   "text": "For a masculine word, use **mon**: **mon père**, **mon frère**, **mon grand-père**. For a feminine word, use **ma**: **ma mère**, **ma sœur**, **ma grand-mère**. If you mean more than one, use **mes**: **mes frères** means my brothers."
+  },
+  {
+   "heading": "3. Saying who is in your family",
+   "text": "To say you have someone, use **J'ai**, which means I have. **J'ai un frère** means I have a brother. **J'ai une sœur** means I have a sister. For more than one, add a number: **J'ai deux sœurs** means I have two sisters. To say you have no brothers, say **Je n'ai pas de frère**."
+  },
+  {
+   "heading": "4. Stretch: a tricky rule",
+   "text": "A friend who is a girl is **une amie**, and you might expect **ma amie**. But amie starts with a vowel, and saying ma then a makes a clumsy sound. So French uses **mon amie** even though amie is feminine. The same happens with **mon école**, which means my school."
+  }
+ ],
+ "words": [
+  {
+   "word": "la famille",
+   "meaning": "the family"
+  },
+  {
+   "word": "la mère",
+   "meaning": "the mother"
+  },
+  {
+   "word": "le frère",
+   "meaning": "the brother"
+  },
+  {
+   "word": "la sœur",
+   "meaning": "the sister"
+  }
+ ],
+ "think": [
+  {
+   "q": "How do you say my mother in French?",
+   "a": "Ma mère, because mère is feminine."
+  },
+  {
+   "q": "What does J'ai deux frères mean?",
+   "a": "I have two brothers."
+  },
+  {
+   "q": "Stretch: Which is right for my school, ma école or mon école? Why?",
+   "a": "Mon école. École is feminine, but it starts with a vowel, so French uses mon to make it easier to say."
+  }
+ ],
+ "closing": "Bravo! Time to try the French questions!"
+}

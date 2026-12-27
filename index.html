@@ -5137,6 +5137,14 @@ var DEEP_LESSONS = [
     tags: ['humanities', 'history', 'ancient egypt', 'pyramids', 'pharaohs', 'hieroglyphs', 'mummies', 'nile', 'slavery', 'greeks', 'romans', 'vikings', 'persians', 'maya', 'map']
   },
   {
+    id: 'human-rights',
+    title: 'Rights in Action: Human Rights in Britain and Ireland',
+    icon: '\u2696\uFE0F',
+    subject: 'Humanities',
+    desc: 'Play, sort, match and debate your way through how human rights grew, and how homes, schools and courts protect them',
+    tags: ['humanities', 'human rights', 'children\'s rights', 'history', 'britain', 'ireland', 'law', 'fairness', 'equality', 'school council', 'UNCRC', 'democracy', 'county clare']
+  },
+  {
     id: 'bottle-to-bag',
     title: 'Bottle to Bag: Recycling Adventure',
     icon: '\u267B\uFE0F',
@@ -13652,6 +13660,351 @@ LESSON_SCRIPT['spell-commonly-misspelled'] = function() {
   });
   show(0);
 };
+LESSON_CONTENT['human-rights'] = "<link href=\"https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap\" rel=\"stylesheet\"><div class=\"hr\" id=\"hr-root\">\n<div class=\"hr-head\"><div><div class=\"hr-h1\">⚖️ Rights in Action</div><div class=\"hr-sub\">How human rights grew, and how homes, schools and courts look after them</div></div><div class=\"hr-stars\" id=\"hr-stars\" aria-live=\"polite\">⭐ 0</div></div>\n<div class=\"hr-nav\"><div class=\"hr-dots\" id=\"hr-dots\" aria-hidden=\"true\"></div><button class=\"hr-next\" type=\"button\" id=\"hr-next\" disabled>Next ➤</button></div>\n\n<section class=\"hr-screen\" data-screen>\n<h2>Welcome, Rights Detective 🔍</h2>\n<p>A <strong>human right</strong> is something every person is owed just for being a person. You do not have to earn it. Let us test your instincts.</p>\n<div class=\"hr-game\" id=\"hr-g0\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Put history in order 🕰️</h2>\n<p>Tap the event you think came <strong>first</strong>. Then the next, and so on, all the way to the newest.</p>\n<div class=\"hr-game\" id=\"hr-g1\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Rights match-up 🃏</h2>\n<p>Flip two cards. Match each <strong>right</strong> with a real-life example.</p>\n<div class=\"hr-game\" id=\"hr-g2\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Who keeps rights safe? 🛡️</h2>\n<p>Rights are looked after by lots of people. Tap who does each job.</p>\n<div class=\"hr-game\" id=\"hr-g3\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>When rights clash ⚖️</h2>\n<p>Sometimes two good rights pull in different directions. Read both sides, then tip the scales.</p>\n<div class=\"hr-game\" id=\"hr-g4\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Never or limited? 🔐</h2>\n<p>A few rights can <strong>never</strong> be limited. Most others can be limited, but only fairly. Which is which?</p>\n<div class=\"hr-game\" id=\"hr-g5\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Britain and Ireland side by side 🇬🇧 🇮🇪</h2>\n<p>Tap each card to flip it and compare. Both countries signed the European Convention on Human Rights in 1950.</p>\n<div class=\"hr-game\" id=\"hr-g6\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Make a fair rule 🏫</h2>\n<p><strong>Problem:</strong> football takes over the whole playground at lunch, and some children have nowhere to play. Put the steps of a fair decision in order.</p>\n<div class=\"hr-game\" id=\"hr-g7\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>Quick-fire quiz ⚡</h2>\n<div class=\"hr-game\" id=\"hr-g8\"></div>\n</section>\n\n<section class=\"hr-screen\" data-screen hidden>\n<h2>You did it! 🎉</h2>\n<div class=\"hr-game\" id=\"hr-g9\"></div>\n</section>\n</div>\n";
+LESSON_STYLE['human-rights'] = ".hr{--navy:#1e3a8a;--navyd:#172554;--gold:#f59e0b;--sky:#e0ecff;--bg:#f4f7ff;--ink:#1e293b;--mut:#5b6678;--ok:#15803d;--okbg:#dcfce7;--bad:#b91c1c;--badbg:#fee2e2;--line:#c7d6f5;font-family:\"Nunito\",\"Segoe UI\",Arial,sans-serif;color:var(--ink);background:var(--bg);border-radius:16px;padding:6px;line-height:1.5;font-size:17px;width:100%;max-width:760px}\n.hr *{box-sizing:border-box}\n.hr [hidden]{display:none!important}\n.hr-head{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,var(--navy),#4f46e5);color:#fff;border-radius:14px;padding:12px 16px;margin-bottom:8px}\n.hr-h1{font-size:22px;font-weight:800}\n.hr-sub{font-size:13px;font-weight:700;opacity:.92;line-height:1.3}\n.hr-stars{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:4px 12px;font-weight:800;white-space:nowrap}\n.hr-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}\n.hr-dots{display:flex;gap:6px;flex-wrap:wrap}\n.hr-dot{width:11px;height:11px;border-radius:50%;background:var(--line)}\n.hr-dot.active{background:var(--navy);transform:scale(1.3)}\n.hr-dot.done{background:var(--gold)}\n.hr-next{border:none;border-radius:999px;padding:10px 20px;min-height:44px;font:inherit;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--navy),#4f46e5);cursor:pointer}\n.hr-next:disabled{opacity:.35;cursor:default}\n.hr-screen{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}\n.hr-screen h2{margin:0 0 6px;font-size:21px;font-weight:800;color:var(--navyd)}\n.hr-screen p{margin:0 0 8px}\n.hr-game{margin-top:8px}\n.hr-count{font-size:13px;font-weight:800;color:var(--mut);margin-bottom:4px}\n.hr-big{font-size:44px;text-align:center;line-height:1.1}\n.hr-q{font-size:19px;font-weight:800;text-align:center;margin:6px 0 10px;color:var(--navyd)}\n.hr-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.hr button.hr-opt,.hr button.hr-go,.hr button.hr-btn{min-height:46px;border:2px solid var(--navy);border-radius:12px;background:#fff;color:var(--navyd);font:inherit;font-weight:800;padding:8px 10px;cursor:pointer}\n.hr button.hr-opt:hover:not(:disabled),.hr button.hr-btn:hover:not(:disabled){background:var(--sky)}\n.hr button.hr-opt.good{background:var(--okbg);border-color:var(--ok);color:var(--ok)}\n.hr button.hr-opt.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad);animation:hr-shake .3s}\n.hr button.hr-go{display:block;margin:10px auto 0;background:var(--navy);color:#fff;padding:8px 24px}\n.hr button:disabled{cursor:default}\n.hr-say{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--sky);font-weight:700;font-size:16px}\n.hr-say.ok{background:var(--okbg)}\n.hr-say.no{background:var(--badbg)}\n.hr-tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:50px}\n.hr button.hr-tile{flex:1 1 150px;max-width:230px;min-height:44px;border:2px solid var(--navy);border-radius:12px;background:#fff;color:var(--navyd);font:inherit;font-weight:800;font-size:14px;padding:4px 8px;cursor:pointer;line-height:1.25}\n.hr button.hr-tile.bad{animation:hr-shake .3s;border-color:var(--bad);background:var(--badbg)}\n.hr-rail{margin-top:8px;display:grid;grid-template-columns:1fr 1fr;gap:4px}\n.hr-chip{display:flex;gap:6px;align-items:center;background:var(--okbg);border-left:4px solid var(--ok);border-radius:8px;padding:2px 8px;font-weight:700;font-size:13px;line-height:1.25}\n.hr-chip b{min-width:38px;color:var(--ok)}\n.hr-mem{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}\n.hr button.hr-card{min-height:76px;border:2px solid var(--navy);border-radius:12px;background:var(--navy);color:#fff;font:inherit;font-weight:800;font-size:14px;padding:4px;cursor:pointer;line-height:1.25}\n.hr button.hr-card.up{background:#fff;color:var(--navyd)}\n.hr button.hr-card.done{background:var(--okbg);border-color:var(--ok);color:var(--ok)}\n.hr-scale{position:relative;height:80px;margin:0 0 4px}\n.hr-beam{position:absolute;left:8%;right:8%;top:30px;height:8px;border-radius:4px;background:var(--navy);transition:transform .6s}\n.hr-post{position:absolute;left:50%;top:30px;width:8px;height:46px;margin-left:-4px;background:var(--navyd);border-radius:4px}\n.hr-pan{position:absolute;top:44px;width:42%;text-align:center;font-size:13px;font-weight:800;color:var(--navyd);transition:transform .6s}\n.hr-pan.l{left:2%}.hr-pan.r{right:2%}\n.hr-sides{display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.hr-side{background:var(--sky);border-radius:10px;padding:8px 10px;font-size:15px}\n.hr-side b{display:block;color:var(--navyd)}\n.hr-side i{color:var(--mut);font-style:normal;font-size:13px;font-weight:700}\n.hr-choose{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}\n.hr-flips{display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.hr button.hr-flip{min-height:56px;border:2px solid var(--navy);border-radius:12px;background:var(--navy);color:#fff;font:inherit;font-weight:800;padding:8px;cursor:pointer;text-align:center}\n.hr button.hr-flip.open{background:var(--gold);border-color:var(--gold);color:var(--navyd)}.hr button.hr-flip.seen:not(.open){background:var(--okbg);border-color:var(--ok);color:var(--ok)}\n.hr-flip .k{display:block;font-size:12px;font-weight:800;color:var(--navy)}\n.hr-note{margin-top:8px;font-size:14px;font-weight:700;color:var(--mut)}\n.hr-sum{text-align:center}\n.hr-sum .hr-big{margin-bottom:4px}\n.hr-help{background:var(--sky);border-radius:10px;padding:10px 12px;margin:8px 0;font-size:16px}\n@keyframes hr-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}\n@media (max-width:480px){.hr{font-size:16px}.hr-h1{font-size:19px}.hr-side{font-size:13px;padding:6px 8px}.hr-choose .hr-btn{font-size:13px;padding:4px}.hr-story{font-size:15px}.hr-opts{grid-template-columns:1fr 1fr}}\n";
+LESSON_SCRIPT['human-rights'] = function() {
+  var root = document.getElementById('hr-root');
+  if (!root) return;
+  var screens = Array.prototype.slice.call(root.querySelectorAll('[data-screen]'));
+  var nextBtn = document.getElementById('hr-next');
+  var dotsBox = document.getElementById('hr-dots');
+  var starBox = document.getElementById('hr-stars');
+  var current = 0, stars = 0;
+  var unlocked = {};
+  function $(id) { return document.getElementById(id); }
+  function shuffle(a) {
+    var b = a.slice(), i, j, t;
+    for (i = b.length - 1; i > 0; i--) { j = Math.floor(Math.random() * (i + 1)); t = b[i]; b[i] = b[j]; b[j] = t; }
+    return b;
+  }
+  function addStar(n) { stars += (n || 1); starBox.textContent = '⭐ ' + stars; }
+  for (var d = 0; d < screens.length; d++) {
+    var dot = document.createElement('span');
+    dot.className = 'hr-dot' + (d === 0 ? ' active' : '');
+    dotsBox.appendChild(dot);
+  }
+  var dots = Array.prototype.slice.call(dotsBox.children);
+  function refreshNext() { nextBtn.disabled = !unlocked[current] || current >= screens.length - 1; }
+  function unlock(i) { unlocked[i] = true; if (i === current) refreshNext(); }
+  function goTo(i) {
+    if (i < 0 || i >= screens.length) return;
+    screens[current].hidden = true;
+    dots[current].className = 'hr-dot done';
+    current = i;
+    screens[current].hidden = false;
+    dots[current].className = 'hr-dot active';
+    refreshNext();
+    root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  nextBtn.addEventListener('click', function() { goTo(current + 1); });
+  refreshNext();
+
+  /* Generic question game: one question at a time, try again until right */
+  function seq(box, items, o, onDone) {
+    var i = 0, first = 0;
+    function render() {
+      var it = items[i], opts = it.o || o.o, tried = false;
+      box.innerHTML = '<div class="hr-count">' + o.label + ' ' + (i + 1) + ' of ' + items.length + '</div>' +
+        (it.icon ? '<div class="hr-big">' + it.icon + '</div>' : '') +
+        '<div class="hr-q">' + it.q + '</div><div class="hr-opts"></div><div class="hr-say" hidden></div><button type="button" class="hr-go" hidden>' + (i < items.length - 1 ? 'Next ➜' : 'Finish ➜') + '</button>';
+      var holder = box.querySelector('.hr-opts'), say = box.querySelector('.hr-say'), go = box.querySelector('.hr-go');
+      var btns = opts.map(function(txt, k) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'hr-opt'; b.innerHTML = txt;
+        b.addEventListener('click', function() {
+          if (k === it.c) {
+            b.className = 'hr-opt good';
+            btns.forEach(function(x) { x.disabled = true; });
+            if (!tried) { first++; addStar(1); }
+            say.hidden = false; say.className = 'hr-say ok'; say.innerHTML = '✅ ' + it.w;
+            go.hidden = false;
+          } else {
+            tried = true; b.className = 'hr-opt bad'; b.disabled = true;
+            say.hidden = false; say.className = 'hr-say no'; say.innerHTML = 'Not quite. Have another go.';
+          }
+        });
+        holder.appendChild(b);
+        return b;
+      });
+      go.addEventListener('click', function() {
+        i++;
+        if (i < items.length) render(); else onDone(first, items.length);
+      });
+    }
+    render();
+  }
+  function summary(box, icon, line, first, total, extra) {
+    box.innerHTML = '<div class="hr-sum"><div class="hr-big">' + icon + '</div><div class="hr-q">' + line + '</div>' +
+      '<p>First time right: <strong>' + first + ' out of ' + total + '</strong>.</p>' + (extra ? '<div class="hr-say">' + extra + '</div>' : '') + '</div>';
+  }
+
+  /* Generic order game: tap in the right order */
+  function order(box, tiles, o, onDone) {
+    var shown = shuffle(tiles), tries = 0;
+    if (shown.every(function(t, k) { return t === tiles[k]; })) shown = shuffle(tiles);
+    var next = 0, wrong = 0, clean = 0, missed = false;
+    box.innerHTML = '<div class="hr-say" id="' + o.id + '-say">' + o.start + '</div><div class="hr-tiles" id="' + o.id + '-tiles" style="margin-top:8px"></div><div class="hr-rail" id="' + o.id + '-rail"></div>';
+    var say = $(o.id + '-say'), tb = $(o.id + '-tiles'), rail = $(o.id + '-rail');
+    shown.forEach(function(t) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'hr-tile'; b.innerHTML = t.label;
+      b.addEventListener('click', function() {
+        if (t === tiles[next]) {
+          if (!missed) { clean++; addStar(1); }
+          missed = false;
+          b.remove();
+          var c = document.createElement('div'); c.className = 'hr-chip';
+          c.innerHTML = '<b>' + t.tag + '</b><span>' + t.short + '</span>';
+          rail.appendChild(c);
+          say.className = 'hr-say ok'; say.innerHTML = '✅ ' + t.reveal;
+          next++;
+          if (next === tiles.length) { setTimeout(function() { onDone(clean, tiles.length); }, 400); }
+        } else {
+          missed = true;
+          b.classList.add('bad'); setTimeout(function() { b.classList.remove('bad'); }, 350);
+          say.className = 'hr-say no'; say.innerHTML = 'Not yet. Hint: ' + tiles[next].hint;
+        }
+      });
+      tb.appendChild(b);
+    });
+  }
+
+  /* Screen 0: right or not a right */
+  var RN = ['✅ A right', '❌ Not a right'];
+  seq($('hr-g0'), [
+    { icon: '🏫', q: 'Going to school', c: 0, w: 'Every child has the right to education (UN Convention on the Rights of the Child, Article 28).' },
+    { icon: '🎮', q: 'Owning a games console', c: 1, w: 'Fun, but nobody is owed one. A right is something every child needs to live safely and grow well.' },
+    { icon: '🛡️', q: 'Being kept safe from harm', c: 0, w: 'Yes. Children have the right to be protected from harm and neglect (Article 19).' },
+    { icon: '👟', q: 'Having the newest trainers', c: 1, w: 'Trainers are lovely, but a right is for everyone and cannot depend on what a family can buy.' },
+    { icon: '🗣️', q: 'Being listened to about things that affect you', c: 0, w: 'Yes (Article 12). Being listened to does not always mean getting your own way, but your views must be taken seriously.' },
+    { icon: '⚽', q: 'Time to rest and play', c: 0, w: 'Yes (Article 31). Play is a right, not just a treat.' }
+  ], { o: RN, label: 'Card' }, function(f, n) {
+    summary($('hr-g0'), '🔍', 'Good detective work!', f, n, 'These come from the <strong>UN Convention on the Rights of the Child</strong>. You will meet it again soon.');
+    unlock(0);
+  });
+
+  /* Screen 1: timeline */
+  order($('hr-g1'), [
+    { label: '👑 King John and the barons', tag: '1215', short: 'Magna Carta', hint: 'This is the oldest. Think of a king and nobles meeting by a river.', reveal: 'In 1215 nobles made King John agree to Magna Carta at Runnymede, in England. It said even a king must follow the law. At first it helped only a few powerful people.' },
+    { label: '🍀 O’Connell and County Clare', tag: '1829', short: 'Catholic Emancipation', hint: 'Look for the one before factories and railways grew big. A famous Irishman and an election.', reveal: 'In 1828 Daniel O’Connell won an election in County Clare, but as a Catholic he was not allowed to sit in Parliament. In 1829 the law changed so Catholics could.' },
+    { label: '🏭 Children and mill work', tag: '1833', short: 'Factory Act', hint: 'Smoky mills and young workers. Just a few years after the Clare election.', reveal: 'The Factory Act of 1833 said children under nine could not work in most textile mills in Britain, and older children had shorter hours.' },
+    { label: '📚 School for every child', tag: '1880', short: 'School made compulsory', hint: 'After the mills, before the First World War.', reveal: 'From 1880 children in England and Wales aged 5 to 10 had to go to school. Before that, many never did.' },
+    { label: '🗳️ Some women get the vote', tag: '1918', short: 'Votes for women', hint: 'Around the end of the First World War.', reveal: 'In 1918 some women over 30 could vote in the United Kingdom, which then included Ireland. Women in the Irish Free State got the vote on equal terms with men in 1922, and in Britain in 1928.' },
+    { label: '🌍 The United Nations list', tag: '1948', short: 'Universal Declaration', hint: 'This came after the Second World War.', reveal: 'In 1948 countries in the United Nations agreed the Universal Declaration of Human Rights, a list of 30 rights for everyone, everywhere.' },
+    { label: '🧒 A list just for children', tag: '1989', short: 'Rights of the Child', hint: 'This is the newest. Children get their own special list.', reveal: 'The UN Convention on the Rights of the Child was agreed in 1989. The UK joined in 1991 and Ireland in 1992. Almost every country in the world has signed.' }
+  ], { id: 'hr-tl', start: 'Which came first? Tap a card.' }, function(c, n) {
+    var g = $('hr-g1');
+    var s = document.createElement('div'); s.className = 'hr-say ok';
+    s.innerHTML = '🎉 Perfect order! Rights grew slowly, because people spoke up, argued, and kept asking for change. You got <strong>' + c + ' of ' + n + '</strong> first time.';
+    g.appendChild(s); unlock(1);
+  });
+
+  /* Screen 2: memory match */
+  (function() {
+    var pairs = [
+      ['🏫 Education', '📖 Learning to read at school', 'The right to education'],
+      ['⚽ Play and rest', '🕒 Break time and holidays', 'The right to play and rest'],
+      ['🗣️ Be heard', '🗳️ A school council vote', 'The right to be heard'],
+      ['🩺 Health care', '👩‍⚕️ A visit to the doctor', 'The right to health care'],
+      ['🔒 Privacy', '📓 A diary with a lock', 'The right to privacy'],
+      ['🛡️ Protection', '🧑‍🏫 A trusted adult to tell', 'The right to be protected']
+    ];
+    var cards = [];
+    pairs.forEach(function(p, k) { cards.push({ k: k, t: p[0] }); cards.push({ k: k, t: p[1] }); });
+    cards = shuffle(cards);
+    var box = $('hr-g2');
+    box.innerHTML = '<div class="hr-mem" id="hr-mem"></div><div class="hr-say" id="hr-mem-say">Find the first pair.</div><div class="hr-note" id="hr-mem-n">Tries: 0</div>';
+    var grid = $('hr-mem'), say = $('hr-mem-say'), note = $('hr-mem-n');
+    var open = [], matched = 0, tries = 0, lock = false;
+    cards.forEach(function(c) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'hr-card'; b.textContent = '❓'; b.setAttribute('aria-label', 'Hidden card');
+      b.addEventListener('click', function() {
+        if (lock || b.classList.contains('up') || b.classList.contains('done')) return;
+        b.classList.add('up'); b.textContent = c.t; open.push({ b: b, c: c });
+        if (open.length === 2) {
+          tries++; note.textContent = 'Tries: ' + tries; lock = true;
+          var a = open[0], z = open[1];
+          if (a.c.k === z.c.k) {
+            setTimeout(function() {
+              a.b.className = 'hr-card done'; z.b.className = 'hr-card done';
+              say.className = 'hr-say ok'; say.textContent = '✅ ' + pairs[a.c.k][2] + '.';
+              matched++; open = []; lock = false; addStar(1);
+              if (matched === pairs.length) {
+                say.innerHTML = '🎉 All matched in ' + tries + ' tries! Every one of these is a right that adults must respect.';
+                unlock(2);
+              }
+            }, 350);
+          } else {
+            setTimeout(function() {
+              a.b.className = 'hr-card'; a.b.textContent = '❓'; z.b.className = 'hr-card'; z.b.textContent = '❓';
+              say.className = 'hr-say'; say.textContent = 'No match. Remember where they are.';
+              open = []; lock = false;
+            }, 800);
+          }
+        }
+      });
+      grid.appendChild(b);
+    });
+  })();
+
+  /* Screen 3: who keeps rights safe */
+  seq($('hr-g3'), [
+    { icon: '🚸', q: 'Making sure you get to school every day', c: 0, w: 'Parents and carers have a legal duty to make sure children get an education, in Britain and in Ireland.' },
+    { icon: '🧑‍🏫', q: 'A named adult you can tell if you are worried or unsafe', c: 1, w: 'Schools have one. In England it is called the Designated Safeguarding Lead, and in Ireland the Designated Liaison Person.' },
+    { icon: '👨‍⚖️', q: 'Deciding whether a right has really been broken', c: 2, w: 'Judges in the courts decide this, using laws such as the Human Rights Act 1998 in Britain, and the Constitution in Ireland.' },
+    { icon: '🍲', q: 'Providing food, a home and care', c: 0, w: 'Parents and carers have the main responsibility, and the state should help families who need it.' },
+    { icon: '📣', q: 'Speaking up for all children when something is not fair for them', c: 3, w: 'Each part of the UK has a Children’s Commissioner, and Ireland has an Ombudsman for Children, which opened in 2004.' },
+    { icon: '🏛️', q: 'Hearing pupils’ ideas through a school council', c: 1, w: 'Schools listen to pupils through councils. In Britain many schools also work on the Unicef UK Rights Respecting Schools scheme.' }
+  ].map(function(x) { x.o = ['🏠 Home', '🏫 School', '⚖️ Courts', '📣 Children’s champion']; return x; }), { label: 'Job' }, function(f, n) {
+    summary($('hr-g3'), '🛡️', 'A team effort!', f, n, 'Rights work best when <strong>home, school, courts and champions</strong> all do their part.');
+    unlock(3);
+  });
+
+  /* Screen 4: rights clash */
+  (function() {
+    var data = [
+      { icon: '📱', title: 'The tablet check', story: 'A parent wants to look at what is on a child’s tablet. The child would like to keep it private.',
+        L: { n: 'Privacy', a: 'Article 16', s: 'My messages belong to me. Being checked all the time feels like I am not trusted.' },
+        R: { n: 'Keeping safe', a: 'Articles 5 and 19', s: 'Parents are responsible for me. Some things online can hurt children, so a parent may need to look.' },
+        cL: 'But what if something unsafe is happening that nobody can see?', cR: 'But would you feel trusted if every message was checked?',
+        mid: 'Agree the rules together: apps made for your age, devices in shared rooms, and a promise to tell a trusted adult about anything scary. As a child grows, there is less checking and more trust.' },
+      { icon: '📵', title: 'Phones at school', story: 'A school wants phones put away during lessons. Some pupils say they should be allowed to use them.',
+        L: { n: 'Expressing yourself', a: 'Article 13', s: 'Phones let me share ideas and keep in touch with my family.' },
+        R: { n: 'Learning together', a: 'Article 28', s: 'Pings and games stop everyone from concentrating, so lessons work better without phones.' },
+        cL: 'But does it matter if other pupils cannot learn because of the distraction?', cR: 'But is a total ban bigger than the problem needs?',
+        mid: 'Phones stay away during lessons but can be used at break. The school explains its reasons, and the school council helps shape the rule. A rule that limits a right needs a good reason, and should be no bigger than needed.' },
+      { icon: '🧣', title: 'Uniform and belief', story: 'A school has a uniform rule. A pupil’s family asks for a small addition because of their religion.',
+        L: { n: 'Belief and religion', a: 'Article 14', s: 'My faith is part of who I am. A small item that matters to my family deserves respect.' },
+        R: { n: 'Fair and safe rules', a: 'School rules', s: 'One uniform keeps things fair, and some safety rules matter, for example in PE or science.' },
+        cL: 'But what if the item is unsafe in a science lesson?', cR: 'But could the rule be changed a little without losing its purpose?',
+        mid: 'Talk with the family to understand what matters and why, then look for a small change that still keeps everyone safe. In Britain, the Equality Act 2010 asks whether a rule is a proportionate way to reach a fair aim. Proportionate means no bigger than needed.' }
+    ];
+    var box = $('hr-g4'), idx = 0, done = 0;
+    function render() {
+      var c = data[idx];
+      box.innerHTML = '<div class="hr-count">Case ' + (idx + 1) + ' of ' + data.length + '</div>' +
+        '<div class="hr-q">' + c.icon + ' ' + c.title + '</div><p class="hr-story">' + c.story + '</p>' +
+        '<div class="hr-scale"><div class="hr-beam" id="hr-beam"></div><div class="hr-post"></div><div class="hr-pan l" id="hr-pl">' + c.L.n + '</div><div class="hr-pan r" id="hr-pr">' + c.R.n + '</div></div>' +
+        '<div class="hr-sides" id="hr-sides"><div class="hr-side"><b>' + c.L.n + '</b><i>' + c.L.a + '</i><br>“' + c.L.s + '”</div><div class="hr-side"><b>' + c.R.n + '</b><i>' + c.R.a + '</i><br>“' + c.R.s + '”</div></div>' +
+        '<div class="hr-choose" id="hr-ch"><button type="button" class="hr-btn" data-s="L">⬅ ' + c.L.n + '</button><button type="button" class="hr-btn" data-s="M">🤝 Middle way</button><button type="button" class="hr-btn" data-s="R">' + c.R.n + ' ➡</button></div>' +
+        '<div class="hr-say" id="hr-cs" hidden></div><button type="button" class="hr-go" id="hr-cgo" hidden>' + (idx < data.length - 1 ? 'Next case ➜' : 'Finish ➜') + '</button>';
+      var beam = $('hr-beam'), pl = $('hr-pl'), pr = $('hr-pr');
+      Array.prototype.forEach.call(box.querySelectorAll('[data-s]'), function(b) {
+        b.addEventListener('click', function() {
+          var s = b.getAttribute('data-s'), t = s === 'L' ? -9 : s === 'R' ? 9 : 0;
+          beam.style.transform = 'rotate(' + t + 'deg)';
+          pl.style.transform = 'translateY(' + (-t * 1.2) + 'px)'; pr.style.transform = 'translateY(' + (t * 1.2) + 'px)';
+          Array.prototype.forEach.call(box.querySelectorAll('[data-s]'), function(x) { x.disabled = true; });
+          var cs = $('hr-cs'); cs.hidden = false; cs.className = 'hr-say ok'; $('hr-sides').hidden = true; $('hr-ch').hidden = true;
+          var lead = s === 'L' ? 'You put <strong>' + c.L.n + '</strong> first. That is a fair view. Someone on the other side might ask: ' + c.cL :
+                     s === 'R' ? 'You put <strong>' + c.R.n + '</strong> first. That is a fair view. Someone on the other side might ask: ' + c.cR :
+                     'Good thinking. Decision makers often look for the smallest step that works.';
+          cs.innerHTML = lead + '<br><br>💡 <strong>A middle way:</strong> ' + c.mid;
+          if (s === 'M') addStar(1);
+          $('hr-cgo').hidden = false;
+        });
+      });
+      $('hr-cgo').addEventListener('click', function() {
+        idx++;
+        if (idx < data.length) render();
+        else {
+          box.innerHTML = '<div class="hr-sum"><div class="hr-big">⚖️</div><div class="hr-q">Balanced thinking!</div><p>There is rarely one perfect answer. People disagree about where the balance lies, and that is normal. What matters is listening to both sides and giving reasons.</p></div>';
+          unlock(4);
+        }
+      });
+    }
+    render();
+  })();
+
+  /* Screen 5: never or limited */
+  seq($('hr-g5'), [
+    { icon: '🚫', q: 'Not being treated cruelly', c: 0, w: 'This can never be limited. Torture and cruel treatment are banned in the European Convention on Human Rights, with no exceptions.' },
+    { icon: '⛓️', q: 'Not being made a slave', c: 0, w: 'Never limited. Nobody can ever be held as a slave.' },
+    { icon: '💬', q: 'Saying what you think', c: 1, w: 'This can be limited fairly. Free speech does not cover threats or bullying, because those hurt other people.' },
+    { icon: '🏠', q: 'Privacy in your home', c: 1, w: 'This can be limited fairly. For example, police with a legal warrant may enter a home to protect people.' },
+    { icon: '🚶', q: 'Meeting in a big group', c: 1, w: 'This can be limited fairly, for example to keep a crowd safe, but only as far as truly needed.' }
+  ].map(function(x) { x.o = ['🔒 Never limited', '⚖️ Can be limited fairly']; return x; }), { label: 'Right' }, function(f, n) {
+    summary($('hr-g5'), '🔐', 'Sorted!', f, n, 'Stretch word: a limit is <strong>proportionate</strong> if it is no bigger than needed. Judges ask that question a lot.');
+    unlock(5);
+  });
+
+  /* Screen 6: flip cards, Britain and Ireland */
+  (function() {
+    var data = [
+      { k: '⚖️ Rights laws', t: 'The big rights laws', b: 'Britain: the Human Rights Act 1998, which came into force in 2000, and the Equality Act 2010.', i: 'Ireland: the Constitution of 1937 and the European Convention on Human Rights Act 2003.' },
+      { k: '🔎 Watchdogs', t: 'The watchdogs', b: 'Great Britain: the Equality and Human Rights Commission, set up in 2007. Northern Ireland has its own Human Rights Commission, set up in 1999.', i: 'Ireland: the Irish Human Rights and Equality Commission, set up in 2014.' },
+      { k: '📣 Champions', t: 'Children’s champions', b: 'Britain: a Children’s Commissioner in England, Scotland, Wales and Northern Ireland.', i: 'Ireland: the Ombudsman for Children (from 2004). In 2015 the Constitution gained a new Article 42A about children’s rights.' },
+      { k: '🏫 In schools', t: 'In schools', b: 'Britain: many Rights Respecting Schools, and school councils. Wales requires them by law.', i: 'Ireland: student councils in secondary schools, supported by the Education Act 1998.' }
+    ];
+    var box = $('hr-g6');
+    box.innerHTML = '<div class="hr-flips" id="hr-fl"></div><div class="hr-say" id="hr-fd">Tap a card to compare.</div><div class="hr-note" id="hr-fn">Opened: 0 of 4</div>';
+    var fl = $('hr-fl'), seen = 0;
+    data.forEach(function(c) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'hr-flip'; b.textContent = c.k;
+      b.addEventListener('click', function() {
+        Array.prototype.forEach.call(fl.children, function(x) { x.classList.remove('open'); });
+        b.classList.add('open');
+        $('hr-fd').innerHTML = '<strong>' + c.t + '</strong><br>🇬🇧 ' + c.b + '<br>🇮🇪 ' + c.i;
+        if (!b.classList.contains('seen')) { b.classList.add('seen'); b.textContent = '✓ ' + c.k; seen++; addStar(1); }
+        $('hr-fn').textContent = 'Opened: ' + seen + ' of 4';
+        if (seen === data.length) { $('hr-fn').textContent = 'All opened! Laws, watchdogs, champions and schools work together in both countries.'; unlock(6); }
+      });
+      fl.appendChild(b);
+    });
+  })();
+
+  /* Screen 7: make a fair rule */
+  order($('hr-g7'), [
+    { label: '👂 Listen to everyone affected, including quiet children', tag: 'Step 1', short: 'Listen first', hint: 'Start by finding out what people think and need.', reveal: 'Listening comes first. The UN Convention says children’s views should be taken seriously (Article 12).' },
+    { label: '🔍 Spot which rights are involved', tag: 'Step 2', short: 'Name the rights', hint: 'Next, work out what is at stake: play, rest, safety.', reveal: 'Here it is the right to play and rest, and everyone’s safety.' },
+    { label: '📏 Pick the smallest rule that fixes it', tag: 'Step 3', short: 'No bigger than needed', hint: 'Now choose a fix, and keep it as small as it can be.', reveal: 'For example: football on the field on Mondays and Wednesdays, and other games on other days.' },
+    { label: '🔁 Try it out, then check it works', tag: 'Step 4', short: 'Review', hint: 'Last, test the rule and ask again.', reveal: 'A rule that never gets checked can go wrong without anyone noticing.' }
+  ], { id: 'hr-fr', start: 'What should happen first? Tap a step.' }, function(c, n) {
+    var s = document.createElement('div'); s.className = 'hr-say ok';
+    s.innerHTML = '🎉 That is a good way to settle a disagreement fairly, at school, at home or in a court.';
+    $('hr-g7').appendChild(s); unlock(7);
+  });
+
+  /* Screen 8: quiz */
+  seq($('hr-g8'), [
+    { q: 'In which year did the United Nations agree the Universal Declaration of Human Rights?', o: ['1215', '1948', '1998'], c: 1, w: 'It was agreed on 10 December 1948. Human Rights Day is held on 10 December every year.' },
+    { q: 'Which British law lets people use European Convention rights in UK courts?', o: ['Magna Carta', 'The Factory Act', 'The Human Rights Act 1998'], c: 2, w: 'Yes. The Human Rights Act 1998 came into force in 2000.' },
+    { q: 'Daniel O’Connell won a famous election in 1828 in which county?', o: ['Clare', 'Kerry', 'Mayo'], c: 0, w: 'County Clare. His election helped lead to Catholics being allowed to sit in Parliament.' },
+    { q: 'What does Ireland’s Ombudsman for Children do?', o: ['Chooses school uniforms', 'Looks into complaints and speaks up for children', 'Writes the laws'], c: 1, w: 'Yes. It looks into complaints about public services and speaks up for children’s rights.' },
+    { q: 'When two rights clash, what is a sensible first step?', o: ['Listen to both sides and look for a smaller, fairer step', 'Let the loudest person win', 'Ignore both'], c: 0, w: 'Yes. Listening and looking for the smallest step that works is how many decisions are made.' },
+    { q: 'Which of these can never be limited?', o: ['Saying anything you like', 'Meeting in a crowd', 'Not being treated cruelly'], c: 2, w: 'Right. Cruel treatment is banned with no exceptions.' },
+    { q: 'Stretch: what does proportionate mean?', o: ['Very strict', 'No bigger than needed', 'Exactly equal for everyone'], c: 1, w: 'A proportionate limit goes only as far as it needs to.' }
+  ], { label: 'Question' }, function(f, n) {
+    summary($('hr-g8'), '⚡', f >= 6 ? 'Brilliant!' : f >= 4 ? 'Well done!' : 'Good effort!', f, n, f >= 6 ? 'You really know your rights.' : 'Come back another day to beat your score.');
+    unlock(8);
+  });
+
+  /* Screen 9: closing */
+  (function() {
+    var box = $('hr-g9');
+    box.innerHTML = '<p>You earned <strong id="hr-fin">0</strong> ⭐ and saw how rights grew over 800 years.</p>' +
+      '<div class="hr-count">Pick one thing you will try:</div><div class="hr-opts" id="hr-pl2"></div><div class="hr-say" id="hr-pl2s" hidden></div>' +
+      '<div class="hr-help">💬 <strong>If something worries you</strong>, tell a trusted adult. You can also call Childline for free. In the UK: <strong>0800 1111</strong>. In Ireland: <strong>1800 66 66 66</strong>.</div>' +
+      '<p style="text-align:center;font-weight:800">Time to try the Humanities questions!</p>';
+    var picks = ['👂 Listen to a view I disagree with', '🗣️ Share my own view politely', '🤝 Look for a fair middle way'];
+    var holder = $('hr-pl2');
+    picks.forEach(function(p) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'hr-opt'; b.textContent = p;
+      b.addEventListener('click', function() {
+        Array.prototype.forEach.call(holder.children, function(x) { x.disabled = true; });
+        b.className = 'hr-opt good';
+        var s = $('hr-pl2s'); s.hidden = false; s.className = 'hr-say ok'; s.textContent = 'Lovely. That is how rights get looked after, one conversation at a time.';
+        addStar(1); $('hr-fin').textContent = stars;
+      });
+      holder.appendChild(b);
+    });
+    $('hr-fin').textContent = stars;
+    var obs = new MutationObserver(function() { $('hr-fin').textContent = stars; });
+    obs.observe(starBox, { childList: true, characterData: true, subtree: true });
+  })();
+};
+
 function showDeepLearning() {
   document.getElementById('chooser').style.display = 'none';
   document.getElementById('main').style.display = 'none';

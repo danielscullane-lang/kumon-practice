@@ -1,0 +1,82 @@
+{
+ "id": "music-2026-12-28",
+ "title": "Loud and Quiet: Dynamics",
+ "icon": "🎹",
+ "subject": "Music",
+ "date": "2026-12-28",
+ "desc": "Discover how musicians use loud and quiet sounds to make music exciting.",
+ "subtitle": "How music gets louder, softer and everything in between",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "music",
+  "dynamics",
+  "loud",
+  "quiet",
+  "piano",
+  "forte",
+  "crescendo",
+  "italian"
+ ],
+ "visual": "🎹🔊🤫",
+ "intro": {
+  "heading": "Music has a volume dial",
+  "text": "Imagine a song that stays at exactly the same loudness from start to finish. It would get a bit dull! Musicians change how loud or quiet they play to show feelings and tell a story. Today you will learn the special word for this and a few Italian words that go with it."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "A piano has a long name that is now hardly ever used: pianoforte. The two halves are Italian words for two opposite things a piano can do. What do you think they might be?",
+  "reveal": "Piano means soft and forte means loud. The instrument was given that name because, unlike some older keyboards, you can play it both softly and loudly just by pressing the keys gently or firmly."
+ },
+ "steps": [
+  {
+   "heading": "1. Dynamics",
+   "text": "In music, **dynamics** means how loud or quiet the sound is. A lullaby for a baby uses quiet dynamics. A big marching band uses loud ones. Changing the dynamics makes music more interesting and helps it show feelings, like calm, excitement or surprise."
+  },
+  {
+   "heading": "2. Soft and loud",
+   "text": "Many of the words used for dynamics are Italian, and musicians all over the world know them. **Piano** means soft and is written as a letter p. **Forte** means loud and is written as a letter f. **Mezzo** means medium, so mezzo piano is medium soft and mezzo forte is medium loud."
+  },
+  {
+   "heading": "3. Getting louder, getting quieter",
+   "text": "Sometimes the music changes slowly. **Crescendo** means getting gradually louder, like a rocket getting closer. **Diminuendo** means getting gradually quieter, like footsteps walking away. Both can be shown on the page with a long, thin shape that opens out or closes in."
+  },
+  {
+   "heading": "4. Stretch: very soft and very loud",
+   "text": "Add an extra letter and the sound goes further. **Pianissimo** (pp) means very soft, and **fortissimo** (ff) means very loud. Try saying your name at five levels: pp, p, mf, f, ff. Which one would you use for a secret, and which for cheering on your team?"
+  }
+ ],
+ "words": [
+  {
+   "word": "dynamics",
+   "meaning": "How loud or quiet music is."
+  },
+  {
+   "word": "crescendo",
+   "meaning": "Getting gradually louder."
+  },
+  {
+   "word": "diminuendo",
+   "meaning": "Getting gradually quieter."
+  },
+  {
+   "word": "forte",
+   "meaning": "An Italian word meaning loud."
+  }
+ ],
+ "think": [
+  {
+   "q": "What does piano mean in music?",
+   "a": "Soft or quiet."
+  },
+  {
+   "q": "A piece starts very quietly and ends very loudly. Which word describes the change in between?",
+   "a": "Crescendo."
+  },
+  {
+   "q": "Stretch: Put these in order from quietest to loudest: forte, pianissimo, mezzo piano, fortissimo.",
+   "a": "Pianissimo, mezzo piano, forte, fortissimo."
+  }
+ ],
+ "closing": "Time to try the Music questions!"
+}

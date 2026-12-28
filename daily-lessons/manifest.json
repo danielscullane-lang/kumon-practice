@@ -1,5 +1,23 @@
 [
  {
+  "id": "11-2026-12-29",
+  "title": "Numerical Reasoning: Working Backwards",
+  "icon": "🔄",
+  "subject": "11+",
+  "date": "2026-12-29",
+  "desc": "Learn to solve number puzzles by starting at the answer and undoing each step.",
+  "tags": [
+   "11+",
+   "numerical",
+   "reasoning",
+   "backwards",
+   "inverse",
+   "number puzzles",
+   "maths",
+   "check"
+  ]
+ },
+ {
   "id": "music-2026-12-28",
   "title": "Loud and Quiet: Dynamics",
   "icon": "🎹",

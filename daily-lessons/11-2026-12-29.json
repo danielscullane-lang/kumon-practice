@@ -1,0 +1,82 @@
+{
+ "id": "11-2026-12-29",
+ "title": "Numerical Reasoning: Working Backwards",
+ "icon": "🔄",
+ "subject": "11+",
+ "date": "2026-12-29",
+ "desc": "Learn to solve number puzzles by starting at the answer and undoing each step.",
+ "subtitle": "An 11+ technique: start at the end and undo the steps",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "11+",
+  "numerical",
+  "reasoning",
+  "backwards",
+  "inverse",
+  "number puzzles",
+  "maths",
+  "check"
+ ],
+ "visual": "🔄🔢",
+ "intro": {
+  "heading": "Start at the end",
+  "text": "Some number puzzles tell you what happened to a mystery number and give you the final answer. The trick is to work backwards from the answer, undoing each step. Today you will learn how, and how to check you are right."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "I think of a number and add 7. Then I double the result. My answer is 30. What number did I start with?",
+  "reveal": "Start at 30 and undo the steps in reverse order. Undo the doubling by halving: 30 divided by 2 is 15. Undo the adding by subtracting: 15 take away 7 is 8. I started with 8."
+ },
+ "steps": [
+  {
+   "heading": "1. Spot the clue",
+   "text": "Look for a puzzle where you know the **final answer** but not the **starting number**. Words like 'I think of a number' or 'Sam had some money' are good signs. The answer is your starting point, so write it down first."
+  },
+  {
+   "heading": "2. Use the opposite operation",
+   "text": "To undo a step, use its opposite, called the **inverse operation**. Adding is undone by subtracting. Subtracting is undone by adding. Multiplying is undone by dividing. Dividing is undone by multiplying. Then undo the steps in **reverse order**, last step first."
+  },
+  {
+   "heading": "3. A worked example",
+   "text": "I think of a number, multiply it by 3, then subtract 4. The answer is 20. Work backwards: undo the subtracting by adding 4, so 20 plus 4 is 24. Undo the multiplying by dividing by 3, so 24 divided by 3 is 8. The number was 8."
+  },
+  {
+   "heading": "4. Stretch: halves and money",
+   "text": "Sam spent half of his money on a book, then spent 3 pounds on a snack. He has 5 pounds left. Undo the snack by adding 3 pounds: 5 plus 3 is 8. Undo spending half by doubling: 8 times 2 is 16. Sam started with 16 pounds. Check: half of 16 is 8, and 8 take away 3 is 5. It works."
+  }
+ ],
+ "words": [
+  {
+   "word": "inverse operation",
+   "meaning": "The opposite operation that undoes another, such as subtracting to undo adding."
+  },
+  {
+   "word": "reverse order",
+   "meaning": "Going through the steps from last to first."
+  },
+  {
+   "word": "unknown",
+   "meaning": "The number you are trying to find."
+  },
+  {
+   "word": "check",
+   "meaning": "Doing the steps forwards from your answer to see if you get the right final answer."
+  }
+ ],
+ "think": [
+  {
+   "q": "I think of a number and subtract 5. The answer is 9. What was my number?",
+   "a": "Undo subtracting by adding: 9 plus 5 is 14. Check: 14 take away 5 is 9."
+  },
+  {
+   "q": "I think of a number, divide it by 4, then add 2. The answer is 6. What was my number?",
+   "a": "Undo adding 2 by subtracting: 6 take away 2 is 4. Undo dividing by 4 by multiplying: 4 times 4 is 16. Check: 16 divided by 4 is 4, and 4 plus 2 is 6."
+  },
+  {
+   "q": "Stretch: Tom gives away half of his marbles, then finds 4 more. He now has 10. How many did he start with?",
+   "a": "Undo finding 4 by subtracting: 10 take away 4 is 6. Undo giving away half by doubling: 6 times 2 is 12. Check: half of 12 is 6, and 6 plus 4 is 10."
+  }
+ ],
+ "closing": "Time to try the 11+ questions!"
+}

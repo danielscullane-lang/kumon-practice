@@ -16,7 +16,7 @@ var LANGS = {
 var CHEER = ['Super!', 'Brilliant!', 'Well done!', 'Spot on!', 'Great work!', 'Excellent!', 'You are flying!'];
 var TRY = ['Not quite. Have a look at the answer.', 'Nearly there. Check the answer.', 'Good try. Here is the answer.'];
 
-var manifest = null, S = loadState(), root = null, remoteDone = false, playing = false;
+var pendingCharms = [], manifest = null, S = loadState(), root = null, remoteDone = false, playing = false;
 
 /* ---------- small helpers ---------- */
 function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -90,6 +90,83 @@ function mergeRemote() {
   }).catch(function () {});
 }
 
+
+/* ---------- owl charms (worked out from saved lessons and tests, so they follow her across devices) ---------- */
+var SLOT = [
+  ['🪶', 'Finish your first lesson'], ['⭐', 'Earn 3 stars in a lesson'], ['🌱', 'Finish 5 A1 lessons'], ['🌿', 'Finish 10 A1 lessons'],
+  ['🌳', 'Finish 20 A1 lessons'], ['🏅', 'Finish all 30 A1 lessons'], ['📝', 'Take the A1 test'], ['✅', 'Pass the A1 test'],
+  ['🏆', 'Get a Distinction in the A1 test'], ['💎', 'Earn 3 stars in every A1 lesson'], ['🚀', 'Start A2'], ['🧭', 'Finish 10 A2 lessons'],
+  ['🎓', 'Finish all 30 A2 lessons'], ['🥇', 'Pass the A2 test'], ['👑', 'Get a Distinction in the A2 test'], ['🌟', 'Earn 3 stars in every A2 lesson']
+];
+var CNAMES = {
+  french: ['Bonjour Owl', 'Croissant Owl', 'Beret Owl', 'Baguette Owl', 'Eiffel Owl', 'Paris Scholar Owl', 'Café Owl', 'Riviera Owl', 'Versailles Owl', 'Diamond Beret Owl', 'Tour de France Owl', 'Seine Owl', 'Provence Owl', 'Lavender Owl', 'Château Owl', 'Grand Master Owl'],
+  irish: ['Shamrock Owl', 'Claddagh Owl', 'Harp Owl', 'Emerald Owl', 'Cliffs of Moher Owl', 'Giant\'s Causeway Owl', 'Celtic Knot Owl', 'Tara Owl', 'Wild Atlantic Owl', 'Gold Torc Owl', 'Connemara Owl', 'Liffey Owl', 'Kerry Owl', 'Newgrange Owl', 'Rainbow Owl', 'Grand Master Owl'],
+  german: ['Hallo Owl', 'Pretzel Owl', 'Black Forest Owl', 'Castle Owl', 'Rhine Owl', 'Alpine Owl', 'Berlin Owl', 'Bavarian Owl', 'Brandenburg Owl', 'Gold Pretzel Owl', 'Autobahn Owl', 'Edelweiss Owl', 'Cuckoo Clock Owl', 'Neuschwanstein Owl', 'Fairytale Owl', 'Grand Master Owl'],
+  spanish: ['Hola Owl', 'Sunny Owl', 'Paella Owl', 'Flamenco Owl', 'Fiesta Owl', 'Alhambra Owl', 'Madrid Owl', 'Barcelona Owl', 'Seville Owl', 'Gold Castanet Owl', 'Orange Blossom Owl', 'Siesta Owl', 'Pyrenees Owl', 'Camino Owl', 'Sagrada Owl', 'Grand Master Owl'],
+  latin: ['Ave Owl', 'Laurel Owl', 'Colosseum Owl', 'Forum Owl', 'Aqueduct Owl', 'Pantheon Owl', 'Roman Road Owl', 'Senate Owl', 'Pompeii Owl', 'Gold Laurel Owl', 'Legion Owl', 'Tiber Owl', 'Mosaic Owl', 'Capitoline Owl', 'Hadrian\'s Wall Owl', 'Grand Master Owl']
+};
+var GLOBAL_CHARMS = [
+  ['two', '🌍', 'Two-Language Owl', 'Start lessons in 2 languages'],
+  ['five', '🌈', 'Five-Language Owl', 'Start lessons in all 5 languages'],
+  ['poly', '👑', 'Poppy\'s Polyglot', 'Pass the A1 test in all 5 languages']
+];
+function levelStats(c) {
+  var n = 0, three = 0;
+  c.lessons.forEach(function (l) { var d = S.lessons[l.id]; if (d) { n++; if (d.stars >= 3) three++; } });
+  var ex = S.exams[c.id] || [], best = 0;
+  ex.forEach(function (e) { best = Math.max(best, pct(e.score, e.max)); });
+  return { n: n, three: three, total: c.lessons.length, taken: ex.length > 0, best: best, pass: (c.exam && c.exam.pass) || 50 };
+}
+function langCharms(lang) {
+  var cs = coursesFor(lang), a1 = cs[0] && levelStats(cs[0]), a2 = cs[1] && levelStats(cs[1]);
+  a1 = a1 || { n: 0, three: 0, total: 30, taken: false, best: 0, pass: 50 }; a2 = a2 || { n: 0, three: 0, total: 30, taken: false, best: 0, pass: 50 };
+  var anyThree = a1.three + a2.three > 0;
+  var ok = [a1.n + a2.n >= 1, anyThree, a1.n >= 5, a1.n >= 10, a1.n >= 20, a1.n >= a1.total, a1.taken, a1.taken && a1.best >= a1.pass, a1.best >= 85,
+    a1.three >= a1.total, a2.n >= 1, a2.n >= 10, a2.n >= a2.total, a2.taken && a2.best >= a2.pass, a2.best >= 85, a2.three >= a2.total];
+  return SLOT.map(function (sl, i) { return { id: lang + ':' + i, icon: sl[0], name: CNAMES[lang][i], hint: sl[1], earned: !!ok[i] }; });
+}
+function globalCharms() {
+  var started = 0, polys = 0;
+  Object.keys(LANGS).forEach(function (k) {
+    var cs = coursesFor(k), st = cs.some(function (c) { return doneCount(c) > 0; });
+    if (st) started++;
+    if (cs[0]) { var l = levelStats(cs[0]); if (l.taken && l.best >= l.pass) polys++; }
+  });
+  var ok = { two: started >= 2, five: started >= 5, poly: polys >= 5 };
+  return GLOBAL_CHARMS.map(function (g) { return { id: 'g:' + g[0], icon: g[1], name: g[2], hint: g[3], earned: !!ok[g[0]] }; });
+}
+function allCharms() { var out = globalCharms(); Object.keys(LANGS).forEach(function (k) { out = out.concat(langCharms(k)); }); return out; }
+function earnedIds() { var o = {}; allCharms().forEach(function (c) { if (c.earned) o[c.id] = c; }); return o; }
+function newCharms(before) { var now = earnedIds(), out = []; for (var k in now) if (!before[k]) out.push(now[k]); return out; }
+function charmTile(c) {
+  return '<div class="lg-charm' + (c.earned ? ' got' : '') + '" title="' + esc(c.hint) + '"><span class="ic">' + (c.earned ? c.icon : '🔒') + '</span><span class="nm">' + esc(c.earned ? c.name : '???') + '</span><span class="ht">' + esc(c.hint) + '</span></div>';
+}
+function shelf(list, title) {
+  var got = list.filter(function (c) { return c.earned; }).length;
+  var card = el('div', 'lg-card', '<h3>🦉 ' + esc(title) + ' <span class="lg-pill">' + got + ' of ' + list.length + '</span></h3><div class="lg-shelf">' + list.map(charmTile).join('') + '</div>');
+  return card;
+}
+function newCharmBox(list) {
+  if (!list.length) return null;
+  var d = el('div', 'lg-newcharm', '<b>🎉 New owl charm' + (list.length > 1 ? 's' : '') + '!</b>' + list.map(function (c) { return '<div class="lg-nc"><span style="font-size:2rem">' + c.icon + '</span> <b>' + esc(c.name) + '</b><br><small>' + esc(c.hint) + '</small></div>'; }).join(''));
+  return d;
+}
+var toastEl = null, toastT = 0;
+function toast(msg, icon) {
+  if (!toastEl) { toastEl = el('div', 'lg-toast'); document.body.appendChild(toastEl); }
+  toastEl.innerHTML = '<span class="o">' + (icon || '🦉') + '</span><span>' + esc(msg) + '</span>';
+  toastEl.className = 'lg-toast show'; clearTimeout(toastT);
+  toastT = setTimeout(function () { toastEl.className = 'lg-toast'; }, 3400);
+}
+var NUDGE = {
+  3: ['Three in a row! 🦉', 'Hat-trick! Three right in a row.'],
+  5: ['Five in a row. Poppy is proud!', 'Five in a row. Lovely work!'],
+  8: ['Eight in a row! Wise owl.', 'Eight in a row. You are flying!'],
+  12: ['Twelve in a row! Hoo-ray!', 'Twelve in a row. Incredible!']
+};
+var NUDGE_WRONG = ['Mistakes are how owls learn. This one comes round again.', 'No problem. Look at it closely and you will get it next time.', 'Good try. You will see this again at the end.'];
+var NUDGE_RETRY = ['Got it this time. That is how it sticks!', 'Second time lucky. Well done!', 'Fixed it. That is real learning.'];
+
 /* ---------- styles ---------- */
 var CSS = '.lang-library{display:none;max-width:720px;margin:0 auto;padding:0 14px 40px;font-family:"Nunito","Segoe UI",Arial,sans-serif}.lang-library.active{display:block}' +
 '.banner-lang{background:linear-gradient(135deg,#0d9488,#6366f1)!important;box-shadow:0 4px 16px rgba(13,148,136,.3)}' +
@@ -123,6 +200,10 @@ var CSS = '.lang-library{display:none;max-width:720px;margin:0 auto;padding:0 14
 '.lg-m.ok{outline:3px solid #22c55e}.lg-m.bad{outline:3px solid #ef4444}' +
 '.lg-sortrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0;padding:8px;border-radius:12px;background:#f8fafc}.lg-sortrow b{flex:1 1 120px;font-size:1.1rem}.lg-sortrow .lg-opt{width:auto;display:inline-block;margin:0;padding:8px 14px}' +
 '.lg-fb{border-radius:12px;padding:12px 14px;margin:12px 0;font-weight:700;line-height:1.45}.lg-fb.good{background:#dcfce7;color:#14532d}.lg-fb.near{background:#fef3c7;color:#78350f}.lg-fb.bad{background:#fee2e2;color:#7f1d1d}' +
+'.lg-shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:8px}.lg-charm{border-radius:14px;background:#f1f5f9;border:2px dashed #cbd5e1;padding:10px 6px;text-align:center;color:#94a3b8}.lg-charm.got{background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px solid #f59e0b;color:#78350f}' +
+'.lg-charm .ic{display:block;font-size:2rem}.lg-charm .nm{display:block;font-weight:800;font-size:.9rem;margin-top:2px}.lg-charm .ht{display:block;font-size:.72rem;font-weight:600;margin-top:2px;opacity:.85}' +
+'.lg-newcharm{background:#fffbeb;border:3px solid #f59e0b;border-radius:16px;padding:12px;margin:12px 0;text-align:center;color:#78350f;animation:lgpop .5s ease}.lg-nc{margin-top:8px}@keyframes lgpop{0%{transform:scale(.8);opacity:0}100%{transform:scale(1);opacity:1}}' +
+'.lg-toast{position:fixed;top:12px;left:50%;transform:translate(-50%,-140%);transition:transform .35s;z-index:99999;background:#fff;border:3px solid #c7d2fe;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.2);padding:8px 14px;display:flex;align-items:center;gap:10px;max-width:92vw;font-family:"Nunito","Segoe UI",Arial,sans-serif;font-weight:800;color:#312e81;pointer-events:none}.lg-toast.show{transform:translate(-50%,0)}.lg-toast .o{font-size:1.8rem}' +
 '.lg-stars{font-size:2.4rem;text-align:center;letter-spacing:6px}.lg-big{font-size:2.6rem;font-weight:800;text-align:center;color:#4c1d95}' +
 '.lg-rev{border-left:6px solid #e5e7eb;padding:8px 12px;margin:10px 0;background:#fff;border-radius:8px}.lg-rev.good{border-color:#22c55e}.lg-rev.near{border-color:#f59e0b}.lg-rev.bad{border-color:#ef4444}.lg-rev small{display:block;color:#6b7280;font-weight:700}' +
 '.lg-tag{display:inline-block;border-radius:99px;padding:1px 9px;font-size:.78rem;font-weight:800;margin-left:4px}.lg-tag.good{background:#dcfce7;color:#166534}.lg-tag.near{background:#fef3c7;color:#92400e}.lg-tag.bad{background:#fee2e2;color:#991b1b}' +
@@ -279,6 +360,7 @@ function render() {
       g.appendChild(b);
     });
     root.appendChild(g);
+    root.appendChild(shelf(globalCharms(), 'Poppy\'s special charms'));
   } else if (view.name === 'lang') {
     var L2 = LANGS[view.lang]; theme(view.lang);
     root.appendChild(btn('← All languages', '', function () { nav({ name: 'home' }); })).className = 'lg-back';
@@ -291,6 +373,7 @@ function render() {
       else card.appendChild(el('div', 'lg-fb near', '🔒 Take the ' + cs2[i - 1].level + ' test first to open this level.'));
       root.appendChild(card);
     });
+    root.appendChild(shelf(langCharms(view.lang), L2.name + ' owl charms'));
   } else if (view.name === 'course') {
     var c2 = courseById(view.cid), L3 = LANGS[c2.lang]; theme(c2.lang);
     root.appendChild(btn('← ' + L3.name, '', function () { nav({ name: 'lang', lang: c2.lang }); })).className = 'lg-back';
@@ -336,7 +419,7 @@ function playLesson(c, idx, lesson, L) {
   if ((lesson.words || []).length) steps.push({ k: 'cards' });
   var queue = flatten(lesson.activities || []).map(function (a) { return { k: 'act', a: a }; });
   var total = steps.length + queue.length + 1, pos = 0, ok = 0, wr = 0;
-  var cardsSeen = false;
+  var cardsSeen = false, streak = 0, halfSaid = false, wrongSaid = false;
   function frame(inner, title) {
     clear(root);
     root.appendChild(btn('← Leave lesson', '', function () { if (confirm('Leave this lesson? Your progress in it will not be saved.')) nav({ name: 'course', cid: c.id }); })).className = 'lg-back';
@@ -393,6 +476,10 @@ function playLesson(c, idx, lesson, L) {
         if (api.reveal) api.reveal(ans);
         var good = r.m >= 0.5 || r.self;
         if (!item.again) { if (good) ok++; else wr++; }
+        if (good && !item.again) { streak++; if (NUDGE[streak]) toast(pick(NUDGE[streak])); }
+        else if (good && item.again) { toast(pick(NUDGE_RETRY)); }
+        else if (!good) { streak = 0; if (!item.again && !wrongSaid) { wrongSaid = true; toast(pick(NUDGE_WRONG)); } }
+        if (!halfSaid && pos >= total / 2) { halfSaid = true; setTimeout(function () { toast('Halfway there! Keep going.'); }, 3600); }
         var cls = r.m === 1 || r.self ? 'good' : r.m >= 0.5 ? 'near' : 'bad', msg;
         if (r.self) msg = '👏 Compare yours with the model. Tick what you included.';
         else if (r.m === 1) msg = '✅ ' + pick(CHEER);
@@ -411,10 +498,11 @@ function playLesson(c, idx, lesson, L) {
   }
   function finish() {
     var tot = ok + wr, acc = tot ? ok / tot : 1, stars = acc >= 0.9 ? 3 : acc >= 0.7 ? 2 : 1;
-    recordLesson(meta(), stars, ok, wr);
+    var had = earnedIds(); recordLesson(meta(), stars, ok, wr); var won = newCharms(had);
     var d = el('div'); d.appendChild(el('div', 'lg-stars', '★'.repeat(stars) + '☆'.repeat(3 - stars)));
     d.appendChild(el('div', 'lg-big', 'Lesson complete!'));
     d.appendChild(poppy(lesson.recap ? 'Today you learned: ' + lesson.recap : 'Well done!'));
+    var ncb = newCharmBox(won); if (ncb) { d.appendChild(ncb); setTimeout(function () { toast('New owl charm: ' + won[0].name, won[0].icon); }, 400); }
     d.appendChild(el('p', '', '<b>First time right:</b> ' + ok + ' of ' + tot));
     var nxt = c.lessons[idx + 1];
     if (nxt) d.appendChild(btn('Next lesson ▶', '', function () { startLesson(c, idx + 1); }));
@@ -470,7 +558,7 @@ function playExam(c, exam) {
   function done() {
     var score = marks.reduce(function (x, y) { return x + y; }, 0);
     var rec = { cid: c.id, ts: Date.now(), secs: Math.round((Date.now() - t0) / 1000), ver: String(exam.version || 1), marks: marks, answers: answers, score: score, max: qs.length };
-    recordExam(rec); nav({ name: 'report', cid: c.id, ts: rec.ts });
+    var had = earnedIds(); recordExam(rec); pendingCharms = newCharms(had); nav({ name: 'report', cid: c.id, ts: rec.ts });
   }
   intro();
 }
@@ -491,6 +579,7 @@ function drawReport(c, exam, rec) {
   R.appendChild(el('h2', '', L.flag + ' ' + esc(exam.title) + ': report'));
   var dt = new Date(rec.ts);
   var head = el('div', 'lg-card');
+  var ncb = newCharmBox(pendingCharms); pendingCharms = []; if (ncb) { head.appendChild(ncb); setTimeout(function () { toast('New owl charm: ' + (ncb.querySelector('b + .lg-nc b') || ncb.querySelector('.lg-nc b')).textContent); }, 500); }
   head.appendChild(el('div', 'lg-big', rec.score + ' / ' + rec.max + ' (' + p + '%)'));
   head.appendChild(el('div', 'lg-stars', bd.icon));
   head.appendChild(el('p', '', '<b style="display:block;text-align:center;font-size:1.3rem">' + bd.name + '</b><span style="display:block;text-align:center;font-weight:600;color:#6b7280">' + dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) + ' &bull; ' + Math.max(1, Math.round(rec.secs / 60)) + ' min</span>'));

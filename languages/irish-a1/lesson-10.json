@@ -1,0 +1,323 @@
+{
+ "id": "irish-a1-10",
+ "title": "Athbhreithniú 2: revision",
+ "icon": "⭐",
+ "goal": "show what you know from lessons 1 to 9: greetings, names, numbers, alphabet, fadas, days and colours",
+ "intro": "You have learned so much! Let us put everything together. Remember to check your fadas.",
+ "teach": [
+  {
+   "heading": "Chat and numbers",
+   "text": "Greetings, names and numbers.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dia duit**",
+      "hello"
+     ],
+     [
+      "**Is mise Alannah.**",
+      "I am Alannah."
+     ],
+     [
+      "**Tá mé go maith.**",
+      "I am well."
+     ],
+     [
+      "**a trí déag**",
+      "13"
+     ],
+     [
+      "**fiche**",
+      "20"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Days and colours",
+   "text": "The days start with Dé. Colours are single words.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dé Máirt**",
+      "Tuesday"
+     ],
+     [
+      "**Dé hAoine**",
+      "Friday"
+     ],
+     [
+      "**glas**",
+      "green"
+     ],
+     [
+      "**buí**",
+      "yellow"
+     ],
+     [
+      "**dearg**",
+      "red"
+     ]
+    ]
+   },
+   "tip": "Fadas count: buí, bán, Dé, Céadaoin."
+  }
+ ],
+ "words": [
+  {
+   "t": "Dia duit",
+   "en": "hello"
+  },
+  {
+   "t": "Le do thoil",
+   "en": "please"
+  },
+  {
+   "t": "a trí déag",
+   "en": "13"
+  },
+  {
+   "t": "fiche",
+   "en": "20"
+  },
+  {
+   "t": "Dé Máirt",
+   "en": "Tuesday"
+  },
+  {
+   "t": "Dé hAoine",
+   "en": "Friday"
+  },
+  {
+   "t": "glas",
+   "en": "green"
+  },
+  {
+   "t": "buí",
+   "en": "yellow"
+  },
+  {
+   "t": "úll",
+   "en": "apple"
+  },
+  {
+   "t": "mór",
+   "en": "big"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the Irish to the English.",
+   "pairs": [
+    [
+     "Dia duit",
+     "hello"
+    ],
+    [
+     "Le do thoil",
+     "please"
+    ],
+    [
+     "Dé Máirt",
+     "Tuesday"
+    ],
+    [
+     "glas",
+     "green"
+    ],
+    [
+     "úll",
+     "apple"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What do you reply to **Dia duit**?",
+   "opts": [
+    "Dia is Muire duit",
+    "Slán leat",
+    "Le do thoil",
+    "Amárach"
+   ],
+   "a": 0,
+   "why": "The reply is Dia is Muire duit."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **please**.",
+   "a": [
+    "le do thoil"
+   ],
+   "why": "Le do thoil."
+  },
+  {
+   "type": "type",
+   "q": "Write **Tuesday** in Irish.",
+   "a": [
+    "dé máirt"
+   ],
+   "why": "Dé Máirt is Tuesday."
+  },
+  {
+   "type": "type",
+   "q": "Write **13** in Irish.",
+   "a": [
+    "a trí déag"
+   ],
+   "why": "A trí déag is 13."
+  },
+  {
+   "type": "type",
+   "q": "Write **green** in Irish.",
+   "a": [
+    "glas"
+   ],
+   "why": "Glas is green."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a day, a colour or a number?",
+   "groups": [
+    "Day",
+    "Colour",
+    "Number"
+   ],
+   "items": [
+    [
+     "Dé Luain",
+     0
+    ],
+    [
+     "Dé hAoine",
+     0
+    ],
+    [
+     "gorm",
+     1
+    ],
+    [
+     "buí",
+     1
+    ],
+    [
+     "a sé",
+     2
+    ],
+    [
+     "fiche",
+     2
+    ]
+   ],
+   "why": "Days start with Dé, colours are single words, and numbers are counting words."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am Alannah.*",
+   "words": [
+    "Is",
+    "mise",
+    "Alannah"
+   ],
+   "why": "Is mise Alannah.",
+   "extra": [
+    "ainm"
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which one is spelled correctly?",
+   "opts": [
+    "Dé hAoine",
+    "Dé Aoine",
+    "De hAoine",
+    "Dé Haoine"
+   ],
+   "a": 0,
+   "why": "Dé hAoine has a small h before the capital A and a fada on Dé."
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy:** Dia duit! Cad is ainm duit?\n**Alannah:** Is mise Alannah. Cén lá é inniu?\n**Poppy:** Is é Dé Sathairn é.\n**Alannah:** Go raibh maith agat. Slán!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What day is it?",
+     "opts": [
+      "Saturday",
+      "Sunday",
+      "Friday",
+      "Monday"
+     ],
+     "a": 0,
+     "why": "Poppy says: Is é Dé Sathairn é."
+    },
+    {
+     "type": "type",
+     "q": "Write the Irish words Alannah uses to say thank you.",
+     "a": [
+      "go raibh maith agat"
+     ],
+     "why": "Alannah says: Go raibh maith agat."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **20** in Irish.",
+   "a": [
+    "fiche"
+   ],
+   "why": "Fiche is 20."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **apple**.",
+   "a": [
+    "úll"
+   ],
+   "why": "Úll has a fada on the ú."
+  },
+  {
+   "type": "choice",
+   "q": "Which of these letters is NOT in the Irish alphabet?",
+   "opts": [
+    "w",
+    "a",
+    "m",
+    "t"
+   ],
+   "a": 0,
+   "why": "There is no w in the Irish alphabet."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **good night**.",
+   "a": [
+    "oíche mhaith"
+   ],
+   "why": "Oíche mhaith."
+  },
+  {
+   "type": "write",
+   "q": "Write four short sentences: say hello, say your name, say how you are and say what day it is.",
+   "model": "Dia duit! Is mise Alannah. Tá mé go maith. Is é Dé Luain é.",
+   "checks": [
+    "I said hello",
+    "I wrote Is mise and my name",
+    "I wrote how I am",
+    "I wrote the day with fadas and a capital Dé"
+   ]
+  }
+ ],
+ "recap": "lessons 1 to 9: greetings, names, numbers, alphabet, fadas, days and colours"
+}

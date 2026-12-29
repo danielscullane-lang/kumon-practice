@@ -1,0 +1,319 @@
+{
+ "id": "irish-a1-08",
+ "title": "Laethanta na Seachtaine: days of the week",
+ "icon": "📅",
+ "goal": "read and write the seven days of the week and say what day it is",
+ "intro": "Which day is it today? Irish days all have names you can write. Let us learn them one by one.",
+ "teach": [
+  {
+   "heading": "School days",
+   "text": "Most of the days start with **Dé**. **Déardaoin** is one word. Look for the h in **Dé hAoine**: a small h comes in before the capital A.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dé Luain**",
+      "Monday"
+     ],
+     [
+      "**Dé Máirt**",
+      "Tuesday"
+     ],
+     [
+      "**Dé Céadaoin**",
+      "Wednesday"
+     ],
+     [
+      "**Déardaoin**",
+      "Thursday"
+     ],
+     [
+      "**Dé hAoine**",
+      "Friday"
+     ]
+    ]
+   },
+   "tip": "Dé, Máirt and Céadaoin all have fadas."
+  },
+  {
+   "heading": "The weekend and today",
+   "text": "**Cén lá é inniu?** means What day is it today? Answer with **Is é Dé Luain é.** (It is Monday.) **Inniu** means today and **amárach** means tomorrow.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dé Sathairn**",
+      "Saturday"
+     ],
+     [
+      "**Dé Domhnaigh**",
+      "Sunday"
+     ],
+     [
+      "**Cén lá é inniu?**",
+      "What day is it today?"
+     ],
+     [
+      "**Is é Dé Luain é.**",
+      "It is Monday."
+     ],
+     [
+      "**inniu**",
+      "today"
+     ],
+     [
+      "**amárach**",
+      "tomorrow"
+     ]
+    ]
+   },
+   "tip": "Write the capital D and then the capital letter of the second word."
+  }
+ ],
+ "words": [
+  {
+   "t": "Dé Luain",
+   "en": "Monday"
+  },
+  {
+   "t": "Dé Máirt",
+   "en": "Tuesday"
+  },
+  {
+   "t": "Dé Céadaoin",
+   "en": "Wednesday"
+  },
+  {
+   "t": "Déardaoin",
+   "en": "Thursday"
+  },
+  {
+   "t": "Dé hAoine",
+   "en": "Friday"
+  },
+  {
+   "t": "Dé Sathairn",
+   "en": "Saturday"
+  },
+  {
+   "t": "Dé Domhnaigh",
+   "en": "Sunday"
+  },
+  {
+   "t": "inniu",
+   "en": "today"
+  },
+  {
+   "t": "amárach",
+   "en": "tomorrow"
+  },
+  {
+   "t": "lá",
+   "en": "day"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which day is **Dé Máirt**?",
+   "opts": [
+    "Tuesday",
+    "Monday",
+    "Friday",
+    "Sunday"
+   ],
+   "a": 0,
+   "why": "Dé Máirt is Tuesday."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish day to the English.",
+   "pairs": [
+    [
+     "Dé Luain",
+     "Monday"
+    ],
+    [
+     "Dé Céadaoin",
+     "Wednesday"
+    ],
+    [
+     "Déardaoin",
+     "Thursday"
+    ],
+    [
+     "Dé Sathairn",
+     "Saturday"
+    ],
+    [
+     "Dé Domhnaigh",
+     "Sunday"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **Wednesday** in Irish.",
+   "a": [
+    "dé céadaoin"
+   ],
+   "why": "Dé Céadaoin has fadas on Dé and Céadaoin."
+  },
+  {
+   "type": "type",
+   "q": "Write **Friday** in Irish.",
+   "a": [
+    "dé haoine"
+   ],
+   "why": "Dé hAoine has a small h before Aoine."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a school day or the weekend?",
+   "groups": [
+    "Monday to Friday",
+    "Weekend"
+   ],
+   "items": [
+    [
+     "Dé Luain",
+     0
+    ],
+    [
+     "Dé Máirt",
+     0
+    ],
+    [
+     "Dé hAoine",
+     0
+    ],
+    [
+     "Dé Sathairn",
+     1
+    ],
+    [
+     "Dé Domhnaigh",
+     1
+    ]
+   ],
+   "why": "Saturday and Sunday are the weekend."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *What day is it today?*",
+   "words": [
+    "Cén",
+    "lá",
+    "é",
+    "inniu"
+   ],
+   "why": "Cén lá é inniu?",
+   "extra": [
+    "Dé"
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which spelling of Thursday is correct?",
+   "opts": [
+    "Déardaoin",
+    "Deardaoin",
+    "Déardoin",
+    "Dérdaoin"
+   ],
+   "a": 0,
+   "why": "Déardaoin has a fada on the first é."
+  },
+  {
+   "type": "type",
+   "q": "Write **Saturday** in Irish.",
+   "a": [
+    "dé sathairn"
+   ],
+   "why": "Dé Sathairn is Saturday."
+  },
+  {
+   "type": "type",
+   "q": "Write **Sunday** in Irish.",
+   "a": [
+    "dé domhnaigh"
+   ],
+   "why": "Dé Domhnaigh is Sunday."
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy:** Dia duit! Cén lá é inniu?\n**Alannah:** Is é Dé Céadaoin é.\n**Poppy:** Go raibh maith agat. Slán!\n**Alannah:** Slán leat!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What day is it?",
+     "opts": [
+      "Wednesday",
+      "Tuesday",
+      "Thursday",
+      "Monday"
+     ],
+     "a": 0,
+     "why": "Alannah says: Is é Dé Céadaoin é."
+    },
+    {
+     "type": "choice",
+     "q": "Who says thank you?",
+     "opts": [
+      "Poppy",
+      "Alannah",
+      "Both of them",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Poppy says: Go raibh maith agat."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What does **amárach** mean?",
+   "opts": [
+    "tomorrow",
+    "today",
+    "Monday",
+    "please"
+   ],
+   "a": 0,
+   "why": "Amárach is tomorrow."
+  },
+  {
+   "type": "type",
+   "q": "Write **5** in Irish.",
+   "a": [
+    "a cúig"
+   ],
+   "why": "A cúig is 5 (from lesson 3)."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish reply to **Dia duit**.",
+   "a": [
+    "dia is muire duit"
+   ],
+   "why": "The reply is Dia is Muire duit (from lesson 1)."
+  },
+  {
+   "type": "write",
+   "q": "Write a sentence to say which day it is today. Start with Is é.",
+   "model": "Is é Dé Luain é.",
+   "checks": [
+    "I wrote Is é at the start",
+    "I wrote a day with a capital letter and the fadas",
+    "I finished with é"
+   ]
+  }
+ ],
+ "recap": "the seven days, Cén lá é inniu?, Is é Dé Luain é, inniu and amárach"
+}

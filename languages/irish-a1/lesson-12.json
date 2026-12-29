@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-12","title":"Níl: saying what is not","icon":"🙅",
+ "goal":"use níl to say that someone is not something or is not somewhere",
+ "intro":"Hoo-hoo! Last time we used tá. Today we learn its opposite, níl. It means 'is not' and it is easy to use.",
+ "teach":[
+  {"heading":"Níl means 'is not' or 'am not'","text":"Níl takes the place of tá. You do not need any extra word for 'not'. Keep the rest of the sentence the same. Mind the fada on the í in **níl**.","table":{"head":["Irish","English"],"rows":[["**Níl mé tuirseach.**","I am not tired."],["**Níl tú anseo.**","You are not here."],["**Níl sé ansin.**","He is not there."],["**Níl sí sásta.**","She is not happy."],["**Níl siad go maith.**","They are not well."]]},"tip":"Tá says yes, it is. Níl says no, it is not. Both come first in the sentence."},
+  {"heading":"Two new describing words","text":"Here are two more words to use after tá or níl. **tinn** means sick or ill. **brónach** means sad. Use **ach** to mean 'but'.","table":{"head":["Irish","English"],"rows":[["**Tá mé tinn.**","I am sick."],["**Níl mé brónach.**","I am not sad."],["**Níl mé tinn ach tá mé tuirseach.**","I am not sick but I am tired."]]}}
+ ],
+ "words":[{"t":"níl","en":"is not, am not, are not"},{"t":"níl mé","en":"I am not"},{"t":"níl sé","en":"he is not"},{"t":"níl sí","en":"she is not"},{"t":"níl siad","en":"they are not"},{"t":"tinn","en":"sick, ill"},{"t":"brónach","en":"sad"},{"t":"ach","en":"but"},{"t":"ceart go leor","en":"all right, okay"}],
+ "activities":[
+  {"type":"choice","q":"What does **Níl sé anseo** mean?","opts":["He is not here","He is here","She is not here","They are not here"],"a":0,"why":"Níl means is not and sé means he."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["níl mé","I am not"],["níl tú","you are not"],["níl sé","he is not"],["níl sí","she is not"],["níl siad","they are not"]]},
+  {"type":"type","q":"Write in Irish: *I am not tired.*","a":["níl mé tuirseach"],"why":"Níl mé tuirseach. Níl replaces tá."},
+  {"type":"order","q":"Build the sentence: *They are not happy.*","words":["Níl","siad","sásta"],"extra":["Tá"],"why":"Níl siad sásta. Níl means are not."},
+  {"type":"sort","q":"Is each sentence a yes (tá) or a no (níl)?","groups":["Yes (tá)","No (níl)"],"items":[["Tá mé anseo",0],["Níl sé tinn",1],["Tá sí sásta",0],["Níl siad ansin",1],["Níl mé go maith",1],["Tá tú tuirseach",0]],"why":"Sentences with tá say that something is. Sentences with níl say that it is not."},
+  {"type":"choice","q":"Fill the gap: **Níl ___ brónach.** (She is not sad.)","opts":["sí","sé","siad","mé"],"a":0,"why":"Sí means she."},
+  {"type":"type","q":"Make this sentence negative: **Tá sé tinn.** Write the new sentence.","a":["níl sé tinn"],"why":"Níl sé tinn. Change tá to níl and keep the rest."},
+  {"type":"read","passage":"**Seán:** Dia duit! Conas atá tú?\n**Áine:** Dia is Muire duit! Níl mé go maith. Tá mé tuirseach agus tinn.\n**Seán:** Slán leat!","items":[
+    {"type":"choice","q":"Is Áine well?","opts":["No, she is not well","Yes, she is well","She is not here","She is happy"],"a":0,"why":"Níl mé go maith means I am not well."},
+    {"type":"type","q":"Which word in the passage means *tired*? Write it.","a":["tuirseach"],"why":"Tuirseach means tired."},
+    {"type":"choice","q":"How does Áine answer Seán's greeting?","opts":["Dia is Muire duit","Slán leat","Go raibh maith agat","Oíche mhaith"],"a":0,"why":"Dia is Muire duit is the reply to Dia duit."}]},
+  {"type":"order","q":"Build the sentence: *I am not here.*","words":["Níl","mé","anseo"],"extra":["Tá","tú"],"why":"Níl mé anseo."},
+  {"type":"type","q":"Poppy asks: **Conas atá tú?** Answer in Irish: *I am not well.*","a":["níl mé go maith"],"why":"Níl mé go maith. You learned Tá mé go maith in lesson 2."},
+  {"type":"choice","q":"Which spelling of *is not* is correct?","opts":["Níl","Nil","Níll","Néil"],"a":0,"why":"Níl has a fada on the í. You learned about fadas in lesson 6."},
+  {"type":"write","q":"Write three short sentences. Say two things you are not and one thing you are.","model":"Níl mé tuirseach. Níl mé tinn. Tá mé sásta.","checks":["I used níl at least twice","I used tá once","I used words like tuirseach, tinn, brónach or sásta","I checked the fada in níl"]}
+ ],
+ "recap":"níl mé, níl tú, níl sé, níl sí and níl siad, and the words tinn, brónach and ach"
+}

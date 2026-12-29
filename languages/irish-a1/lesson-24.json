@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-24","title":"Bia agus deoch: food and drink","icon":"🍎",
+ "goal":"read and write the names of foods and drinks",
+ "intro":"Hoo-hoo! Poppy is hungry. Let us learn the words for things to eat and drink, then say what you have.",
+ "teach":[
+  {"heading":"Drinks and first foods","text":"Look at the fada in **arán** and **úll**. **úll** means apple, and **uisce** is water.","table":{"head":["Irish","English"],"rows":[["**bainne**","milk"],["**arán**","bread"],["**im**","butter"],["**uisce**","water"],["**úll**","apple"],["**banana**","banana"]]},"tip":"Poppy says: arán has a fada on the second a, and úll has a fada on the u."},
+  {"heading":"More food","text":"**uibheacha**, **sceallóga** and **milseáin** are more than one thing, like eggs, chips and sweets in English.","table":{"head":["Irish","English"],"rows":[["**cáis**","cheese"],["**tae**","tea"],["**anraith**","soup"],["**uibheacha**","eggs"],["**sceallóga**","chips"],["**milseáin**","sweets"]]}},
+  {"heading":"Saying what you have","text":"Use the pattern you know. **Tá bainne agam** means I have milk. **Níl arán agam** means I do not have bread. **Is úll é** means It is an apple.","table":{"head":["Irish","English"],"rows":[["**Tá cáis agam.**","I have cheese."],["**Níl im agam.**","I do not have butter."],["**Is cáis í.**","It is cheese."]]},"tip":"Cáis is feminine, so you say í."}
+ ],
+ "words":[{"t":"bainne","en":"milk"},{"t":"arán","en":"bread"},{"t":"im","en":"butter"},{"t":"uisce","en":"water"},{"t":"úll","en":"apple"},{"t":"cáis","en":"cheese"},{"t":"tae","en":"tea"},{"t":"anraith","en":"soup"},{"t":"uibheacha","en":"eggs"},{"t":"sceallóga","en":"chips"},{"t":"milseáin","en":"sweets"},{"t":"banana","en":"banana"}],
+ "activities":[
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["bainne","milk"],["arán","bread"],["uisce","water"],["cáis","cheese"],["anraith","soup"],["milseáin","sweets"]]},
+  {"type":"choice","q":"What does **úll** mean?","opts":["apple","egg","bread","butter"],"a":0,"why":"Úll means apple."},
+  {"type":"type","q":"Write **milk** in Irish.","a":["bainne"],"why":"Bainne means milk."},
+  {"type":"type","q":"Write **bread** in Irish. It needs a fada.","a":["arán"],"why":"Arán has a fada on the second a."},
+  {"type":"type","q":"Write in Irish: *I have cheese.*","a":["tá cáis agam"],"why":"Tá cáis agam. Cáis has a fada."},
+  {"type":"order","q":"Build the sentence: *I have bread.*","words":["Tá","arán","agam"],"extra":["orm"],"why":"Tá arán agam."},
+  {"type":"sort","q":"Is each one a drink or a food?","groups":["Drinks","Foods"],"items":[["bainne",0],["uisce",0],["tae",0],["arán",1],["cáis",1],["úll",1]],"why":"Bainne, uisce and tae are drinks. Arán, cáis and úll are foods."},
+  {"type":"choice","q":"You say **Tá tart orm**. What would you like?","opts":["uisce","arán","cáis","úll"],"a":0,"why":"Tart means thirst, so you would like a drink such as uisce."},
+  {"type":"read","passage":"Tá ocras orm.\nTá arán agam.\nTá im agus cáis agam.\nTá tart orm freisin. Tá bainne agam.\n(agus = and, freisin = also)","items":[
+    {"type":"choice","q":"What does she have to drink?","opts":["milk","tea","water","soup"],"a":0,"why":"Tá bainne agam means I have milk."},
+    {"type":"type","q":"Write the Irish word for the food she has on her bread, other than cheese.","a":["im"],"hint":"It is a short word of two letters.","why":"Tá im agus cáis agam. Im is butter."}]},
+  {"type":"choice","q":"What does **Níl bainne agam** mean?","opts":["I do not have milk","I have milk","I am thirsty","It is milk"],"a":0,"why":"Níl means is not, so it says I do not have milk."},
+  {"type":"order","q":"Build the sentence: *It is a red apple.*","words":["Is","úll","dearg","é"],"extra":["í"],"why":"Is úll dearg é. The colour comes after the noun, and úll is masculine."},
+  {"type":"type","q":"Write in Irish: *I am hungry.* (from lesson 23)","a":["tá ocras orm"],"why":"Tá ocras orm."},
+  {"type":"write","q":"Write two sentences about food or drink that you have. Use Tá ... agam.","model":"Tá bainne agam. Tá arán agus im agam.","checks":["I wrote Tá ... agam twice","I spelled my food words with the right fadas","I started each sentence with a capital letter"]}
+ ],
+ "recap":"food and drink words (bainne, arán, im, uisce, úll, cáis, tae, anraith, uibheacha, sceallóga, milseáin) with Tá ... agam"
+}

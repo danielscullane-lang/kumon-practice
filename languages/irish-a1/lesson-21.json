@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-21","title":"Sa scoil: things at school","icon":"🎒",
+ "goal":"read and write the Irish words for things you use at school",
+ "intro":"Hoo-hoo! Poppy here. Your school bag is full of Irish words. Let us find out what they are called.",
+ "teach":[
+  {"heading":"In your school bag","text":"Learn these nouns. **peann luaidhe** is two words, and so is **mála scoile** (a school bag). Watch the fada in **cóipleabhar**.","table":{"head":["Irish","English"],"rows":[["**scoil**","school"],["**múinteoir**","teacher"],["**leabhar**","book"],["**peann**","pen"],["**peann luaidhe**","pencil"],["**cóipleabhar**","copybook"],["**mála scoile**","school bag"],["**rang**","class"]]},"tip":"Poppy says: cóipleabhar has a fada on the o. Look for it every time."},
+  {"heading":"In the classroom","text":"Now the things in the room. You can use patterns you know already: **Is doras é** (It is a door), **Is cathaoir í** (It is a chair) and **Tá peann agam** (I have a pen).","table":{"head":["Irish","English"],"rows":[["**bord**","table"],["**cathaoir**","chair"],["**doras**","door"],["**fuinneog**","window"]]},"tip":"Cathaoir and fuinneog are feminine, so you say í. Bord and doras are masculine, so you say é."}
+ ],
+ "words":[{"t":"scoil","en":"school"},{"t":"múinteoir","en":"teacher"},{"t":"leabhar","en":"book"},{"t":"peann","en":"pen"},{"t":"peann luaidhe","en":"pencil"},{"t":"cóipleabhar","en":"copybook"},{"t":"mála scoile","en":"school bag"},{"t":"rang","en":"class"},{"t":"bord","en":"table"},{"t":"cathaoir","en":"chair"},{"t":"doras","en":"door"},{"t":"fuinneog","en":"window"}],
+ "activities":[
+  {"type":"choice","q":"What does **múinteoir** mean?","opts":["teacher","school","class","book"],"a":0,"why":"Múinteoir means teacher."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["leabhar","book"],["peann luaidhe","pencil"],["mála scoile","school bag"],["cathaoir","chair"],["fuinneog","window"],["rang","class"]]},
+  {"type":"type","q":"Write **book** in Irish.","a":["leabhar"],"why":"Leabhar is the Irish word for a book."},
+  {"type":"type","q":"Write **copybook** in Irish. It needs a fada.","a":["cóipleabhar"],"hint":"c, ó, i, p, l, e, a, b, h, a, r","why":"Cóipleabhar has a fada on the ó."},
+  {"type":"choice","q":"Complete the sentence: **Is fuinneog ___.** (It is a window.)","opts":["í","é","mé","tú"],"a":0,"why":"Fuinneog is feminine, so you say í."},
+  {"type":"order","q":"Build the sentence: *It is a door.*","words":["Is","doras","é"],"extra":["í"],"why":"Is doras é. Doras is masculine, so you use é."},
+  {"type":"sort","q":"Is each word for writing, or a thing in the room?","groups":["Things for writing","Things in the room"],"items":[["peann",0],["cóipleabhar",0],["peann luaidhe",0],["bord",1],["cathaoir",1],["doras",1]],"why":"Pens, pencils and copybooks are for writing. Tables, chairs and doors are in the room."},
+  {"type":"type","q":"Complete: **Tá ___ agam.** (I have a pen.)","a":["peann"],"why":"Tá peann agam means I have a pen."},
+  {"type":"read","passage":"Tá leabhar agam.\nTá peann agam.\nNíl cóipleabhar agam.\nTá mála scoile agam.","items":[
+    {"type":"choice","q":"What does the speaker **not** have?","opts":["a copybook","a pen","a book","a school bag"],"a":0,"why":"Níl cóipleabhar agam means I do not have a copybook."},
+    {"type":"choice","q":"What does **Tá mála scoile agam** mean?","opts":["I have a school bag","I have a pencil","I have a class","I do not have a bag"],"a":0,"why":"Mála scoile is a school bag."}]},
+  {"type":"type","q":"Write in Irish: *I have a school bag.*","a":["tá mála scoile agam"],"why":"Tá mála scoile agam."},
+  {"type":"choice","q":"What does **Níl peann luaidhe agam** mean?","opts":["I do not have a pencil","I have a pencil","I have a pen","I do not have a pen"],"a":0,"why":"Níl means is not, so it says I do not have a pencil."},
+  {"type":"order","q":"Build the sentence: *It is a new book.*","words":["Is","leabhar","nua","é"],"extra":["mór"],"why":"Is leabhar nua é. The adjective nua comes after the noun."},
+  {"type":"write","q":"Write three short sentences. Say hello, say who you are, and say one thing from your school bag.","model":"Dia duit! Is mise Alannah. Tá peann agam.","checks":["I said Dia duit","I wrote Is mise and my name","I wrote Tá ... agam with a school word","I used capital letters for names and at the start"]}
+ ],
+ "recap":"school words (scoil, múinteoir, leabhar, peann, cóipleabhar, mála scoile, bord, cathaoir, doras, fuinneog) in sentences with Is ... é / í and Tá ... agam"
+}

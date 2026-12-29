@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-28","title":"An t-am: what time is it?","icon":"🕒",
+ "goal":"ask the time and write times on the hour",
+ "intro":"Hoo-hoo! Owls wake up when the day ends. What time do you wake up? Let us learn to read and write the time in Irish.",
+ "teach":[
+  {"heading":"Cén t-am é?","text":"To ask the time, write **Cén t-am é?** Notice the little **t-** and the hyphen. To answer, write **Tá sé** and a counting number from lesson 3 and 4, then **a chlog** (o'clock). So **Tá sé a trí a chlog** means It is three o'clock.","table":{"head":["Irish","English"],"rows":[["**Cén t-am é?**","What time is it?"],["**Tá sé a haon a chlog.**","It is one o'clock."],["**Tá sé a dó a chlog.**","It is two o'clock."],["**Tá sé a trí a chlog.**","It is three o'clock."],["**Tá sé a ceathair a chlog.**","It is four o'clock."],["**Tá sé a cúig a chlog.**","It is five o'clock."],["**Tá sé a sé a chlog.**","It is six o'clock."]]},"tip":"Poppy says: a chlog is always the same. Only the number changes."},
+  {"heading":"More times and parts of the day","text":"For 8 o'clock write **a hocht**, with an **h**. For 11 and 12 add **déag** as before: **a haon déag** and **a dó dhéag**. You can end with **ar maidin** (in the morning) or **tráthnóna** (in the evening).","table":{"head":["Irish","English"],"rows":[["**Tá sé a seacht a chlog.**","It is seven o'clock."],["**Tá sé a hocht a chlog.**","It is eight o'clock."],["**Tá sé a naoi a chlog.**","It is nine o'clock."],["**Tá sé a deich a chlog.**","It is ten o'clock."],["**Tá sé a haon déag a chlog.**","It is eleven o'clock."],["**Tá sé a dó dhéag a chlog.**","It is twelve o'clock."],["**maidin, ar maidin**","morning, in the morning"],["**tráthnóna**","in the evening"]]},"tip":"Maidin, tráthnóna and oíche are the parts of the day. Oíche means night."}
+ ],
+ "words":[{"t":"cén t-am é?","en":"what time is it?"},{"t":"a chlog","en":"o'clock"},{"t":"a haon a chlog","en":"one o'clock"},{"t":"a trí a chlog","en":"three o'clock"},{"t":"a hocht a chlog","en":"eight o'clock"},{"t":"a dó dhéag a chlog","en":"twelve o'clock"},{"t":"maidin","en":"morning"},{"t":"ar maidin","en":"in the morning"},{"t":"tráthnóna","en":"in the evening"},{"t":"oíche","en":"night"}],
+ "activities":[
+  {"type":"choice","q":"What does **Cén t-am é?** mean?","opts":["What time is it?","What day is it?","What is the weather?","How are you?"],"a":0,"why":"Am means time."},
+  {"type":"match","q":"Match the time in Irish to the number.","pairs":[["a haon a chlog","1:00"],["a trí a chlog","3:00"],["a seacht a chlog","7:00"],["a hocht a chlog","8:00"],["a deich a chlog","10:00"]]},
+  {"type":"type","q":"Write in Irish: *It is three o'clock.*","a":["tá sé a trí a chlog"],"why":"Tá sé a trí a chlog."},
+  {"type":"type","q":"Write in Irish: *It is eight o'clock.* Remember the h.","a":["tá sé a hocht a chlog"],"why":"Tá sé a hocht a chlog. Hocht has an h in time."},
+  {"type":"type","q":"Write in Irish: *What time is it?*","a":["cén t-am é","cén t am é","cén tam é"],"why":"Cén t-am é? with a t- before am."},
+  {"type":"order","q":"Build the sentence: *It is twelve o'clock.*","words":["Tá","sé","a","dó","dhéag","a","chlog"],"extra":["déag"],"why":"Tá sé a dó dhéag a chlog."},
+  {"type":"sort","q":"Is the sentence in the morning or in the evening?","groups":["Morning","Evening"],"items":[["Tá sé a hocht a chlog ar maidin",0],["Tá sé a seacht a chlog ar maidin",0],["Tá sé a sé a chlog tráthnóna",1],["Tá sé a cúig a chlog tráthnóna",1]],"why":"Ar maidin means in the morning. Tráthnóna means in the evening."},
+  {"type":"choice","q":"Which one is spelled correctly?","opts":["a chlog","a clog","a chlóg","an chlog"],"a":0,"why":"A chlog has an h after the c."},
+  {"type":"read","passage":"Tá sé a hocht a chlog ar maidin.\nTá ocras orm.\nIs maith liom arán agus bainne.\nTá sé a trí a chlog tráthnóna. Tá tuirse orm.","items":[
+    {"type":"choice","q":"What time does she feel hungry?","opts":["eight o'clock in the morning","three o'clock in the evening","one o'clock","twelve o'clock"],"a":0,"why":"Tá sé a hocht a chlog ar maidin. Tá ocras orm."},
+    {"type":"choice","q":"How does she feel at three o'clock?","opts":["tired","hungry","sad","thirsty"],"a":0,"why":"Tá tuirse orm means I am tired."}]},
+  {"type":"choice","q":"What does **Is maith liom arán** mean? (from lesson 25)","opts":["I like bread","I do not like bread","I have bread","Do you like bread?"],"a":0,"why":"Is maith liom means I like."},
+  {"type":"type","q":"Write in Irish: *It is eleven o'clock.*","a":["tá sé a haon déag a chlog"],"why":"Tá sé a haon déag a chlog. Eleven is a haon déag."},
+  {"type":"type","q":"Write the Irish for *good night*. (from lesson 1)","a":["oíche mhaith"],"why":"Oíche mhaith means good night."},
+  {"type":"write","q":"Write two sentences giving two different times, one in the morning and one in the evening. Use Tá sé ... a chlog.","model":"Tá sé a hocht a chlog ar maidin. Tá sé a seacht a chlog tráthnóna.","checks":["I wrote Tá sé and a number from Irish","I wrote a chlog after the number","I used a hocht, with an h, if I wrote eight","I started each sentence with a capital letter"]}
+ ],
+ "recap":"Cén t-am é?, Tá sé a ... a chlog, ar maidin and tráthnóna"
+}

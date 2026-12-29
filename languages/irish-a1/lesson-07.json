@@ -1,0 +1,314 @@
+{
+ "id": "irish-a1-07",
+ "title": "Athbhreithniú 1: mini revision",
+ "icon": "🔁",
+ "goal": "remember the greetings, names, numbers, alphabet and fadas from lessons 1 to 6",
+ "intro": "Well done so far! Today is a chance to see how much you remember. Take your time and look closely at each fada.",
+ "teach": [
+  {
+   "heading": "Greetings and names",
+   "text": "Hello, thanks and your name.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dia duit**",
+      "hello"
+     ],
+     [
+      "**Go raibh maith agat**",
+      "thank you"
+     ],
+     [
+      "**Le do thoil**",
+      "please"
+     ],
+     [
+      "**Cad is ainm duit?**",
+      "What is your name?"
+     ],
+     [
+      "**Is mise Alannah.**",
+      "I am Alannah."
+     ],
+     [
+      "**Conas atá tú?**",
+      "How are you?"
+     ],
+     [
+      "**Tá mé go maith.**",
+      "I am well."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Numbers, letters and fadas",
+   "text": "Counting numbers: a haon, a dó, a trí, a ceathair, a cúig, a sé, a seacht, a hocht, a naoi, a deich, then **déag** for 11 to 19 and **fiche** for 20. The Irish alphabet has 18 letters. A fada is part of the spelling.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**a naoi déag**",
+      "19"
+     ],
+     [
+      "**fiche**",
+      "20"
+     ],
+     [
+      "**aibítir**",
+      "alphabet"
+     ],
+     [
+      "**mór**",
+      "big"
+     ],
+     [
+      "**úll**",
+      "apple"
+     ]
+    ]
+   },
+   "tip": "If you are not sure, look at the fada first."
+  }
+ ],
+ "words": [
+  {
+   "t": "Dia duit",
+   "en": "hello"
+  },
+  {
+   "t": "Go raibh maith agat",
+   "en": "thank you"
+  },
+  {
+   "t": "Cad is ainm duit?",
+   "en": "What is your name?"
+  },
+  {
+   "t": "Conas atá tú?",
+   "en": "How are you?"
+  },
+  {
+   "t": "a cúig",
+   "en": "5"
+  },
+  {
+   "t": "fiche",
+   "en": "20"
+  },
+  {
+   "t": "aibítir",
+   "en": "alphabet"
+  },
+  {
+   "t": "úll",
+   "en": "apple"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the Irish to the English.",
+   "pairs": [
+    [
+     "Dia duit",
+     "hello"
+    ],
+    [
+     "Le do thoil",
+     "please"
+    ],
+    [
+     "Slán leat",
+     "goodbye (to someone leaving)"
+    ],
+    [
+     "Oíche mhaith",
+     "good night"
+    ],
+    [
+     "Go raibh maith agat",
+     "thank you"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What do you reply to **Dia duit**?",
+   "opts": [
+    "Dia is Muire duit",
+    "Slán",
+    "Le do thoil",
+    "Agus tú féin?"
+   ],
+   "a": 0,
+   "why": "The reply is Dia is Muire duit."
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *What is your name?*",
+   "a": [
+    "cad is ainm duit"
+   ],
+   "why": "Cad is ainm duit?"
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *I am well.*",
+   "a": [
+    "tá mé go maith"
+   ],
+   "why": "Tá mé go maith."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *How are you?*",
+   "words": [
+    "Conas",
+    "atá",
+    "tú"
+   ],
+   "why": "Conas atá tú?",
+   "extra": [
+    "mé"
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **9** in Irish.",
+   "a": [
+    "a naoi"
+   ],
+   "why": "A naoi is 9."
+  },
+  {
+   "type": "type",
+   "q": "Write **14** in Irish.",
+   "a": [
+    "a ceathair déag"
+   ],
+   "why": "A ceathair déag is 14."
+  },
+  {
+   "type": "choice",
+   "q": "Which of these letters is NOT in the Irish alphabet?",
+   "opts": [
+    "v",
+    "b",
+    "c",
+    "d"
+   ],
+   "a": 0,
+   "why": "There is no v in the Irish alphabet."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a number up to 10, or a teen number?",
+   "groups": [
+    "Up to 10",
+    "Teen number"
+   ],
+   "items": [
+    [
+     "a trí",
+     0
+    ],
+    [
+     "a seacht",
+     0
+    ],
+    [
+     "a deich",
+     0
+    ],
+    [
+     "a sé déag",
+     1
+    ],
+    [
+     "a naoi déag",
+     1
+    ],
+    [
+     "a haon déag",
+     1
+    ]
+   ],
+   "why": "Déag makes the teen numbers."
+  },
+  {
+   "type": "choice",
+   "q": "Which one is spelled correctly?",
+   "opts": [
+    "mór",
+    "mor",
+    "móór",
+    "múr"
+   ],
+   "a": 0,
+   "why": "Mór (big) has a fada on the ó."
+  },
+  {
+   "type": "read",
+   "passage": "**Seán:** Dia duit! Cad is ainm duit?\n**Alannah:** Dia is Muire duit! Alannah is ainm dom. Conas atá tú?\n**Seán:** Tá mé go maith. Is mise Seán.\n**Alannah:** Slán leat!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is the boy's name?",
+     "opts": [
+      "Seán",
+      "Alannah",
+      "Poppy",
+      "Liam"
+     ],
+     "a": 0,
+     "why": "Seán says: Is mise Seán."
+    },
+    {
+     "type": "type",
+     "q": "Write the phrase Seán uses to say how he is.",
+     "a": [
+      "tá mé go maith"
+     ],
+     "why": "Seán says: Tá mé go maith."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **good night**.",
+   "a": [
+    "oíche mhaith"
+   ],
+   "why": "Oíche mhaith."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **apple**.",
+   "a": [
+    "úll"
+   ],
+   "why": "Úll has a fada on the ú."
+  },
+  {
+   "type": "write",
+   "q": "Write three short sentences: say hello, say your name, and say how you are.",
+   "model": "Dia duit! Is mise Alannah. Tá mé go maith.",
+   "checks": [
+    "I said hello",
+    "I wrote Is mise and my name",
+    "I wrote Tá mé and how I am",
+    "I put in the fadas"
+   ]
+  }
+ ],
+ "recap": "greetings, names, numbers 1 to 20, the alphabet and fadas"
+}

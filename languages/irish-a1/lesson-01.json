@@ -1,0 +1,278 @@
+{
+ "id": "irish-a1-01",
+ "title": "Dia duit: hello and goodbye",
+ "icon": "👋",
+ "goal": "say hello and goodbye in Irish, say thank you and please, and wish someone a good morning or night",
+ "intro": "Dia duit! I am Poppy an Ulchabhán, and I will be your guide. Let us start with the words people in Ireland say every day.",
+ "teach": [
+  {
+   "heading": "Hello and goodbye",
+   "text": "To say hello, write **Dia duit**. The answer is **Dia is Muire duit**. To say goodbye, write **Slán**. If your friend is the one leaving, say **Slán leat**.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dia duit**",
+      "hello"
+     ],
+     [
+      "**Dia is Muire duit**",
+      "hello (the reply)"
+     ],
+     [
+      "**Slán**",
+      "bye"
+     ],
+     [
+      "**Slán leat**",
+      "goodbye (to someone leaving)"
+     ]
+    ]
+   },
+   "tip": "Look for the little line over the a in Slán. It is called a fada. It is part of the spelling."
+  },
+  {
+   "heading": "Please, thank you and good wishes",
+   "text": "**Go raibh maith agat** means thank you. **Le do thoil** means please. You can also wish people a good morning or a good night. Notice the h in the second word of these two wishes: **Maidin mhaith**, **Oíche mhaith**. For now, learn them as whole phrases.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Go raibh maith agat**",
+      "thank you"
+     ],
+     [
+      "**Le do thoil**",
+      "please"
+     ],
+     [
+      "**Maidin mhaith**",
+      "good morning"
+     ],
+     [
+      "**Oíche mhaith**",
+      "good night"
+     ]
+    ]
+   },
+   "tip": "Copy each phrase slowly. Then cover it and write it from memory."
+  }
+ ],
+ "words": [
+  {
+   "t": "Dia duit",
+   "en": "hello"
+  },
+  {
+   "t": "Dia is Muire duit",
+   "en": "hello (reply)"
+  },
+  {
+   "t": "Slán",
+   "en": "bye"
+  },
+  {
+   "t": "Slán leat",
+   "en": "goodbye (to someone leaving)"
+  },
+  {
+   "t": "Go raibh maith agat",
+   "en": "thank you"
+  },
+  {
+   "t": "Le do thoil",
+   "en": "please"
+  },
+  {
+   "t": "Maidin mhaith",
+   "en": "good morning"
+  },
+  {
+   "t": "Oíche mhaith",
+   "en": "good night"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Dia duit** mean?",
+   "opts": [
+    "hello",
+    "goodbye",
+    "thank you",
+    "please"
+   ],
+   "a": 0,
+   "why": "Dia duit is the everyday way to say hello."
+  },
+  {
+   "type": "match",
+   "q": "Match each Irish phrase to its English meaning.",
+   "pairs": [
+    [
+     "Dia duit",
+     "hello"
+    ],
+    [
+     "Slán",
+     "bye"
+    ],
+    [
+     "Go raibh maith agat",
+     "thank you"
+    ],
+    [
+     "Le do thoil",
+     "please"
+    ],
+    [
+     "Oíche mhaith",
+     "good night"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Someone says **Dia duit** to you. What do you answer?",
+   "opts": [
+    "Dia is Muire duit",
+    "Slán leat",
+    "Le do thoil",
+    "Oíche mhaith"
+   ],
+   "a": 0,
+   "why": "The reply to Dia duit is Dia is Muire duit."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **thank you**.",
+   "a": [
+    "go raibh maith agat"
+   ],
+   "why": "Go raibh maith agat. Four words."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a hello or a goodbye?",
+   "groups": [
+    "Hello",
+    "Goodbye"
+   ],
+   "items": [
+    [
+     "Dia duit",
+     0
+    ],
+    [
+     "Dia is Muire duit",
+     0
+    ],
+    [
+     "Slán",
+     1
+    ],
+    [
+     "Slán leat",
+     1
+    ]
+   ],
+   "why": "Dia duit and its reply are hellos. Slán and Slán leat are goodbyes."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *thank you*.",
+   "words": [
+    "Go",
+    "raibh",
+    "maith",
+    "agat"
+   ],
+   "why": "Go raibh maith agat is thank you.",
+   "extra": [
+    "duit"
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **good night**.",
+   "a": [
+    "oíche mhaith"
+   ],
+   "why": "Oíche mhaith. There is a fada on the í and an h in mhaith.",
+   "hint": "Two words. The second one has an h in it."
+  },
+  {
+   "type": "choice",
+   "q": "Which one is spelled correctly?",
+   "opts": [
+    "Maidin mhaith",
+    "Maidin maith",
+    "Maidin mhait",
+    "Maidin mhoith"
+   ],
+   "a": 0,
+   "why": "Maidin mhaith (good morning) has mh at the start of the second word."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: Dia ___ Muire duit.",
+   "a": [
+    "is"
+   ],
+   "why": "Dia is Muire duit. Is means and here.",
+   "hint": "A tiny word, two letters."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: Le do ___.",
+   "a": [
+    "thoil"
+   ],
+   "why": "Le do thoil means please. The word thoil has an h after the t.",
+   "hint": "Five letters."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *please*.",
+   "words": [
+    "Le",
+    "do",
+    "thoil"
+   ],
+   "why": "Le do thoil is please.",
+   "extra": [
+    "agat"
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Your friend is going home and you are staying. What do you say?",
+   "opts": [
+    "Slán leat",
+    "Dia duit",
+    "Le do thoil",
+    "Maidin mhaith"
+   ],
+   "a": 0,
+   "why": "Slán leat is said to the person who is leaving."
+  },
+  {
+   "type": "write",
+   "q": "Write a short note to Poppy. Say hello, say thank you and say goodbye.",
+   "model": "Dia duit! Go raibh maith agat. Slán!",
+   "checks": [
+    "I said hello with Dia duit",
+    "I wrote Go raibh maith agat for thank you",
+    "I wrote Slán for goodbye",
+    "I wrote the fada on Slán"
+   ]
+  }
+ ],
+ "recap": "Dia duit, Dia is Muire duit, Slán, Slán leat, Go raibh maith agat, Le do thoil, Maidin mhaith and Oíche mhaith"
+}

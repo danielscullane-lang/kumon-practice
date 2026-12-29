@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-23","title":"An corp: the body","icon":"🧍",
+ "goal":"read and write body words and say how you feel with Tá ... orm",
+ "intro":"Hoo-hoo! I have two big eyes and two ears for hearing the whole forest. Let us learn the Irish words for the body.",
+ "teach":[
+  {"heading":"Head and face","text":"Learn these body words. You can say what each one is with the pattern you know: **Is srón í** (It is a nose).","table":{"head":["Irish","English"],"rows":[["**ceann**","head"],["**súil**","eye"],["**srón**","nose"],["**béal**","mouth"],["**cluas**","ear"]]},"tip":"Súil and srón have fadas. Súil is feminine: Is súil í."},
+  {"heading":"Hands, legs and hair","text":"**cos** means leg or foot. **fiacla** means teeth, so it is more than one. You can say **Tá gruaig agam** (I have hair).","table":{"head":["Irish","English"],"rows":[["**lámh**","hand"],["**cos**","leg or foot"],["**gruaig**","hair"],["**fiacla**","teeth"],["**méar**","finger"]]}},
+  {"heading":"How do you feel? Tá ... orm","text":"In Irish, a feeling sits on you. **orm** means on me. So **Tá ocras orm** really says hunger is on me! You know some of these already.","table":{"head":["Irish","English"],"rows":[["**Tá ocras orm.**","I am hungry."],["**Tá tart orm.**","I am thirsty."],["**Tá áthas orm.**","I am happy."],["**Tá brón orm.**","I am sad."],["**Tá tuirse orm.**","I am tired."]]},"tip":"Poppy says: tuirse is spelled t, u, i, r, s, e. It has no fada."}
+ ],
+ "words":[{"t":"ceann","en":"head"},{"t":"súil","en":"eye"},{"t":"srón","en":"nose"},{"t":"béal","en":"mouth"},{"t":"cluas","en":"ear"},{"t":"lámh","en":"hand"},{"t":"cos","en":"leg or foot"},{"t":"gruaig","en":"hair"},{"t":"fiacla","en":"teeth"},{"t":"méar","en":"finger"},{"t":"tá ocras orm","en":"I am hungry"},{"t":"tá tuirse orm","en":"I am tired"}],
+ "activities":[
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["súil","eye"],["srón","nose"],["béal","mouth"],["cluas","ear"],["lámh","hand"],["méar","finger"]]},
+  {"type":"choice","q":"What does **gruaig** mean?","opts":["hair","head","teeth","hand"],"a":0,"why":"Gruaig means hair."},
+  {"type":"type","q":"Write **nose** in Irish. It needs a fada.","a":["srón"],"why":"Srón has a fada on the ó."},
+  {"type":"type","q":"Write **ear** in Irish.","a":["cluas"],"why":"Cluas means ear."},
+  {"type":"type","q":"Complete: **Tá ___ orm.** (I am hungry.)","a":["ocras"],"why":"Tá ocras orm means I am hungry."},
+  {"type":"choice","q":"What does **Tá tart orm** mean?","opts":["I am thirsty","I am hungry","I am tired","I am sad"],"a":0,"why":"Tart means thirst."},
+  {"type":"sort","q":"Is each word a body part or a feeling?","groups":["Body part","Feeling (Tá ... orm)"],"items":[["srón",0],["lámh",0],["béal",0],["cluas",0],["ocras",1],["brón",1],["áthas",1],["tuirse",1]],"why":"Srón, lámh, béal and cluas are body parts. Ocras, brón, áthas and tuirse are feelings you put after Tá."},
+  {"type":"order","q":"Build the sentence: *I am tired.*","words":["Tá","tuirse","orm"],"extra":["agam"],"why":"Tá tuirse orm. Feelings use orm, not agam."},
+  {"type":"read","passage":"Dia duit! Is mise Seán.\nTá mé go maith.\nTá tart orm, ach níl ocras orm.\n(ach = but)","items":[
+    {"type":"choice","q":"Is Seán hungry?","opts":["No","Yes","We cannot tell","He is sad"],"a":0,"why":"Níl ocras orm means I am not hungry."},
+    {"type":"type","q":"Write the Irish word that tells you what Seán feels. He is ___ (thirsty).","a":["tart"],"why":"Tá tart orm. Tart means thirst."}]},
+  {"type":"order","q":"Build the sentence: *It is an ear.*","words":["Is","cluas","í"],"extra":["é"],"why":"Is cluas í. Cluas is feminine."},
+  {"type":"choice","q":"Someone asks **Conas atá tú?** Which is the best answer?","opts":["Tá mé go maith","Dia duit","Is mise Seán","Tá cat agam"],"a":0,"why":"Conas atá tú? means How are you? and Tá mé go maith means I am well."},
+  {"type":"type","q":"Write in Irish: *I am not sad.* (from lesson 12)","a":["níl brón orm"],"why":"Níl brón orm means I am not sad. Níl has a fada."},
+  {"type":"write","q":"Write two sentences. Say how you feel with Tá ... orm, and say one body word from this lesson.","model":"Tá áthas orm. Tá lámh agam.","checks":["I wrote Tá ... orm with a feeling word","I wrote a body word correctly with its fada","I started each sentence with a capital letter"]}
+ ],
+ "recap":"body words (ceann, súil, srón, béal, cluas, lámh, cos, gruaig, fiacla, méar) and feelings with Tá ... orm"
+}

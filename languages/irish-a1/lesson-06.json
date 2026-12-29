@@ -1,0 +1,328 @@
+{
+ "id": "irish-a1-06",
+ "title": "Na Fadaí: little lines that matter",
+ "icon": "✏️",
+ "goal": "read and write the five fadas á é í ó ú and keep them in your spelling",
+ "intro": "Did you notice the little lines on some letters? They are called fadaí (one is a fada). Today we practise them.",
+ "teach": [
+  {
+   "heading": "What is a fada?",
+   "text": "**Fada** means long. A fada is the little line over a vowel. The five are **á é í ó ú**. It is part of the spelling, so a word without its fada is a spelling mistake. Below the typing boxes you will find buttons for each fada.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**bó**",
+      "cow"
+     ],
+     [
+      "**mór**",
+      "big"
+     ],
+     [
+      "**óg**",
+      "young"
+     ],
+     [
+      "**úll**",
+      "apple"
+     ],
+     [
+      "**páiste**",
+      "child"
+     ],
+     [
+      "**lá**",
+      "day"
+     ],
+     [
+      "**bád**",
+      "boat"
+     ]
+    ]
+   },
+   "tip": "When you copy a word, copy the fada too."
+  },
+  {
+   "heading": "Fadas you already know",
+   "text": "You have met fadas in earlier lessons, so you have been using them all along.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Slán**",
+      "bye"
+     ],
+     [
+      "**Tá mé**",
+      "I am"
+     ],
+     [
+      "**Oíche mhaith**",
+      "good night"
+     ],
+     [
+      "**a dó**",
+      "2"
+     ],
+     [
+      "**a trí**",
+      "3"
+     ],
+     [
+      "**a cúig**",
+      "5"
+     ],
+     [
+      "**a sé**",
+      "6"
+     ]
+    ]
+   },
+   "tip": "Which fada is in a trí? The í."
+  }
+ ],
+ "words": [
+  {
+   "t": "bó",
+   "en": "cow"
+  },
+  {
+   "t": "mór",
+   "en": "big"
+  },
+  {
+   "t": "óg",
+   "en": "young"
+  },
+  {
+   "t": "úll",
+   "en": "apple"
+  },
+  {
+   "t": "páiste",
+   "en": "child"
+  },
+  {
+   "t": "lá",
+   "en": "day"
+  },
+  {
+   "t": "bád",
+   "en": "boat"
+  },
+  {
+   "t": "fada",
+   "en": "long"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which one is spelled correctly?",
+   "opts": [
+    "úll",
+    "ull",
+    "uill",
+    "úl"
+   ],
+   "a": 0,
+   "why": "Úll (apple) has a fada on the ú."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish to the English.",
+   "pairs": [
+    [
+     "bó",
+     "cow"
+    ],
+    [
+     "mór",
+     "big"
+    ],
+    [
+     "óg",
+     "young"
+    ],
+    [
+     "úll",
+     "apple"
+    ],
+    [
+     "páiste",
+     "child"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **apple**.",
+   "a": [
+    "úll"
+   ],
+   "why": "Úll has a fada on the ú."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **big**.",
+   "a": [
+    "mór"
+   ],
+   "why": "Mór has a fada on the ó."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **cow**.",
+   "a": [
+    "bó"
+   ],
+   "why": "Bó has a fada on the ó."
+  },
+  {
+   "type": "sort",
+   "q": "Which fada does the word have?",
+   "groups": [
+    "á",
+    "ó"
+   ],
+   "items": [
+    [
+     "lá",
+     0
+    ],
+    [
+     "bád",
+     0
+    ],
+    [
+     "páiste",
+     0
+    ],
+    [
+     "bó",
+     1
+    ],
+    [
+     "mór",
+     1
+    ],
+    [
+     "óg",
+     1
+    ]
+   ],
+   "why": "Lá, bád and páiste have á. Bó, mór and óg have ó."
+  },
+  {
+   "type": "choice",
+   "q": "Where does the fada go in the word for child?",
+   "opts": [
+    "páiste",
+    "paiste",
+    "paíste",
+    "paistè"
+   ],
+   "a": 0,
+   "why": "Páiste has its fada on the first a."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am all right.*",
+   "words": [
+    "Tá",
+    "mé",
+    "ceart",
+    "go",
+    "leor"
+   ],
+   "why": "Tá mé ceart go leor. Tá and mé both have a fada.",
+   "extra": [
+    "mór"
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **3** in Irish. Keep the fada.",
+   "a": [
+    "a trí"
+   ],
+   "why": "A trí has the fada on the í (from lesson 3)."
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy:** Dia duit! Conas atá tú?\n**Alannah:** Tá mé go maith, go raibh maith agat. Agus tú féin?\n**Poppy:** Tá mé ceart go leor. Slán!\n**Alannah:** Slán leat!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How is Alannah?",
+     "opts": [
+      "She is well",
+      "She is all right",
+      "She is very sad",
+      "She is leaving"
+     ],
+     "a": 0,
+     "why": "Alannah says: Tá mé go maith."
+    },
+    {
+     "type": "choice",
+     "q": "Who asks **Agus tú féin?**",
+     "opts": [
+      "Alannah",
+      "Poppy",
+      "Both of them",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Alannah asks Poppy: Agus tú féin?"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Copy this word exactly, with its fada: **páiste**",
+   "a": [
+    "páiste"
+   ],
+   "why": "Páiste has a fada on the á."
+  },
+  {
+   "type": "choice",
+   "q": "What does the word **fada** mean?",
+   "opts": [
+    "long",
+    "big",
+    "young",
+    "small"
+   ],
+   "a": 0,
+   "why": "Fada means long."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **good night**.",
+   "a": [
+    "oíche mhaith"
+   ],
+   "why": "Oíche mhaith has a fada on the í (from lesson 1)."
+  },
+  {
+   "type": "write",
+   "q": "Write three words from this lesson that have a fada. Put a comma between them.",
+   "model": "bó, mór, úll",
+   "checks": [
+    "I wrote three words",
+    "Every word has its fada",
+    "I spelled each word the way it is in the lesson"
+   ]
+  }
+ ],
+ "recap": "the fadas á é í ó ú, and the words bó, mór, óg, úll, páiste, lá and bád"
+}

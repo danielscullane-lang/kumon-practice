@@ -1,0 +1,30 @@
+{
+ "id":"irish-a1-13","title":"Questions and feelings","icon":"❓",
+ "goal":"ask questions with An bhfuil and Cá bhfuil, and say how you feel with orm",
+ "intro":"Hoo-hoo! Now you can say what is and what is not. Today you will ask questions, and say if you are hungry, thirsty, happy or sorry.",
+ "teach":[
+  {"heading":"An bhfuil...? Are you...?","text":"To ask a question with tá, write **An bhfuil** and then the person. Irish has no word for yes or no. You answer with **Tá** (yes it is) or **Níl** (no it is not).","table":{"head":["Irish","English"],"rows":[["**An bhfuil tú sásta?**","Are you happy?"],["**An bhfuil sé anseo?**","Is he here?"],["**An bhfuil sí tinn?**","Is she sick?"],["**Tá, tá mé sásta.**","Yes, I am happy."],["**Níl, níl mé sásta.**","No, I am not happy."]]},"tip":"The word bhfuil has a strange spelling. Look at it carefully: b h f u i l."},
+  {"heading":"Cá bhfuil...? Where is...?","text":"To ask where something or someone is, write **Cá bhfuil** and then the name. Answer with tá and here or there.","table":{"head":["Irish","English"],"rows":[["**Cá bhfuil Poppy?**","Where is Poppy?"],["**Tá sí anseo.**","She is here."],["**Cá bhfuil Seán?**","Where is Seán?"],["**Tá sé ansin.**","He is there."]]}},
+  {"heading":"Feelings with orm","text":"In Irish you say a feeling is 'on' you. **orm** means 'on me' and **ort** means 'on you'. So **Tá ocras orm** really means 'hunger is on me'. Use níl for the opposite.","table":{"head":["Irish","English"],"rows":[["**Tá áthas orm.**","I am glad."],["**Tá brón orm.**","I am sorry or sad."],["**Tá ocras orm.**","I am hungry."],["**Tá tart orm.**","I am thirsty."],["**An bhfuil ocras ort?**","Are you hungry?"]]}}
+ ],
+ "words":[{"t":"an bhfuil","en":"is? are? (question)"},{"t":"cá bhfuil","en":"where is?"},{"t":"áthas","en":"gladness, joy"},{"t":"brón","en":"sorrow, sadness"},{"t":"ocras","en":"hunger"},{"t":"tart","en":"thirst"},{"t":"orm","en":"on me"},{"t":"ort","en":"on you"}],
+ "activities":[
+  {"type":"choice","q":"What does **An bhfuil tú tinn?** mean?","opts":["Are you sick?","Where are you?","Are you here?","I am sick"],"a":0,"why":"An bhfuil starts a question, and tinn means sick."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["ocras","hunger"],["tart","thirst"],["brón","sadness"],["áthas","joy"],["orm","on me"]]},
+  {"type":"type","q":"Write in Irish: *I am hungry.*","a":["tá ocras orm"],"why":"Tá ocras orm. Hunger is on me."},
+  {"type":"type","q":"Write in Irish: *I am thirsty.*","a":["tá tart orm"],"why":"Tá tart orm. Thirst is on me."},
+  {"type":"order","q":"Build the question: *Where is Poppy?*","words":["Cá","bhfuil","Poppy"],"extra":["An"],"why":"Cá bhfuil means where is."},
+  {"type":"order","q":"Build the question: *Are you happy?*","words":["An","bhfuil","tú","sásta"],"extra":["Cá"],"why":"An bhfuil tú sásta? An bhfuil starts a yes or no question."},
+  {"type":"choice","q":"You are asked **An bhfuil sí anseo?** and she is here. What is the best answer?","opts":["Tá","Níl","Slán","Cá bhfuil"],"a":0,"why":"Irish answers with the verb. Tá means yes, she is."},
+  {"type":"sort","q":"Is each one a question, or a statement?","groups":["A question","A statement"],"items":[["An bhfuil tú tinn?",0],["Cá bhfuil Poppy?",0],["Tá ocras orm.",1],["Níl tart orm.",1],["Tá sí anseo.",1],["An bhfuil sé ansin?",0]],"why":"Questions start with An bhfuil or Cá bhfuil. The others are statements."},
+  {"type":"read","passage":"**Seán:** An bhfuil ocras ort?\n**Áine:** Tá, tá ocras orm.\n**Seán:** An bhfuil tart ort?\n**Áine:** Níl, níl tart orm.","items":[
+    {"type":"choice","q":"Is Áine hungry?","opts":["Yes","No","Only a little","We do not know"],"a":0,"why":"Tá, tá ocras orm means yes, I am hungry."},
+    {"type":"choice","q":"Is Áine thirsty?","opts":["No","Yes","She is sad","She is tired"],"a":0,"why":"Níl, níl tart orm means no, I am not thirsty."},
+    {"type":"type","q":"Write the Irish word for *thirst*.","a":["tart"],"why":"Tart means thirst."}]},
+  {"type":"type","q":"Turn this into a question: **Tá sé anseo.**","a":["an bhfuil sé anseo"],"why":"An bhfuil sé anseo? Put An bhfuil at the start."},
+  {"type":"type","q":"Somebody asks **Cá bhfuil Alannah?** Answer in Irish: *She is here.*","a":["tá sí anseo"],"why":"Tá sí anseo. Sí means she."},
+  {"type":"type","q":"Write the word for *sadness*. It needs a fada.","a":["brón"],"why":"Brón has a fada on the ó."},
+  {"type":"write","q":"Write three short sentences. Say how you feel, ask a friend a question, and say one thing you are not.","model":"Tá áthas orm. An bhfuil ocras ort? Níl tart orm.","checks":["I used a feeling with orm","I wrote a question starting An bhfuil or Cá bhfuil","I used níl once","I checked my fadas"]}
+ ],
+ "recap":"An bhfuil...? and Cá bhfuil...? questions, and the feelings áthas, brón, ocras and tart with orm and ort"
+}

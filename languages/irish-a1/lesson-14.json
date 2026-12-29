@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-14","title":"Mo theaghlach: family words","icon":"👨‍👩‍👧",
+ "goal":"read and write the Irish words for the people in a family",
+ "intro":"Hoo-hoo! Everyone has a family. Today you will learn the words for mums, dads, sisters, brothers and grandparents.",
+ "teach":[
+  {"heading":"People in the family","text":"Here are the main family words. Watch the fadas in **deirfiúr** and **deartháir**. The word **sean** means old, so **seanmháthair** is an old mother, a grandmother.","table":{"head":["Irish","English"],"rows":[["**máthair**","mother"],["**athair**","father"],["**deirfiúr**","sister"],["**deartháir**","brother"],["**seanmháthair**","grandmother"],["**seanathair**","grandfather"]]},"tip":"Seanathair is sean + athair, so it means grandfather. Seanmháthair is sean + máthair."},
+  {"heading":"Mamaí, Daidí and more","text":"At home, children say **Mamaí** for Mum and **Daidí** for Dad. They are used like names, so they start with a capital letter. A **páiste** is a child, and a **teaghlach** is a family.","table":{"head":["Irish","English"],"rows":[["**Mamaí**","Mum, Mummy"],["**Daidí**","Dad, Daddy"],["**páiste**","child"],["**teaghlach**","family"],["**Tá Mamaí anseo.**","Mum is here."],["**Níl Daidí tuirseach.**","Dad is not tired."]]}}
+ ],
+ "words":[{"t":"máthair","en":"mother"},{"t":"athair","en":"father"},{"t":"deirfiúr","en":"sister"},{"t":"deartháir","en":"brother"},{"t":"seanmháthair","en":"grandmother"},{"t":"seanathair","en":"grandfather"},{"t":"Mamaí","en":"Mum, Mummy"},{"t":"Daidí","en":"Dad, Daddy"},{"t":"páiste","en":"child"},{"t":"teaghlach","en":"family"}],
+ "activities":[
+  {"type":"choice","q":"What does **máthair** mean?","opts":["mother","father","sister","grandmother"],"a":0,"why":"Máthair means mother."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["deartháir","brother"],["deirfiúr","sister"],["athair","father"],["seanathair","grandfather"],["páiste","child"]]},
+  {"type":"type","q":"Write the Irish word for *brother*. It has a fada.","a":["deartháir"],"why":"Deartháir has a fada on the á."},
+  {"type":"type","q":"Write the Irish word for *sister*. It has a fada.","a":["deirfiúr"],"why":"Deirfiúr has a fada on the ú."},
+  {"type":"sort","q":"Is each family word for a man or boy, or a woman or girl?","groups":["Man or boy","Woman or girl"],"items":[["athair",0],["deartháir",0],["seanathair",0],["máthair",1],["deirfiúr",1],["seanmháthair",1]],"why":"Athair, deartháir and seanathair are male. Máthair, deirfiúr and seanmháthair are female."},
+  {"type":"order","q":"Build the sentence: *Mum is tired.*","words":["Tá","Mamaí","tuirseach"],"extra":["Níl"],"why":"Tá Mamaí tuirseach."},
+  {"type":"order","q":"Build the question: *Where is Dad?*","words":["Cá","bhfuil","Daidí"],"extra":["An"],"why":"Cá bhfuil Daidí? You learned Cá bhfuil in lesson 13."},
+  {"type":"read","passage":"**Seán:** Dia duit! Cá bhfuil Mamaí?\n**Áine:** Tá sí anseo.\n**Seán:** An bhfuil Daidí anseo?\n**Áine:** Níl, níl sé anseo.","items":[
+    {"type":"choice","q":"Where is Mamaí?","opts":["Here","There","At school","We do not know"],"a":0,"why":"Tá sí anseo means she is here."},
+    {"type":"choice","q":"Is Daidí here?","opts":["No","Yes","He is tired","He is happy"],"a":0,"why":"Níl, níl sé anseo means no, he is not here."},
+    {"type":"type","q":"Which word in the passage means *Mum*? Write it.","a":["mamaí"],"why":"Mamaí means Mum."}]},
+  {"type":"type","q":"Write in Irish: *I am hungry.*","a":["tá ocras orm"],"why":"Tá ocras orm. You learned this in lesson 13."},
+  {"type":"choice","q":"Which spelling of *sister* is correct?","opts":["deirfiúr","deirfiur","deirfiúir","deirfúr"],"a":0,"why":"Deirfiúr has the letters i and ú with a fada on the ú."},
+  {"type":"choice","q":"What does **teaghlach** mean?","opts":["family","house","friend","school"],"a":0,"why":"Teaghlach means family."},
+  {"type":"order","q":"Build the sentence: *Dad is not here.*","words":["Níl","Daidí","anseo"],"extra":["Tá"],"why":"Níl Daidí anseo."},
+  {"type":"write","q":"Write three short sentences about your family or friends. Say where someone is or how they are.","model":"Tá Mamaí anseo. Tá Daidí tuirseach. Níl mé tinn.","checks":["I used at least one family word","I used tá or níl","I used a capital letter for Mamaí or Daidí","I checked my fadas"]}
+ ],
+ "recap":"máthair, athair, deirfiúr, deartháir, seanmháthair, seanathair, Mamaí, Daidí, páiste and teaghlach"
+}

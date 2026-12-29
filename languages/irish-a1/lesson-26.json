@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-26","title":"An teach: my house","icon":"🏠",
+ "goal":"read and write the names of rooms and things in a house",
+ "intro":"Hoo-hoo! My home is a hollow in an old tree. Where do you live? Let us learn the Irish words for a house.",
+ "teach":[
+  {"heading":"Rooms in the house","text":"**seomra** means room. Many rooms add a second word: **seomra leapa** (bedroom), **seomra folctha** (bathroom) and **seomra suí** (sitting room). Notice the fada in **suí**.","table":{"head":["Irish","English"],"rows":[["**teach**","house"],["**seomra**","room"],["**cistin**","kitchen"],["**seomra leapa**","bedroom"],["**seomra folctha**","bathroom"],["**seomra suí**","sitting room"],["**gairdín**","garden"]]},"tip":"Gairdín has a fada on the í."},
+  {"heading":"Things and sentences","text":"Use patterns you know. **Tá teach mór agam** means I have a big house. **Is leaba í** means It is a bed. **Is teilifíseán é** means It is a television.","table":{"head":["Irish","English"],"rows":[["**leaba**","bed"],["**teilifíseán**","television"],["**Tá gairdín beag agam.**","I have a small garden."],["**Is teach nua é.**","It is a new house."]]},"tip":"Leaba is feminine (í). Teilifíseán, teach and gairdín are masculine (é)."}
+ ],
+ "words":[{"t":"teach","en":"house"},{"t":"seomra","en":"room"},{"t":"cistin","en":"kitchen"},{"t":"seomra leapa","en":"bedroom"},{"t":"seomra folctha","en":"bathroom"},{"t":"seomra suí","en":"sitting room"},{"t":"gairdín","en":"garden"},{"t":"leaba","en":"bed"},{"t":"teilifíseán","en":"television"}],
+ "activities":[
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["cistin","kitchen"],["seomra leapa","bedroom"],["seomra folctha","bathroom"],["seomra suí","sitting room"],["gairdín","garden"],["leaba","bed"]]},
+  {"type":"choice","q":"What does **teach** mean?","opts":["house","school","room","garden"],"a":0,"why":"Teach means house."},
+  {"type":"type","q":"Write **garden** in Irish. It needs a fada.","a":["gairdín"],"why":"Gairdín has a fada on the í."},
+  {"type":"type","q":"Write **bedroom** in Irish.","a":["seomra leapa"],"why":"Seomra leapa. Seomra is room and leaba is bed."},
+  {"type":"type","q":"Write **television** in Irish. It has two fadas.","a":["teilifíseán"],"hint":"te, i, l, i, f, í, s, e, á, n","why":"Teilifíseán has a fada on the í and on the á."},
+  {"type":"sort","q":"Is it a room, or is it a thing?","groups":["Rooms","Things"],"items":[["cistin",0],["seomra leapa",0],["seomra folctha",0],["seomra suí",0],["leaba",1],["teilifíseán",1]],"why":"Cistin and the seomra words are rooms. A leaba (bed) and teilifíseán are things."},
+  {"type":"choice","q":"Complete the sentence: **Is leaba ___.** (It is a bed.)","opts":["í","é","mé","orm"],"a":0,"why":"Leaba is feminine, so you say í."},
+  {"type":"order","q":"Build the sentence: *I have a big house.*","words":["Tá","teach","mór","agam"],"extra":["orm"],"why":"Tá teach mór agam. Mór comes after the noun."},
+  {"type":"read","passage":"Tá teach mór agam.\nTá gairdín álainn agam.\nTá seomra leapa agam.\nTá teilifíseán nua agam.\n(álainn = beautiful)","items":[
+    {"type":"choice","q":"What kind of garden does she have?","opts":["a beautiful garden","a small garden","a new garden","no garden"],"a":0,"why":"Gairdín álainn is a beautiful garden."},
+    {"type":"choice","q":"What is new?","opts":["the television","the bed","the house","the kitchen"],"a":0,"why":"Teilifíseán nua is a new television."}]},
+  {"type":"order","q":"Build the sentence: *It is a white house.* (from lesson 9)","words":["Is","teach","bán","é"],"extra":["í"],"why":"Is teach bán é. Teach is masculine and bán comes after it."},
+  {"type":"type","q":"Write in Irish: *I do not have a garden.*","a":["níl gairdín agam"],"why":"Níl gairdín agam. Níl means I do not have, with agam."},
+  {"type":"type","q":"Write in Irish: *I have a mother and a father.* Use agus (and). (from lesson 14)","a":["tá máthair agus athair agam","tá mamaí agus daidí agam"],"hint":"You can use máthair and athair, or mamaí and daidí.","why":"Tá máthair agus athair agam, or Tá mamaí agus daidí agam. Both are right."},
+  {"type":"write","q":"Write two sentences about your house. Say one room you have and one thing you have.","model":"Tá cistin agam. Tá teilifíseán agam.","checks":["I wrote Tá ... agam twice","I spelled my house words correctly with fadas","I started each sentence with a capital letter"]}
+ ],
+ "recap":"house words (teach, cistin, seomra leapa, seomra folctha, seomra suí, gairdín, leaba, teilifíseán) in Tá ... agam and Is ... é / í sentences"
+}

@@ -1,0 +1,311 @@
+{
+ "id": "irish-a1-05",
+ "title": "An Aibítir: the Irish alphabet",
+ "icon": "🔤",
+ "goal": "know the 18 letters of the Irish alphabet and spell words and your name letter by letter",
+ "intro": "The Irish alphabet is smaller than the English one. Today you will meet its 18 letters and use them to spell.",
+ "teach": [
+  {
+   "heading": "18 letters",
+   "text": "The Irish alphabet (**aibítir**) has 18 letters (**litir**). Five are vowels and thirteen are consonants. These letters are not in it: **j, k, q, v, w, x, y, z**.",
+   "table": {
+    "head": [
+     "Type of letter",
+     "Letters"
+    ],
+    "rows": [
+     [
+      "vowels",
+      "a e i o u"
+     ],
+     [
+      "consonants",
+      "b c d f g h l m n p r s t"
+     ],
+     [
+      "not in the alphabet",
+      "j k q v w x y z"
+     ]
+    ]
+   },
+   "tip": "After i comes l, because j and k are missing."
+  },
+  {
+   "heading": "Spelling words",
+   "text": "Every Irish word is built from these 18 letters. You have already seen the letter h many times, in words like **maith** and **Alannah**. Poppy's title is made of them too: **ulchabhán** means owl.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**cat**",
+      "cat"
+     ],
+     [
+      "**madra**",
+      "dog"
+     ],
+     [
+      "**teach**",
+      "house"
+     ],
+     [
+      "**ulchabhán**",
+      "owl"
+     ],
+     [
+      "**focal**",
+      "word"
+     ],
+     [
+      "**ainm**",
+      "name"
+     ]
+    ]
+   },
+   "tip": "Spell your name out slowly, one letter at a time."
+  }
+ ],
+ "words": [
+  {
+   "t": "aibítir",
+   "en": "alphabet"
+  },
+  {
+   "t": "litir",
+   "en": "letter"
+  },
+  {
+   "t": "ainm",
+   "en": "name"
+  },
+  {
+   "t": "focal",
+   "en": "word"
+  },
+  {
+   "t": "ulchabhán",
+   "en": "owl"
+  },
+  {
+   "t": "cat",
+   "en": "cat"
+  },
+  {
+   "t": "madra",
+   "en": "dog"
+  },
+  {
+   "t": "teach",
+   "en": "house"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "How many letters are in the Irish alphabet?",
+   "opts": [
+    "18",
+    "26",
+    "20",
+    "15"
+   ],
+   "a": 0,
+   "why": "The Irish alphabet has 18 letters."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish word to the English.",
+   "pairs": [
+    [
+     "aibítir",
+     "alphabet"
+    ],
+    [
+     "litir",
+     "letter"
+    ],
+    [
+     "ainm",
+     "name"
+    ],
+    [
+     "focal",
+     "word"
+    ],
+    [
+     "ulchabhán",
+     "owl"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is the letter in the Irish alphabet?",
+   "groups": [
+    "In the alphabet",
+    "Not in the alphabet"
+   ],
+   "items": [
+    [
+     "b",
+     0
+    ],
+    [
+     "m",
+     0
+    ],
+    [
+     "t",
+     0
+    ],
+    [
+     "j",
+     1
+    ],
+    [
+     "k",
+     1
+    ],
+    [
+     "w",
+     1
+    ],
+    [
+     "z",
+     1
+    ]
+   ],
+   "why": "B, m and t are Irish letters. J, k, w and z are not."
+  },
+  {
+   "type": "choice",
+   "q": "Which of these letters is NOT in the Irish alphabet?",
+   "opts": [
+    "q",
+    "r",
+    "s",
+    "t"
+   ],
+   "a": 0,
+   "why": "There is no q in the Irish alphabet."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish word for **dog**. It has five letters.",
+   "a": [
+    "madra"
+   ],
+   "why": "Madra is dog."
+  },
+  {
+   "type": "order",
+   "q": "Spell the word **cat** by tapping the letters in order.",
+   "words": [
+    "c",
+    "a",
+    "t"
+   ],
+   "why": "C, a, t spells cat.",
+   "extra": [
+    "o"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Spell the word **teach** (house) by tapping the letters in order.",
+   "words": [
+    "t",
+    "e",
+    "a",
+    "c",
+    "h"
+   ],
+   "why": "T, e, a, c, h spells teach.",
+   "extra": [
+    "u"
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which letter comes straight after **i** in the Irish alphabet?",
+   "opts": [
+    "l",
+    "j",
+    "k",
+    "m"
+   ],
+   "a": 0,
+   "why": "J and k are missing, so l follows i."
+  },
+  {
+   "type": "type",
+   "q": "How many vowels are there? Write the number.",
+   "a": [
+    "5",
+    "five"
+   ],
+   "why": "The vowels are a, e, i, o and u, so five."
+  },
+  {
+   "type": "choice",
+   "q": "What does **Cad is ainm duit?** mean?",
+   "opts": [
+    "What is your name?",
+    "How are you?",
+    "Thank you",
+    "Good night"
+   ],
+   "a": 0,
+   "why": "Cad is ainm duit? asks someone's name (from lesson 2)."
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *Alannah is my name.*",
+   "a": [
+    "alannah is ainm dom",
+    "is ainm dom alannah"
+   ],
+   "why": "Alannah is ainm dom (from lesson 2)."
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy:** Dia duit! Cad is ainm duit?\n**Alannah:** Alannah is ainm dom.\n**Poppy:** Is mise Poppy an Ulchabhán.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is the owl?",
+     "opts": [
+      "Poppy",
+      "Alannah",
+      "Máire",
+      "Seán"
+     ],
+     "a": 0,
+     "why": "Poppy says: Is mise Poppy an Ulchabhán."
+    },
+    {
+     "type": "type",
+     "q": "Write the Irish word for owl, from the passage.",
+     "a": [
+      "ulchabhán"
+     ],
+     "why": "Ulchabhán means owl. It has a fada on the á."
+    }
+   ]
+  },
+  {
+   "type": "write",
+   "q": "Write your name, then spell it with a dash between each letter.",
+   "model": "Alannah, A-l-a-n-n-a-h",
+   "checks": [
+    "I wrote my name",
+    "I put a dash between the letters",
+    "I used only letters from the Irish alphabet"
+   ]
+  }
+ ],
+ "recap": "the 18 letters of the Irish alphabet, the missing letters j k q v w x y z, and how to spell words and your name"
+}

@@ -1,0 +1,320 @@
+{
+ "id": "irish-a1-04",
+ "title": "Uimhreacha: numbers 11 to 20",
+ "icon": "🔟",
+ "goal": "read and write the counting numbers 11 to 20 in Irish",
+ "intro": "You can count to 10. Now let us go on to 20. Most of the new numbers are just the number you know plus a little word.",
+ "teach": [
+  {
+   "heading": "Eleven to fifteen",
+   "text": "To make 11 to 19, add **déag** after the number. It means -teen. Watch out for 12: it is **a dó dhéag**, and the d in déag gets an h. That is called lenition (séimhiú), and you will meet it again later.",
+   "table": {
+    "head": [
+     "Uimhir",
+     "Gaeilge"
+    ],
+    "rows": [
+     [
+      "11",
+      "**a haon déag**"
+     ],
+     [
+      "12",
+      "**a dó dhéag**"
+     ],
+     [
+      "13",
+      "**a trí déag**"
+     ],
+     [
+      "14",
+      "**a ceathair déag**"
+     ],
+     [
+      "15",
+      "**a cúig déag**"
+     ]
+    ]
+   },
+   "tip": "Only 12 has dhéag. Every other teen number is just déag."
+  },
+  {
+   "heading": "Sixteen to twenty",
+   "text": "Keep adding déag. Twenty is a new word: **fiche**. When you count in Irish, fiche has no a in front of it.",
+   "table": {
+    "head": [
+     "Uimhir",
+     "Gaeilge"
+    ],
+    "rows": [
+     [
+      "16",
+      "**a sé déag**"
+     ],
+     [
+      "17",
+      "**a seacht déag**"
+     ],
+     [
+      "18",
+      "**a hocht déag**"
+     ],
+     [
+      "19",
+      "**a naoi déag**"
+     ],
+     [
+      "20",
+      "**fiche**"
+     ]
+    ]
+   },
+   "tip": "A hocht déag has the h, just like a hocht."
+  }
+ ],
+ "words": [
+  {
+   "t": "a haon déag",
+   "en": "11"
+  },
+  {
+   "t": "a dó dhéag",
+   "en": "12"
+  },
+  {
+   "t": "a trí déag",
+   "en": "13"
+  },
+  {
+   "t": "a ceathair déag",
+   "en": "14"
+  },
+  {
+   "t": "a cúig déag",
+   "en": "15"
+  },
+  {
+   "t": "a sé déag",
+   "en": "16"
+  },
+  {
+   "t": "a seacht déag",
+   "en": "17"
+  },
+  {
+   "t": "a hocht déag",
+   "en": "18"
+  },
+  {
+   "t": "a naoi déag",
+   "en": "19"
+  },
+  {
+   "t": "fiche",
+   "en": "20"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which number is **a cúig déag**?",
+   "opts": [
+    "15",
+    "5",
+    "50",
+    "14"
+   ],
+   "a": 0,
+   "why": "A cúig is 5 and déag adds ten, so 15."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish to the digits.",
+   "pairs": [
+    [
+     "a haon déag",
+     "11"
+    ],
+    [
+     "a trí déag",
+     "13"
+    ],
+    [
+     "a ceathair déag",
+     "14"
+    ],
+    [
+     "a seacht déag",
+     "17"
+    ],
+    [
+     "a hocht déag",
+     "18"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **12** in Irish.",
+   "a": [
+    "a dó dhéag"
+   ],
+   "why": "A dó dhéag. Only 12 has the h in dhéag."
+  },
+  {
+   "type": "type",
+   "q": "Write **20** in Irish.",
+   "a": [
+    "fiche"
+   ],
+   "why": "Fiche is 20."
+  },
+  {
+   "type": "choice",
+   "q": "What does **déag** do to a number?",
+   "opts": [
+    "It makes it a teen number, 11 to 19",
+    "It makes it zero",
+    "It means please",
+    "It means twenty"
+   ],
+   "a": 0,
+   "why": "Déag is added to make the teen numbers."
+  },
+  {
+   "type": "order",
+   "q": "Put the numbers 16, 17 and 18 in counting order.",
+   "words": [
+    "a sé déag",
+    "a seacht déag",
+    "a hocht déag"
+   ],
+   "why": "16, 17, 18: a sé déag, a seacht déag, a hocht déag.",
+   "extra": [
+    "a naoi déag"
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is it under 15, or 15 and over?",
+   "groups": [
+    "Under 15",
+    "15 or more"
+   ],
+   "items": [
+    [
+     "a haon déag",
+     0
+    ],
+    [
+     "a dó dhéag",
+     0
+    ],
+    [
+     "a ceathair déag",
+     0
+    ],
+    [
+     "a cúig déag",
+     1
+    ],
+    [
+     "a seacht déag",
+     1
+    ],
+    [
+     "fiche",
+     1
+    ]
+   ],
+   "why": "11, 12 and 14 are under 15. 15, 17 and 20 are 15 or more."
+  },
+  {
+   "type": "type",
+   "q": "Write **16** in Irish.",
+   "a": [
+    "a sé déag"
+   ],
+   "why": "A sé déag. Do not forget the fada on sé."
+  },
+  {
+   "type": "read",
+   "passage": "**Shirt numbers**\n**Seán:** a haon déag\n**Máire:** a dó dhéag\n**Liam:** fiche",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who has number 20?",
+     "opts": [
+      "Liam",
+      "Seán",
+      "Máire",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Fiche is 20, and it is next to Liam."
+    },
+    {
+     "type": "type",
+     "q": "What number is on Seán's shirt? Write the Irish words.",
+     "a": [
+      "a haon déag"
+     ],
+     "why": "Seán has a haon déag, which is 11."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **19** in Irish.",
+   "a": [
+    "a naoi déag"
+   ],
+   "why": "A naoi déag is 19."
+  },
+  {
+   "type": "choice",
+   "q": "Which number is **a deich**?",
+   "opts": [
+    "10",
+    "20",
+    "12",
+    "8"
+   ],
+   "a": 0,
+   "why": "A deich is 10 (from lesson 3)."
+  },
+  {
+   "type": "type",
+   "q": "Write **7** in Irish.",
+   "a": [
+    "a seacht"
+   ],
+   "why": "A seacht is 7 (from lesson 3)."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am Alannah.*",
+   "words": [
+    "Is",
+    "mise",
+    "Alannah"
+   ],
+   "why": "Is mise Alannah (from lesson 2).",
+   "extra": [
+    "ainm"
+   ]
+  },
+  {
+   "type": "write",
+   "q": "Write the numbers 11 to 15 in Irish, with commas between them.",
+   "model": "a haon déag, a dó dhéag, a trí déag, a ceathair déag, a cúig déag",
+   "checks": [
+    "I wrote five numbers in order",
+    "I wrote dhéag with an h for 12",
+    "I wrote déag after every number",
+    "I put the fada on cúig"
+   ]
+  }
+ ],
+ "recap": "a haon déag to a naoi déag, and fiche (20)"
+}

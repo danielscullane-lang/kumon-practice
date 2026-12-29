@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-25","title":"Is maith liom: what I like","icon":"❤️",
+ "goal":"say and write what you like and do not like, and ask a friend",
+ "intro":"What is your favourite food? Today you will learn to say what you like in Irish. Poppy loves mice, of course!",
+ "teach":[
+  {"heading":"I like... I do not like...","text":"To say you like something, write **Is maith liom** and then the thing. To say you do not like it, write **Ní maith liom**. You can use all the food words from last lesson.","table":{"head":["Irish","English"],"rows":[["**Is maith liom bainne.**","I like milk."],["**Is maith liom cáis.**","I like cheese."],["**Ní maith liom anraith.**","I do not like soup."],["**Ní maith liom tae.**","I do not like tea."]]},"tip":"Ní has a fada on the í. Look for it every time."},
+  {"heading":"Asking and answering","text":"To ask a friend, write **An maith leat ...?** The word **leat** means with you. You do not repeat the whole sentence in the answer. Just write **Is maith** (yes, I do) or **Ní maith** (no, I do not).","table":{"head":["Irish","English"],"rows":[["**An maith leat arán?**","Do you like bread?"],["**Is maith.**","Yes, I do."],["**Ní maith.**","No, I do not."]]},"tip":"Liom means with me. Leat means with you. Is maith liom is really good with me."}
+ ],
+ "words":[{"t":"is maith liom","en":"I like"},{"t":"ní maith liom","en":"I do not like"},{"t":"an maith leat?","en":"do you like?"},{"t":"is maith","en":"yes, I do like"},{"t":"ní maith","en":"no, I do not like"},{"t":"liom","en":"with me"},{"t":"leat","en":"with you"},{"t":"agus","en":"and"}],
+ "activities":[
+  {"type":"choice","q":"What does **Is maith liom bainne** mean?","opts":["I like milk","I do not like milk","I have milk","Do you like milk?"],"a":0,"why":"Is maith liom means I like."},
+  {"type":"choice","q":"What does **Ní maith liom anraith** mean?","opts":["I do not like soup","I like soup","I have soup","Do you like soup?"],"a":0,"why":"Ní maith liom means I do not like."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Is maith liom","I like"],["Ní maith liom","I do not like"],["An maith leat?","Do you like?"],["Is maith","Yes, I do"],["Ní maith","No, I do not"]]},
+  {"type":"type","q":"Write in Irish: *I like cheese.*","a":["is maith liom cáis"],"why":"Is maith liom cáis. Cáis has a fada."},
+  {"type":"type","q":"Write in Irish: *I do not like tea.*","a":["ní maith liom tae"],"why":"Ní maith liom tae. Ní has a fada."},
+  {"type":"order","q":"Build the question: *Do you like bread?*","words":["An","maith","leat","arán"],"extra":["liom"],"why":"An maith leat arán? Use leat to ask a friend."},
+  {"type":"order","q":"Build the sentence: *I like apples.* Use the word for one apple.","words":["Is","maith","liom","úll"],"extra":["leat"],"why":"Is maith liom úll."},
+  {"type":"sort","q":"Does the sentence say I like it, or I do not like it?","groups":["I like it","I do not like it"],"items":[["Is maith liom bainne",0],["Ní maith liom cáis",1],["Is maith liom arán",0],["Ní maith liom anraith",1],["Is maith liom úll",0],["Ní maith liom tae",1]],"why":"Is maith liom means I like. Ní maith liom means I do not like."},
+  {"type":"read","passage":"Is mise Áine.\nIs maith liom bainne.\nIs maith liom arán agus im.\nNí maith liom anraith.","items":[
+    {"type":"choice","q":"Does Áine like bread?","opts":["Yes","No","We cannot tell","Only with soup"],"a":0,"why":"Is maith liom arán means I like bread."},
+    {"type":"type","q":"What does Áine not like? Write the Irish word.","a":["anraith"],"why":"Ní maith liom anraith means I do not like soup."}]},
+  {"type":"choice","q":"Your friend asks **An maith leat cáis?** and you do not like it. What do you write?","opts":["Ní maith","Is maith","Tá","Níl ocras orm"],"a":0,"why":"Ní maith means no, I do not like it."},
+  {"type":"type","q":"Write in Irish: *I am hungry.* (from lesson 23)","a":["tá ocras orm"],"why":"Tá ocras orm."},
+  {"type":"choice","q":"What does **Is maith liom cat dubh** mean? (from lesson 9 and 15)","opts":["I like a black cat","I have a black cat","I do not like a black cat","It is a black cat"],"a":0,"why":"Is maith liom means I like, and cat dubh is a black cat."},
+  {"type":"write","q":"Write two sentences. Say one food or drink you like and one you do not like.","model":"Is maith liom bainne. Ní maith liom anraith.","checks":["I wrote Is maith liom with a food or drink","I wrote Ní maith liom with a different one","I wrote the fada on Ní","I started each sentence with a capital letter"]}
+ ],
+ "recap":"Is maith liom, Ní maith liom, An maith leat?, Is maith and Ní maith"
+}

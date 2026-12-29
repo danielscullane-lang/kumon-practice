@@ -1,0 +1,318 @@
+{
+ "id": "irish-a1-09",
+ "title": "Dathanna: colours",
+ "icon": "🎨",
+ "goal": "read and write ten colours in Irish",
+ "intro": "The world is full of colour! Let us learn the Irish words for ten colours you see every day.",
+ "teach": [
+  {
+   "heading": "Five colours",
+   "text": "Look at the fadas in **buí** and **bán**. They are part of the spelling.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**dearg**",
+      "red"
+     ],
+     [
+      "**gorm**",
+      "blue"
+     ],
+     [
+      "**glas**",
+      "green"
+     ],
+     [
+      "**buí**",
+      "yellow"
+     ],
+     [
+      "**bán**",
+      "white"
+     ]
+    ]
+   },
+   "tip": "Cover the Irish and try to write each colour from memory."
+  },
+  {
+   "heading": "Five more colours",
+   "text": "**Bándearg** (pink) is made from **bán** (white) and **dearg** (red). Nice!",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**dubh**",
+      "black"
+     ],
+     [
+      "**donn**",
+      "brown"
+     ],
+     [
+      "**oráiste**",
+      "orange"
+     ],
+     [
+      "**bándearg**",
+      "pink"
+     ],
+     [
+      "**liath**",
+      "grey"
+     ]
+    ]
+   },
+   "tip": "Dubh ends in bh. Take a good look."
+  }
+ ],
+ "words": [
+  {
+   "t": "dearg",
+   "en": "red"
+  },
+  {
+   "t": "gorm",
+   "en": "blue"
+  },
+  {
+   "t": "glas",
+   "en": "green"
+  },
+  {
+   "t": "buí",
+   "en": "yellow"
+  },
+  {
+   "t": "bán",
+   "en": "white"
+  },
+  {
+   "t": "dubh",
+   "en": "black"
+  },
+  {
+   "t": "donn",
+   "en": "brown"
+  },
+  {
+   "t": "oráiste",
+   "en": "orange"
+  },
+  {
+   "t": "bándearg",
+   "en": "pink"
+  },
+  {
+   "t": "liath",
+   "en": "grey"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What colour is **gorm**?",
+   "opts": [
+    "blue",
+    "red",
+    "green",
+    "black"
+   ],
+   "a": 0,
+   "why": "Gorm is blue."
+  },
+  {
+   "type": "match",
+   "q": "Match the colour word to the English.",
+   "pairs": [
+    [
+     "dearg",
+     "red"
+    ],
+    [
+     "glas",
+     "green"
+    ],
+    [
+     "buí",
+     "yellow"
+    ],
+    [
+     "donn",
+     "brown"
+    ],
+    [
+     "liath",
+     "grey"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **red** in Irish.",
+   "a": [
+    "dearg"
+   ],
+   "why": "Dearg is red."
+  },
+  {
+   "type": "type",
+   "q": "Write **yellow** in Irish.",
+   "a": [
+    "buí"
+   ],
+   "why": "Buí has a fada on the í."
+  },
+  {
+   "type": "type",
+   "q": "Write **white** in Irish.",
+   "a": [
+    "bán"
+   ],
+   "why": "Bán has a fada on the á."
+  },
+  {
+   "type": "sort",
+   "q": "Does the colour word have a fada?",
+   "groups": [
+    "Has a fada",
+    "No fada"
+   ],
+   "items": [
+    [
+     "buí",
+     0
+    ],
+    [
+     "bán",
+     0
+    ],
+    [
+     "dearg",
+     1
+    ],
+    [
+     "gorm",
+     1
+    ],
+    [
+     "glas",
+     1
+    ],
+    [
+     "dubh",
+     1
+    ]
+   ],
+   "why": "Only buí and bán have a fada here."
+  },
+  {
+   "type": "choice",
+   "q": "Bándearg is made from bán and dearg. Which colour is it?",
+   "opts": [
+    "pink",
+    "brown",
+    "grey",
+    "orange"
+   ],
+   "a": 0,
+   "why": "White and red make pink, so bándearg is pink."
+  },
+  {
+   "type": "order",
+   "q": "Put the first three days of the week in order, starting with Monday.",
+   "words": [
+    "Dé Luain",
+    "Dé Máirt",
+    "Dé Céadaoin"
+   ],
+   "why": "Dé Luain, Dé Máirt, Dé Céadaoin (from lesson 8).",
+   "extra": [
+    "Dé Sathairn"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy's colour chart**\n**Dé Luain:** dearg\n**Dé Máirt:** gorm\n**Dé Céadaoin:** glas\n**Déardaoin:** buí\n**Dé hAoine:** bán",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What colour is Dé Máirt?",
+     "opts": [
+      "gorm",
+      "dearg",
+      "buí",
+      "bán"
+     ],
+     "a": 0,
+     "why": "Dé Máirt: gorm."
+    },
+    {
+     "type": "type",
+     "q": "Write the colour for Déardaoin.",
+     "a": [
+      "buí"
+     ],
+     "why": "Déardaoin: buí."
+    },
+    {
+     "type": "choice",
+     "q": "Which day has the colour glas?",
+     "opts": [
+      "Dé Céadaoin",
+      "Dé Luain",
+      "Dé hAoine",
+      "Déardaoin"
+     ],
+     "a": 0,
+     "why": "Dé Céadaoin: glas."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **orange** in Irish.",
+   "a": [
+    "oráiste"
+   ],
+   "why": "Oráiste has a fada on the á."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **Tuesday**.",
+   "a": [
+    "dé máirt"
+   ],
+   "why": "Dé Máirt is Tuesday (from lesson 8)."
+  },
+  {
+   "type": "choice",
+   "q": "Which spelling is correct for the colour **brown**?",
+   "opts": [
+    "donn",
+    "dunn",
+    "don",
+    "donne"
+   ],
+   "a": 0,
+   "why": "Donn has two n letters."
+  },
+  {
+   "type": "write",
+   "q": "Write three colours you like in Irish, with commas between them.",
+   "model": "dearg, gorm, buí",
+   "checks": [
+    "I wrote three colours",
+    "I spelled each colour as in the lesson",
+    "I wrote the fada in buí or bán if I used them"
+   ]
+  }
+ ],
+ "recap": "dearg, gorm, glas, buí, bán, dubh, donn, oráiste, bándearg and liath"
+}

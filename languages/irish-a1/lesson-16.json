@@ -1,0 +1,30 @@
+{
+ "id":"irish-a1-16","title":"Is cat é: what is it?","icon":"🐱",
+ "goal":"say what something is with Is ... é or Is ... í, and use an (the) with a noun",
+ "intro":"Hoo-hoo! Tá is for how things are. Today we learn is, for saying what things are. We will also meet an, which means the.",
+ "teach":[
+  {"heading":"Is cat é: it is a cat","text":"To say what something is, start with **Is**, then the thing, then **é** (for male words) or **í** (for female words). Every Irish noun is masculine or feminine, so you learn which word goes with é and which with í. Mind the fadas on é and í.","table":{"head":["Irish","English"],"rows":[["**Is cat é.**","It is a cat."],["**Is madra é.**","It is a dog."],["**Is capall é.**","It is a horse."],["**Is bó í.**","It is a cow."],["**Is caora í.**","It is a sheep."],["**Is lacha í.**","It is a duck."]]},"tip":"Cat, madra and capall are masculine (é). Bó, caora and lacha are feminine (í)."},
+  {"heading":"An means 'the'","text":"The Irish word for 'the' is **an**. It comes before the noun. Today we use an with masculine words that begin with a consonant. Their spelling does not change. Feminine words change after an, but that is for a later lesson. A new word: **bord** means table.","table":{"head":["Irish","English"],"rows":[["**an cat**","the cat"],["**an madra**","the dog"],["**an capall**","the horse"],["**an bord**","the table"],["**Tá an cat anseo.**","The cat is here."],["**Cá bhfuil an madra?**","Where is the dog?"]]}}
+ ],
+ "words":[{"t":"is","en":"is (for saying what something is)"},{"t":"é","en":"he, it (masculine)"},{"t":"í","en":"she, it (feminine)"},{"t":"an","en":"the"},{"t":"bord","en":"table"},{"t":"an cat","en":"the cat"},{"t":"an madra","en":"the dog"},{"t":"an capall","en":"the horse"}],
+ "activities":[
+  {"type":"choice","q":"What does **Is bó í** mean?","opts":["It is a cow","It is a dog","It is a cat","The cow is here"],"a":0,"why":"Is bó í means it is a cow."},
+  {"type":"sort","q":"Does each animal go with é or with í?","groups":["é (masculine)","í (feminine)"],"items":[["cat",0],["madra",0],["capall",0],["bó",1],["caora",1],["lacha",1]],"why":"Cat, madra and capall use é. Bó, caora and lacha use í."},
+  {"type":"type","q":"Fill the gap: **Is caora ___.**","a":["í"],"why":"Caora is a feminine word, so it takes í."},
+  {"type":"type","q":"Fill the gap: **Is cat ___.**","a":["é"],"why":"Cat is a masculine word, so it takes é."},
+  {"type":"order","q":"Build the sentence: *It is a horse.*","words":["Is","capall","é"],"extra":["í"],"why":"Is capall é. Capall is masculine."},
+  {"type":"order","q":"Build the sentence: *It is a duck.*","words":["Is","lacha","í"],"extra":["é"],"why":"Is lacha í. Lacha is feminine."},
+  {"type":"type","q":"Write in Irish: *the dog*","a":["an madra"],"why":"An madra. An means the."},
+  {"type":"type","q":"Write in Irish: *the table*","a":["an bord"],"why":"An bord. Bord is masculine so it does not change."},
+  {"type":"order","q":"Build the sentence: *The cat is here.*","words":["Tá","an","cat","anseo"],"extra":["Is"],"why":"Tá an cat anseo."},
+  {"type":"read","passage":"**Poppy:** Dia duit! Cá bhfuil an cat?\n**Alannah:** Tá an cat ansin.\n**Poppy:** An bhfuil an madra anseo?\n**Alannah:** Tá. Tá an madra anseo. Níl an capall anseo.","items":[
+    {"type":"choice","q":"Where is the cat?","opts":["There","Here","At school","We do not know"],"a":0,"why":"Tá an cat ansin means the cat is there."},
+    {"type":"choice","q":"Is the dog here?","opts":["Yes","No","Only the horse is here","We do not know"],"a":0,"why":"Tá, tá an madra anseo means yes, the dog is here."},
+    {"type":"type","q":"Which animal is not here? Write it in Irish.","a":["capall","an capall"],"why":"Níl an capall anseo means the horse is not here."}]},
+  {"type":"type","q":"Turn this into a question: **Tá an madra anseo.**","a":["an bhfuil an madra anseo"],"why":"An bhfuil an madra anseo? You learned the question in lesson 13."},
+  {"type":"order","q":"Build the sentence: *The dog is not here.*","words":["Níl","an","madra","anseo"],"extra":["Tá"],"why":"Níl an madra anseo."},
+  {"type":"choice","q":"Which one means *the cat*?","opts":["an cat","na cat","is cat","an chat"],"a":0,"why":"Cat is masculine, so after an it stays cat."},
+  {"type":"write","q":"Write three short sentences. Say what an animal is with Is, and say where an animal is with an.","model":"Is madra é. Tá an cat anseo. Is bó í.","checks":["I used Is with é or í correctly","I used an with a masculine word","I used tá or níl","I checked my fadas"]}
+ ],
+ "recap":"Is ... é and Is ... í for what something is, and an for the (an cat, an madra, an bord)"
+}

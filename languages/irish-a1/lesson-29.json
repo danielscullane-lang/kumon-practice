@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-29","title":"An séimhiú: the little h","icon":"✨",
+ "goal":"spot and write the little h (séimhiú) after mo and an",
+ "intro":"Hoo-hoo! Irish words sometimes get a little h tucked in after their first letter. It is called séimhiú. Today you will meet it.",
+ "teach":[
+  {"heading":"After mo (my)","text":"The word **mo** (my) changes the start of a noun. The first letter gets an **h** after it. So **cat** becomes **mo chat**, and **madra** becomes **mo mhadra**. The h joins c, m, b, p, g, f and some other letters. Vowels stay the same.","table":{"head":["Irish","English"],"rows":[["**mo chat**","my cat"],["**mo mhadra**","my dog"],["**mo bhó**","my cow"],["**mo pheann**","my pen"],["**mo ghairdín**","my garden"],["**mo fhuinneog**","my window"]]},"tip":"Poppy says: the h is part of the spelling. Mo cat is wrong, but mo chat is right."},
+  {"heading":"After an (the)","text":"After **an** (the), a feminine noun gets séimhiú. A masculine noun does not change. This lesson uses only the letters b, c and m.","table":{"head":["Feminine: gets an h","Masculine: no change"],"rows":[["**an bhó** (the cow)","**an cat** (the cat)"],["**an chaora** (the sheep)","**an madra** (the dog)"],["**an mháthair** (the mother)","**an bord** (the table)"],["**an chistin** (the kitchen)","**an peann** (the pen)"]]},"tip":"You learn the gender with each word. Bó, caora, máthair and cistin are all feminine."}
+ ],
+ "words":[{"t":"mo chat","en":"my cat"},{"t":"mo mhadra","en":"my dog"},{"t":"mo bhó","en":"my cow"},{"t":"mo pheann","en":"my pen"},{"t":"an bhó","en":"the cow"},{"t":"an chaora","en":"the sheep"},{"t":"an mháthair","en":"the mother"},{"t":"an chistin","en":"the kitchen"},{"t":"an cat","en":"the cat"},{"t":"an madra","en":"the dog"}],
+ "activities":[
+  {"type":"choice","q":"Which one means **my cat**?","opts":["mo chat","mo cat","mo hat","mo ccat"],"a":0,"why":"Mo makes the c into ch: mo chat."},
+  {"type":"type","q":"Write **my dog** in Irish.","a":["mo mhadra"],"why":"Mo mhadra. The m becomes mh."},
+  {"type":"type","q":"Write **my cow** in Irish. It needs a fada.","a":["mo bhó"],"why":"Mo bhó. The b becomes bh and bó has a fada."},
+  {"type":"type","q":"Write **my pen** in Irish.","a":["mo pheann"],"why":"Mo pheann. The p becomes ph."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["mo chat","my cat"],["an bhó","the cow"],["an chaora","the sheep"],["an cat","the cat"],["an madra","the dog"]]},
+  {"type":"type","q":"Write **the kitchen** in Irish.","a":["an chistin"],"why":"Cistin is feminine, so the c becomes ch after an."},
+  {"type":"choice","q":"Which is correct for **the cat** (a masculine noun)?","opts":["an cat","an chat","an hat","an gcat"],"a":0,"why":"Cat is masculine, so it does not change after an."},
+  {"type":"choice","q":"Which is correct for **the cow** (a feminine noun)?","opts":["an bhó","an bó","an vó","an hbó"],"a":0,"why":"Bó is feminine, so the b becomes bh after an."},
+  {"type":"sort","q":"Does the noun change after an, or stay the same?","groups":["Gets an h","No change"],"items":[["an bhó",0],["an chaora",0],["an mháthair",0],["an cat",1],["an madra",1],["an bord",1]],"why":"Feminine words get an h after an: bhó, chaora, mháthair. Masculine words such as cat, madra and bord do not change."},
+  {"type":"order","q":"Build the sentence: *My dog is big.*","words":["Tá","mo","mhadra","mór"],"extra":["an"],"why":"Tá mo mhadra mór."},
+  {"type":"read","passage":"Tá mo mhadra mór agus tá mo chat beag.\nIs maith liom mo mhadra.\nIs maith liom mo chat freisin.\n(agus = and, freisin = also)","items":[
+    {"type":"choice","q":"Which animal is small?","opts":["the cat","the dog","the cow","the sheep"],"a":0,"why":"Tá mo chat beag means my cat is small."},
+    {"type":"type","q":"Write in Irish: my dog (copy it from the text)","a":["mo mhadra"],"why":"Mo mhadra is my dog."}]},
+  {"type":"order","q":"Build the sentence: *I like my cat.*","words":["Is","maith","liom","mo","chat"],"extra":["an"],"why":"Is maith liom mo chat. (from lesson 25)"},
+  {"type":"type","q":"Write in Irish: *I have a school bag.* (from lesson 21)","a":["tá mála scoile agam"],"why":"Tá mála scoile agam."},
+  {"type":"write","q":"Write two sentences with mo. Use words like cat, madra, peann or bó.","model":"Is maith liom mo chat. Tá mo mhadra mór.","checks":["I used mo twice","I added the little h after the first letter (mo chat, mo mhadra, mo pheann, mo bhó)","I started each sentence with a capital letter"]}
+ ],
+ "recap":"séimhiú: mo chat, mo mhadra, mo bhó, mo pheann; an bhó, an chaora, an mháthair, an chistin; an cat, an madra with no change"
+}

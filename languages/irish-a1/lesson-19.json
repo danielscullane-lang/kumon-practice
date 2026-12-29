@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-19","title":"Tá cat agam: I have a cat","icon":"🐈",
+ "goal":"say what you and others have with agam, agat, aige, aici, againn and acu",
+ "intro":"Hoo-hoo! Irish does not have a word for 'have'. Instead it says that something is 'at' you. Tá cat agam means 'a cat is at me', and that is how you say I have a cat.",
+ "teach":[
+  {"heading":"Agam, agat, aige, aici","text":"The little word **ag** means at. It changes for each person. Write tá, then the thing, then the ag word.","table":{"head":["Irish","English"],"rows":[["**Tá cat agam.**","I have a cat."],["**Tá madra agat.**","You have a dog."],["**Tá peann aige.**","He has a pen."],["**Tá leabhar aici.**","She has a book."],["**Tá teach nua againn.**","We have a new house."],["**Tá cat acu.**","They have a cat."]]},"tip":"A name stays the same after ag: Tá cat ag Seán. A new word: peann means pen."},
+  {"heading":"Níl and questions","text":"Use **níl** to say you do not have something. To ask, use **An bhfuil**. Answer with Tá or Níl.","table":{"head":["Irish","English"],"rows":[["**Níl madra agam.**","I do not have a dog."],["**Níl peann aici.**","She does not have a pen."],["**An bhfuil cat agat?**","Do you have a cat?"],["**Tá, tá cat agam.**","Yes, I have a cat."],["**Níl, níl cat agam.**","No, I do not have a cat."]]}}
+ ],
+ "words":[{"t":"ag","en":"at"},{"t":"agam","en":"at me (I have)"},{"t":"agat","en":"at you (you have)"},{"t":"aige","en":"at him (he has)"},{"t":"aici","en":"at her (she has)"},{"t":"againn","en":"at us (we have)"},{"t":"acu","en":"at them (they have)"},{"t":"peann","en":"pen"}],
+ "activities":[
+  {"type":"choice","q":"What does **Tá madra agam** mean?","opts":["I have a dog","You have a dog","He has a dog","I am a dog"],"a":0,"why":"Agam means at me, so it means I have."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["agam","at me (I have)"],["agat","at you (you have)"],["aige","at him (he has)"],["aici","at her (she has)"],["againn","at us (we have)"]]},
+  {"type":"type","q":"Write in Irish: *I have a cat.*","a":["tá cat agam"],"why":"Tá cat agam."},
+  {"type":"type","q":"Write in Irish: *He has a pen.*","a":["tá peann aige"],"why":"Tá peann aige. Aige means at him."},
+  {"type":"type","q":"Write in Irish: *She has a new book.*","a":["tá leabhar nua aici"],"why":"Tá leabhar nua aici. The describing word goes after the noun."},
+  {"type":"order","q":"Build the sentence: *I do not have a dog.*","words":["Níl","madra","agam"],"extra":["Tá"],"why":"Níl madra agam."},
+  {"type":"order","q":"Build the question: *Do you have a pen?*","words":["An","bhfuil","peann","agat"],"extra":["Cá"],"why":"An bhfuil peann agat?"},
+  {"type":"sort","q":"Does each sentence say someone has it, or does not have it?","groups":["Has it (tá)","Does not have it (níl)"],"items":[["Tá cat agam",0],["Níl madra agat",1],["Tá peann aige",0],["Níl leabhar aici",1],["Tá teach nua againn",0],["Níl cat acu",1]],"why":"Tá means they have it. Níl means they do not."},
+  {"type":"read","passage":"**Áine:** Dia duit! Tá cat deas agam. An bhfuil madra agat?\n**Seán:** Níl, níl madra agam. Tá capall mór ag Daidí.","items":[
+    {"type":"choice","q":"What does Áine have?","opts":["A nice cat","A big horse","A dog","A new book"],"a":0,"why":"Tá cat deas agam means I have a nice cat."},
+    {"type":"choice","q":"Does Seán have a dog?","opts":["No","Yes","Only a cat","We do not know"],"a":0,"why":"Níl, níl madra agam means no, I do not have a dog."},
+    {"type":"type","q":"Who has a big horse? Write the name in Irish.","a":["daidí","ag daidí"],"why":"Tá capall mór ag Daidí means Dad has a big horse."}]},
+  {"type":"type","q":"Write in Irish: *the cat*","a":["an cat"],"why":"An cat. You learned an in lesson 16."},
+  {"type":"type","q":"Write in Irish: *I have a small rabbit.*","a":["tá coinín beag agam"],"why":"Tá coinín beag agam. Beag goes after the noun."},
+  {"type":"choice","q":"Which one means *she has*?","opts":["aici","aige","agat","acu"],"a":0,"why":"Aici means at her."},
+  {"type":"write","q":"Write three short sentences about what you have and what you do not have.","model":"Tá cat agam. Níl madra agam. Tá leabhar nua agam.","checks":["I used agam with tá","I used níl once","I put any describing word after the noun","I checked my fadas"]}
+ ],
+ "recap":"agam, agat, aige, aici, againn and acu: Tá cat agam, Níl madra agam, An bhfuil cat agat?"
+}

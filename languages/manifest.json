@@ -391,6 +391,202 @@
     "mins": 40,
     "pass": 50
    }
+  },
+  {
+   "id": "irish-a1",
+   "lang": "irish",
+   "level": "A1",
+   "title": "Irish A1: Céad Focal",
+   "blurb": "Your first hundred words of Irish: greetings, numbers, family, animals, food and simple sentences you can read and write. 30 short lessons, then the A1 test.",
+   "lessons": [
+    {
+     "id": "irish-a1-01",
+     "title": "Dia duit: hello and goodbye",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "irish-a1-02",
+     "title": "Is mise Alannah: who are you?",
+     "icon": "🙋",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "irish-a1-03",
+     "title": "Uimhreacha: numbers 1 to 10",
+     "icon": "🔢",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "irish-a1-04",
+     "title": "Uimhreacha: numbers 11 to 20",
+     "icon": "🔟",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "irish-a1-05",
+     "title": "An Aibítir: the Irish alphabet",
+     "icon": "🔤",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "irish-a1-06",
+     "title": "Na Fadaí: little lines that matter",
+     "icon": "✏️",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "irish-a1-07",
+     "title": "Athbhreithniú 1: mini revision",
+     "icon": "🔁",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "irish-a1-08",
+     "title": "Laethanta na Seachtaine: days of the week",
+     "icon": "📅",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "irish-a1-09",
+     "title": "Dathanna: colours",
+     "icon": "🎨",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "irish-a1-10",
+     "title": "Athbhreithniú 2: revision",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "irish-a1-11",
+     "title": "Tá: saying what and how things are",
+     "icon": "🙂",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "irish-a1-12",
+     "title": "Níl: saying what is not",
+     "icon": "🙅",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "irish-a1-13",
+     "title": "Questions and feelings",
+     "icon": "❓",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "irish-a1-14",
+     "title": "Mo theaghlach: family words",
+     "icon": "👨‍👩‍👧",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "irish-a1-15",
+     "title": "Ainmhithe: animals",
+     "icon": "🐄",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "irish-a1-16",
+     "title": "Is cat é: what is it?",
+     "icon": "🐱",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "irish-a1-17",
+     "title": "Cat mór: describing words",
+     "icon": "🎨",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "irish-a1-18",
+     "title": "Mo, do, a, ár: my, your, his, our",
+     "icon": "🎒",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "irish-a1-19",
+     "title": "Tá cat agam: I have a cat",
+     "icon": "🐈",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "irish-a1-20",
+     "title": "Revision 3: lessons 11 to 19",
+     "icon": "🌟",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "irish-a1-21",
+     "title": "Sa scoil: things at school",
+     "icon": "🎒",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "irish-a1-22",
+     "title": "Ordaithe: simple commands",
+     "icon": "📣",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "irish-a1-23",
+     "title": "An corp: the body",
+     "icon": "🧍",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "irish-a1-24",
+     "title": "Bia agus deoch: food and drink",
+     "icon": "🍎",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "irish-a1-25",
+     "title": "Is maith liom: what I like",
+     "icon": "❤️",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "irish-a1-26",
+     "title": "An teach: my house",
+     "icon": "🏠",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "irish-a1-27",
+     "title": "An aimsir: the weather",
+     "icon": "🌦️",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "irish-a1-28",
+     "title": "An t-am: what time is it?",
+     "icon": "🕒",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "irish-a1-29",
+     "title": "An séimhiú: the little h",
+     "icon": "✨",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "irish-a1-30",
+     "title": "Mise: all about me",
+     "icon": "🌟",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Irish A1 Test",
+    "questions": 40,
+    "marks": 40,
+    "mins": 35,
+    "pass": 50
+   }
   }
  ]
 }

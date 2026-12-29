@@ -1,0 +1,301 @@
+{
+ "id": "irish-a1-03",
+ "title": "Uimhreacha: numbers 1 to 10",
+ "icon": "🔢",
+ "goal": "read and write the counting numbers 1 to 10 in Irish",
+ "intro": "Numbers are everywhere: ages, scores and dates. Today you will learn to read and spell the counting numbers 1 to 10.",
+ "teach": [
+  {
+   "heading": "One to five",
+   "text": "When we count, each number has a little word **a** in front. Look at **a haon**: the number is really aon, but when we count, an h is added after the a. Three of these numbers have a fada: **dó**, **trí** and **cúig**.",
+   "table": {
+    "head": [
+     "Uimhir",
+     "Gaeilge"
+    ],
+    "rows": [
+     [
+      "1",
+      "**a haon**"
+     ],
+     [
+      "2",
+      "**a dó**"
+     ],
+     [
+      "3",
+      "**a trí**"
+     ],
+     [
+      "4",
+      "**a ceathair**"
+     ],
+     [
+      "5",
+      "**a cúig**"
+     ]
+    ]
+   },
+   "tip": "Fadas matter. A dó needs its fada, and so do a trí and a cúig."
+  },
+  {
+   "heading": "Six to ten",
+   "text": "Here are the next five. **a sé** has a fada. **a hocht** has an h after the a, just like a haon. **a naoi** and **a deich** are tricky to spell, so look at them carefully.",
+   "table": {
+    "head": [
+     "Uimhir",
+     "Gaeilge"
+    ],
+    "rows": [
+     [
+      "6",
+      "**a sé**"
+     ],
+     [
+      "7",
+      "**a seacht**"
+     ],
+     [
+      "8",
+      "**a hocht**"
+     ],
+     [
+      "9",
+      "**a naoi**"
+     ],
+     [
+      "10",
+      "**a deich**"
+     ]
+    ]
+   },
+   "tip": "Spell a deich: d, e, i, c, h."
+  }
+ ],
+ "words": [
+  {
+   "t": "a haon",
+   "en": "1"
+  },
+  {
+   "t": "a dó",
+   "en": "2"
+  },
+  {
+   "t": "a trí",
+   "en": "3"
+  },
+  {
+   "t": "a ceathair",
+   "en": "4"
+  },
+  {
+   "t": "a cúig",
+   "en": "5"
+  },
+  {
+   "t": "a sé",
+   "en": "6"
+  },
+  {
+   "t": "a seacht",
+   "en": "7"
+  },
+  {
+   "t": "a hocht",
+   "en": "8"
+  },
+  {
+   "t": "a naoi",
+   "en": "9"
+  },
+  {
+   "t": "a deich",
+   "en": "10"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which number is **a trí**?",
+   "opts": [
+    "3",
+    "2",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "why": "A trí is 3. It has a fada on the í."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish number to the digit.",
+   "pairs": [
+    [
+     "a haon",
+     "1"
+    ],
+    [
+     "a dó",
+     "2"
+    ],
+    [
+     "a ceathair",
+     "4"
+    ],
+    [
+     "a seacht",
+     "7"
+    ],
+    [
+     "a naoi",
+     "9"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **5** in Irish.",
+   "a": [
+    "a cúig"
+   ],
+   "why": "A cúig. It has a fada on the ú."
+  },
+  {
+   "type": "type",
+   "q": "Write **6** in Irish.",
+   "a": [
+    "a sé"
+   ],
+   "why": "A sé. The fada is on the é."
+  },
+  {
+   "type": "type",
+   "q": "Write **8** in Irish.",
+   "a": [
+    "a hocht"
+   ],
+   "why": "A hocht has an h in front of the o."
+  },
+  {
+   "type": "sort",
+   "q": "Is the number under 6, or 6 and over?",
+   "groups": [
+    "Under 6",
+    "6 or more"
+   ],
+   "items": [
+    [
+     "a trí",
+     0
+    ],
+    [
+     "a haon",
+     0
+    ],
+    [
+     "a cúig",
+     0
+    ],
+    [
+     "a seacht",
+     1
+    ],
+    [
+     "a naoi",
+     1
+    ],
+    [
+     "a deich",
+     1
+    ]
+   ],
+   "why": "A haon, a trí and a cúig are under 6. A seacht, a naoi and a deich are 6 or more."
+  },
+  {
+   "type": "choice",
+   "q": "Which spelling of the number **2** is correct?",
+   "opts": [
+    "a dó",
+    "a do",
+    "a dúo",
+    "a dóo"
+   ],
+   "a": 0,
+   "why": "A dó needs its fada on the ó."
+  },
+  {
+   "type": "order",
+   "q": "Put the numbers 1 to 4 in counting order.",
+   "words": [
+    "a haon",
+    "a dó",
+    "a trí",
+    "a ceathair"
+   ],
+   "why": "Count 1, 2, 3, 4: a haon, a dó, a trí, a ceathair.",
+   "extra": [
+    "a cúig"
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Which number comes after **a seacht**? Write it in Irish.",
+   "a": [
+    "a hocht"
+   ],
+   "why": "7 comes before 8, so after a seacht comes a hocht."
+  },
+  {
+   "type": "type",
+   "q": "Write **10** in Irish.",
+   "a": [
+    "a deich"
+   ],
+   "why": "A deich is 10."
+  },
+  {
+   "type": "choice",
+   "q": "Which of these number words has an extra **h** at the start?",
+   "opts": [
+    "a hocht",
+    "a seacht",
+    "a sé",
+    "a naoi"
+   ],
+   "a": 0,
+   "why": "A hocht has an h before the vowel. So does a haon."
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *I am Alannah.*",
+   "a": [
+    "is mise alannah"
+   ],
+   "why": "Is mise Alannah (from lesson 2)."
+  },
+  {
+   "type": "choice",
+   "q": "What does **Slán leat** mean?",
+   "opts": [
+    "goodbye (to someone leaving)",
+    "hello",
+    "thank you",
+    "please"
+   ],
+   "a": 0,
+   "why": "Slán leat is goodbye (from lesson 1)."
+  },
+  {
+   "type": "write",
+   "q": "Write the numbers 1 to 5 in Irish, with commas between them.",
+   "model": "a haon, a dó, a trí, a ceathair, a cúig",
+   "checks": [
+    "I wrote five numbers in order",
+    "I wrote a before each number",
+    "I put fadas on dó, trí and cúig"
+   ]
+  }
+ ],
+ "recap": "a haon, a dó, a trí, a ceathair, a cúig, a sé, a seacht, a hocht, a naoi and a deich"
+}

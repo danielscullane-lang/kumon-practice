@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-18","title":"Mo, do, a, ár: my, your, his, our","icon":"🎒",
+ "goal":"say my, your, his or her, and our with a few words that do not change",
+ "intro":"Hoo-hoo! Whose book is it? Mine, yours, or ours? Today you will learn the little words that show who owns something.",
+ "teach":[
+  {"heading":"Four owning words","text":"These little words come before the noun. **a** can mean his or her. Sometimes these words change the start of a noun, so today we only use nouns that stay the same. They start with l or r.","table":{"head":["Irish","English"],"rows":[["**mo leabhar**","my book"],["**do leabhar**","your book"],["**a leabhar**","his or her book"],["**ár leabhar**","our book"]]},"tip":"Ár has a fada on the á. Mo and do are not the same word, so check the first letter."},
+  {"heading":"More words that stay the same","text":"Here are more nouns that begin with l or r. Words with other first letters change after these little words. Poppy will teach you about that later in the course.","table":{"head":["Irish","English"],"rows":[["**mo lacha**","my duck"],["**do luch**","your mouse"],["**a leaba**","his or her bed"],["**ár rang**","our class"],["**mo rothar**","my bike"],["**Tá mo leabhar anseo.**","My book is here."],["**Cá bhfuil do rothar?**","Where is your bike?"]]}}
+ ],
+ "words":[{"t":"mo","en":"my"},{"t":"do","en":"your"},{"t":"a","en":"his, her"},{"t":"ár","en":"our"},{"t":"leabhar","en":"book"},{"t":"lacha","en":"duck"},{"t":"luch","en":"mouse"},{"t":"leaba","en":"bed"},{"t":"rang","en":"class"},{"t":"rothar","en":"bike"}],
+ "activities":[
+  {"type":"choice","q":"What does **mo leabhar** mean?","opts":["my book","your book","our book","his book"],"a":0,"why":"Mo means my."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["mo rang","my class"],["do leabhar","your book"],["ár lacha","our duck"],["a rothar","his or her bike"],["do luch","your mouse"]]},
+  {"type":"type","q":"Write in Irish: *my book*","a":["mo leabhar"],"why":"Mo leabhar."},
+  {"type":"type","q":"Write in Irish: *our class*","a":["ár rang"],"why":"Ár rang. Ár has a fada."},
+  {"type":"order","q":"Build the question: *Where is your bike?*","words":["Cá","bhfuil","do","rothar"],"extra":["mo"],"why":"Cá bhfuil do rothar? Do means your."},
+  {"type":"order","q":"Build the sentence: *My duck is here.*","words":["Tá","mo","lacha","anseo"],"extra":["ár"],"why":"Tá mo lacha anseo."},
+  {"type":"sort","q":"Does each one belong to me, or to us?","groups":["Mine (mo)","Ours (ár)"],"items":[["mo leabhar",0],["ár rang",1],["mo rothar",0],["ár leaba",1],["mo luch",0],["ár lacha",1]],"why":"Mo means my. Ár means our."},
+  {"type":"choice","q":"Fill the gap: **Tá ___ leabhar anseo.** (Your book is here.)","opts":["do","mo","ár","a"],"a":0,"why":"Do means your."},
+  {"type":"read","passage":"**Áine:** Dia duit! Cá bhfuil do leabhar?\n**Seán:** Tá mo leabhar anseo. Cá bhfuil do rothar?\n**Áine:** Níl mo rothar anseo. Tá sé ansin.","items":[
+    {"type":"choice","q":"Where is Seán's book?","opts":["Here","There","At school","We do not know"],"a":0,"why":"Tá mo leabhar anseo means my book is here."},
+    {"type":"choice","q":"Is Áine's bike here?","opts":["No","Yes","It is new","It is big"],"a":0,"why":"Níl mo rothar anseo means my bike is not here."},
+    {"type":"type","q":"Which little word in the passage means *my*? Write it.","a":["mo"],"why":"Mo means my."}]},
+  {"type":"type","q":"Write in Irish: *my new book*","a":["mo leabhar nua"],"why":"Mo leabhar nua. The describing word goes after the noun (lesson 17)."},
+  {"type":"type","q":"Write in Irish: *Where is our class?*","a":["cá bhfuil ár rang"],"why":"Cá bhfuil ár rang? You learned Cá bhfuil in lesson 13."},
+  {"type":"choice","q":"What does **Níl mo luch anseo** mean?","opts":["My mouse is not here","My mouse is here","Your mouse is not here","Our mouse is here"],"a":0,"why":"Níl means is not, and mo luch means my mouse."},
+  {"type":"write","q":"Write three short sentences using mo, do or ár. Say where something is or ask where it is.","model":"Tá mo leabhar anseo. Cá bhfuil do rothar? Tá ár rang go maith.","checks":["I used mo, do or ár","I used only words like leabhar, rothar, lacha, luch, leaba or rang","I used tá, níl or Cá bhfuil","I checked my fadas"]}
+ ],
+ "recap":"mo (my), do (your), a (his or her) and ár (our) with leabhar, lacha, luch, leaba, rang and rothar"
+}

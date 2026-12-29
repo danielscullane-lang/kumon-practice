@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-11","title":"Tá: saying what and how things are","icon":"🙂",
+ "goal":"use tá with mé, tú, sé, sí and siad to say how people are and where they are",
+ "intro":"Hoo-hoo! Poppy here. Today we learn the most useful little word in Irish: tá. It helps you say how you are, how your friends are and where they are.",
+ "teach":[
+  {"heading":"Tá means 'is' or 'am'","text":"In Irish the verb comes first. Write **tá** and then who it is about. Tá mé means 'I am'. You already know **Tá mé go maith** from lesson 2. Now you can swap the little word after tá.","table":{"head":["Irish","English"],"rows":[["**Tá mé**","I am"],["**Tá tú**","you are"],["**Tá sé**","he is"],["**Tá sí**","she is"],["**Tá siad**","they are"]]},"tip":"Mind the fadas: mé, tú, sé and sí all have one. Without the fada, the spelling is not right."},
+  {"heading":"Sentences with tá","text":"After tá and the person, add a describing word or a place. Use **agus** to join two names. Look at the little words **anseo** (here) and **ansin** (there).","table":{"head":["Irish","English"],"rows":[["**Tá mé tuirseach.**","I am tired."],["**Tá sí sásta.**","She is happy."],["**Tá sé anseo.**","He is here."],["**Tá siad ansin.**","They are there."],["**Tá Alannah agus Poppy anseo.**","Alannah and Poppy are here."]]}}
+ ],
+ "words":[{"t":"tá","en":"is, am, are"},{"t":"mé","en":"I, me"},{"t":"tú","en":"you"},{"t":"sé","en":"he, it"},{"t":"sí","en":"she, it"},{"t":"siad","en":"they"},{"t":"agus","en":"and"},{"t":"anseo","en":"here"},{"t":"ansin","en":"there"},{"t":"tuirseach","en":"tired"},{"t":"sásta","en":"happy, satisfied"}],
+ "activities":[
+  {"type":"choice","q":"What does **Tá sí sásta** mean?","opts":["She is happy","He is happy","They are happy","I am happy"],"a":0,"why":"Sí means she, so Tá sí sásta is: She is happy."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["tá mé","I am"],["tá tú","you are"],["tá sé","he is"],["tá sí","she is"],["tá siad","they are"]]},
+  {"type":"type","q":"Write in Irish: *I am tired.*","a":["tá mé tuirseach"],"why":"Tá mé tuirseach. Tá comes first, then mé."},
+  {"type":"order","q":"Build the sentence: *She is here.*","words":["Tá","sí","anseo"],"extra":["sé"],"why":"Tá sí anseo. Sí is she, and sé is he."},
+  {"type":"choice","q":"Fill the gap: **Tá ___ ansin.** (They are there.)","opts":["siad","sí","mé","tú"],"a":0,"why":"Siad means they."},
+  {"type":"type","q":"Write the word for *you* to finish the sentence: **Tá ___ go maith.**","a":["tú"],"why":"Tú means you. It has a fada on the u."},
+  {"type":"sort","q":"Does each word tell you how someone is, or where?","groups":["How you are","Where you are"],"items":[["tuirseach",0],["anseo",1],["sásta",0],["ansin",1],["go maith",0]],"why":"Tuirseach, sásta and go maith tell how someone is. Anseo and ansin tell where."},
+  {"type":"read","passage":"Dia duit! Is mise Poppy. Tá mé anseo. Tá Alannah agus Seán ansin. Tá siad sásta. Tá mé go maith. Slán!","items":[
+    {"type":"choice","q":"Where is Poppy?","opts":["Here","There","At school","At home"],"a":0,"why":"Tá mé anseo means I am here."},
+    {"type":"choice","q":"How are Alannah and Seán?","opts":["Happy","Tired","Sad","Hungry"],"a":0,"why":"Tá siad sásta means they are happy."},
+    {"type":"type","q":"Which word in the passage means *they*? Write it.","a":["siad"],"why":"Siad means they."}]},
+  {"type":"type","q":"Poppy asks: **Conas atá tú?** Answer in Irish: *I am well.*","a":["tá mé go maith"],"why":"Tá mé go maith. You learned this in lesson 2."},
+  {"type":"order","q":"Build the sentence: *Alannah and Poppy are here.*","words":["Tá","Alannah","agus","Poppy","anseo"],"extra":["siad"],"alt":[["Tá","Poppy","agus","Alannah","anseo"]],"why":"Agus joins the two names. Tá Alannah agus Poppy anseo."},
+  {"type":"choice","q":"Poppy says **Slán** when she leaves. What does it mean?","opts":["Goodbye","Hello","Thank you","Good morning"],"a":0,"why":"Slán means goodbye. You learned it in lesson 1."},
+  {"type":"write","q":"Write three short sentences. Say hello, say how you are, and say where a friend is.","model":"Dia duit! Tá mé go maith. Tá Poppy anseo.","checks":["I started with a greeting","I used Tá mé or Tá tú with a describing word","I wrote a sentence with anseo or ansin","I checked my fadas"]}
+ ],
+ "recap":"Tá mé, tá tú, tá sé, tá sí and tá siad, with describing words like tuirseach and sásta"
+}

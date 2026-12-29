@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-15","title":"Ainmhithe: animals","icon":"🐄",
+ "goal":"read and write twelve animal words in Irish",
+ "intro":"Hoo-hoo! I am a bird myself, so I love this lesson. Today you will meet twelve animals and learn to write their Irish names.",
+ "teach":[
+  {"heading":"Animals around the farm","text":"These are animals you might see on a farm in County Clare. Learn the spelling of each word carefully.","table":{"head":["Irish","English"],"rows":[["**cat**","cat"],["**madra**","dog"],["**capall**","horse"],["**bó**","cow"],["**caora**","sheep"],["**lacha**","duck"]]},"tip":"Bó has a fada on the ó. Without it the word is not spelled right."},
+  {"heading":"More animals","text":"Here are six more. **éan** has a fada. **iasc** (fish) has an i and an a next to each other. You can say where an animal is with tá and níl.","table":{"head":["Irish","English"],"rows":[["**luch**","mouse"],["**éan**","bird"],["**iasc**","fish"],["**muc**","pig"],["**coinín**","rabbit"],["**asal**","donkey"],["**Tá cat anseo.**","A cat is here."],["**Níl madra ansin.**","There is no dog there."]]}}
+ ],
+ "words":[{"t":"cat","en":"cat"},{"t":"madra","en":"dog"},{"t":"capall","en":"horse"},{"t":"bó","en":"cow"},{"t":"caora","en":"sheep"},{"t":"lacha","en":"duck"},{"t":"luch","en":"mouse"},{"t":"éan","en":"bird"},{"t":"iasc","en":"fish"},{"t":"muc","en":"pig"},{"t":"coinín","en":"rabbit"},{"t":"asal","en":"donkey"}],
+ "activities":[
+  {"type":"choice","q":"What does **madra** mean?","opts":["dog","cat","horse","mouse"],"a":0,"why":"Madra means dog."},
+  {"type":"match","q":"Match the animals.","pairs":[["bó","cow"],["caora","sheep"],["lacha","duck"],["luch","mouse"],["muc","pig"],["coinín","rabbit"]]},
+  {"type":"type","q":"Write the Irish word for *cow*. It has a fada.","a":["bó"],"why":"Bó has a fada on the ó."},
+  {"type":"type","q":"Write the Irish word for *bird*. It has a fada.","a":["éan"],"why":"Éan has a fada on the é."},
+  {"type":"type","q":"Write the Irish word for *fish*.","a":["iasc"],"why":"Iasc is i, a, s, c."},
+  {"type":"sort","q":"Does each animal have four legs, or not?","groups":["Four legs","Not four legs"],"items":[["capall",0],["madra",0],["asal",0],["éan",1],["iasc",1],["lacha",1]],"why":"Horses, dogs and donkeys have four legs. A bird, a fish and a duck do not."},
+  {"type":"order","q":"Build the sentence: *A horse is here.*","words":["Tá","capall","anseo"],"extra":["Níl"],"why":"Tá capall anseo."},
+  {"type":"order","q":"Build the sentence: *There is no dog here.*","words":["Níl","madra","anseo"],"extra":["Tá"],"why":"Níl madra anseo. Níl means is not."},
+  {"type":"read","passage":"**The farm**\nTá bó anseo. Tá caora anseo. Níl capall anseo.\nTá asal ansin. Tá muc agus lacha ansin.\nNíl coinín anseo.\n(farm = feirm)","items":[
+    {"type":"choice","q":"Is there a horse here?","opts":["No","Yes","Only a little one","We do not know"],"a":0,"why":"Níl capall anseo means there is no horse here."},
+    {"type":"choice","q":"Which animal is here?","opts":["bó","coinín","capall","madra"],"a":0,"why":"Tá bó anseo means a cow is here."},
+    {"type":"type","q":"Which animal is named in the same sentence as the duck? Write it in Irish.","a":["muc"],"why":"Tá muc agus lacha ansin: a pig and a duck are there."}]},
+  {"type":"type","q":"Write in Irish: *They are here.*","a":["tá siad anseo"],"why":"Tá siad anseo. You learned this in lesson 11."},
+  {"type":"type","q":"Poppy sees five animals. Write the number *5* the Irish way, for counting.","a":["a cúig","cúig"],"why":"A cúig is five. You learned the numbers in lesson 3."},
+  {"type":"choice","q":"Which spelling of *bird* is correct?","opts":["éan","ean","eán","éán"],"a":0,"why":"Éan has one fada, on the first letter."},
+  {"type":"write","q":"Write three short sentences about animals. Say which are here and which are not.","model":"Tá cat anseo. Níl madra anseo. Tá bó ansin.","checks":["I wrote three sentences","I used tá once and níl once","I spelled the animal words correctly","I checked my fadas"]}
+ ],
+ "recap":"cat, madra, capall, bó, caora, lacha, luch, éan, iasc, muc, coinín and asal"
+}

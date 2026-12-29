@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-22","title":"Ordaithe: simple commands","icon":"📣",
+ "goal":"read and write short commands that a teacher says in class",
+ "intro":"Teachers say short commands all day. In Irish they are easy: you only need the short verb! Let us read and write them.",
+ "teach":[
+  {"heading":"Commands about the room","text":"A command is a short verb at the start. You do not need a word for you.","table":{"head":["Irish","English"],"rows":[["**Oscail an doras.**","Open the door."],["**Dún an doras.**","Close the door."],["**Suigh síos.**","Sit down."],["**Seas suas.**","Stand up."],["**Tar isteach.**","Come in."]]},"tip":"Add Le do thoil (please) to be polite. Say Go raibh maith agat (thank you) afterwards."},
+  {"heading":"Commands for work","text":"Here are four more. In **Scríobh d'ainm**, the word **d'** is short for **do** (your). It has an apostrophe because **do** and **ainm** squash together.","table":{"head":["Irish","English"],"rows":[["**Léigh an leabhar.**","Read the book."],["**Scríobh d'ainm.**","Write your name."],["**Tarraing pictiúr.**","Draw a picture."],["**Bí ciúin.**","Be quiet."]]},"tip":"Look at the fadas: Scríobh, Léigh, pictiúr, Bí and ciúin all have them."}
+ ],
+ "words":[{"t":"oscail","en":"open"},{"t":"dún","en":"close"},{"t":"suigh síos","en":"sit down"},{"t":"seas suas","en":"stand up"},{"t":"tar isteach","en":"come in"},{"t":"léigh","en":"read"},{"t":"scríobh","en":"write"},{"t":"tarraing","en":"draw"},{"t":"pictiúr","en":"picture"},{"t":"bí ciúin","en":"be quiet"}],
+ "activities":[
+  {"type":"choice","q":"What does **Oscail an doras** mean?","opts":["Open the door","Close the door","Come in","Sit down"],"a":0,"why":"Oscail means open."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Suigh síos","Sit down"],["Seas suas","Stand up"],["Tar isteach","Come in"],["Bí ciúin","Be quiet"],["Tarraing pictiúr","Draw a picture"]]},
+  {"type":"type","q":"Write in Irish: *Close the door.*","a":["dún an doras"],"why":"Dún an doras. Dún has a fada."},
+  {"type":"order","q":"Build the command: *Read the book.*","words":["Léigh","an","leabhar"],"extra":["Scríobh"],"why":"Léigh an leabhar."},
+  {"type":"type","q":"Write in Irish: *Write your name.*","a":["scríobh d'ainm","scríobh dainm"],"hint":"Do not forget the apostrophe in d'ainm.","why":"Scríobh d'ainm. D' is a short form of do."},
+  {"type":"sort","q":"Does the command use a book or pencil, or does it move your body?","groups":["Book or pencil","Move your body"],"items":[["Léigh an leabhar",0],["Scríobh d'ainm",0],["Tarraing pictiúr",0],["Suigh síos",1],["Seas suas",1],["Tar isteach",1]],"why":"Reading, writing and drawing use a book or pencil. Sitting, standing and coming in move your body."},
+  {"type":"choice","q":"Which command tells you to be silent?","opts":["Bí ciúin","Tar isteach","Seas suas","Dún an doras"],"a":0,"why":"Bí ciúin means be quiet."},
+  {"type":"read","passage":"**Múinteoir:** Tar isteach!\n**Múinteoir:** Suigh síos, le do thoil.\n**Múinteoir:** Oscail an leabhar.\n**Múinteoir:** Léigh an leabhar.\n**Alannah:** Go raibh maith agat!","items":[
+    {"type":"choice","q":"What does the teacher say first?","opts":["Come in","Sit down","Open the book","Read the book"],"a":0,"why":"Tar isteach means come in."},
+    {"type":"choice","q":"What does the teacher want the children to do last?","opts":["Read the book","Close the door","Draw a picture","Stand up"],"a":0,"why":"Léigh an leabhar means read the book."}]},
+  {"type":"type","q":"Write in Irish: *Thank you.* (from lesson 1)","a":["go raibh maith agat"],"why":"Go raibh maith agat means thank you."},
+  {"type":"choice","q":"What does **le do thoil** mean?","opts":["please","thank you","goodbye","good morning"],"a":0,"why":"Le do thoil means please."},
+  {"type":"choice","q":"The teacher says **Oscail an doras**. What do you open?","opts":["the door","the window","the book","the bag"],"a":0,"why":"Doras means door."},
+  {"type":"order","q":"Build the command: *Open the door, please.*","words":["Oscail","an","doras","le","do","thoil"],"alt":[["le","do","thoil","Oscail","an","doras"]],"why":"Oscail an doras, le do thoil."},
+  {"type":"write","q":"Write three short commands that a teacher could say in your class.","model":"Suigh síos. Oscail an leabhar. Scríobh d'ainm.","checks":["I wrote three commands","I used a capital letter at the start of each","I put the fadas in Scríobh, Léigh or Dún if I used them","My commands make sense for a classroom"]}
+ ],
+ "recap":"commands: oscail, dún, suigh síos, seas suas, tar isteach, léigh, scríobh d'ainm, tarraing pictiúr, bí ciúin"
+}

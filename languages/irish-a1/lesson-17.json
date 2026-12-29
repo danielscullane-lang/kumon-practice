@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-17","title":"Cat mór: describing words","icon":"🎨",
+ "goal":"describe things with words like mór, beag, nua, álainn, gasta and deas, placed after the noun",
+ "intro":"Hoo-hoo! In English we say a big cat. In Irish the describing word comes second. Today you will say cat mór, which is cat then big.",
+ "teach":[
+  {"heading":"The describing word comes after","text":"In Irish write the noun first and the describing word after it. The words in this lesson are all masculine, so the describing word stays the same. A new noun: **teach** means house, and **leabhar** means book.","table":{"head":["Irish","English"],"rows":[["**cat mór**","a big cat"],["**madra beag**","a small dog"],["**teach nua**","a new house"],["**leabhar nua**","a new book"],["**teach álainn**","a beautiful house"],["**madra gasta**","a quick dog"],["**cat deas**","a nice cat"]]},"tip":"Álainn has a fada on the first letter. Poppy thinks it is a beautiful word."},
+  {"heading":"Colours work the same way","text":"You learned the colours in lesson 9. They also go after the noun. You can use these describing words after tá or is too.","table":{"head":["Irish","English"],"rows":[["**cat dubh**","a black cat"],["**madra donn**","a brown dog"],["**capall bán**","a white horse"],["**Is cat deas é.**","It is a nice cat."],["**Tá an capall mór.**","The horse is big."]]}}
+ ],
+ "words":[{"t":"mór","en":"big, large"},{"t":"beag","en":"small, little"},{"t":"nua","en":"new"},{"t":"álainn","en":"beautiful, lovely"},{"t":"gasta","en":"quick, fast"},{"t":"deas","en":"nice, pleasant"},{"t":"teach","en":"house"},{"t":"leabhar","en":"book"}],
+ "activities":[
+  {"type":"choice","q":"What does **madra beag** mean?","opts":["a small dog","a big dog","a new dog","a nice dog"],"a":0,"why":"Madra is dog and beag is small."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["cat mór","a big cat"],["teach nua","a new house"],["teach álainn","a beautiful house"],["madra gasta","a quick dog"],["cat deas","a nice cat"],["leabhar nua","a new book"]]},
+  {"type":"type","q":"Write in Irish: *a big cat*","a":["cat mór"],"why":"Cat mór. The describing word goes second."},
+  {"type":"type","q":"Write in Irish: *a new house*","a":["teach nua"],"why":"Teach nua."},
+  {"type":"order","q":"Build the sentence: *It is a nice cat.*","words":["Is","cat","deas","é"],"extra":["í"],"why":"Is cat deas é. Cat is masculine, so é."},
+  {"type":"sort","q":"Does each describing word tell you about size, or something else?","groups":["Size","Something else"],"items":[["mór",0],["beag",0],["nua",1],["álainn",1],["gasta",1],["deas",1]],"why":"Mór means big and beag means small, so they tell about size."},
+  {"type":"order","q":"Build the sentence: *The horse is big.*","words":["Tá","an","capall","mór"],"extra":["Is"],"why":"Tá an capall mór. You learned an in lesson 16."},
+  {"type":"type","q":"Write in Irish: *a white horse*","a":["capall bán"],"why":"Capall bán. Bán is white, from lesson 9."},
+  {"type":"read","passage":"Dia duit! Is mise Alannah. Tá cat deas anseo. Tá madra mór ansin. Tá teach álainn ansin freisin. Is capall gasta é.\n(freisin = also)","items":[
+    {"type":"choice","q":"What kind of dog is there?","opts":["A big dog","A small dog","A new dog","A quick dog"],"a":0,"why":"Tá madra mór ansin means a big dog is there."},
+    {"type":"type","q":"Which word in the passage means *beautiful*? Write it.","a":["álainn"],"why":"Álainn means beautiful."},
+    {"type":"choice","q":"What is the horse like?","opts":["Quick","Big","New","Small"],"a":0,"why":"Is capall gasta é means it is a quick horse."}]},
+  {"type":"type","q":"Write in Irish: *a small rabbit*","a":["coinín beag"],"why":"Coinín beag. Coinín is rabbit, from lesson 15."},
+  {"type":"type","q":"Write in Irish: *It is a big dog.*","a":["is madra mór é"],"why":"Is madra mór é. You learned Is ... é in lesson 16."},
+  {"type":"choice","q":"Which spelling of *beautiful* is correct?","opts":["álainn","alainn","áláinn","álain"],"a":0,"why":"Álainn has a fada on the first á and a double n."},
+  {"type":"write","q":"Write three short sentences describing an animal, a house or a book. Put the describing word after the noun.","model":"Is cat deas é. Tá madra mór anseo. Tá leabhar nua ansin.","checks":["I put each describing word after the noun","I used words like mór, beag, nua, deas or gasta","I used tá or is correctly","I checked my fadas"]}
+ ],
+ "recap":"mór, beag, nua, álainn, gasta and deas after the noun: cat mór, madra beag, teach nua"
+}

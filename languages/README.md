@@ -9,7 +9,7 @@ Pipeline per course: OUTLINE.md, lessons in 3 batches, exam, independent accurac
 ## Progress
 - [x] french-a1 (30 lessons, test, reviewed)
 - [x] french-a2 (reviewed)
-- [ ] irish-a1  - [ ] irish-a2
+- [x] irish-a1 (reviewed)  - [ ] irish-a2
 - [ ] german-a1 - [ ] german-a2
 - [ ] spanish-a1 - [ ] spanish-a2
 - [ ] latin-a1  - [ ] latin-a2

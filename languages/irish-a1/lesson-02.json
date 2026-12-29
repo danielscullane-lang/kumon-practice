@@ -1,0 +1,304 @@
+{
+ "id": "irish-a1-02",
+ "title": "Is mise Alannah: who are you?",
+ "icon": "🙋",
+ "goal": "say and write your name, ask someone their name, and ask and answer how are you",
+ "intro": "Now you can say hello. Next let us say who we are and how we are. These sentences start almost every chat in Irish.",
+ "teach": [
+  {
+   "heading": "Saying your name",
+   "text": "To say who you are, write **Is mise** and then your name. To ask someone their name, write **Cad is ainm duit?** (What is your name?). The answer can be **Alannah is ainm dom.** Ainm means name.",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Is mise Alannah.**",
+      "I am Alannah."
+     ],
+     [
+      "**Cad is ainm duit?**",
+      "What is your name?"
+     ],
+     [
+      "**Alannah is ainm dom.**",
+      "My name is Alannah."
+     ],
+     [
+      "**ainm**",
+      "name"
+     ]
+    ]
+   },
+   "tip": "Is mise is two words. Say them as a pair: is mise."
+  },
+  {
+   "heading": "How are you?",
+   "text": "Ask **Conas atá tú?** (How are you?). Answer with **Tá mé go maith** (I am well) or **Tá mé ceart go leor** (I am all right). Then be polite and ask back: **Agus tú féin?** (And you yourself?).",
+   "table": {
+    "head": [
+     "Gaeilge",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Conas atá tú?**",
+      "How are you?"
+     ],
+     [
+      "**Tá mé go maith.**",
+      "I am well."
+     ],
+     [
+      "**Tá mé ceart go leor.**",
+      "I am all right."
+     ],
+     [
+      "**Agus tú féin?**",
+      "And you?"
+     ]
+    ]
+   },
+   "tip": "Tá and mé both have a fada. Check them each time."
+  }
+ ],
+ "words": [
+  {
+   "t": "Is mise",
+   "en": "I am"
+  },
+  {
+   "t": "Cad is ainm duit?",
+   "en": "What is your name?"
+  },
+  {
+   "t": "is ainm dom",
+   "en": "is my name"
+  },
+  {
+   "t": "ainm",
+   "en": "name"
+  },
+  {
+   "t": "Conas atá tú?",
+   "en": "How are you?"
+  },
+  {
+   "t": "Tá mé go maith",
+   "en": "I am well"
+  },
+  {
+   "t": "Tá mé ceart go leor",
+   "en": "I am all right"
+  },
+  {
+   "t": "Agus tú féin?",
+   "en": "And you?"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Is mise Alannah** mean?",
+   "opts": [
+    "I am Alannah",
+    "Alannah is my friend",
+    "Goodbye, Alannah",
+    "Hello, Alannah"
+   ],
+   "a": 0,
+   "why": "Is mise means I am."
+  },
+  {
+   "type": "match",
+   "q": "Match the Irish to the English.",
+   "pairs": [
+    [
+     "Cad is ainm duit?",
+     "What is your name?"
+    ],
+    [
+     "Conas atá tú?",
+     "How are you?"
+    ],
+    [
+     "Tá mé go maith",
+     "I am well"
+    ],
+    [
+     "Tá mé ceart go leor",
+     "I am all right"
+    ],
+    [
+     "Agus tú féin?",
+     "And you?"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *I am Alannah.*",
+   "a": [
+    "is mise alannah"
+   ],
+   "why": "Is mise Alannah."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *What is your name?*",
+   "words": [
+    "Cad",
+    "is",
+    "ainm",
+    "duit"
+   ],
+   "why": "Cad is ainm duit? has four words.",
+   "extra": [
+    "dom"
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: Alannah is ___ dom.",
+   "a": [
+    "ainm"
+   ],
+   "why": "Alannah is ainm dom. Ainm means name.",
+   "hint": "Five letters."
+  },
+  {
+   "type": "choice",
+   "q": "Someone asks **Conas atá tú?** Which is a good answer?",
+   "opts": [
+    "Tá mé go maith",
+    "Slán leat",
+    "Is mise Alannah",
+    "Le do thoil"
+   ],
+   "a": 0,
+   "why": "Conas atá tú? asks how you are, so say Tá mé go maith."
+  },
+  {
+   "type": "read",
+   "passage": "**Poppy:** Dia duit! Cad is ainm duit?\n**Alannah:** Dia is Muire duit! Alannah is ainm dom. Conas atá tú?\n**Poppy:** Tá mé go maith. Agus tú féin?\n**Alannah:** Tá mé ceart go leor.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is the girl's name?",
+     "opts": [
+      "Alannah",
+      "Poppy",
+      "Máire",
+      "Sorcha"
+     ],
+     "a": 0,
+     "why": "Alannah says: Alannah is ainm dom."
+    },
+    {
+     "type": "choice",
+     "q": "How is Alannah?",
+     "opts": [
+      "She is all right",
+      "She is very sad",
+      "She is hungry",
+      "She is leaving"
+     ],
+     "a": 0,
+     "why": "Alannah says: Tá mé ceart go leor."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Irish: *I am well.*",
+   "a": [
+    "tá mé go maith"
+   ],
+   "why": "Tá mé go maith. Do not forget the fadas on Tá and mé."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am all right.*",
+   "words": [
+    "Tá",
+    "mé",
+    "ceart",
+    "go",
+    "leor"
+   ],
+   "why": "Tá mé ceart go leor.",
+   "extra": [
+    "maith"
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is it a question or an answer?",
+   "groups": [
+    "Question",
+    "Answer"
+   ],
+   "items": [
+    [
+     "Cad is ainm duit?",
+     0
+    ],
+    [
+     "Conas atá tú?",
+     0
+    ],
+    [
+     "Agus tú féin?",
+     0
+    ],
+    [
+     "Is mise Alannah",
+     1
+    ],
+    [
+     "Tá mé go maith",
+     1
+    ],
+    [
+     "Alannah is ainm dom",
+     1
+    ]
+   ],
+   "why": "Questions ask something. Answers say something."
+  },
+  {
+   "type": "choice",
+   "q": "How do you write **thank you**?",
+   "opts": [
+    "Go raibh maith agat",
+    "Le do thoil",
+    "Slán leat",
+    "Dia duit"
+   ],
+   "a": 0,
+   "why": "Go raibh maith agat is thank you (from lesson 1)."
+  },
+  {
+   "type": "type",
+   "q": "Write the Irish for **good morning**.",
+   "a": [
+    "maidin mhaith"
+   ],
+   "why": "Maidin mhaith (from lesson 1)."
+  },
+  {
+   "type": "write",
+   "q": "Introduce yourself to Poppy. Say hello, say your name and say how you are.",
+   "model": "Dia duit! Is mise Alannah. Tá mé go maith.",
+   "checks": [
+    "I said hello",
+    "I wrote Is mise and my name",
+    "I wrote Tá mé and how I am",
+    "I put the fadas on Tá and mé"
+   ]
+  }
+ ],
+ "recap": "Is mise, Cad is ainm duit?, is ainm dom, Conas atá tú?, Tá mé go maith, Tá mé ceart go leor and Agus tú féin?"
+}

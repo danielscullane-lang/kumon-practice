@@ -1,0 +1,28 @@
+{
+ "id":"irish-a1-27","title":"An aimsir: the weather","icon":"🌦️",
+ "goal":"ask about the weather and write short weather sentences",
+ "intro":"Hoo-hoo! In Clare the weather changes all the time. Let us learn how to ask about it and write what it is like today.",
+ "teach":[
+  {"heading":"Asking about the weather","text":"To ask what the weather is like, write **Cén aimsir atá ann?** (What is the weather?). You can add **inniu** (today), which you met with the days of the week. To answer, begin with **Tá sé** (it is).","table":{"head":["Irish","English"],"rows":[["**Cén aimsir atá ann?**","What is the weather?"],["**Tá sé fuar.**","It is cold."],["**Tá sé te.**","It is warm or hot."],["**Tá sé gaofar.**","It is windy."],["**Tá sé grianmhar.**","It is sunny."]]},"tip":"Aimsir means weather. Poppy says: weather words come after Tá sé."},
+  {"heading":"Rain and snow","text":"For rain and snow you write **ag cur** (putting) and then the word. So **Tá sé ag cur báistí** means It is raining, and **Tá sé ag cur sneachta** means It is snowing. To say it is not, start with **Níl sé**.","table":{"head":["Irish","English"],"rows":[["**Tá sé ag cur báistí.**","It is raining."],["**Tá sé ag cur sneachta.**","It is snowing."],["**Níl sé te.**","It is not warm."],["**Níl sé ag cur báistí.**","It is not raining."]]},"tip":"Báistí has a fada on the á, and then an í at the end."}
+ ],
+ "words":[{"t":"cén aimsir atá ann?","en":"what is the weather?"},{"t":"aimsir","en":"weather"},{"t":"inniu","en":"today"},{"t":"fuar","en":"cold"},{"t":"te","en":"warm or hot"},{"t":"gaofar","en":"windy"},{"t":"grianmhar","en":"sunny"},{"t":"ag cur báistí","en":"raining"},{"t":"ag cur sneachta","en":"snowing"}],
+ "activities":[
+  {"type":"choice","q":"What does **Tá sé fuar** mean?","opts":["It is cold","It is warm","It is windy","It is sunny"],"a":0,"why":"Fuar means cold."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["fuar","cold"],["te","warm or hot"],["gaofar","windy"],["grianmhar","sunny"],["ag cur báistí","raining"],["ag cur sneachta","snowing"]]},
+  {"type":"type","q":"Write in Irish: *It is sunny.*","a":["tá sé grianmhar"],"why":"Tá sé grianmhar."},
+  {"type":"type","q":"Write in Irish: *It is raining.* It needs a fada and an í.","a":["tá sé ag cur báistí"],"why":"Tá sé ag cur báistí."},
+  {"type":"order","q":"Build the question: *What is the weather?*","words":["Cén","aimsir","atá","ann"],"extra":["inniu","sé"],"why":"Cén aimsir atá ann?"},
+  {"type":"order","q":"Build the sentence: *It is snowing.*","words":["Tá","sé","ag","cur","sneachta"],"extra":["báistí"],"why":"Tá sé ag cur sneachta."},
+  {"type":"sort","q":"Does the sentence say it is cold or warm weather?","groups":["Cold weather","Warm weather"],"items":[["Tá sé fuar",0],["Tá sé ag cur sneachta",0],["Tá sé te",1],["Tá sé grianmhar",1]],"why":"Fuar and snow mean cold. Te and grianmhar mean warm or sunny."},
+  {"type":"choice","q":"What does **Níl sé ag cur báistí** mean?","opts":["It is not raining","It is raining","It is not snowing","It is windy"],"a":0,"why":"Níl sé means it is not."},
+  {"type":"read","passage":"Is Dé hAoine é inniu.\nTá sé grianmhar agus te.\nNíl sé ag cur báistí.\nTá áthas orm!\n(agus = and)","items":[
+    {"type":"choice","q":"What day is it?","opts":["Friday","Monday","Sunday","Saturday"],"a":0,"why":"Dé hAoine is Friday."},
+    {"type":"choice","q":"What is the weather like?","opts":["sunny and warm","cold and windy","raining","snowing"],"a":0,"why":"Tá sé grianmhar agus te means It is sunny and warm."},
+    {"type":"type","q":"Complete in Irish: how does she feel? Tá ___ orm.","a":["áthas"],"why":"Tá áthas orm means I am happy."}]},
+  {"type":"type","q":"Write in Irish: *It is not cold.*","a":["níl sé fuar"],"why":"Níl sé fuar. Níl and fuar both keep their letters."},
+  {"type":"type","q":"Write in Irish how to ask: *What day is it today?* (from lesson 8)","a":["cén lá é inniu"],"why":"Cén lá é inniu? from the lesson on days of the week."},
+  {"type":"write","q":"Write two sentences about the weather today where you live. Start with Tá sé or Níl sé.","model":"Tá sé fuar. Níl sé ag cur báistí.","checks":["I started with Tá sé or Níl sé","I spelled a weather word correctly","I put fadas on Níl, báistí or gaofar if I used them","I started each sentence with a capital letter"]}
+ ],
+ "recap":"Cén aimsir atá ann?, Tá sé fuar / te / gaofar / grianmhar, Tá sé ag cur báistí / sneachta, Níl sé ..."
+}

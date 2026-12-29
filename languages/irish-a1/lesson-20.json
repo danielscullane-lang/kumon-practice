@@ -1,0 +1,30 @@
+{
+ "id":"irish-a1-20","title":"Revision 3: lessons 11 to 19","icon":"🌟",
+ "goal":"use tá, níl, questions, feelings, family, animals, an, describing words, mo, do and agam together",
+ "intro":"Hoo-hoo! You have learned so much since lesson 11. Today is a mix of everything. Take your time and check your fadas.",
+ "teach":[
+  {"heading":"Tá, níl and questions","text":"**Tá** says it is, **níl** says it is not, and **An bhfuil** and **Cá bhfuil** ask questions. Feelings sit 'on' you: **orm** (on me) and **ort** (on you).","table":{"head":["Irish","English"],"rows":[["**Tá mé tuirseach.**","I am tired."],["**Níl sí sásta.**","She is not happy."],["**An bhfuil tú tinn?**","Are you sick?"],["**Cá bhfuil Mamaí?**","Where is Mum?"],["**Tá ocras orm.**","I am hungry."],["**Níl tart orm.**","I am not thirsty."]]}},
+  {"heading":"Things and who has them","text":"**Is cat é** says what something is. **an** means the. Describing words come after the noun. **mo**, **do** and **ár** show who owns it. **agam**, **agat**, **aige**, **aici** show who has it.","table":{"head":["Irish","English"],"rows":[["**Is bó í.**","It is a cow."],["**an capall mór**","the big horse"],["**mo leabhar nua**","my new book"],["**Tá cat agam.**","I have a cat."],["**Níl madra aici.**","She does not have a dog."]]},"tip":"Cat, madra and capall use é. Bó, caora and lacha use í."}
+ ],
+ "words":[{"t":"Tá mé go maith","en":"I am well"},{"t":"Níl sé anseo","en":"He is not here"},{"t":"An bhfuil tú sásta?","en":"Are you happy?"},{"t":"Cá bhfuil Daidí?","en":"Where is Dad?"},{"t":"Tá ocras orm","en":"I am hungry"},{"t":"Is cat é","en":"It is a cat"},{"t":"an madra mór","en":"the big dog"},{"t":"mo leabhar","en":"my book"},{"t":"Tá peann agam","en":"I have a pen"},{"t":"Níl madra agam","en":"I do not have a dog"}],
+ "activities":[
+  {"type":"choice","q":"What does **Níl sí sásta** mean?","opts":["She is not happy","She is happy","He is not happy","They are not happy"],"a":0,"why":"Níl is not, sí is she, sásta is happy."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Tá ocras orm","I am hungry"],["Níl tart orm","I am not thirsty"],["Cá bhfuil Mamaí?","Where is Mum?"],["An bhfuil tú tinn?","Are you sick?"],["Tá cat agam","I have a cat"]]},
+  {"type":"type","q":"Fill the gap: **Tá ___ anseo.** (They are here.)","a":["siad"],"why":"Siad means they."},
+  {"type":"type","q":"Write in Irish: *She is not tired.*","a":["níl sí tuirseach"],"why":"Níl sí tuirseach."},
+  {"type":"order","q":"Build the sentence: *It is a big dog.*","words":["Is","madra","mór","é"],"extra":["í"],"why":"Is madra mór é. Madra is masculine, so é."},
+  {"type":"order","q":"Build the sentence: *My book is here.*","words":["Tá","mo","leabhar","anseo"],"extra":["do"],"why":"Tá mo leabhar anseo."},
+  {"type":"sort","q":"Does each animal go with é or í?","groups":["é (masculine)","í (feminine)"],"items":[["cat",0],["madra",0],["capall",0],["bó",1],["lacha",1],["caora",1]],"why":"Cat, madra and capall use é. Bó, lacha and caora use í."},
+  {"type":"read","passage":"Dia duit! Is mise Poppy. Tá mé go maith, ach tá ocras orm. Tá cat deas agam. Níl madra agam. Tá madra mór ag Seán.\n(ach = but)","items":[
+    {"type":"choice","q":"How is Poppy?","opts":["Well, but hungry","Sick","Tired","Sad"],"a":0,"why":"Tá mé go maith, ach tá ocras orm means I am well, but I am hungry."},
+    {"type":"type","q":"What animal does Poppy have? Write it in Irish.","a":["cat"],"why":"Tá cat deas agam means I have a nice cat."},
+    {"type":"choice","q":"Who has a big dog?","opts":["Seán","Poppy","Alannah","Daidí"],"a":0,"why":"Tá madra mór ag Seán means Seán has a big dog."}]},
+  {"type":"type","q":"Poppy asks **Conas atá tú?** Answer in Irish: *I am well.*","a":["tá mé go maith"],"why":"Tá mé go maith. You learned this in lesson 2."},
+  {"type":"type","q":"Write in Irish: *the horse*","a":["an capall"],"why":"An capall."},
+  {"type":"type","q":"Write in Irish: *a white horse*","a":["capall bán"],"why":"Capall bán. Bán is white, from lesson 9."},
+  {"type":"type","q":"Write in Irish: *I am thirsty.*","a":["tá tart orm"],"why":"Tá tart orm."},
+  {"type":"choice","q":"Which is the correct way to ask *Do you have a dog?*","opts":["An bhfuil madra agat?","Cá bhfuil madra agat?","Tá madra agat?","An bhfuil madra agam?"],"a":0,"why":"An bhfuil starts the question, and agat means you have."},
+  {"type":"write","q":"Write four short sentences about you. Say how you are, say an animal you have or do not have, and say how you feel.","model":"Dia duit! Tá mé go maith. Tá cat agam. Níl madra agam. Tá ocras orm.","checks":["I used tá or níl","I used agam","I used a feeling with orm","I put any describing word after the noun","I checked my fadas"]}
+ ],
+ "recap":"tá, níl, questions, feelings, family and animal words, is, an, describing words, mo, do, ár and agam"
+}

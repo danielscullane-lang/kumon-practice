@@ -1,0 +1,29 @@
+{
+ "id":"irish-a1-30","title":"Mise: all about me","icon":"🌟",
+ "goal":"write about yourself in Irish using everything you have learned",
+ "intro":"Hoo-hoo! You have done brilliantly. Today you will bring your Irish together and write all about you.",
+ "teach":[
+  {"heading":"Telling someone about you","text":"Here are the key patterns to write about yourself. For your age, the word **bliain** (year) changes after 7 and 8. You write **seacht mbliana** and **ocht mbliana**. The b becomes **mb**. This is called urú, and you only need to copy it for now.","table":{"head":["Irish","English"],"rows":[["**Is mise Alannah.**","I am Alannah."],["**Tá mé seacht mbliana d'aois.**","I am seven years old."],["**Tá mé ocht mbliana d'aois.**","I am eight years old."],["**Is as Éirinn mé.**","I am from Ireland."],["**Tá madra agam.**","I have a dog."],["**Is maith liom bainne.**","I like milk."]]},"tip":"Poppy says: d'aois has an apostrophe. Copy it carefully."},
+  {"heading":"Keep adding more","text":"You can also say how you are and what you do not like. Here is a model to read before you write your own.","table":{"head":["Irish","English"],"rows":[["**Dia duit!**","Hello!"],["**Tá mé go maith.**","I am well."],["**Níl cat agam.**","I do not have a cat."],["**Ní maith liom anraith.**","I do not like soup."]]}}
+ ],
+ "words":[{"t":"is mise","en":"I am"},{"t":"tá mé seacht mbliana d'aois","en":"I am seven years old"},{"t":"tá mé ocht mbliana d'aois","en":"I am eight years old"},{"t":"is as Éirinn mé","en":"I am from Ireland"},{"t":"tá ... agam","en":"I have ..."},{"t":"is maith liom","en":"I like"},{"t":"ní maith liom","en":"I do not like"},{"t":"tá mé go maith","en":"I am well"}],
+ "activities":[
+  {"type":"choice","q":"What does **Is as Éirinn mé** mean?","opts":["I am from Ireland","I am Irish and happy","I have a house","I like Ireland"],"a":0,"why":"Is as Éirinn mé means I am from Ireland."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Is mise","I am"],["Tá mé go maith","I am well"],["Is maith liom","I like"],["Ní maith liom","I do not like"],["Tá madra agam","I have a dog"]]},
+  {"type":"type","q":"Write in Irish: *I am eight years old.*","a":["tá mé ocht mbliana d'aois","tá mé ocht mbliana daois"],"hint":"ocht mbliana d'aois","why":"Tá mé ocht mbliana d'aois. After ocht, bliain becomes mbliana."},
+  {"type":"type","q":"Write in Irish: *I am seven years old.*","a":["tá mé seacht mbliana d'aois","tá mé seacht mbliana daois"],"hint":"seacht mbliana d'aois","why":"Tá mé seacht mbliana d'aois."},
+  {"type":"order","q":"Build the sentence: *I am from Ireland.*","words":["Is","as","Éirinn","mé"],"extra":["tá"],"why":"Is as Éirinn mé."},
+  {"type":"type","q":"Write in Irish: *Hello!* (from lesson 1)","a":["dia duit"],"why":"Dia duit means hello."},
+  {"type":"type","q":"Write in Irish: *What is your name?* (from lesson 2)","a":["cad is ainm duit"],"why":"Cad is ainm duit? asks someone's name."},
+  {"type":"choice","q":"Which is the correct way to write the word in **Tá mé ocht ___ d'aois**?","opts":["mbliana","bliana","bhliana","bliain"],"a":0,"why":"After ocht, the b of bliain becomes mb: ocht mbliana."},
+  {"type":"read","passage":"Dia duit! Is mise Alannah.\nTá mé ocht mbliana d'aois.\nIs as Éirinn mé.\nTá madra agam. Is maith liom bainne agus arán.\nNí maith liom anraith.","items":[
+    {"type":"choice","q":"How old is Alannah?","opts":["eight","seven","nine","ten"],"a":0,"why":"Ocht mbliana d'aois means eight years old."},
+    {"type":"choice","q":"What does Alannah have?","opts":["a dog","a cat","a cow","a horse"],"a":0,"why":"Tá madra agam means I have a dog."},
+    {"type":"type","q":"What does she not like? Write the Irish word.","a":["anraith"],"why":"Ní maith liom anraith means I do not like soup."}]},
+  {"type":"sort","q":"Does each sentence say something you like or something you have?","groups":["I like","I have"],"items":[["Is maith liom arán",0],["Is maith liom bainne",0],["Tá peann agam",1],["Tá madra agam",1]],"why":"Is maith liom means I like. Tá ... agam means I have."},
+  {"type":"order","q":"Build the sentence: *I have a big house.* (from lesson 26)","words":["Tá","teach","mór","agam"],"extra":["orm"],"why":"Tá teach mór agam."},
+  {"type":"type","q":"Write in Irish: *It is cold.* (from lesson 27)","a":["tá sé fuar"],"why":"Tá sé fuar."},
+  {"type":"write","q":"Write 4 or 5 sentences about you. Say hello, say your name, say how old you are, say where you are from, and say one thing you have or like.","model":"Dia duit! Is mise Alannah. Tá mé ocht mbliana d'aois. Is as Éirinn mé. Tá madra agam. Is maith liom bainne.","checks":["I said Dia duit and wrote Is mise with my name","I wrote Tá mé ... mbliana d'aois with seacht or ocht","I wrote Is as Éirinn mé or another place if I know how","I wrote Tá ... agam or Is maith liom","I checked my fadas and started each sentence with a capital letter"]}
+ ],
+ "recap":"writing about yourself: Is mise, Tá mé seacht / ocht mbliana d'aois, Is as Éirinn mé, Tá ... agam, Is maith liom"
+}

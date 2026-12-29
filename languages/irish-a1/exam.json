@@ -1,0 +1,646 @@
+{
+ "title": "Irish A1 Test",
+ "version": 1,
+ "mins": 35,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Your friend writes *Dia duit*. What do you write back?",
+     "opts": [
+      "Dia is Muire duit",
+      "Slán leat",
+      "Go raibh maith agat",
+      "Oíche mhaith"
+     ],
+     "a": 0,
+     "why": "Dia is Muire duit is the reply to Dia duit.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *She is happy*?",
+     "opts": [
+      "Tá sí sásta.",
+      "Tá sé sásta.",
+      "Tá siad sásta.",
+      "Níl sí sásta."
+     ],
+     "a": 0,
+     "why": "Sí means she, so Tá sí sásta is she is happy. Níl would mean is not.",
+     "topic": "Tá and níl",
+     "lesson": 11
+    },
+    {
+     "type": "choice",
+     "q": "How many letters are in the Irish alphabet (aibítir)?",
+     "opts": [
+      "18",
+      "26",
+      "20",
+      "22"
+     ],
+     "a": 0,
+     "why": "The Irish alphabet has 18 letters. It has no j, k, q, v, w, x, y or z.",
+     "topic": "Alphabet and fadas",
+     "lesson": 5
+    },
+    {
+     "type": "match",
+     "q": "Match the Irish day to the English day.",
+     "pairs": [
+      [
+       "Dé Máirt",
+       "Tuesday"
+      ],
+      [
+       "Déardaoin",
+       "Thursday"
+      ],
+      [
+       "Dé hAoine",
+       "Friday"
+      ],
+      [
+       "Dé Sathairn",
+       "Saturday"
+      ],
+      [
+       "Dé Domhnaigh",
+       "Sunday"
+      ]
+     ],
+     "why": "Learn each day: Dé Máirt is Tuesday, Déardaoin is Thursday, Dé hAoine is Friday, Dé Sathairn is Saturday and Dé Domhnaigh is Sunday.",
+     "topic": "Days and colours",
+     "lesson": 8
+    },
+    {
+     "type": "match",
+     "q": "Match the colour to its meaning.",
+     "pairs": [
+      [
+       "gorm",
+       "blue"
+      ],
+      [
+       "buí",
+       "yellow"
+      ],
+      [
+       "liath",
+       "grey"
+      ],
+      [
+       "donn",
+       "brown"
+      ],
+      [
+       "bándearg",
+       "pink"
+      ]
+     ],
+     "why": "Gorm is blue, buí is yellow, liath is grey, donn is brown and bándearg is pink.",
+     "topic": "Days and colours",
+     "lesson": 9
+    },
+    {
+     "type": "sort",
+     "q": "Which sentences say something IS (tá) and which say it is NOT (níl)?",
+     "groups": [
+      "Tá (is)",
+      "Níl (is not)"
+     ],
+     "items": [
+      [
+       "Tá mé tuirseach.",
+       0
+      ],
+      [
+       "Níl sí sásta.",
+       1
+      ],
+      [
+       "Níl tú anseo.",
+       1
+      ],
+      [
+       "Tá sé ansin.",
+       0
+      ],
+      [
+       "Tá siad go maith.",
+       0
+      ],
+      [
+       "Níl mé tinn.",
+       1
+      ]
+     ],
+     "why": "Tá says something is. Níl says it is not, with no extra word for not.",
+     "topic": "Tá and níl",
+     "lesson": 12
+    },
+    {
+     "type": "match",
+     "q": "Match the family word to its meaning.",
+     "pairs": [
+      [
+       "deirfiúr",
+       "sister"
+      ],
+      [
+       "deartháir",
+       "brother"
+      ],
+      [
+       "seanmháthair",
+       "grandmother"
+      ],
+      [
+       "páiste",
+       "child"
+      ],
+      [
+       "teaghlach",
+       "family"
+      ]
+     ],
+     "why": "Deirfiúr is sister, deartháir is brother, seanmháthair is grandmother, páiste is child and teaghlach is family.",
+     "topic": "Family and animals",
+     "lesson": 14
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *It is a cow*?",
+     "opts": [
+      "Is bó í.",
+      "Is bó é.",
+      "Is cat í.",
+      "Tá bó anseo."
+     ],
+     "a": 0,
+     "why": "Bó is a feminine word, so it goes with í: Is bó í.",
+     "topic": "Is and adjectives",
+     "lesson": 16
+    },
+    {
+     "type": "choice",
+     "q": "Which phrase means *our book*?",
+     "opts": [
+      "ár leabhar",
+      "mo leabhar",
+      "do leabhar",
+      "a leabhar"
+     ],
+     "a": 0,
+     "why": "Ár means our. Mo is my, do is your and a is his or her.",
+     "topic": "Possessives and agam",
+     "lesson": 18
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *She has a book*?",
+     "opts": [
+      "Tá leabhar aici.",
+      "Tá leabhar aige.",
+      "Tá leabhar agam.",
+      "Tá leabhar acu."
+     ],
+     "a": 0,
+     "why": "Aici means at her, so Tá leabhar aici is she has a book. Aige is he, agam is I and acu is they.",
+     "topic": "Possessives and agam",
+     "lesson": 19
+    },
+    {
+     "type": "choice",
+     "q": "Which word means *teacher*?",
+     "opts": [
+      "múinteoir",
+      "scoil",
+      "cathaoir",
+      "doras"
+     ],
+     "a": 0,
+     "why": "Múinteoir is teacher. Scoil is school, cathaoir is chair and doras is door.",
+     "topic": "School and body",
+     "lesson": 21
+    },
+    {
+     "type": "choice",
+     "q": "Which command means *Sit down*?",
+     "opts": [
+      "Suigh síos.",
+      "Seas suas.",
+      "Tar isteach.",
+      "Dún an doras."
+     ],
+     "a": 0,
+     "why": "Suigh síos is sit down. Seas suas is stand up and tar isteach is come in.",
+     "topic": "School and body",
+     "lesson": 22
+    },
+    {
+     "type": "sort",
+     "q": "Sort each word: is it a part of the body or a food and drink word?",
+     "groups": [
+      "Body",
+      "Food and drink"
+     ],
+     "items": [
+      [
+       "súil",
+       0
+      ],
+      [
+       "bainne",
+       1
+      ],
+      [
+       "cluas",
+       0
+      ],
+      [
+       "arán",
+       1
+      ],
+      [
+       "lámh",
+       0
+      ],
+      [
+       "cáis",
+       1
+      ]
+     ],
+     "why": "Súil is eye, cluas is ear and lámh is hand. Bainne is milk, arán is bread and cáis is cheese.",
+     "topic": "School and body",
+     "lesson": 23
+    },
+    {
+     "type": "choice",
+     "q": "What does *seomra folctha* mean?",
+     "opts": [
+      "bathroom",
+      "bedroom",
+      "kitchen",
+      "sitting room"
+     ],
+     "a": 0,
+     "why": "Seomra folctha is bathroom. Seomra leapa is bedroom and seomra suí is sitting room.",
+     "topic": "House weather and time",
+     "lesson": 26
+    },
+    {
+     "type": "choice",
+     "q": "Which phrase means *my dog*?",
+     "opts": [
+      "mo mhadra",
+      "mo madra",
+      "mo chadra",
+      "mo bhadra"
+     ],
+     "a": 0,
+     "why": "After mo, the m of madra gets an h (séimhiú): mo mhadra.",
+     "topic": "Séimhiú",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Dia duit! Is mise Cian. Tá mé seacht mbliana d'aois. Tá madra mór agam. Is madra donn é. Is maith liom bainne agus arán. Ní maith liom anraith.",
+     "items": [
+      {
+       "type": "choice",
+       "q": "How old is Cian?",
+       "opts": [
+        "7",
+        "8",
+        "6",
+        "10"
+       ],
+       "a": 0,
+       "why": "Seacht mbliana d'aois means seven years old.",
+       "topic": "Numbers",
+       "lesson": 30
+      },
+      {
+       "type": "choice",
+       "q": "What colour is Cian's dog?",
+       "opts": [
+        "brown",
+        "black",
+        "white",
+        "grey"
+       ],
+       "a": 0,
+       "why": "Donn is brown, so Is madra donn é means it is a brown dog.",
+       "topic": "Days and colours",
+       "lesson": 9
+      },
+      {
+       "type": "choice",
+       "q": "Which food does Cian NOT like?",
+       "opts": [
+        "soup",
+        "milk",
+        "bread",
+        "tea"
+       ],
+       "a": 0,
+       "why": "Ní maith liom anraith means I do not like soup.",
+       "topic": "Food and likes",
+       "lesson": 25
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Dia duit! Is mise Aoife. Is é Dé Sathairn é inniu. Tá sé fuar. Tá sé ag cur báistí. Tá sé a hocht a chlog. Tá ocras orm. Tá bainne agus arán agam.",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Which day is it?",
+       "opts": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Monday"
+       ],
+       "a": 0,
+       "why": "Is é Dé Sathairn é inniu means it is Saturday today.",
+       "topic": "Days and colours",
+       "lesson": 8
+      },
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "Cold and raining",
+        "Warm and sunny",
+        "Cold and snowing",
+        "Windy and warm"
+       ],
+       "a": 0,
+       "why": "Tá sé fuar is it is cold and tá sé ag cur báistí is it is raining.",
+       "topic": "House weather and time",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "What time is it?",
+       "opts": [
+        "8 o'clock",
+        "3 o'clock",
+        "11 o'clock",
+        "12 o'clock"
+       ],
+       "a": 0,
+       "why": "A hocht a chlog is eight o'clock.",
+       "topic": "House weather and time",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "How does Aoife feel?",
+       "opts": [
+        "She is hungry",
+        "She is thirsty",
+        "She is sad",
+        "She is tired"
+       ],
+       "a": 0,
+       "why": "Tá ocras orm means I am hungry.",
+       "topic": "Tá and níl",
+       "lesson": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type or build each answer. Mind your fadas: a missing fada only earns half a mark.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write the Irish for *thank you*.",
+     "a": [
+      "Go raibh maith agat"
+     ],
+     "why": "Go raibh maith agat means thank you. Le do thoil is please.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order to ask *How are you?*",
+     "words": [
+      "Conas",
+      "atá",
+      "tú?"
+     ],
+     "why": "Conas atá tú? asks how are you.",
+     "topic": "Greetings and names",
+     "lesson": 2,
+     "extra": [
+      "Cad"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Type the counting number 5 in Irish (two words).",
+     "a": [
+      "a cúig"
+     ],
+     "why": "Counting 5 is a cúig, with a fada on the ú.",
+     "topic": "Numbers",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "Type the counting number 14 in Irish.",
+     "a": [
+      "a ceathair déag"
+     ],
+     "why": "Add déag to a ceathair: a ceathair déag is 14.",
+     "topic": "Numbers",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Type the Irish word for *apple*. Mind the fada.",
+     "a": [
+      "úll"
+     ],
+     "why": "Úll is apple. The fada on the ú is part of the spelling.",
+     "topic": "Alphabet and fadas",
+     "lesson": 6
+    },
+    {
+     "type": "type",
+     "q": "Type the Irish for *Friday*.",
+     "a": [
+      "Dé hAoine"
+     ],
+     "why": "Friday is Dé hAoine, with a small h before the capital A.",
+     "topic": "Days and colours",
+     "lesson": 8
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *She is not happy.*",
+     "words": [
+      "Níl",
+      "sí",
+      "sásta"
+     ],
+     "why": "Níl means is not, so Níl sí sásta is she is not happy.",
+     "topic": "Tá and níl",
+     "lesson": 12,
+     "extra": [
+      "Tá"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *An ___ tú tinn?* (Are you sick?)",
+     "a": [
+      "bhfuil"
+     ],
+     "why": "Questions with tá begin An bhfuil.",
+     "topic": "Tá and níl",
+     "lesson": 13
+    },
+    {
+     "type": "type",
+     "q": "Type the Irish for *grandfather*.",
+     "a": [
+      "seanathair"
+     ],
+     "why": "Seanathair is grandfather: sean (old) plus athair (father).",
+     "topic": "Family and animals",
+     "lesson": 14
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The dog is here.*",
+     "words": [
+      "Tá",
+      "an",
+      "madra",
+      "anseo"
+     ],
+     "why": "Tá an madra anseo: the verb comes first, then the thing, then the place.",
+     "topic": "Is and adjectives",
+     "lesson": 16,
+     "extra": [
+      "Is"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *cat ___* (a black cat)",
+     "a": [
+      "dubh"
+     ],
+     "why": "The describing word comes after the noun: cat dubh.",
+     "topic": "Is and adjectives",
+     "lesson": 17
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *He does not have a dog.*",
+     "words": [
+      "Níl",
+      "madra",
+      "aige"
+     ],
+     "why": "Aige means at him, so Níl madra aige is he does not have a dog.",
+     "topic": "Possessives and agam",
+     "lesson": 19,
+     "extra": [
+      "aici"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: *I do not have bread.*",
+     "a": [
+      "Níl arán agam",
+      "Níl aon arán agam"
+     ],
+     "why": "Níl arán agam: níl, the thing, then agam (at me).",
+     "topic": "Food and likes",
+     "lesson": 24
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *I like milk.*",
+     "words": [
+      "Is",
+      "maith",
+      "liom",
+      "bainne"
+     ],
+     "why": "Is maith liom is I like. Ní maith liom is I do not like.",
+     "topic": "Food and likes",
+     "lesson": 25,
+     "extra": [
+      "Ní",
+      "leat"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Write *my cow* in Irish.",
+     "a": [
+      "mo bhó"
+     ],
+     "why": "After mo, the b of bó gets an h (séimhiú): mo bhó.",
+     "topic": "Séimhiú",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Dia duit! Is mise Niamh. Tá deirfiúr agam. Tá cat agus madra againn. Is cat bán é. Níl capall againn.",
+     "items": [
+      {
+       "type": "type",
+       "q": "Niamh has a sister. Copy the Irish word for sister from the text.",
+       "a": [
+        "deirfiúr"
+       ],
+       "why": "Deirfiúr is sister.",
+       "topic": "Family and animals",
+       "lesson": 14
+      },
+      {
+       "type": "type",
+       "q": "What colour is the cat? Write the Irish word.",
+       "a": [
+        "bán"
+       ],
+       "why": "Is cat bán é means it is a white cat.",
+       "topic": "Days and colours",
+       "lesson": 9
+      },
+      {
+       "type": "type",
+       "q": "Which animal does Niamh's family NOT have? Write the Irish word.",
+       "a": [
+        "capall"
+       ],
+       "why": "Níl capall againn means we do not have a horse.",
+       "topic": "Family and animals",
+       "lesson": 19
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

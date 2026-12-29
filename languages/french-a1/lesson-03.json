@@ -1,0 +1,27 @@
+{
+ "id":"french-a1-03","title":"Les nombres: numbers 0 to 20","icon":"🔢",
+ "goal":"read and write the numbers 0 to 20 in French",
+ "intro":"Numbers are everywhere: ages, prices, phone numbers and dates. Today you will learn to read and spell 0 to 20.",
+ "teach":[
+  {"heading":"Zero to ten","text":"Learn these first. The spelling matters because some look like English but are not the same: **quatre** has a q, and **huit** has a strange-looking ui.","table":{"head":["Number","French"],"rows":[["0","**zéro**"],["1","**un**"],["2","**deux**"],["3","**trois**"],["4","**quatre**"],["5","**cinq**"],["6","**six**"],["7","**sept**"],["8","**huit**"],["9","**neuf**"],["10","**dix**"]]}},
+  {"heading":"Eleven to twenty","text":"From 11 to 16 each number has its own word. From 17 you add the pieces together: **dix-sept** is ten-seven, then **dix-huit** and **dix-neuf**. Do not forget the hyphens.","table":{"head":["Number","French"],"rows":[["11","**onze**"],["12","**douze**"],["13","**treize**"],["14","**quatorze**"],["15","**quinze**"],["16","**seize**"],["17","**dix-sept**"],["18","**dix-huit**"],["19","**dix-neuf**"],["20","**vingt**"]]},"tip":"Vingt (20) is a tricky spelling. It has a silent g and a silent t. Look at it carefully."}
+ ],
+ "words":[{"t":"zéro","en":"0"},{"t":"un","en":"1"},{"t":"deux","en":"2"},{"t":"trois","en":"3"},{"t":"quatre","en":"4"},{"t":"cinq","en":"5"},{"t":"six","en":"6"},{"t":"sept","en":"7"},{"t":"huit","en":"8"},{"t":"neuf","en":"9"},{"t":"dix","en":"10"},{"t":"vingt","en":"20"}],
+ "activities":[
+  {"type":"choice","q":"Which number is **sept**?","opts":["7","6","9","10"],"a":0,"why":"Sept is 7. Notice the silent p."},
+  {"type":"match","q":"Match the number words to the digits.","pairs":[["trois","3"],["cinq","5"],["huit","8"],["neuf","9"],["douze","12"]]},
+  {"type":"type","q":"Write **4** in French.","a":["quatre"],"why":"Quatre. It begins with qu, like quiet."},
+  {"type":"type","q":"Write **8** in French.","a":["huit"],"why":"Huit. h, u, i, t."},
+  {"type":"sort","q":"Is each number under 10, or 10 and over?","groups":["Under 10","10 or more"],"items":[["sept",0],["douze",1],["quatre",0],["quinze",1],["huit",0],["dix-neuf",1]],"why":"Sept, quatre and huit are below ten. Douze, quinze and dix-neuf are ten or more."},
+  {"type":"order","q":"Build the sum: *two plus three makes five*.","words":["deux","plus","trois","font","cinq"],"why":"Deux plus trois font cinq. Plus is the same word as in English."},
+  {"type":"choice","q":"What is **dix-huit** as a digit?","opts":["18","17","80","19"],"a":0,"why":"Dix-huit is ten plus eight, so 18."},
+  {"type":"type","q":"Write **17** in French. Use a hyphen.","a":["dix-sept"],"why":"Dix-sept. Ten and seven joined by a hyphen."},
+  {"type":"read","passage":"**Le café**\nUn croissant: deux euros.\nUn jus d'orange: trois euros.\nUn sandwich: cinq euros.\n(un croissant = a croissant, un jus = a juice, un sandwich = a sandwich)","items":[
+    {"type":"choice","q":"How much is the sandwich?","opts":["5 euros","2 euros","3 euros","8 euros"],"a":0,"why":"Un sandwich: cinq euros."},
+    {"type":"type","q":"Write the price of the juice in French.","a":["trois euros","trois"],"hint":"Write the number word only, or the number and euros.","why":"Un jus d'orange: trois euros."}]},
+  {"type":"choice","q":"Which number word is spelled correctly?","opts":["vingt","vin","vingte","vint"],"a":0,"why":"Vingt is 20, with the silent g and t."},
+  {"type":"type","q":"Write **zero** in French. It needs an accent.","a":["zéro"],"why":"Zéro has an accent on the first e."},
+  {"type":"write","q":"Write your age or your favourite number in French, as a sentence. For example: Mon nombre préféré est sept. Copy that pattern with your own number.","model":"Mon nombre préféré est douze.","checks":["I wrote a number word correctly","I kept the hyphen if my number needs one","I started the sentence with a capital letter"]}
+ ],
+ "recap":"the numbers 0 to 20 (zéro, un, deux, trois... dix-neuf, vingt)"
+}

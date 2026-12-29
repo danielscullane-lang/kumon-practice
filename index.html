@@ -2007,6 +2007,10 @@ function smReplay() {
           <span class="section-banner-icon">📚</span> LEARNING TAKES PLACE HERE
           <span class="section-banner-sub">Interactive lessons to explore</span>
         </button>
+        <button class="section-banner banner-lang" onclick="showLanguages()" id="lang-main-btn" style="display:none">
+          <span class="section-banner-icon">🦉</span> LEARNING LANGUAGES WITH POPPY AN ULCHABHÁN
+          <span class="section-banner-sub">French, Irish, German, Spanish and Latin: reading and writing</span>
+        </button>
         <button class="section-banner banner-deep" onclick="showDeepLearning()">
           <span class="section-banner-icon">🔬</span> DEEP LEARNING IS HERE IF YOU DARE
           <span class="section-banner-sub">Immersive adventures that go deeper</span>
@@ -3316,6 +3320,7 @@ async function fetchRemoteHistory() {
       var row = rows[r];
       if (!row[0]) continue;
       if (row[2] && row[2].indexOf('Activity:') === 0) { actMergeRemote(row); continue; }
+      if (row[2] === 'Language Lesson' || row[2] === 'Language Exam') continue;
       if (row[2] && row[2].indexOf('Weekly Challenge') === 0 && /^wk\d+$/.test(row[8] || '')) wcNoteDoneWeek(parseInt(row[8].slice(2), 10));
       var exists = practiceHistory.some(function(h) {
         return h.date === row[0] && h.time === row[1] && h.mode === row[2];
@@ -3624,6 +3629,8 @@ function showChooser() {
   document.getElementById('results-dashboard').className = 'results-dashboard';
   document.getElementById('deep-library').className = 'deep-library';
   document.getElementById('lessons-library').className = 'lessons-library';
+  var _lg = document.getElementById('lang-library'); if (_lg) _lg.className = 'lang-library';
+  if (window.langUpdateBanner) langUpdateBanner();
   document.getElementById('test-chooser').style.display = 'none';
   wcUpdateBanner();
   xmUpdateBanner();
@@ -16267,5 +16274,6 @@ function celLessonCheck() {
   });
 })();
 </script>
+<script src="languages/languages.js"></script>
 </body>
 </html>

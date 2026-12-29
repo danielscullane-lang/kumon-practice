@@ -195,6 +195,202 @@
     "mins": 35,
     "pass": 50
    }
+  },
+  {
+   "id": "french-a2",
+   "lang": "french",
+   "level": "A2",
+   "title": "French A2: Stepping Out",
+   "blurb": "Talk about yesterday, tomorrow and every day, shop, travel, write postcards and emails, and read real notices. 30 short lessons, then the A2 test.",
+   "lessons": [
+    {
+     "id": "french-a2-01",
+     "title": "Welcome back, explorers",
+     "icon": "🦉",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "french-a2-02",
+     "title": "Faire and the weather",
+     "icon": "🌦️",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "french-a2-03",
+     "title": "Prendre and meals",
+     "icon": "🥐",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "french-a2-04",
+     "title": "Venir and aller",
+     "icon": "🧭",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "french-a2-05",
+     "title": "Wanting and being able to",
+     "icon": "🙋",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "french-a2-06",
+     "title": "Rules: devoir and il faut",
+     "icon": "📋",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "french-a2-07",
+     "title": "What am I going to do?",
+     "icon": "🗓️",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "french-a2-08",
+     "title": "Nous, vous and on",
+     "icon": "👭",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "french-a2-09",
+     "title": "Dire, voir, lire, écrire",
+     "icon": "✉️",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "french-a2-10",
+     "title": "Revision 1: verbs and plans",
+     "icon": "🏅",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "french-a2-11",
+     "title": "Yesterday with avoir: -er verbs",
+     "icon": "⏪",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "french-a2-12",
+     "title": "Yesterday with -ir and -re verbs",
+     "icon": "🕰️",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "french-a2-13",
+     "title": "Tricky past words",
+     "icon": "🧩",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "french-a2-14",
+     "title": "Yesterday with être: going and coming",
+     "icon": "🚪",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "french-a2-15",
+     "title": "When did it happen?",
+     "icon": "📅",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "french-a2-16",
+     "title": "My daily routine",
+     "icon": "🌅",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "french-a2-17",
+     "title": "Telling the time, more exactly",
+     "icon": "⏰",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "french-a2-18",
+     "title": "Le, la, l', les: it and them",
+     "icon": "👉",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "french-a2-19",
+     "title": "Some food: du, de la, des",
+     "icon": "🥖",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "french-a2-20",
+     "title": "Revision 2: the past, routine and more",
+     "icon": "🏅",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "french-a2-21",
+     "title": "Quantities and shopping",
+     "icon": "🛒",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "french-a2-22",
+     "title": "Comparing things",
+     "icon": "⚖️",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "french-a2-23",
+     "title": "The biggest, the fastest, the best",
+     "icon": "🏆",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "french-a2-24",
+     "title": "Setting the scene: it was...",
+     "icon": "🌤️",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "french-a2-25",
+     "title": "Transport and tickets",
+     "icon": "🚆",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "french-a2-26",
+     "title": "Asking the way",
+     "icon": "🧭",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "french-a2-27",
+     "title": "I don't feel well",
+     "icon": "🤒",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "french-a2-28",
+     "title": "Jobs and holidays",
+     "icon": "🏖️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "french-a2-29",
+     "title": "Invitations and emails",
+     "icon": "💌",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "french-a2-30",
+     "title": "Final review: reading real French",
+     "icon": "🎓",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "French A2 Test",
+    "questions": 44,
+    "marks": 44,
+    "mins": 40,
+    "pass": 50
+   }
   }
  ]
 }

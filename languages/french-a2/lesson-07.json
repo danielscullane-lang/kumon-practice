@@ -1,0 +1,367 @@
+{
+ "title": "What am I going to do?",
+ "icon": "🗓️",
+ "goal": "talk about your plans with aller and an infinitive",
+ "intro": "Hoo! Plans make life fun. In French you use a bit of aller that you already know to talk about tomorrow.",
+ "teach": [
+  {
+   "heading": "Le futur proche",
+   "text": "To say what you are going to do, use **aller** (vais, vas, va, allons, allez, vont) and then an **infinitive**. This is called **le futur proche** (the near future).",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je vais jouer.**",
+      "I am going to play."
+     ],
+     [
+      "**Tu vas manger.**",
+      "You are going to eat."
+     ],
+     [
+      "**Il va visiter Paris.**",
+      "He is going to visit Paris."
+     ],
+     [
+      "**Nous allons regarder un film.**",
+      "We are going to watch a film."
+     ],
+     [
+      "**Ils vont acheter un gâteau.**",
+      "They are going to buy a cake."
+     ]
+    ]
+   },
+   "tip": "Only aller changes. The second verb stays in the infinitive."
+  },
+  {
+   "heading": "Saying no",
+   "text": "Put **ne ... pas** around **aller**. The infinitive stays after it: **Je ne vais pas jouer.** (I am not going to play.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je ne vais pas manger.**",
+      "I am not going to eat."
+     ],
+     [
+      "**Elle ne va pas venir.**",
+      "She is not going to come."
+     ],
+     [
+      "**Nous n'allons pas jouer.**",
+      "We are not going to play."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Time words for plans",
+   "text": "Small time words tell us when. They often go at the start or the end of the sentence.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**demain**",
+      "tomorrow"
+     ],
+     [
+      "**ce soir**",
+      "this evening"
+     ],
+     [
+      "**la semaine prochaine**",
+      "next week"
+     ],
+     [
+      "**lundi prochain**",
+      "next Monday"
+     ],
+     [
+      "**ce week-end**",
+      "this weekend"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "je vais jouer",
+   "en": "I am going to play"
+  },
+  {
+   "t": "tu vas manger",
+   "en": "you are going to eat"
+  },
+  {
+   "t": "il va visiter",
+   "en": "he is going to visit"
+  },
+  {
+   "t": "nous allons regarder",
+   "en": "we are going to watch"
+  },
+  {
+   "t": "ils vont acheter",
+   "en": "they are going to buy"
+  },
+  {
+   "t": "demain",
+   "en": "tomorrow"
+  },
+  {
+   "t": "ce soir",
+   "en": "this evening"
+  },
+  {
+   "t": "la semaine prochaine",
+   "en": "next week"
+  },
+  {
+   "t": "ce week-end",
+   "en": "this weekend"
+  },
+  {
+   "t": "acheter",
+   "en": "to buy"
+  },
+  {
+   "t": "visiter",
+   "en": "to visit"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Demain, je ___ jouer.*",
+   "opts": [
+    "vais",
+    "vas",
+    "va",
+    "vont"
+   ],
+   "a": 0,
+   "why": "Je goes with vais."
+  },
+  {
+   "type": "match",
+   "q": "Match the French to the English.",
+   "pairs": [
+    [
+     "je vais manger",
+     "I am going to eat"
+    ],
+    [
+     "tu vas jouer",
+     "you are going to play"
+    ],
+    [
+     "il va visiter",
+     "he is going to visit"
+    ],
+    [
+     "nous allons regarder",
+     "we are going to watch"
+    ],
+    [
+     "ils vont acheter",
+     "they are going to buy"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Demain, nous ___ visiter Paris.* (aller)",
+   "a": [
+    "allons"
+   ],
+   "why": "Nous goes with allons."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ce soir, elle ___ regarder un film.* (aller)",
+   "a": [
+    "va"
+   ],
+   "why": "Elle goes with va."
+  },
+  {
+   "type": "sort",
+   "q": "Is it happening now or soon?",
+   "groups": [
+    "Now",
+    "Soon (futur proche)"
+   ],
+   "items": [
+    [
+     "je joue",
+     0
+    ],
+    [
+     "je vais jouer",
+     1
+    ],
+    [
+     "nous mangeons",
+     0
+    ],
+    [
+     "nous allons manger",
+     1
+    ],
+    [
+     "il regarde",
+     0
+    ],
+    [
+     "il va regarder",
+     1
+    ]
+   ],
+   "why": "Futur proche has aller plus an infinitive."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *They are going to buy a cake.*",
+   "words": [
+    "Ils",
+    "vont",
+    "acheter",
+    "un",
+    "gâteau"
+   ],
+   "why": "Ils vont acheter un gâteau.",
+   "extra": [
+    "va"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am not going to play.*",
+   "words": [
+    "Je",
+    "ne",
+    "vais",
+    "pas",
+    "jouer"
+   ],
+   "why": "Je ne vais pas jouer.",
+   "extra": [
+    "va"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Mon week-end. Samedi, je vais jouer avec ma cousine. Dimanche, nous allons manger chez ma grand-mère. Ma grand-mère va faire un gâteau. Le soir, je vais regarder un film.\n(ma cousine = my cousin, chez = at the home of, le soir = in the evening)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is the writer going to play with on Saturday?",
+     "opts": [
+      "her cousin",
+      "her sister",
+      "her grandmother",
+      "her friend"
+     ],
+     "a": 0,
+     "why": "Je vais jouer avec ma cousine."
+    },
+    {
+     "type": "choice",
+     "q": "Where will they eat on Sunday?",
+     "opts": [
+      "at grandmother's house",
+      "at a restaurant",
+      "at school",
+      "at the park"
+     ],
+     "a": 0,
+     "why": "Nous allons manger chez ma grand-mère."
+    },
+    {
+     "type": "choice",
+     "q": "What is grandmother going to make?",
+     "opts": [
+      "a cake",
+      "a film",
+      "a game",
+      "a drink"
+     ],
+     "a": 0,
+     "why": "Ma grand-mère va faire un gâteau."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Tomorrow I am going to play.*",
+   "a": [
+    "demain je vais jouer",
+    "je vais jouer demain"
+   ],
+   "why": "Demain, je vais jouer."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *We are going to eat this evening.*",
+   "a": [
+    "nous allons manger ce soir",
+    "ce soir nous allons manger",
+    "on va manger ce soir",
+    "ce soir on va manger"
+   ],
+   "why": "Nous allons manger ce soir."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means *He is not going to come*?",
+   "opts": [
+    "Il ne va pas venir.",
+    "Il va ne pas venir.",
+    "Il ne vient pas va.",
+    "Il pas va venir."
+   ],
+   "a": 0,
+   "why": "Ne goes before aller and pas after it."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je ___ un chat.* (vouloir: I want)",
+   "a": [
+    "veux"
+   ],
+   "why": "Revision of lesson 5: je veux un chat."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ attendre.* (devoir)",
+   "a": [
+    "dois"
+   ],
+   "why": "Revision of lesson 6: tu dois."
+  },
+  {
+   "type": "write",
+   "q": "Write three plans for next week. Use je vais, nous allons or il va.",
+   "model": "Lundi, je vais jouer au parc. Samedi, nous allons visiter Paris. Dimanche, je vais regarder un film.",
+   "checks": [
+    "I used a form of aller each time",
+    "I put an infinitive after aller",
+    "I used a day or a time word",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "le futur proche: aller + infinitive, and time words like demain and ce soir",
+ "id": "french-a2-07"
+}

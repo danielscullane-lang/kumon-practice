@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-29","title":"Invitations and emails","icon":"💌",
+ "goal":"invite a friend, accept or say no politely, and write a short email",
+ "intro":"Hoo! Imagine a friend invites you to a party. Today we learn to read an invitation, answer it kindly and write a short email.",
+ "teach":[
+  {"heading":"Inviting and answering","text":"To invite, ask **Tu veux venir à ma fête?** To say yes, use **Avec plaisir!** or **Oui, je suis libre.** To say no, be polite: **Désolé, je ne peux pas venir.** A girl writes **désolée** with an extra e.","table":{"head":["French","English"],"rows":[["**Tu veux venir à ma fête?**","Do you want to come to my party?"],["**Avec plaisir!**","With pleasure! (Gladly!)"],["**Je suis libre samedi.**","I am free on Saturday."],["**Désolé, je ne peux pas venir.**","Sorry, I can't come."],["**C'est mon anniversaire.**","It is my birthday."]]},"tip":"Peux comes from pouvoir (lesson 5): je peux, je ne peux pas."},
+  {"heading":"Writing an email","text":"Open with **Cher** (a boy or man) or **Chère** (a girl or woman) and the name. Say thank you with **Merci pour ton message.** Finish with **À bientôt!** (See you soon!) or **Bises**. A good email is short and kind.","table":{"head":["French","English"],"rows":[["**Cher Tom,**","Dear Tom,"],["**Chère Léa,**","Dear Léa,"],["**Merci pour ton message.**","Thank you for your message."],["**À bientôt!**","See you soon!"],["**Bises**","Love (a friendly goodbye)"]]}}
+ ],
+ "words":[{"t":"Tu veux venir?","en":"Do you want to come?"},{"t":"une fête","en":"a party"},{"t":"un anniversaire","en":"a birthday"},{"t":"libre","en":"free"},{"t":"Avec plaisir!","en":"With pleasure!"},{"t":"désolé / désolée","en":"sorry"},{"t":"Je ne peux pas.","en":"I can't."},{"t":"Cher / Chère","en":"Dear"},{"t":"Merci pour ton message.","en":"Thank you for your message."},{"t":"À bientôt!","en":"See you soon!"},{"t":"Bises","en":"love (friendly goodbye)"}],
+ "activities":[
+  {"type":"choice","q":"How do you start an email to a boy called Paul?","opts":["Cher Paul,","Chère Paul,","Chers Paul,","Chèr Paul,"],"a":0,"why":"Paul is a boy, so Cher with no e."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["avec plaisir","with pleasure"],["je suis libre","I am free"],["désolé","sorry"],["une fête","a party"],["à bientôt","see you soon"]]},
+  {"type":"type","q":"Fill the gap: *Tu ___ venir à ma fête?* (vouloir)","a":["veux"],"why":"Tu veux goes with tu (lesson 5)."},
+  {"type":"type","q":"Fill the gap: *Je ne ___ pas venir.* (pouvoir)","a":["peux"],"why":"Je ne peux pas venir. Peux goes with je."},
+  {"type":"sort","q":"Is each answer a yes or a no?","groups":["Yes","No"],"items":[["Avec plaisir!",0],["Merci, je suis libre.",0],["Désolé, je ne suis pas libre.",1],["Je ne peux pas venir.",1],["Oui, je veux bien!",0],["Désolée, je suis malade.",1]],"why":"Avec plaisir and je suis libre say yes. Désolé and je ne peux pas say no."},
+  {"type":"order","q":"Build the question: *Do you want to come to my party?*","words":["Tu","veux","venir","à","ma","fête"],"extra":["mon"],"why":"Tu veux venir à ma fête? Fête is feminine, so ma."},
+  {"type":"read","passage":"**De:** Léa\n**Objet:** Ma fête!\nCher Tom,\nSamedi, c'est mon anniversaire! Je fais une fête chez moi à 15 h. Tu veux venir? Il y a un gâteau et des jeux.\nÀ bientôt! Léa\n\n**Réponse de Tom:**\nChère Léa, Merci! Oui, je suis libre samedi. Avec plaisir!\nBises, Tom\n(objet = subject, chez moi = at my house, des jeux = games)","items":[
+   {"type":"choice","q":"When is the party?","opts":["Saturday at 3 pm","Sunday at 3 pm","Saturday at 5 pm","Friday at 3 pm"],"a":0,"why":"Samedi, à 15 h. 15 h is 3 pm."},
+   {"type":"choice","q":"What does Tom answer?","opts":["He says yes.","He says no.","He is ill.","He is late."],"a":0,"why":"Oui, je suis libre samedi. Avec plaisir!"},
+   {"type":"type","q":"Which two words does Tom use to mean *gladly*? Write them.","a":["avec plaisir"],"why":"Avec plaisir means with pleasure."}]},
+  {"type":"type","q":"Write in French: *See you soon!*","a":["à bientôt"],"why":"À bientôt! is a friendly goodbye."},
+  {"type":"type","q":"Write in French: *Thank you for your message.*","a":["merci pour ton message"],"why":"Merci pour ton message."},
+  {"type":"type","q":"Write in French (you are a girl): *Sorry, I can't come.*","a":["désolée, je ne peux pas venir","désolée je ne peux pas venir","je suis désolée, je ne peux pas venir","je suis désolée je ne peux pas venir"],"why":"Désolée, je ne peux pas venir. A girl adds an e to désolé."},
+  {"type":"choice","q":"Complete: *Samedi, je ___ libre.*","opts":["suis","es","est","sommes"],"a":0,"why":"Je suis (A1 lesson 8)."},
+  {"type":"order","q":"Build the sentence: *I go to the party by bus.*","words":["Je","vais","à","la","fête","en","bus"],"extra":["au"],"why":"Je vais à la fête en bus (A1 lesson 27 and A2 lesson 25)."},
+  {"type":"write","q":"Write a short email inviting a friend to your party. Say the day and the time.","model":"Cher Tom, Tu veux venir à ma fête samedi à 15 h? À bientôt! Alannah","checks":["I started with Cher or Chère and the name","I asked Tu veux venir?","I said the day and the time","I ended with À bientôt or Bises and my name"]}
+ ],
+ "recap":"inviting, accepting and refusing politely, and writing a short email"
+}

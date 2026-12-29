@@ -1,0 +1,344 @@
+{
+ "id": "french-a2-16",
+ "title": "My daily routine",
+ "icon": "🌅",
+ "goal": "describe your day with reflexive verbs like je me lève, je me lave and je me couche",
+ "intro": "Hoo-hoo! Every day you wake up, wash and get dressed. In French, these verbs have an extra little word that points back to you.",
+ "teach": [
+  {
+   "heading": "Reflexive verbs: the little word",
+   "text": "Some verbs have an extra word before them: **me, te, se, nous, vous, se**. It means 'myself, yourself...'. The verb starts with **se** in the dictionary: **se laver** (to wash oneself). **Me** becomes **m'** before a vowel or h.",
+   "table": {
+    "head": [
+     "Who",
+     "se laver"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je me lave**"
+     ],
+     [
+      "tu",
+      "**tu te laves**"
+     ],
+     [
+      "il / elle",
+      "**il se lave**, **elle se lave**"
+     ],
+     [
+      "nous",
+      "**nous nous lavons**"
+     ],
+     [
+      "vous",
+      "**vous vous lavez**"
+     ],
+     [
+      "ils / elles",
+      "**ils se lavent**, **elles se lavent**"
+     ]
+    ]
+   },
+   "tip": "The verb ending follows the same -er pattern you know. Only the little word is new."
+  },
+  {
+   "heading": "A day in French",
+   "text": "Here are the verbs for a normal day. Notice **je me lève** has an è, and **je m'habille** has m' before h.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je me réveille.**",
+      "I wake up."
+     ],
+     [
+      "**Je me lève.**",
+      "I get up."
+     ],
+     [
+      "**Je me lave.**",
+      "I wash."
+     ],
+     [
+      "**Je m'habille.**",
+      "I get dressed."
+     ],
+     [
+      "**Je me couche.**",
+      "I go to bed."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "se réveiller",
+   "en": "to wake up"
+  },
+  {
+   "t": "se lever",
+   "en": "to get up"
+  },
+  {
+   "t": "se laver",
+   "en": "to wash"
+  },
+  {
+   "t": "s'habiller",
+   "en": "to get dressed"
+  },
+  {
+   "t": "se coucher",
+   "en": "to go to bed"
+  },
+  {
+   "t": "je me lève",
+   "en": "I get up"
+  },
+  {
+   "t": "je m'habille",
+   "en": "I get dressed"
+  },
+  {
+   "t": "le matin",
+   "en": "in the morning"
+  },
+  {
+   "t": "le soir",
+   "en": "in the evening"
+  },
+  {
+   "t": "à sept heures",
+   "en": "at seven o'clock"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each reflexive verb to its meaning.",
+   "pairs": [
+    [
+     "se réveiller",
+     "to wake up"
+    ],
+    [
+     "se lever",
+     "to get up"
+    ],
+    [
+     "se laver",
+     "to wash"
+    ],
+    [
+     "s'habiller",
+     "to get dressed"
+    ],
+    [
+     "se coucher",
+     "to go to bed"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which is correct? *I get up.*",
+   "opts": [
+    "Je me lève.",
+    "Je te lève.",
+    "Je se lève.",
+    "Je lève me."
+   ],
+   "a": 0,
+   "why": "With je, use me: je me lève."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ laves.*",
+   "a": [
+    "te"
+   ],
+   "why": "Tu goes with te."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ couche à huit heures.*",
+   "a": [
+    "se"
+   ],
+   "why": "Elle goes with se."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je ___'habille.* Write the little word with its apostrophe.",
+   "a": [
+    "m'",
+    "je m'habille",
+    "m"
+   ],
+   "why": "Me becomes m' before h: je m'habille."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We get up at seven o'clock.*",
+   "words": [
+    "Nous",
+    "nous",
+    "levons",
+    "à",
+    "sept",
+    "heures"
+   ],
+   "extra": [
+    "lève"
+   ],
+   "why": "Nous nous levons: nous goes with levons, and there is no accent."
+  },
+  {
+   "type": "sort",
+   "q": "Does it happen at the start or the end of the day?",
+   "groups": [
+    "Start of the day",
+    "End of the day"
+   ],
+   "items": [
+    [
+     "je me réveille",
+     0
+    ],
+    [
+     "je me lève",
+     0
+    ],
+    [
+     "je m'habille",
+     0
+    ],
+    [
+     "je me couche",
+     1
+    ],
+    [
+     "je me couche à neuf heures",
+     1
+    ],
+    [
+     "je me couche le soir",
+     1
+    ]
+   ],
+   "why": "You wake up, get up and get dressed in the morning. You go to bed in the evening."
+  },
+  {
+   "type": "read",
+   "passage": "Ma journée. Je me réveille à sept heures. Je me lève et je me lave. Je m'habille et je prends mon petit déjeuner. Je vais à l'école à huit heures. Le soir, je me couche à huit heures et demie.\n(ma journée = my day, et demie = half past)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "When does the writer wake up?",
+     "opts": [
+      "at seven o'clock",
+      "at eight o'clock",
+      "at half past seven",
+      "at six o'clock"
+     ],
+     "a": 0,
+     "why": "Je me réveille à sept heures."
+    },
+    {
+     "type": "choice",
+     "q": "What does the writer do after getting up and washing?",
+     "opts": [
+      "gets dressed and has breakfast",
+      "goes to bed",
+      "goes to school straight away",
+      "plays in the park"
+     ],
+     "a": 0,
+     "why": "Je m'habille et je prends mon petit déjeuner."
+    },
+    {
+     "type": "type",
+     "q": "What time does the writer go to bed? Write it as figures, like 7:15.",
+     "a": [
+      "8:30",
+      "8.30",
+      "8h30",
+      "20:30",
+      "20h30"
+     ],
+     "why": "Je me couche à huit heures et demie = 8:30."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which means *She gets dressed*?",
+   "opts": [
+    "Elle s'habille.",
+    "Elle me habille.",
+    "Elle t'habille.",
+    "Elle habille."
+   ],
+   "a": 0,
+   "why": "Elle goes with se, and se becomes s' before h."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I wake up.*",
+   "a": [
+    "je me réveille"
+   ],
+   "why": "Je me réveille."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *They get up.*",
+   "a": [
+    "ils se lèvent",
+    "elles se lèvent"
+   ],
+   "why": "Ils se lèvent. Ils goes with se and -ent."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I go to bed in the evening.*",
+   "words": [
+    "Le",
+    "soir",
+    "je",
+    "me",
+    "couche"
+   ],
+   "extra": [
+    "te"
+   ],
+   "why": "Le soir, je me couche.",
+   "alt": [
+    [
+     "je",
+     "me",
+     "couche",
+     "Le",
+     "soir"
+    ]
+   ]
+  },
+  {
+   "type": "write",
+   "q": "Write three sentences about your morning or evening. Use je me lève, je m'habille, je me couche or je me lave.",
+   "model": "Je me lève à sept heures. Je m'habille et je mange. Le soir, je me couche à huit heures.",
+   "checks": [
+    "I put me or m' before the verb",
+    "I wrote m' before habille",
+    "I used à plus a time",
+    "I used capital letters and full stops"
+   ]
+  }
+ ],
+ "recap": "reflexive verbs for a daily routine: je me réveille, je me lève, je me lave, je m'habille, je me couche"
+}

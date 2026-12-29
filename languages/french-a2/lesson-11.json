@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-11","title":"Yesterday with avoir: -er verbs","icon":"⏪",
+ "goal":"write what you did in the past with j'ai mangé, tu as joué and je n'ai pas parlé",
+ "intro":"Hoo-hoo! Now we can talk about yesterday. The past in French uses two little pieces, and you already know the first one: avoir.",
+ "teach":[
+  {"heading":"Avoir + a past word","text":"To say what happened, use **avoir** (have) and then the **past participle**. For -er verbs, take off **-er** and add **-é**: **manger** becomes **mangé**, **jouer** becomes **joué**. This is the **passé composé**. The past word never changes with **je**, **tu**, **nous**.","table":{"head":["Who","jouer (past)"],"rows":[["je","**j'ai joué**"],["tu","**tu as joué**"],["il / elle","**il a joué**, **elle a joué**"],["nous","**nous avons joué**"],["vous","**vous avez joué**"],["ils / elles","**ils ont joué**, **elles ont joué**"]]},"tip":"Je becomes j' before ai: j'ai. It is the same ai you know from j'ai huit ans."},
+  {"heading":"Saying no in the past","text":"Put **ne** and **pas** around **avoir**, not around the past word. Before a vowel, **ne** becomes **n'**. The past word comes last.","table":{"head":["French","English"],"rows":[["**Je n'ai pas mangé.**","I did not eat."],["**Il n'a pas joué.**","He did not play."],["**Nous n'avons pas chanté.**","We did not sing."]]},"tip":"Ne goes before avoir and pas goes after it. The sandwich is round avoir."}
+ ],
+ "words":[{"t":"manger","en":"to eat"},{"t":"regarder","en":"to watch, to look at"},{"t":"chanter","en":"to sing"},{"t":"danser","en":"to dance"},{"t":"travailler","en":"to work"},{"t":"dessiner","en":"to draw"},{"t":"acheter","en":"to buy"},{"t":"j'ai mangé","en":"I ate"},{"t":"tu as joué","en":"you played"},{"t":"nous avons chanté","en":"we sang"},{"t":"ils ont dansé","en":"they danced"},{"t":"je n'ai pas parlé","en":"I did not speak"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? *I played football.*","opts":["J'ai joué au football.","Je ai joué au football.","J'ai jouer au football.","J'ai joue au football."],"a":0,"why":"Je + ai becomes j'ai, and jouer becomes joué."},
+  {"type":"match","q":"Match each verb to its past word.","pairs":[["manger","mangé"],["jouer","joué"],["regarder","regardé"],["dessiner","dessiné"],["chanter","chanté"]]},
+  {"type":"type","q":"Fill the gap: *Tu ___ regardé la télé.* (avoir)","a":["as"],"why":"Tu goes with as: tu as regardé."},
+  {"type":"type","q":"Fill the gap with the past word: *Elle a ___ un gâteau.* (manger)","a":["mangé"],"hint":"Take off -er, add -é.","why":"Manger becomes mangé."},
+  {"type":"order","q":"Build the sentence: *We ate an apple.*","words":["Nous","avons","mangé","une","pomme"],"extra":["mangés"],"why":"Nous avons mangé une pomme. The past word does not change."},
+  {"type":"sort","q":"Is each sentence about now or about the past?","groups":["Now","Past"],"items":[["je mange",0],["j'ai mangé",1],["il joue",0],["il a joué",1],["nous chantons",0],["nous avons chanté",1]],"why":"The past uses avoir plus a word ending in -é."},
+  {"type":"read","passage":"Hier, j'ai joué au parc avec Zoé. Nous avons mangé une glace. Zoé a chanté et j'ai dansé. Nous n'avons pas travaillé!\n(hier = yesterday, une glace = an ice cream)","items":[
+   {"type":"choice","q":"What did they eat?","opts":["an ice cream","an apple","a cake","bread"],"a":0,"why":"Nous avons mangé une glace."},
+   {"type":"type","q":"Who sang? Write the name.","a":["zoé","zoe"],"why":"Zoé a chanté."},
+   {"type":"choice","q":"What did they NOT do?","opts":["work","play","eat","dance"],"a":0,"why":"Nous n'avons pas travaillé = we did not work."}]},
+  {"type":"choice","q":"Which means *I did not watch the television*?","opts":["Je n'ai pas regardé la télé.","Je ne regardé pas la télé.","Je n'ai regardé pas la télé.","Je pas ai regardé la télé."],"a":0,"why":"Ne and pas go round avoir: je n'ai pas regardé."},
+  {"type":"type","q":"Write in French: *I ate an apple.*","a":["j'ai mangé une pomme"],"why":"J'ai mangé une pomme."},
+  {"type":"order","q":"Build the sentence: *He did not speak.*","words":["Il","n'a","pas","parlé"],"extra":["ne"],"why":"Il n'a pas parlé. Ne becomes n' before a."},
+  {"type":"type","q":"Fill the gap: *Ils ___ dansé.*","a":["ont"],"why":"Ils goes with ont: ils ont dansé."},
+  {"type":"type","q":"Write in French: *We watched the film.*","a":["nous avons regardé le film"],"why":"Nous avons regardé le film."},
+  {"type":"type","q":"Write in French: *She did not sing.*","a":["elle n'a pas chanté"],"why":"Elle n'a pas chanté."},
+  {"type":"write","q":"Write three sentences about what you did yesterday. Use j'ai and a verb ending in -é, such as joué, mangé, regardé or dessiné.","model":"Hier, j'ai joué avec mon chien. J'ai mangé une pomme. J'ai dessiné un chat.","checks":["I used j'ai or je n'ai pas","My past words end in -é","I wrote the past word after ai","I started each sentence with a capital and ended it with a full stop"]}
+ ],
+ "recap":"the passé composé with avoir for -er verbs: j'ai mangé, tu as joué, nous avons chanté, and je n'ai pas parlé"
+}

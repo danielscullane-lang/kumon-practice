@@ -1,0 +1,713 @@
+{
+ "title": "French A2 Test",
+ "version": 1,
+ "mins": 40,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading words and sentences",
+   "note": "Choose, match or sort. Read every option before you answer.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does *Elle se couche à huit heures et demie* mean?",
+     "opts": [
+      "She goes to bed at half past eight",
+      "She gets up at half past eight",
+      "She goes to bed at eight o'clock",
+      "She goes to bed at half past seven"
+     ],
+     "a": 0,
+     "why": "Se coucher means to go to bed, and et demie means half past, so huit heures et demie is 8.30.",
+     "topic": "Daily routine and time",
+     "lesson": 16
+    },
+    {
+     "type": "choice",
+     "q": "Complete: *Ce gâteau est ___ que le biscuit.* (This cake is better than the biscuit.)",
+     "opts": [
+      "meilleur",
+      "meilleure",
+      "plus bon",
+      "plus meilleur"
+     ],
+     "a": 0,
+     "why": "Bon has its own word for better: meilleur. Gâteau is masculine, so there is no extra e, and we never say plus bon.",
+     "topic": "Comparing",
+     "lesson": 22
+    },
+    {
+     "type": "choice",
+     "q": "Complete: *Zoé est ___ plus grande de la classe.*",
+     "opts": [
+      "la",
+      "le",
+      "les",
+      "l'"
+     ],
+     "a": 0,
+     "why": "Zoé is a girl, so we use la plus grande: the tallest girl in the class.",
+     "topic": "Comparing",
+     "lesson": 23
+    },
+    {
+     "type": "choice",
+     "q": "Complete: *Il ne boit pas ___ lait.* (He does not drink milk.)",
+     "opts": [
+      "de",
+      "du",
+      "de la",
+      "des"
+     ],
+     "a": 0,
+     "why": "After ne ... pas, du, de la and des all become de, so it is pas de lait.",
+     "topic": "Pronouns and quantities",
+     "lesson": 19
+    },
+    {
+     "type": "choice",
+     "q": "Complete: *Elles ___ arrivées à midi.*",
+     "opts": [
+      "sont",
+      "ont",
+      "est",
+      "sommes"
+     ],
+     "a": 0,
+     "why": "Arriver uses être in the past. Elles goes with sont, and arrivées agrees with elles.",
+     "topic": "Passé composé être",
+     "lesson": 14
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *I am going to eat it* (le gâteau)?",
+     "opts": [
+      "Je vais le manger.",
+      "Je le vais manger.",
+      "Je vais manger le.",
+      "Je vais mangé le."
+     ],
+     "a": 0,
+     "why": "With two verbs, the pronoun goes before the second verb (the infinitive): Je vais le manger.",
+     "topic": "Pronouns and quantities",
+     "lesson": 18
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *There were many children*?",
+     "opts": [
+      "Il y avait beaucoup d'enfants.",
+      "Il y a beaucoup d'enfants.",
+      "Il va y avoir beaucoup d'enfants.",
+      "Il faisait beaucoup d'enfants."
+     ],
+     "a": 0,
+     "why": "Il y avait is il y a in the past, used to set a scene: there was or there were.",
+     "topic": "Imparfait scenes",
+     "lesson": 24
+    },
+    {
+     "type": "choice",
+     "q": "Someone tells you: *Allez tout droit, puis prenez la deuxième rue à droite.* What do you do first?",
+     "opts": [
+      "Go straight on",
+      "Turn left",
+      "Take the second street on the right",
+      "Stop and wait"
+     ],
+     "a": 0,
+     "why": "Puis means then. The first step is allez tout droit (go straight on), and the street on the right comes next.",
+     "topic": "Travel and directions",
+     "lesson": 26
+    },
+    {
+     "type": "match",
+     "q": "Match each French phrase to its meaning.",
+     "pairs": [
+      [
+       "J'ai mal au dos",
+       "I have a sore back"
+      ],
+      [
+       "J'ai mal aux dents",
+       "I have toothache"
+      ],
+      [
+       "J'ai mal à la gorge",
+       "I have a sore throat"
+      ],
+      [
+       "J'ai de la fièvre",
+       "I have a temperature"
+      ],
+      [
+       "J'ai mal au ventre",
+       "I have a tummy ache"
+      ]
+     ],
+     "why": "Avoir mal à shows where it hurts: à + le = au, à + les = aux, but à la stays. De la fièvre is a temperature.",
+     "topic": "Health jobs and holidays",
+     "lesson": 27
+    },
+    {
+     "type": "sort",
+     "q": "Is each sentence about now, soon or before?",
+     "groups": [
+      "Now",
+      "Soon",
+      "Before"
+     ],
+     "items": [
+      [
+       "Je prends le bus.",
+       0
+      ],
+      [
+       "Nous allons manger.",
+       1
+      ],
+      [
+       "Il a joué au parc.",
+       2
+      ],
+      [
+       "Elle est partie.",
+       2
+      ],
+      [
+       "Je vais lire.",
+       1
+      ],
+      [
+       "Ils font un gâteau.",
+       0
+      ]
+     ],
+     "why": "Present: je prends, ils font. Soon: aller + infinitive. Before: avoir or être + past word, such as il a joué and elle est partie.",
+     "topic": "Modals and futur proche",
+     "lesson": 30
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Reading messages and notices",
+   "note": "Read each text, then answer the questions about it. Little English notes help with new words.",
+   "items": [
+    {
+     "type": "read",
+     "passage": "Salut Inès!\nMerci pour ton message. Samedi, je ne peux pas venir à ta fête, je suis désolé. Je dois aller chez ma grand-mère. Nous allons prendre le train à 9 h 30. Dimanche, je suis libre! Tu veux aller au cinéma?\nÀ bientôt, Noah\n(chez = at the home of, la fête = the party, le cinéma = the cinema)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Why can't Noah come on Saturday?",
+       "opts": [
+        "He must go to his grandmother's",
+        "He is ill",
+        "He has to do his homework",
+        "He is going to the cinema"
+       ],
+       "a": 0,
+       "why": "Je dois aller chez ma grand-mère: devoir means must, so he must go to his grandmother's.",
+       "topic": "Modals and futur proche",
+       "lesson": 6
+      },
+      {
+       "type": "choice",
+       "q": "What are Noah and his family going to take?",
+       "opts": [
+        "The train",
+        "The bus",
+        "A car",
+        "A plane"
+       ],
+       "a": 0,
+       "why": "Nous allons prendre le train: aller + infinitive, the near future, so they are going to take the train.",
+       "topic": "Modals and futur proche",
+       "lesson": 7
+      },
+      {
+       "type": "choice",
+       "q": "At what time are they going to take the train?",
+       "opts": [
+        "9.30",
+        "9.15",
+        "10.30",
+        "8.30"
+       ],
+       "a": 0,
+       "why": "À 9 h 30 is half past nine, in the same way as neuf heures et demie.",
+       "topic": "Daily routine and time",
+       "lesson": 17
+      },
+      {
+       "type": "choice",
+       "q": "What does Noah suggest for Sunday?",
+       "opts": [
+        "Going to the cinema",
+        "A party at his house",
+        "A train trip",
+        "Doing homework"
+       ],
+       "a": 0,
+       "why": "Dimanche, je suis libre! Tu veux aller au cinéma? is an invitation to go to the cinema.",
+       "topic": "Messages and emails",
+       "lesson": 29
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Chère Mamie,\nNous sommes en vacances à la mer! Il fait chaud et il y a du soleil. Hier, nous sommes allés à la plage. Papa a mangé une glace et j'ai joué dans l'eau. Demain, nous allons visiter un musée.\nBisous, Jade\n(la plage = the beach, jouer = to play, l'eau = the water, visiter = to visit, un musée = a museum)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Where is Jade?",
+       "opts": [
+        "On holiday at the seaside",
+        "At school",
+        "At her grandmother's house",
+        "In a museum"
+       ],
+       "a": 0,
+       "why": "En vacances à la mer means on holiday at the seaside.",
+       "topic": "Health jobs and holidays",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "Hot and sunny",
+        "Cold and rainy",
+        "Hot and rainy",
+        "Cold and sunny"
+       ],
+       "a": 0,
+       "why": "Il fait chaud is it is hot, and il y a du soleil is it is sunny.",
+       "topic": "Health jobs and holidays",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What did the family do yesterday (hier)?",
+       "opts": [
+        "They went to the beach",
+        "They visited a museum",
+        "They stayed at home",
+        "They took the train"
+       ],
+       "a": 0,
+       "why": "Hier, nous sommes allés à la plage: aller uses être in the past, so they went to the beach.",
+       "topic": "Passé composé être",
+       "lesson": 14
+      },
+      {
+       "type": "choice",
+       "q": "What are they going to do tomorrow?",
+       "opts": [
+        "Visit a museum",
+        "Go to the beach",
+        "Eat an ice cream",
+        "Write to Granny"
+       ],
+       "a": 0,
+       "why": "Demain, nous allons visiter un musée: aller + infinitive, so they are going to visit a museum.",
+       "topic": "Modals and futur proche",
+       "lesson": 7
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Sortie scolaire: le zoo\nDépart de l'école: 8 h 45\nArrivée au zoo: 9 h 30\nDéjeuner: 12 h 15\nDépart du zoo: 15 h 00\nIl faut apporter un goûter. Il ne faut pas courir.\n(une sortie scolaire = a school trip, le zoo = the zoo, apporter = to bring, un goûter = an after-school snack)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "At what time do the pupils leave school?",
+       "opts": [
+        "8.45",
+        "9.30",
+        "8.15",
+        "9.45"
+       ],
+       "a": 0,
+       "why": "Départ de l'école: 8 h 45. Départ means leaving and arrivée means arriving.",
+       "topic": "Travel and directions",
+       "lesson": 25
+      },
+      {
+       "type": "choice",
+       "q": "Which time is *le déjeuner*?",
+       "opts": [
+        "midi et quart",
+        "midi et demi",
+        "une heure et quart",
+        "midi moins le quart"
+       ],
+       "a": 0,
+       "why": "12 h 15 is midi et quart (quarter past twelve). Midi et demi would be 12.30.",
+       "topic": "Daily routine and time",
+       "lesson": 17
+      },
+      {
+       "type": "choice",
+       "q": "What must the pupils NOT do?",
+       "opts": [
+        "Run",
+        "Eat",
+        "Talk",
+        "Bring a snack"
+       ],
+       "a": 0,
+       "why": "Il ne faut pas courir means you must not run.",
+       "topic": "Modals and futur proche",
+       "lesson": 6
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Café Les Amis\nOuvert du mercredi au dimanche. Fermé le lundi et le mardi.\nChocolat chaud: 3 euros. Jus d'orange: 2 euros cinquante. Gâteau: 4 euros.\nPour les enfants: il y a de la soupe et des frites. Les chiens ne peuvent pas entrer.\n(ouvert = open, fermé = closed, un chien = a dog, entrer = to go in)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "On which days is the café closed?",
+       "opts": [
+        "Monday and Tuesday",
+        "Saturday and Sunday",
+        "Wednesday and Thursday",
+        "Monday only"
+       ],
+       "a": 0,
+       "why": "Fermé le lundi et le mardi: fermé means closed.",
+       "topic": "Messages and emails",
+       "lesson": 30
+      },
+      {
+       "type": "choice",
+       "q": "Which item costs 2,50 €?",
+       "opts": [
+        "The orange juice",
+        "The hot chocolate",
+        "The cake",
+        "The soup"
+       ],
+       "a": 0,
+       "why": "Deux euros cinquante is 2,50 €, and that is the price of the jus d'orange.",
+       "topic": "Pronouns and quantities",
+       "lesson": 21
+      },
+      {
+       "type": "choice",
+       "q": "Which sentence is true?",
+       "opts": [
+        "Dogs cannot come in.",
+        "Dogs can come in.",
+        "Only children can come in.",
+        "The café is open on Monday."
+       ],
+       "a": 0,
+       "why": "Ne peuvent pas entrer is cannot go in: pouvoir with ne ... pas. The café is closed on Monday.",
+       "topic": "Modals and futur proche",
+       "lesson": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Writing the missing word",
+   "note": "Type the missing French word or words. Accents count, so try to add them.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Complete: *Elle ___ onze ans.* (avoir)",
+     "a": [
+      "a"
+     ],
+     "why": "Age uses avoir, so elle a onze ans.",
+     "topic": "Present tense verbs",
+     "lesson": 1
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Vous ___ du sport.* (faire)",
+     "a": [
+      "faites"
+     ],
+     "why": "Vous faites is irregular. It does not end in -ez like -er verbs.",
+     "topic": "Present tense verbs",
+     "lesson": 2
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Ils ___ le bus.* (prendre)",
+     "a": [
+      "prennent"
+     ],
+     "why": "Ils prennent has a double n. Compare il prend.",
+     "topic": "Present tense verbs",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Ils ___ de Londres.* (venir)",
+     "a": [
+      "viennent"
+     ],
+     "why": "Ils viennent has a double n, like ils prennent.",
+     "topic": "Present tense verbs",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Nous ___ une pizza.* (manger)",
+     "a": [
+      "mangeons"
+     ],
+     "why": "With nous, manger keeps its e so the g stays soft: nous mangeons.",
+     "topic": "Present tense verbs",
+     "lesson": 8
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Tu ___ un livre.* (lire)",
+     "a": [
+      "lis"
+     ],
+     "why": "Lire is irregular: je lis, tu lis, il lit.",
+     "topic": "Present tense verbs",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Complete the polite request: *___-vous ouvrir la fenêtre, s'il vous plaît?* (pouvoir)",
+     "a": [
+      "pouvez",
+      "pouvez vous"
+     ],
+     "why": "Vous goes with pouvez: Pouvez-vous ...? asks for help.",
+     "topic": "Modals and futur proche",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Hier, nous avons ___ une glace.* (manger)",
+     "a": [
+      "mangé"
+     ],
+     "why": "For -er verbs the past word ends in -é: manger becomes mangé.",
+     "topic": "Passé composé avoir",
+     "lesson": 11
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Tu as ___ ton livre?* (perdre)",
+     "a": [
+      "perdu"
+     ],
+     "why": "Regular -re verbs end in -u in the past: perdre becomes perdu.",
+     "topic": "Passé composé avoir",
+     "lesson": 12
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Nous avons ___ du jus d'orange.* (boire)",
+     "a": [
+      "bu"
+     ],
+     "why": "Boire has a special past word: bu.",
+     "topic": "Passé composé avoir",
+     "lesson": 13
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Les filles sont ___ à midi.* (arriver)",
+     "a": [
+      "arrivées"
+     ],
+     "why": "With être the past word agrees: les filles is feminine and plural, so arrivées.",
+     "topic": "Passé composé être",
+     "lesson": 14
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Tu ___ à sept heures.* (se lever)",
+     "a": [
+      "te lèves"
+     ],
+     "why": "Tu goes with te, and lever has è: tu te lèves.",
+     "topic": "Daily routine and time",
+     "lesson": 16
+    },
+    {
+     "type": "type",
+     "q": "Write 6:45 in words (use moins le quart): *Il est ...*",
+     "a": [
+      "sept heures moins le quart",
+      "il est sept heures moins le quart"
+     ],
+     "why": "Moins le quart takes a quarter away from the NEXT hour, so 6.45 is sept heures moins le quart.",
+     "topic": "Daily routine and time",
+     "lesson": 17
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Tu vois la maison? Oui, je ___ vois.*",
+     "a": [
+      "la"
+     ],
+     "why": "The pronoun matches the noun: maison is feminine, so je la vois.",
+     "topic": "Pronouns and quantities",
+     "lesson": 18
+    },
+    {
+     "type": "type",
+     "q": "Complete: *Je mange ___ soupe.* (some soup)",
+     "a": [
+      "de la"
+     ],
+     "why": "Soupe is feminine, so some soup is de la soupe.",
+     "topic": "Pronouns and quantities",
+     "lesson": 19
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Building sentences",
+   "note": "Tap the words in the right order. Some words are extras that you do not need.",
+   "items": [
+    {
+     "type": "order",
+     "q": "Build the sentence: *You must not run.*",
+     "words": [
+      "il",
+      "ne",
+      "faut",
+      "pas",
+      "courir"
+     ],
+     "why": "Il faut + infinitive gives a rule. Ne ... pas goes round faut: Il ne faut pas courir.",
+     "topic": "Modals and futur proche",
+     "lesson": 6,
+     "extra": [
+      "dois"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *Tomorrow we are going to eat at the restaurant.*",
+     "words": [
+      "demain",
+      "nous",
+      "allons",
+      "manger",
+      "au",
+      "restaurant"
+     ],
+     "why": "Le futur proche is aller + infinitive: nous allons manger. Demain can go first or after manger.",
+     "topic": "Modals and futur proche",
+     "lesson": 7,
+     "extra": [
+      "mangeons"
+     ],
+     "alt": [
+      [
+       "nous",
+       "allons",
+       "manger",
+       "au",
+       "restaurant",
+       "demain"
+      ],
+      [
+       "nous",
+       "allons",
+       "manger",
+       "demain",
+       "au",
+       "restaurant"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *Last Saturday we ate at the restaurant.*",
+     "words": [
+      "samedi",
+      "dernier",
+      "nous",
+      "avons",
+      "mangé",
+      "au",
+      "restaurant"
+     ],
+     "why": "Eating uses avoir + mangé. Samedi dernier is last Saturday and can go first or last.",
+     "topic": "Passé composé avoir",
+     "lesson": 15,
+     "extra": [
+      "suis"
+     ],
+     "alt": [
+      [
+       "nous",
+       "avons",
+       "mangé",
+       "au",
+       "restaurant",
+       "samedi",
+       "dernier"
+      ],
+      [
+       "nous",
+       "avons",
+       "mangé",
+       "samedi",
+       "dernier",
+       "au",
+       "restaurant"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *She buys a kilo of apples.*",
+     "words": [
+      "elle",
+      "achète",
+      "un",
+      "kilo",
+      "de",
+      "pommes"
+     ],
+     "why": "After a quantity word we use de, never du or des: un kilo de pommes.",
+     "topic": "Pronouns and quantities",
+     "lesson": 21,
+     "extra": [
+      "du"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *The cat is as fast as the dog.*",
+     "words": [
+      "le",
+      "chat",
+      "est",
+      "aussi",
+      "rapide",
+      "que",
+      "le",
+      "chien"
+     ],
+     "why": "Aussi ... que means as ... as: aussi rapide que.",
+     "topic": "Comparing",
+     "lesson": 22,
+     "extra": [
+      "plus"
+     ]
+    }
+   ]
+  }
+ ]
+}

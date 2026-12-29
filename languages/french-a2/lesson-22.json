@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-22","title":"Comparing things","icon":"⚖️",
+ "goal":"compare people and things with plus ... que, moins ... que, aussi ... que and meilleur",
+ "intro":"Hoo! Who is taller, you or me? Today we learn to compare, so you can say that one thing is bigger, slower or better than another.",
+ "teach":[
+  {"heading":"More, less, as much","text":"Put **plus** (more), **moins** (less) or **aussi** (as) before the adjective, then **que** (than, as). The adjective still agrees with the person or thing you are talking about. After **que**, use **moi, toi, lui, elle** for people.","table":{"head":["French","English"],"rows":[["**Léo est plus grand que Marie.**","Léo is taller than Marie."],["**Elle est plus grande que lui.**","She is taller than him."],["**Le chat est moins grand que le chien.**","The cat is less big than the dog."],["**Je suis aussi rapide que toi.**","I am as fast as you."],["**La tortue est plus lente que le lapin.**","The tortoise is slower than the rabbit."]]},"tip":"Check the adjective: grande with elle, grand with il. The word que never changes."},
+  {"heading":"Good and better","text":"**Bon** (good) has its own word for better: **meilleur**. We never say plus bon. It agrees like an adjective: **meilleur**, **meilleure**, **meilleurs**, **meilleures**.","table":{"head":["French","English"],"rows":[["**Ce gâteau est bon.**","This cake is good."],["**Ce gâteau est meilleur que le biscuit.**","This cake is better than the biscuit."],["**La pizza est meilleure que la soupe.**","The pizza is better than the soup."]]}}
+ ],
+ "words":[{"t":"plus ... que","en":"more ... than"},{"t":"moins ... que","en":"less ... than"},{"t":"aussi ... que","en":"as ... as"},{"t":"meilleur / meilleure","en":"better"},{"t":"rapide","en":"fast"},{"t":"lent / lente","en":"slow"},{"t":"grand / grande","en":"big, tall"},{"t":"petit / petite","en":"small"},{"t":"moi, toi","en":"me, you (after que)"},{"t":"lui, elle","en":"him, her (after que)"}],
+ "activities":[
+  {"type":"choice","q":"Which sentence means *The dog is bigger than the mouse*?","opts":["Le chien est plus grand que la souris.","Le chien est plus grand de la souris.","Le chien est plus grand à la souris.","Le chien est plus grand la souris."],"a":0,"why":"Use plus + adjective + que to compare."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["plus ... que","more ... than"],["moins ... que","less ... than"],["aussi ... que","as ... as"],["meilleur","better"]]},
+  {"type":"type","q":"Fill the gap: *Marie est ___ grande que Léo.* (more)","a":["plus"],"why":"Plus means more: Marie est plus grande que Léo."},
+  {"type":"type","q":"Fill the gap with the adjective: *La tortue est plus ___ que le lapin.* (slow)","a":["lente"],"why":"La tortue is feminine, so lent becomes lente."},
+  {"type":"order","q":"Build the sentence: *My brother is taller than me.*","words":["Mon","frère","est","plus","grand","que","moi"],"extra":["grande"],"why":"Mon frère est plus grand que moi. Frère is masculine, so grand."},
+  {"type":"choice","q":"Complete: *Cette pizza est ___ que la soupe.*","opts":["meilleure","meilleur","plus bonne","meilleures"],"a":0,"why":"Pizza is feminine, so meilleure. We never say plus bon."},
+  {"type":"sort","q":"What does each phrase say?","groups":["More","Less","The same"],"items":[["plus rapide que",0],["moins rapide que",1],["aussi rapide que",2],["moins grand que",1],["plus lent que",0],["aussi petit que",2]],"why":"Plus means more, moins means less and aussi means as."},
+  {"type":"read","passage":"**Mes deux chats.** J'ai deux chats, Minou et Filou. Minou est plus grand que Filou. Filou est plus rapide que Minou. Minou est aussi gentil que Filou. J'aime mes deux chats!\n(gentil = kind)","items":[
+   {"type":"choice","q":"Which cat is bigger?","opts":["Minou","Filou","they are the same","we do not know"],"a":0,"why":"Minou est plus grand que Filou."},
+   {"type":"type","q":"Which cat is faster? Write its name.","a":["filou"],"why":"Filou est plus rapide que Minou."},
+   {"type":"choice","q":"Is Minou as kind as Filou?","opts":["yes","no, less kind","no, more kind","we do not know"],"a":0,"why":"Minou est aussi gentil que Filou."}]},
+  {"type":"type","q":"Write in French: *I am smaller than my brother.*","a":["je suis plus petit que mon frère","je suis plus petite que mon frère"],"why":"Je suis plus petit(e) que mon frère. Add an e if you are a girl."},
+  {"type":"order","q":"Build the sentence: *My sister is less tall than me.*","words":["Ma","sœur","est","moins","grande","que","moi"],"extra":["grand"],"why":"Ma sœur est moins grande que moi. Sœur is feminine, so grande."},
+  {"type":"type","q":"Fill the gap: *Ce gâteau est ___ que le biscuit.* (better)","a":["meilleur"],"why":"Gâteau is masculine, so meilleur."},
+  {"type":"choice","q":"Complete: *Les filles sont plus ___ que les garçons.* (tall)","opts":["grandes","grand","grande","grands"],"a":0,"why":"Les filles is feminine and plural, so grandes."},
+  {"type":"write","q":"Write two sentences comparing two animals or two people you know.","model":"Mon chien est plus grand que mon chat. Mon chat est plus rapide que ma tortue.","checks":["I used plus, moins or aussi before the adjective","I used que before the second thing","The adjective agrees with the first thing","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"comparing with plus, moins and aussi ... que, and meilleur for better"
+}

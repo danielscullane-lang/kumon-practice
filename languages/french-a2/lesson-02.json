@@ -1,0 +1,385 @@
+{
+ "title": "Faire and the weather",
+ "icon": "🌦️",
+ "goal": "use faire (to do, to make) for activities and weather",
+ "intro": "Hoo! Faire is a busy verb. It helps you say what you do and what the weather is like.",
+ "teach": [
+  {
+   "heading": "Faire: to do, to make",
+   "text": "**Faire** is irregular, so learn its forms. Look at **nous faisons** and **vous faites**: they do not follow the -er pattern.",
+   "table": {
+    "head": [
+     "Who",
+     "faire"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je fais**"
+     ],
+     [
+      "tu",
+      "**tu fais**"
+     ],
+     [
+      "il / elle",
+      "**il fait**"
+     ],
+     [
+      "nous",
+      "**nous faisons**"
+     ],
+     [
+      "vous",
+      "**vous faites**"
+     ],
+     [
+      "ils / elles",
+      "**ils font**"
+     ]
+    ]
+   },
+   "tip": "Je fais and tu fais are spelled the same. Il fait has a t."
+  },
+  {
+   "heading": "Everyday activities",
+   "text": "Use **faire** for sport and for jobs at home. For sports, French uses **du** with masculine words and **de la** with feminine words. Learn them as short phrases.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**faire du sport**",
+      "to do sport"
+     ],
+     [
+      "**faire du vélo**",
+      "to ride a bike"
+     ],
+     [
+      "**faire de la natation**",
+      "to swim (swimming)"
+     ],
+     [
+      "**faire les devoirs**",
+      "to do homework"
+     ],
+     [
+      "**faire la cuisine**",
+      "to cook"
+     ],
+     [
+      "**faire un gâteau**",
+      "to make a cake"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Weather with il fait",
+   "text": "Most weather phrases use **il fait**. Two use their own verbs: **il pleut** (it rains) and **il neige** (it snows).",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Il fait beau.**",
+      "The weather is nice."
+     ],
+     [
+      "**Il fait chaud.**",
+      "It is hot."
+     ],
+     [
+      "**Il fait froid.**",
+      "It is cold."
+     ],
+     [
+      "**Il fait mauvais.**",
+      "The weather is bad."
+     ],
+     [
+      "**Il pleut.**",
+      "It is raining."
+     ],
+     [
+      "**Il neige.**",
+      "It is snowing."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "faire",
+   "en": "to do, to make"
+  },
+  {
+   "t": "je fais",
+   "en": "I do"
+  },
+  {
+   "t": "nous faisons",
+   "en": "we do"
+  },
+  {
+   "t": "vous faites",
+   "en": "you do"
+  },
+  {
+   "t": "ils font",
+   "en": "they do"
+  },
+  {
+   "t": "il fait chaud",
+   "en": "it is hot"
+  },
+  {
+   "t": "il fait froid",
+   "en": "it is cold"
+  },
+  {
+   "t": "il pleut",
+   "en": "it is raining"
+  },
+  {
+   "t": "il neige",
+   "en": "it is snowing"
+  },
+  {
+   "t": "les devoirs",
+   "en": "homework"
+  },
+  {
+   "t": "le vélo",
+   "en": "bike"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ mes devoirs.*",
+   "opts": [
+    "fais",
+    "fait",
+    "faisons",
+    "font"
+   ],
+   "a": 0,
+   "why": "Je goes with fais."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of faire.",
+   "pairs": [
+    [
+     "il",
+     "fait"
+    ],
+    [
+     "nous",
+     "faisons"
+    ],
+    [
+     "vous",
+     "faites"
+    ],
+    [
+     "ils",
+     "font"
+    ],
+    [
+     "je",
+     "fais"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ du sport.* (faire)",
+   "a": [
+    "faisons"
+   ],
+   "why": "Nous goes with faisons."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ils ___ la cuisine.* (faire)",
+   "a": [
+    "font"
+   ],
+   "why": "Ils goes with font."
+  },
+  {
+   "type": "sort",
+   "q": "Which weather phrases use il fait, and which use another verb?",
+   "groups": [
+    "Il fait ...",
+    "Another verb"
+   ],
+   "items": [
+    [
+     "chaud",
+     0
+    ],
+    [
+     "froid",
+     0
+    ],
+    [
+     "beau",
+     0
+    ],
+    [
+     "mauvais",
+     0
+    ],
+    [
+     "il pleut",
+     1
+    ],
+    [
+     "il neige",
+     1
+    ]
+   ],
+   "why": "Chaud, froid, beau and mauvais follow il fait. Pleut and neige are verbs themselves."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *It is cold in winter.*",
+   "words": [
+    "Il",
+    "fait",
+    "froid",
+    "en",
+    "hiver"
+   ],
+   "why": "Il fait froid en hiver.",
+   "extra": [
+    "pleut"
+   ],
+   "alt": [
+    [
+     "en",
+     "hiver",
+     "Il",
+     "fait",
+     "froid"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Samedi, il fait beau et chaud. Je fais du vélo avec mon frère. Ma mère fait un gâteau. Dimanche, il pleut. Nous faisons nos devoirs.\n(nos = our, avec = with)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is the weather like on Saturday?",
+     "opts": [
+      "nice and hot",
+      "cold and snowy",
+      "rainy",
+      "bad"
+     ],
+     "a": 0,
+     "why": "Il fait beau et chaud."
+    },
+    {
+     "type": "choice",
+     "q": "Who makes a cake?",
+     "opts": [
+      "the mother",
+      "the brother",
+      "the writer",
+      "the father"
+     ],
+     "a": 0,
+     "why": "Ma mère fait un gâteau."
+    },
+    {
+     "type": "choice",
+     "q": "What do they do on Sunday?",
+     "opts": [
+      "their homework",
+      "bike riding",
+      "swimming",
+      "cooking"
+     ],
+     "a": 0,
+     "why": "Nous faisons nos devoirs."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *It is hot.*",
+   "a": [
+    "il fait chaud"
+   ],
+   "why": "Il fait chaud."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *You (tu) do sport.*",
+   "a": [
+    "tu fais du sport"
+   ],
+   "why": "Tu goes with fais: tu fais du sport."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Vous ___ la cuisine.*",
+   "opts": [
+    "faites",
+    "faisons",
+    "font",
+    "fais"
+   ],
+   "a": 0,
+   "why": "Vous goes with faites."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *It is raining.*",
+   "a": [
+    "il pleut"
+   ],
+   "why": "Il pleut. Pleuvoir has its own form."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je ___ contente.* (être)",
+   "a": [
+    "suis"
+   ],
+   "why": "Revision: je suis."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Il ___ avec le chien.* (jouer)",
+   "a": [
+    "joue"
+   ],
+   "why": "Revision: il joue, with the -e ending."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences: say what the weather is like today and one thing you do.",
+   "model": "Il fait froid. Je fais mes devoirs.",
+   "checks": [
+    "I used il fait or il pleut for the weather",
+    "I used je fais correctly",
+    "I wrote a full sentence with a capital letter",
+    "I used a French word for each idea"
+   ]
+  }
+ ],
+ "recap": "faire (je fais, nous faisons, vous faites, ils font), activities and weather phrases",
+ "id": "french-a2-02"
+}

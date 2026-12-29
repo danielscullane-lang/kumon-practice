@@ -1,0 +1,27 @@
+{
+ "id":"french-a2-23","title":"The biggest, the fastest, the best","icon":"🏆",
+ "goal":"say who or what is the biggest, the fastest or the best, using le plus, la plus and les plus",
+ "intro":"Hoo hoo! Who is the tallest in your class? Today we learn to say the most, the biggest and the best.",
+ "teach":[
+  {"heading":"Le plus, la plus, les plus","text":"To say *the most ...* or *the ...est*, put **le**, **la** or **les** before **plus** and the adjective. Choose the little word to match the person or thing. The adjective agrees too.","table":{"head":["French","English"],"rows":[["**Tom est le plus petit.**","Tom is the smallest."],["**Léa est la plus grande.**","Léa is the tallest."],["**Les chats sont les plus rapides.**","The cats are the fastest."],["**Mon frère est le moins rapide.**","My brother is the least fast."]]},"tip":"Le plus for a boy, la plus for a girl, les plus for many. Le moins means the least."},
+  {"heading":"The best, and in the class","text":"For the best, use **le meilleur** or **la meilleure**. After a superlative, **de** means *in* or *of*: **de la classe**, **de l'école**, **de la famille**. Remember that **de + le** becomes **du**.","table":{"head":["French","English"],"rows":[["**Zoé est la meilleure de la classe.**","Zoé is the best in the class."],["**C'est le plus grand de l'école.**","It is the biggest in the school."],["**Ma sœur est la plus petite de la famille.**","My sister is the smallest in the family."]]}}
+ ],
+ "words":[{"t":"le plus","en":"the most (masculine)"},{"t":"la plus","en":"the most (feminine)"},{"t":"les plus","en":"the most (plural)"},{"t":"le moins","en":"the least"},{"t":"le meilleur","en":"the best (masculine)"},{"t":"la meilleure","en":"the best (feminine)"},{"t":"de la classe","en":"in the class"},{"t":"de l'école","en":"in the school"},{"t":"drôle","en":"funny"},{"t":"rapide","en":"fast"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Léa est ___ plus grande de la classe.*","opts":["la","le","les","l'"],"a":0,"why":"Léa is a girl, so la plus grande."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["le plus grand","the biggest (masculine)"],["la plus petite","the smallest (feminine)"],["les plus rapides","the fastest (plural)"],["le moins rapide","the least fast"],["la meilleure","the best (feminine)"]]},
+  {"type":"type","q":"Fill the gap: *Max est le plus ___ de la classe.* (small)","a":["petit"],"why":"Max is a boy, so petit with no e."},
+  {"type":"type","q":"Fill the gap: *Chloé est la plus ___ de l'école.* (fast)","a":["rapide"],"why":"Rapide ends in e already, so it stays rapide."},
+  {"type":"order","q":"Build the sentence: *My sister is the smallest in the family.*","words":["Ma","sœur","est","la","plus","petite","de","la","famille"],"extra":["le"],"why":"Ma sœur est la plus petite de la famille."},
+  {"type":"sort","q":"Which phrase goes with each person or thing? Start with le plus, la plus or les plus.","groups":["le plus","la plus","les plus"],"items":[["mon frère",0],["ma sœur",1],["mes chats",2],["le chien",0],["la tortue",1],["les filles",2]],"why":"Match the gender and number: le for masculine, la for feminine, les for plural."},
+  {"type":"read","passage":"**Ma classe.** Dans ma classe, il y a vingt élèves. Léa est la plus grande. Tom est le plus petit, mais il est le plus rapide! Zoé est la plus drôle. J'aime ma classe!\n(un élève = a pupil, mais = but, drôle = funny)","items":[
+   {"type":"choice","q":"Who is the tallest?","opts":["Léa","Tom","Zoé","the writer"],"a":0,"why":"Léa est la plus grande."},
+   {"type":"choice","q":"Who is the fastest?","opts":["Tom","Léa","Zoé","the teacher"],"a":0,"why":"Tom est le plus rapide."},
+   {"type":"type","q":"Fill the gap from the text: *Zoé est la plus ___.*","a":["drôle"],"why":"Zoé est la plus drôle, the funniest."}]},
+  {"type":"type","q":"Write in French: *He is the fastest.*","a":["il est le plus rapide","c'est le plus rapide"],"why":"Il est le plus rapide. He is a boy, so le plus."},
+  {"type":"type","q":"Write in French: *She is the best in the class.* (use de la classe)","a":["elle est la meilleure de la classe","c'est la meilleure de la classe"],"why":"Elle est la meilleure de la classe."},
+  {"type":"choice","q":"Complete: *Tom is smaller than Léa.* Tom est ___ petit que Léa.","opts":["plus","le plus","la plus","meilleur"],"a":0,"why":"To compare two people we use plus ... que, with no le or la."},
+  {"type":"write","q":"Write two sentences about the tallest and the smallest person in your family or class.","model":"Mon père est le plus grand de la famille. Moi, je suis la plus petite.","checks":["I used le plus, la plus or les plus","I chose le or la to match the person","The adjective agrees with the person","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"the superlative: le plus, la plus, les plus, le moins, le meilleur, la meilleure, and de la classe"
+}

@@ -1,0 +1,367 @@
+{
+ "title": "Venir and aller",
+ "icon": "🧭",
+ "goal": "say where you come from and where you are going",
+ "intro": "Hoo! Where do you come from, and where are you going? Two small verbs, venir and aller, answer both questions.",
+ "teach": [
+  {
+   "heading": "Venir: to come",
+   "text": "**Venir** is irregular. It looks a little like prendre: singular forms are short, and **ils viennent** has a double n.",
+   "table": {
+    "head": [
+     "Who",
+     "venir"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je viens**"
+     ],
+     [
+      "tu",
+      "**tu viens**"
+     ],
+     [
+      "il / elle",
+      "**il vient**"
+     ],
+     [
+      "nous",
+      "**nous venons**"
+     ],
+     [
+      "vous",
+      "**vous venez**"
+     ],
+     [
+      "ils / elles",
+      "**ils viennent**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Coming from: venir de",
+   "text": "To say where you come from, use **venir de** and the place. Before a vowel, **de** shortens to **d'**. Ask a friend with **D'où viens-tu?**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je viens de Londres.**",
+      "I come from London."
+     ],
+     [
+      "**Elle vient d'Espagne.**",
+      "She comes from Spain."
+     ],
+     [
+      "**Nous venons de France.**",
+      "We come from France."
+     ],
+     [
+      "**D'où viens-tu?**",
+      "Where do you come from?"
+     ]
+    ]
+   },
+   "tip": "Venir de = from. Aller à = to. Check the little word."
+  },
+  {
+   "heading": "Going to: aller à",
+   "text": "**Aller** goes with **à**: **je vais à Paris**. Remember **au** for le and **à la** for la.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je vais à Paris.**",
+      "I go to Paris."
+     ],
+     [
+      "**Il va au parc.**",
+      "He goes to the park."
+     ],
+     [
+      "**Nous allons à la gare.**",
+      "We go to the station."
+     ],
+     [
+      "**Ils vont à l'école.**",
+      "They go to school."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "venir",
+   "en": "to come"
+  },
+  {
+   "t": "je viens",
+   "en": "I come"
+  },
+  {
+   "t": "il vient",
+   "en": "he comes"
+  },
+  {
+   "t": "nous venons",
+   "en": "we come"
+  },
+  {
+   "t": "ils viennent",
+   "en": "they come"
+  },
+  {
+   "t": "je viens de",
+   "en": "I come from"
+  },
+  {
+   "t": "d'où",
+   "en": "where from"
+  },
+  {
+   "t": "la France",
+   "en": "France"
+  },
+  {
+   "t": "l'Espagne",
+   "en": "Spain"
+  },
+  {
+   "t": "l'Angleterre",
+   "en": "England"
+  },
+  {
+   "t": "la gare",
+   "en": "the station"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ de Dublin.*",
+   "opts": [
+    "viens",
+    "vient",
+    "venons",
+    "vais"
+   ],
+   "a": 0,
+   "why": "Je goes with viens."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of venir.",
+   "pairs": [
+    [
+     "je",
+     "viens"
+    ],
+    [
+     "il",
+     "vient"
+    ],
+    [
+     "nous",
+     "venons"
+    ],
+    [
+     "vous",
+     "venez"
+    ],
+    [
+     "ils",
+     "viennent"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ de Paris.* (venir)",
+   "a": [
+    "vient"
+   ],
+   "why": "Elle goes with vient."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ d'Irlande.* (venir)",
+   "a": [
+    "venons"
+   ],
+   "why": "Nous goes with venons."
+  },
+  {
+   "type": "sort",
+   "q": "Is each form from venir (come) or aller (go)?",
+   "groups": [
+    "venir",
+    "aller"
+   ],
+   "items": [
+    [
+     "viens",
+     0
+    ],
+    [
+     "vais",
+     1
+    ],
+    [
+     "venons",
+     0
+    ],
+    [
+     "allons",
+     1
+    ],
+    [
+     "viennent",
+     0
+    ],
+    [
+     "vont",
+     1
+    ]
+   ],
+   "why": "Venir forms start with v-i or v-e. Aller forms are vais, vas, va, allons, allez, vont."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We come from Paris.*",
+   "words": [
+    "Nous",
+    "venons",
+    "de",
+    "Paris"
+   ],
+   "why": "Nous venons de Paris.",
+   "extra": [
+    "viens"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I go to school.*",
+   "words": [
+    "Je",
+    "vais",
+    "à",
+    "l'école"
+   ],
+   "why": "Je vais à l'école.",
+   "extra": [
+    "viens"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Salut! Je m'appelle Tom. Je viens d'Angleterre, mais ma mère vient d'Espagne. Aujourd'hui, nous allons à Madrid. Nous prenons le train.\n(mais = but, aujourd'hui = today)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does Tom come from?",
+     "opts": [
+      "England",
+      "Spain",
+      "France",
+      "Madrid"
+     ],
+     "a": 0,
+     "why": "Je viens d'Angleterre."
+    },
+    {
+     "type": "choice",
+     "q": "Where does Tom's mother come from?",
+     "opts": [
+      "Spain",
+      "England",
+      "France",
+      "Italy"
+     ],
+     "a": 0,
+     "why": "Ma mère vient d'Espagne."
+    },
+    {
+     "type": "choice",
+     "q": "Where do they go today?",
+     "opts": [
+      "to Madrid",
+      "to London",
+      "to Paris",
+      "to the park"
+     ],
+     "a": 0,
+     "why": "Nous allons à Madrid."
+    },
+    {
+     "type": "type",
+     "q": "How do they travel? Write the word for the vehicle.",
+     "a": [
+      "le train",
+      "train",
+      "un train"
+     ],
+     "why": "Nous prenons le train."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I come from London.*",
+   "a": [
+    "je viens de londres"
+   ],
+   "why": "Je viens de Londres."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *They go to the park.*",
+   "a": [
+    "ils vont au parc"
+   ],
+   "why": "Ils vont au parc."
+  },
+  {
+   "type": "choice",
+   "q": "Which question means *Where do you come from?*",
+   "opts": [
+    "D'où viens-tu?",
+    "Où vas-tu?",
+    "Qui es-tu?",
+    "Quel âge as-tu?"
+   ],
+   "a": 0,
+   "why": "D'où means from where."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ un chat.* (avoir)",
+   "a": [
+    "a"
+   ],
+   "why": "Revision of lesson 1: elle a."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences: where you come from, and where you go on Saturday.",
+   "model": "Je viens d'Irlande. Le samedi, je vais au parc.",
+   "checks": [
+    "I used je viens de or je viens d'",
+    "I used je vais with à, au or à la",
+    "I wrote a place name with a capital letter",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "venir (je viens, nous venons, ils viennent), venir de for coming from and aller à for going to",
+ "id": "french-a2-04"
+}

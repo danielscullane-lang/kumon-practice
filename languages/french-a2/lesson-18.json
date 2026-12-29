@@ -1,0 +1,309 @@
+{
+ "id": "french-a2-18",
+ "title": "Le, la, l', les: it and them",
+ "icon": "👉",
+ "goal": "replace a noun with le, la, l' or les and put it in the right place",
+ "intro": "Hoo! Repeating the same noun again and again sounds clumsy. French has short little words that stand in for it.",
+ "teach": [
+  {
+   "heading": "Le, la, l', les",
+   "text": "Use a pronoun to avoid repeating a noun that is the object of the verb. It matches the noun: **le** for masculine, **la** for feminine, **l'** before a vowel sound, **les** for plural. It goes BEFORE the verb, which is different from English.",
+   "table": {
+    "head": [
+     "With a noun",
+     "With a pronoun"
+    ],
+    "rows": [
+     [
+      "Je vois **le chat**.",
+      "Je **le** vois. (I see it.)"
+     ],
+     [
+      "Je mange **la pomme**.",
+      "Je **la** mange. (I eat it.)"
+     ],
+     [
+      "J'aime **l'école**.",
+      "Je **l'**aime. (I like it.)"
+     ],
+     [
+      "Je regarde **les photos**.",
+      "Je **les** regarde. (I look at them.)"
+     ]
+    ]
+   },
+   "tip": "In English the word goes after the verb: I see it. In French it goes before: je le vois."
+  },
+  {
+   "heading": "No, and the next verb",
+   "text": "In the negative, **ne** and **pas** go round the pronoun and the verb together: **Je ne le vois pas.** With two verbs, the pronoun goes before the second verb: **Je vais le manger.** (I am going to eat it.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je ne la mange pas.**",
+      "I do not eat it."
+     ],
+     [
+      "**Il ne les regarde pas.**",
+      "He does not look at them."
+     ],
+     [
+      "**Nous allons les voir.**",
+      "We are going to see them."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "le",
+   "en": "him, it (masculine)"
+  },
+  {
+   "t": "la",
+   "en": "her, it (feminine)"
+  },
+  {
+   "t": "l'",
+   "en": "him, her, it (before a vowel)"
+  },
+  {
+   "t": "les",
+   "en": "them"
+  },
+  {
+   "t": "je le vois",
+   "en": "I see him, I see it"
+  },
+  {
+   "t": "je les aime",
+   "en": "I like them"
+  },
+  {
+   "t": "je ne la mange pas",
+   "en": "I do not eat it"
+  },
+  {
+   "t": "adorer",
+   "en": "to love, to adore"
+  },
+  {
+   "t": "le chocolat",
+   "en": "chocolate"
+  },
+  {
+   "t": "une photo",
+   "en": "a photo"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Replace the noun: *Je mange la pomme.* becomes...",
+   "opts": [
+    "Je la mange.",
+    "Je le mange.",
+    "Je les mange.",
+    "Je mange la."
+   ],
+   "a": 0,
+   "why": "Pomme is feminine, so la, and it goes before the verb."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu vois le chien? Oui, je ___ vois.*",
+   "a": [
+    "le"
+   ],
+   "why": "Chien is masculine, so le."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle regarde la télé. Elle ___ regarde.*",
+   "a": [
+    "la"
+   ],
+   "why": "Télé is feminine, so la."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous aimons les chats. Nous ___ aimons.*",
+   "a": [
+    "les"
+   ],
+   "why": "Chats is plural, so les."
+  },
+  {
+   "type": "sort",
+   "q": "Which pronoun would replace each noun?",
+   "groups": [
+    "le",
+    "la",
+    "les"
+   ],
+   "items": [
+    [
+     "le livre",
+     0
+    ],
+    [
+     "la lampe",
+     1
+    ],
+    [
+     "les pommes",
+     2
+    ],
+    [
+     "le chat",
+     0
+    ],
+    [
+     "la glace",
+     1
+    ],
+    [
+     "les photos",
+     2
+    ]
+   ],
+   "why": "Masculine singular is le, feminine singular is la and plural is les."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I see it* (the cat).",
+   "words": [
+    "Je",
+    "le",
+    "vois"
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "Je le vois. The pronoun goes before the verb."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I do not eat it* (the pizza).",
+   "words": [
+    "Je",
+    "ne",
+    "la",
+    "mange",
+    "pas"
+   ],
+   "extra": [
+    "le"
+   ],
+   "why": "Je ne la mange pas. Pizza is feminine."
+  },
+  {
+   "type": "read",
+   "passage": "A: Tu aimes les pommes?\nB: Oui, je les aime!\nA: Et le chocolat?\nB: Je l'adore!\nA: Tu manges la pizza?\nB: Non, je ne la mange pas.\n(adorer = to love)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Does the speaker like apples?",
+     "opts": [
+      "Yes",
+      "No",
+      "Only sometimes"
+     ],
+     "a": 0,
+     "why": "Oui, je les aime!"
+    },
+    {
+     "type": "choice",
+     "q": "What does the speaker love?",
+     "opts": [
+      "chocolate",
+      "pizza",
+      "apples",
+      "bread"
+     ],
+     "a": 0,
+     "why": "Le chocolat? Je l'adore!"
+    },
+    {
+     "type": "choice",
+     "q": "Does the speaker eat pizza?",
+     "opts": [
+      "No",
+      "Yes",
+      "Only on Saturdays"
+     ],
+     "a": 0,
+     "why": "Je ne la mange pas = I do not eat it."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which is correct? *We are going to see them.*",
+   "opts": [
+    "Nous allons les voir.",
+    "Nous les allons voir.",
+    "Nous allons voir les.",
+    "Nous allons le voir."
+   ],
+   "a": 0,
+   "why": "With two verbs, the pronoun goes before the second one: allons les voir."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I like it* (the school, l'école).",
+   "a": [
+    "je l'aime"
+   ],
+   "why": "L' before a vowel sound: je l'aime."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I do not see it* (the dog).",
+   "a": [
+    "je ne le vois pas"
+   ],
+   "why": "Je ne le vois pas."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *She eats them* (the apples).",
+   "a": [
+    "elle les mange"
+   ],
+   "why": "Elle les mange."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *He does not look at them.*",
+   "words": [
+    "Il",
+    "ne",
+    "les",
+    "regarde",
+    "pas"
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "Il ne les regarde pas."
+  },
+  {
+   "type": "write",
+   "q": "Write three short sentences about things you like or do not like. Use le, la, l' or les instead of the noun.",
+   "model": "J'aime les gâteaux. Je les adore! Je ne les mange pas le matin.",
+   "checks": [
+    "I put the little word before the verb",
+    "The little word matches the noun",
+    "I used ne and pas around the pronoun and verb in a negative",
+    "I used capital letters and full stops"
+   ]
+  }
+ ],
+ "recap": "the object pronouns le, la, l' and les, and putting them before the verb"
+}

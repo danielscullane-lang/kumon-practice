@@ -1,0 +1,367 @@
+{
+ "title": "Rules: devoir and il faut",
+ "icon": "📋",
+ "goal": "say what you must do with devoir and il faut, and read rules and notices",
+ "intro": "Hoo! Every classroom has rules, and so does every park. Today you will read them and write your own.",
+ "teach": [
+  {
+   "heading": "Devoir: must, to have to",
+   "text": "**Devoir** is irregular. Use it with an infinitive: **Je dois attendre.** (I must wait.) Notice **ils doivent**.",
+   "table": {
+    "head": [
+     "Who",
+     "devoir"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je dois**"
+     ],
+     [
+      "tu",
+      "**tu dois**"
+     ],
+     [
+      "il / elle",
+      "**il doit**"
+     ],
+     [
+      "nous",
+      "**nous devons**"
+     ],
+     [
+      "vous",
+      "**vous devez**"
+     ],
+     [
+      "ils / elles",
+      "**ils doivent**"
+     ]
+    ]
+   },
+   "tip": "Je dois, tu dois, il doit. Only il has a t."
+  },
+  {
+   "heading": "Il faut: one must",
+   "text": "**Il faut** + infinitive gives a rule for everyone. It never changes. For a ban, put **ne ... pas** around **faut**: **Il ne faut pas courir.** (You must not run.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Il faut attendre.**",
+      "You must wait."
+     ],
+     [
+      "**Il faut fermer la porte.**",
+      "You must close the door."
+     ],
+     [
+      "**Il ne faut pas courir.**",
+      "You must not run."
+     ],
+     [
+      "**Il ne faut pas manger ici.**",
+      "You must not eat here."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Rules at home",
+   "text": "Use **devoir** to say what a person must do: **Tu dois ranger ta chambre.** (You must tidy your bedroom.) **Nous devons faire les devoirs.**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ranger**",
+      "to tidy"
+     ],
+     [
+      "**ta chambre**",
+      "your bedroom"
+     ],
+     [
+      "**attendre**",
+      "to wait"
+     ],
+     [
+      "**courir**",
+      "to run"
+     ],
+     [
+      "**fermer**",
+      "to close"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "devoir",
+   "en": "must, to have to"
+  },
+  {
+   "t": "je dois",
+   "en": "I must"
+  },
+  {
+   "t": "il doit",
+   "en": "he must"
+  },
+  {
+   "t": "nous devons",
+   "en": "we must"
+  },
+  {
+   "t": "ils doivent",
+   "en": "they must"
+  },
+  {
+   "t": "il faut",
+   "en": "you must"
+  },
+  {
+   "t": "il ne faut pas",
+   "en": "you must not"
+  },
+  {
+   "t": "courir",
+   "en": "to run"
+  },
+  {
+   "t": "attendre",
+   "en": "to wait"
+  },
+  {
+   "t": "fermer",
+   "en": "to close"
+  },
+  {
+   "t": "ranger",
+   "en": "to tidy"
+  },
+  {
+   "t": "la porte",
+   "en": "the door"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ faire mes devoirs.*",
+   "opts": [
+    "dois",
+    "doit",
+    "devons",
+    "doivent"
+   ],
+   "a": 0,
+   "why": "Je goes with dois."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of devoir.",
+   "pairs": [
+    [
+     "je",
+     "dois"
+    ],
+    [
+     "il",
+     "doit"
+    ],
+    [
+     "nous",
+     "devons"
+    ],
+    [
+     "vous",
+     "devez"
+    ],
+    [
+     "ils",
+     "doivent"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ ranger sa chambre.* (devoir)",
+   "a": [
+    "doit"
+   ],
+   "why": "Elle goes with doit."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ attendre.* (devoir)",
+   "a": [
+    "devons"
+   ],
+   "why": "Nous goes with devons."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a rule to follow or a ban?",
+   "groups": [
+    "You must",
+    "You must not"
+   ],
+   "items": [
+    [
+     "Il faut attendre.",
+     0
+    ],
+    [
+     "Il ne faut pas courir.",
+     1
+    ],
+    [
+     "Il ne faut pas manger ici.",
+     1
+    ],
+    [
+     "Il faut fermer la porte.",
+     0
+    ]
+   ],
+   "why": "Il faut means you must. Il ne faut pas means you must not."
+  },
+  {
+   "type": "order",
+   "q": "Build the rule: *You must not run.*",
+   "words": [
+    "Il",
+    "ne",
+    "faut",
+    "pas",
+    "courir"
+   ],
+   "why": "Il ne faut pas courir.",
+   "extra": [
+    "doit"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I must do my homework.*",
+   "words": [
+    "Je",
+    "dois",
+    "faire",
+    "mes",
+    "devoirs"
+   ],
+   "why": "Je dois faire mes devoirs.",
+   "extra": [
+    "doit"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Règles de la classe. Il faut être gentil. Il faut fermer la porte. Il ne faut pas courir. Les enfants doivent attendre dans la classe.\n(règles = rules, les enfants = the children, dans = in)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What must you close?",
+     "opts": [
+      "the door",
+      "the window",
+      "the book",
+      "the box"
+     ],
+     "a": 0,
+     "why": "Il faut fermer la porte."
+    },
+    {
+     "type": "choice",
+     "q": "What must you not do?",
+     "opts": [
+      "run",
+      "wait",
+      "close the door",
+      "be kind"
+     ],
+     "a": 0,
+     "why": "Il ne faut pas courir."
+    },
+    {
+     "type": "choice",
+     "q": "Who must wait in the classroom?",
+     "opts": [
+      "the children",
+      "the teacher",
+      "the mother",
+      "the dog"
+     ],
+     "a": 0,
+     "why": "Les enfants doivent attendre dans la classe."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *You (tu) must wait.*",
+   "a": [
+    "tu dois attendre"
+   ],
+   "why": "Tu goes with dois: tu dois attendre."
+  },
+  {
+   "type": "type",
+   "q": "Write the rule with il faut: *You must not run.*",
+   "a": [
+    "il ne faut pas courir"
+   ],
+   "why": "Il ne faut pas courir."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Il faut ___.* (to wait)",
+   "opts": [
+    "attendre",
+    "attends",
+    "attend",
+    "attendons"
+   ],
+   "a": 0,
+   "why": "After il faut, use the infinitive: attendre."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ jouer au parc.* (pouvoir)",
+   "a": [
+    "pouvons"
+   ],
+   "why": "Revision of lesson 5: nous pouvons."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Il ___ froid.* (faire)",
+   "a": [
+    "fait"
+   ],
+   "why": "Revision of lesson 2: il fait froid."
+  },
+  {
+   "type": "write",
+   "q": "Write two rules for your classroom or your home. Use il faut and il ne faut pas.",
+   "model": "Il faut fermer la porte. Il ne faut pas courir.",
+   "checks": [
+    "I used il faut with an infinitive",
+    "I used il ne faut pas with an infinitive",
+    "I did not change the infinitive",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "devoir (je dois, nous devons, ils doivent) and il faut, il ne faut pas for rules",
+ "id": "french-a2-06"
+}

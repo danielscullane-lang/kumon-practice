@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-17","title":"Telling the time, more exactly","icon":"⏰",
+ "goal":"say and write times like et quart, et demie, moins le quart, midi and minuit, and read a timetable",
+ "intro":"Hoo! You can already say Il est trois heures. Now let's add quarters, halves and the clock in timetables.",
+ "teach":[
+  {"heading":"Quarter, half, and to","text":"Say the hour, then add the extra. **et quart** = quarter past. **et demie** = half past. **moins le quart** = quarter to (it takes away a quarter from the NEXT hour).","table":{"head":["Time","French"],"rows":[["3:15","**Il est trois heures et quart.**"],["3:30","**Il est trois heures et demie.**"],["2:45","**Il est trois heures moins le quart.**"],["3:10","**Il est trois heures dix.**"],["12:00 midday","**Il est midi.**"],["12:00 midnight","**Il est minuit.**"]]},"tip":"For 2:45 you say three o'clock minus a quarter. Look at the next hour!"},
+  {"heading":"Timetables","text":"Timetables use the 24-hour clock and an h. **14h30** is **quatorze heures trente**. **8h15** is **huit heures quinze**. Ask **À quelle heure?** (At what time?) and answer **À huit heures.** With midday, say **midi et demi** (12:30).","table":{"head":["Timetable","French"],"rows":[["13h00","**treize heures**"],["15h45","**quinze heures quarante-cinq**"],["18h30","**dix-huit heures trente**"]]},"tip":"After 12:00 add 12: 15h is 3 o'clock in the afternoon."}
+ ],
+ "words":[{"t":"et quart","en":"quarter past"},{"t":"et demie","en":"half past"},{"t":"moins le quart","en":"quarter to"},{"t":"midi","en":"midday"},{"t":"minuit","en":"midnight"},{"t":"À quelle heure?","en":"At what time?"},{"t":"un horaire","en":"a timetable"},{"t":"la récréation","en":"break time"},{"t":"le déjeuner","en":"lunch"},{"t":"le train","en":"the train"}],
+ "activities":[
+  {"type":"match","q":"Match the time to the French.","pairs":[["3:15","trois heures et quart"],["3:30","trois heures et demie"],["2:45","trois heures moins le quart"],["12:00 midday","midi"],["12:00 midnight","minuit"]]},
+  {"type":"choice","q":"How do you say 6:45?","opts":["sept heures moins le quart","six heures et quart","sept heures et quart","six heures moins le quart"],"a":0,"why":"6:45 is a quarter to seven: sept heures moins le quart."},
+  {"type":"type","q":"Write 4:15 in French words. Start with Il est.","a":["il est quatre heures et quart","il est quatre heures quinze"],"why":"Quarter past is et quart."},
+  {"type":"type","q":"Write 8:30 in French words. Start with Il est.","a":["il est huit heures et demie","il est huit heures trente"],"why":"Half past is et demie."},
+  {"type":"order","q":"Build the sentence: *It is a quarter to five.*","words":["Il","est","cinq","heures","moins","le","quart"],"extra":["et"],"why":"Il est cinq heures moins le quart = 4:45."},
+  {"type":"sort","q":"Is each time before or after the hour?","groups":["Hour and a bit (past)","Almost the next hour (to)"],"items":[["deux heures et quart",0],["deux heures et demie",0],["trois heures moins le quart",1],["huit heures dix",0],["midi moins le quart",1],["cinq heures moins dix",1]],"why":"Et quart and et demie add to the hour. Moins takes away from the next hour."},
+  {"type":"read","passage":"L'horaire de l'école:\nArrivée: 8h30\nRécréation: 10h15\nDéjeuner: 12h00\nFin des cours: 15h45\n(l'horaire = timetable, la fin des cours = end of lessons)","items":[
+   {"type":"choice","q":"When does school end?","opts":["3:45 in the afternoon","3:15 in the afternoon","4:15 in the afternoon","4:45 in the afternoon"],"a":0,"why":"15h45 is 3:45 pm, which is quatre heures moins le quart."},
+   {"type":"choice","q":"What is at 10:15?","opts":["break time","lunch","arrival","the end of school"],"a":0,"why":"Récréation: 10h15 (dix heures et quart)."},
+   {"type":"type","q":"Lunch is at 12h00. Which French word means 12:00 midday?","a":["midi"],"why":"12h00 in the day is midi."}]},
+  {"type":"choice","q":"What time is *Il est midi et demi*?","opts":["12:30","11:30","12:15","1:00"],"a":0,"why":"Et demi after midi means half past twelve."},
+  {"type":"type","q":"Write in French: *At seven o'clock.*","a":["à sept heures"],"why":"À sept heures."},
+  {"type":"type","q":"Write 14h30 in French words. Start with Il est.","a":["il est quatorze heures trente"],"why":"14h30 is quatorze heures trente."},
+  {"type":"choice","q":"Which question means *At what time?*","opts":["À quelle heure?","Quelle heure est-il?","Quel âge as-tu?","Où est l'horaire?"],"a":0,"why":"À quelle heure? asks when something happens."},
+  {"type":"order","q":"Build the sentence: *I get up at half past six.*","words":["Je","me","lève","à","six","heures","et","demie"],"extra":["quart"],"why":"Je me lève à six heures et demie."},
+  {"type":"write","q":"Write two or three sentences about your day with times. For example, when you get up, when school starts and when you go to bed.","model":"Je me lève à sept heures et quart. L'école commence à neuf heures. Je me couche à huit heures et demie.","checks":["I wrote heures after the number","I used et quart, et demie or moins le quart correctly","I used à before the time","I used capital letters and full stops"]}
+ ],
+ "recap":"times with et quart, et demie, moins le quart, midi and minuit, and reading 24-hour timetables"
+}

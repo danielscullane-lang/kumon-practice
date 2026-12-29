@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-27","title":"I don't feel well","icon":"🤒",
+ "goal":"say what hurts, say you are ill and read a short note about being unwell",
+ "intro":"Hoo! Sometimes we feel poorly. Today we learn to say what hurts, so we can tell a doctor, a teacher or a parent.",
+ "teach":[
+  {"heading":"What hurts?","text":"To say something hurts, use **avoir mal à** (to have pain in). The little word **à** joins with the body part, just like when you go places: **à + le = au**, **à + les = aux**, but **à la** stays.","table":{"head":["French","English"],"rows":[["**J'ai mal à la tête.**","I have a headache."],["**J'ai mal au ventre.**","I have a tummy ache."],["**Il a mal au dos.**","He has a sore back."],["**Elle a mal à la gorge.**","She has a sore throat."],["**Nous avons mal aux dents.**","We have toothache."],["**Tu as mal aux pieds.**","Your feet hurt."]]},"tip":"Tête and gorge are feminine, so à la. Ventre and dos are masculine, so au."},
+  {"heading":"At the doctor","text":"If you are ill, say **Je suis malade.** You might have a fever: **J'ai de la fièvre.** The doctor asks **Qu'est-ce qui ne va pas?** (What is wrong?) or **Où as-tu mal?** (Where does it hurt?). Advice often uses il faut: **Il faut boire de l'eau.**","table":{"head":["French","English"],"rows":[["**Je suis malade.**","I am ill."],["**J'ai de la fièvre.**","I have a temperature."],["**Il faut boire de l'eau.**","You must drink water."],["**Je dois rester à la maison.**","I must stay at home."]]}}
+ ],
+ "words":[{"t":"avoir mal à","en":"to have pain in"},{"t":"la tête","en":"the head"},{"t":"le ventre","en":"the tummy"},{"t":"le dos","en":"the back"},{"t":"la gorge","en":"the throat"},{"t":"les dents","en":"the teeth"},{"t":"les pieds","en":"the feet"},{"t":"malade","en":"ill"},{"t":"la fièvre","en":"a fever"},{"t":"le médecin","en":"the doctor"},{"t":"la pharmacie","en":"the chemist"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *J'ai mal ___ tête.*","opts":["à la","au","aux","à l'"],"a":0,"why":"Tête is feminine, so à la tête."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["la tête","the head"],["le ventre","the tummy"],["le dos","the back"],["la gorge","the throat"],["les dents","the teeth"]]},
+  {"type":"type","q":"Fill the gap: *J'ai mal ___ ventre.*","a":["au"],"why":"À + le makes au: au ventre."},
+  {"type":"type","q":"Fill the gap: *Il a mal ___ dents.*","a":["aux"],"why":"À + les makes aux: aux dents."},
+  {"type":"sort","q":"Which little word goes before each body part?","groups":["au","à la","aux"],"items":[["ventre",0],["tête",1],["dos",0],["gorge",1],["dents",2],["pieds",2]],"why":"Au for masculine, à la for feminine, aux for plural."},
+  {"type":"read","passage":"**Chère Madame,**\nAujourd'hui, Léa est malade. Elle a mal à la gorge et elle a de la fièvre. Elle doit rester à la maison. Elle va voir le médecin demain.\nMerci. Sa maman\n(chère Madame = dear Madam, aujourd'hui = today, sa maman = her mum)","items":[
+   {"type":"choice","q":"Why is Léa not at school?","opts":["She is ill.","She is on holiday.","She is at the doctor's today.","She is late."],"a":0,"why":"Léa est malade."},
+   {"type":"choice","q":"What hurts?","opts":["her throat","her head","her tummy","her back"],"a":0,"why":"Elle a mal à la gorge."},
+   {"type":"choice","q":"When will she see the doctor?","opts":["tomorrow","today","on Monday","yesterday"],"a":0,"why":"Elle va voir le médecin demain. Demain means tomorrow."}]},
+  {"type":"order","q":"Build the sentence: *I have a headache.*","words":["J'ai","mal","à","la","tête"],"extra":["au"],"why":"J'ai mal à la tête."},
+  {"type":"type","q":"Write in French: *I have a tummy ache.*","a":["j'ai mal au ventre"],"why":"J'ai mal au ventre."},
+  {"type":"type","q":"Write in French: *She has a sore throat.*","a":["elle a mal à la gorge"],"why":"Elle a mal à la gorge."},
+  {"type":"choice","q":"What does the doctor ask with *Qu'est-ce qui ne va pas?*","opts":["What is wrong?","What time is it?","Where is the chemist?","How old are you?"],"a":0,"why":"Qu'est-ce qui ne va pas? means What is wrong?"},
+  {"type":"choice","q":"Complete: *Il faut ___ de l'eau.*","opts":["boire","boit","bois","bu"],"a":0,"why":"After il faut we use the infinitive: boire (lesson 6)."},
+  {"type":"type","q":"Fill the gap: *Je ___ malade.* (être)","a":["suis"],"why":"Je suis malade."},
+  {"type":"write","q":"Write two sentences to say you are not well and what hurts.","model":"Je suis malade. J'ai mal à la tête.","checks":["I wrote je suis malade or j'ai mal","I used à la, au or aux correctly before the body part","I used the right form of avoir","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"avoir mal à + au, à la, aux, and saying you are ill"
+}

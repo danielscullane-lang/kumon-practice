@@ -1,0 +1,28 @@
+{
+ "id":"french-a2-24","title":"Setting the scene: it was...","icon":"🌤️",
+ "goal":"describe how things were in the past with c'était, il y avait, il faisait and j'avais",
+ "intro":"Hoo! When we tell a story, we first set the scene: what the weather was like and what was there. French uses a special past tense for that, called the imparfait.",
+ "teach":[
+  {"heading":"Describing the past","text":"The **imparfait** describes how things were. Learn these five useful ones. **C'était** is c'est in the past, **il y avait** is il y a in the past.","table":{"head":["Now","Then (the scene)"],"rows":[["**c'est** (it is)","**c'était** (it was)"],["**il y a** (there is)","**il y avait** (there was, there were)"],["**il fait beau** (it is nice)","**il faisait beau** (it was nice)"],["**j'ai** (I have)","**j'avais** (I had)"],["**je suis** (I am)","**j'étais** (I was)"]]},"tip":"Il y avait stays the same for one thing or many things."},
+  {"heading":"Weather and a scene","text":"Use **il faisait** for the weather: **il faisait chaud**, **il faisait froid**. Rain is **il pleuvait**. Put it together to set a scene: **Hier, il faisait beau. Il y avait beaucoup d'enfants au parc. C'était super!**","table":{"head":["French","English"],"rows":[["**Il faisait froid.**","It was cold."],["**Il pleuvait.**","It was raining."],["**Il y avait un chat.**","There was a cat."],["**Quand j'avais six ans, j'avais un chien.**","When I was six, I had a dog."]]}}
+ ],
+ "words":[{"t":"c'était","en":"it was"},{"t":"il y avait","en":"there was, there were"},{"t":"il faisait beau","en":"it was nice weather"},{"t":"il faisait froid","en":"it was cold"},{"t":"il faisait chaud","en":"it was hot"},{"t":"il pleuvait","en":"it was raining"},{"t":"j'avais","en":"I had"},{"t":"j'étais","en":"I was"},{"t":"quand","en":"when"},{"t":"super","en":"great"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Hier, il ___ beau.*","opts":["faisait","fait","faisons","faire"],"a":0,"why":"To say how the weather was, use il faisait."},
+  {"type":"match","q":"Match each present form to its past form.","pairs":[["c'est","c'était"],["il y a","il y avait"],["il fait","il faisait"],["j'ai","j'avais"],["je suis","j'étais"]]},
+  {"type":"type","q":"Fill the gap: *Hier, il y ___ beaucoup d'enfants au parc.*","a":["avait"],"why":"Il y avait means there were."},
+  {"type":"type","q":"Fill the gap: *Quand j'___ petite, j'avais un chat.*","a":["étais"],"why":"J'étais means I was. Étais has an accent on the first e."},
+  {"type":"order","q":"Build the sentence: *It was hot and there was a dog.*","words":["Il","faisait","chaud","et","il","y","avait","un","chien"],"extra":["fait"],"why":"Il faisait chaud et il y avait un chien."},
+  {"type":"sort","q":"Is each phrase about now or about before?","groups":["Now","Before"],"items":[["c'est",0],["il faisait",1],["j'avais",1],["il y a",0],["c'était",1],["je suis",0]],"why":"The endings -ait and -ais show we are describing the past."},
+  {"type":"read","passage":"**Samedi dernier.** Nous étions au parc. Il faisait chaud et le ciel était bleu. Il y avait beaucoup d'enfants. Mon frère avait un ballon rouge. C'était une super journée!\n(nous étions = we were, le ciel = the sky, un ballon = a ball, une journée = a day)","items":[
+   {"type":"choice","q":"What was the weather like?","opts":["hot","cold","rainy","snowy"],"a":0,"why":"Il faisait chaud."},
+   {"type":"choice","q":"What did the brother have?","opts":["a red ball","a blue ball","a dog","a bike"],"a":0,"why":"Mon frère avait un ballon rouge."},
+   {"type":"type","q":"Fill the gap from the text: *Il y avait beaucoup d'___.*","a":["enfants"],"why":"Il y avait beaucoup d'enfants."}]},
+  {"type":"type","q":"Write in French: *It was cold.*","a":["il faisait froid"],"why":"Il faisait froid is the weather in the past."},
+  {"type":"type","q":"Write in French: *There was a cat.*","a":["il y avait un chat"],"why":"Il y avait un chat."},
+  {"type":"choice","q":"Complete: *Hier, c'___ super!*","opts":["était","est","étais","étaient"],"a":0,"why":"C'était means it was. C' goes with était."},
+  {"type":"choice","q":"Which means *It was raining*?","opts":["Il pleuvait.","Il pleut.","Il va pleuvoir.","Il fait beau."],"a":0,"why":"Il pleuvait is the past of il pleut."},
+  {"type":"write","q":"Write two or three sentences to set the scene of a day out. Say what the weather was like and what there was.","model":"Samedi, il faisait beau. Il y avait beaucoup d'enfants au parc. C'était super!","checks":["I used il faisait for the weather","I used il y avait for what was there","I used c'était at least once","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"the imparfait for scenes: c'était, il y avait, il faisait, j'avais, j'étais"
+}

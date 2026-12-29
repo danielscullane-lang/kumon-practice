@@ -1,0 +1,392 @@
+{
+ "title": "Dire, voir, lire, écrire",
+ "icon": "✉️",
+ "goal": "use dire, voir, lire and écrire, and read a short message",
+ "intro": "Hoo! Four very useful verbs today: say, see, read and write. They are perfect for reading and writing messages to a friend.",
+ "teach": [
+  {
+   "heading": "Dire and voir",
+   "text": "**Dire** (to say) and **voir** (to see) are irregular. Note **vous dites** and **ils voient**.",
+   "table": {
+    "head": [
+     "Who",
+     "dire",
+     "voir"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je dis**",
+      "**je vois**"
+     ],
+     [
+      "tu",
+      "**tu dis**",
+      "**tu vois**"
+     ],
+     [
+      "il / elle",
+      "**il dit**",
+      "**il voit**"
+     ],
+     [
+      "nous",
+      "**nous disons**",
+      "**nous voyons**"
+     ],
+     [
+      "vous",
+      "**vous dites**",
+      "**vous voyez**"
+     ],
+     [
+      "ils / elles",
+      "**ils disent**",
+      "**ils voient**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Lire and écrire",
+   "text": "**Lire** (to read) and **écrire** (to write) are also irregular. **Écrire** has a v in the nous, vous and ils forms.",
+   "table": {
+    "head": [
+     "Who",
+     "lire",
+     "écrire"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je lis**",
+      "**j'écris**"
+     ],
+     [
+      "tu",
+      "**tu lis**",
+      "**tu écris**"
+     ],
+     [
+      "il / elle",
+      "**il lit**",
+      "**il écrit**"
+     ],
+     [
+      "nous",
+      "**nous lisons**",
+      "**nous écrivons**"
+     ],
+     [
+      "vous",
+      "**vous lisez**",
+      "**vous écrivez**"
+     ],
+     [
+      "ils / elles",
+      "**ils lisent**",
+      "**ils écrivent**"
+     ]
+    ]
+   },
+   "tip": "Je lis, tu lis, il lit. Je vois, tu vois, il voit."
+  },
+  {
+   "heading": "A short message",
+   "text": "Friends write short messages. Start with **Salut!** and a name, say thanks with **Merci**, and finish with **Bisous** (love, kisses) or **À bientôt** (see you soon).",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Merci pour ton message.**",
+      "Thanks for your message."
+     ],
+     [
+      "**Je lis un livre.**",
+      "I am reading a book."
+     ],
+     [
+      "**J'écris une carte.**",
+      "I am writing a card."
+     ],
+     [
+      "**Je vois mon cousin.**",
+      "I see my cousin."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "dire",
+   "en": "to say"
+  },
+  {
+   "t": "voir",
+   "en": "to see"
+  },
+  {
+   "t": "lire",
+   "en": "to read"
+  },
+  {
+   "t": "écrire",
+   "en": "to write"
+  },
+  {
+   "t": "je dis",
+   "en": "I say"
+  },
+  {
+   "t": "je vois",
+   "en": "I see"
+  },
+  {
+   "t": "je lis",
+   "en": "I read"
+  },
+  {
+   "t": "j'écris",
+   "en": "I write"
+  },
+  {
+   "t": "nous écrivons",
+   "en": "we write"
+  },
+  {
+   "t": "un message",
+   "en": "a message"
+  },
+  {
+   "t": "une carte",
+   "en": "a card"
+  },
+  {
+   "t": "un livre",
+   "en": "a book"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ un livre.* (to read)",
+   "opts": [
+    "lis",
+    "lit",
+    "lisons",
+    "lisent"
+   ],
+   "a": 0,
+   "why": "Je goes with lis."
+  },
+  {
+   "type": "match",
+   "q": "Match the French to the English.",
+   "pairs": [
+    [
+     "je dis",
+     "I say"
+    ],
+    [
+     "je vois",
+     "I see"
+    ],
+    [
+     "je lis",
+     "I read"
+    ],
+    [
+     "j'écris",
+     "I write"
+    ],
+    [
+     "nous lisons",
+     "we read"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ une carte.* (écrire)",
+   "a": [
+    "écris"
+   ],
+   "why": "Tu goes with écris."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ un livre.* (lire)",
+   "a": [
+    "lit"
+   ],
+   "why": "Elle goes with lit."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ un chat.* (voir)",
+   "a": [
+    "voyons"
+   ],
+   "why": "Nous goes with voyons."
+  },
+  {
+   "type": "sort",
+   "q": "Which verb is it?",
+   "groups": [
+    "voir",
+    "lire",
+    "écrire"
+   ],
+   "items": [
+    [
+     "je vois",
+     0
+    ],
+    [
+     "il lit",
+     1
+    ],
+    [
+     "tu écris",
+     2
+    ],
+    [
+     "nous voyons",
+     0
+    ],
+    [
+     "ils lisent",
+     1
+    ],
+    [
+     "vous écrivez",
+     2
+    ]
+   ],
+   "why": "Look at the stem: voi- or voy-, lis-, or écri-."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *She writes a letter.*",
+   "words": [
+    "Elle",
+    "écrit",
+    "une",
+    "lettre"
+   ],
+   "why": "Elle écrit une lettre.",
+   "extra": [
+    "écris"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We read a book.*",
+   "words": [
+    "Nous",
+    "lisons",
+    "un",
+    "livre"
+   ],
+   "why": "Nous lisons un livre.",
+   "extra": [
+    "lisez"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Salut Camille! Merci pour ton message. Je lis un livre sur un chat. Le livre est très drôle. Le soir, j'écris une carte pour mon amie. Je vois mon cousin samedi. Bisous, Nora\n(sur = about, drôle = funny, pour = for, mon amie = my friend (girl), bisous = love and kisses)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who wrote the message?",
+     "opts": [
+      "Nora",
+      "Camille",
+      "her cousin",
+      "her friend"
+     ],
+     "a": 0,
+     "why": "The message ends with Nora."
+    },
+    {
+     "type": "choice",
+     "q": "What is Nora reading?",
+     "opts": [
+      "a book about a cat",
+      "a letter",
+      "a card",
+      "a comic about a dog"
+     ],
+     "a": 0,
+     "why": "Je lis un livre sur un chat."
+    },
+    {
+     "type": "type",
+     "q": "What word means funny?",
+     "a": [
+      "drôle"
+     ],
+     "why": "Le livre est très drôle."
+    },
+    {
+     "type": "choice",
+     "q": "When does Nora see her cousin?",
+     "opts": [
+      "Saturday",
+      "Sunday",
+      "Friday",
+      "tomorrow"
+     ],
+     "a": 0,
+     "why": "Je vois mon cousin samedi."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I see a dog.*",
+   "a": [
+    "je vois un chien"
+   ],
+   "why": "Je vois un chien."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Il ___ lire.* (must)",
+   "opts": [
+    "doit",
+    "dois",
+    "devons",
+    "doivent"
+   ],
+   "a": 0,
+   "why": "Revision of lesson 6: il doit."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Demain, je vais ___ une lettre.* (écrire)",
+   "a": [
+    "écrire"
+   ],
+   "why": "Revision of lesson 7: aller + infinitive."
+  },
+  {
+   "type": "write",
+   "q": "Write a short message to a friend (two or three sentences). Start with Salut and end with Bisous.",
+   "model": "Salut Maya! Je lis un livre. J'écris une carte. Bisous, Alannah",
+   "checks": [
+    "I started with Salut and a name",
+    "I used lire or écrire correctly",
+    "I ended with Bisous or À bientôt",
+    "I started sentences with a capital letter"
+   ]
+  }
+ ],
+ "recap": "dire, voir, lire and écrire, and how to write a short message to a friend",
+ "id": "french-a2-09"
+}

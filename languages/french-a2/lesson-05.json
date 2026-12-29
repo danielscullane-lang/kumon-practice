@@ -1,0 +1,372 @@
+{
+ "title": "Wanting and being able to",
+ "icon": "🙋",
+ "goal": "use vouloir and pouvoir with another verb, and make polite requests",
+ "intro": "Hoo! What do you want to do? What can you do? Today we learn two verbs that let you ask for things politely.",
+ "teach": [
+  {
+   "heading": "Vouloir and pouvoir",
+   "text": "**Vouloir** means to want. **Pouvoir** means to be able to, or can. Both are irregular. Notice **ils veulent** and **ils peuvent**.",
+   "table": {
+    "head": [
+     "Who",
+     "vouloir",
+     "pouvoir"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je veux**",
+      "**je peux**"
+     ],
+     [
+      "tu",
+      "**tu veux**",
+      "**tu peux**"
+     ],
+     [
+      "il / elle",
+      "**il veut**",
+      "**il peut**"
+     ],
+     [
+      "nous",
+      "**nous voulons**",
+      "**nous pouvons**"
+     ],
+     [
+      "vous",
+      "**vous voulez**",
+      "**vous pouvez**"
+     ],
+     [
+      "ils / elles",
+      "**ils veulent**",
+      "**ils peuvent**"
+     ]
+    ]
+   },
+   "tip": "Je veux, tu veux, il veut. Je peux, tu peux, il peut."
+  },
+  {
+   "heading": "Add a second verb",
+   "text": "After **vouloir** or **pouvoir**, the next verb stays in its **infinitive** (the -er form): **Je veux jouer. Tu peux venir.** To say no, wrap **ne ... pas** around the first verb.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je veux aller au parc.**",
+      "I want to go to the park."
+     ],
+     [
+      "**Tu peux venir avec nous.**",
+      "You can come with us."
+     ],
+     [
+      "**Il ne peut pas jouer.**",
+      "He cannot play."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Polite requests",
+   "text": "With adults, use **vous**. **Voulez-vous ...?** offers something. **Pouvez-vous ...?** asks for help. **Je voudrais** is a polite way to say I would like. Add **s'il vous plaît**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Voulez-vous un jus d'orange?**",
+      "Would you like an orange juice?"
+     ],
+     [
+      "**Pouvez-vous ouvrir la fenêtre, s'il vous plaît?**",
+      "Can you open the window, please?"
+     ],
+     [
+      "**Je voudrais un croissant.**",
+      "I would like a croissant."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "vouloir",
+   "en": "to want"
+  },
+  {
+   "t": "pouvoir",
+   "en": "to be able to, can"
+  },
+  {
+   "t": "je veux",
+   "en": "I want"
+  },
+  {
+   "t": "je peux",
+   "en": "I can"
+  },
+  {
+   "t": "il veut",
+   "en": "he wants"
+  },
+  {
+   "t": "nous voulons",
+   "en": "we want"
+  },
+  {
+   "t": "vous pouvez",
+   "en": "you can"
+  },
+  {
+   "t": "ils veulent",
+   "en": "they want"
+  },
+  {
+   "t": "ils peuvent",
+   "en": "they can"
+  },
+  {
+   "t": "voulez-vous",
+   "en": "do you want, would you like"
+  },
+  {
+   "t": "pouvez-vous",
+   "en": "can you"
+  },
+  {
+   "t": "la fenêtre",
+   "en": "the window"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ aller au parc.* (I want)",
+   "opts": [
+    "veux",
+    "veut",
+    "voulons",
+    "veulent"
+   ],
+   "a": 0,
+   "why": "Je goes with veux."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of vouloir.",
+   "pairs": [
+    [
+     "je",
+     "veux"
+    ],
+    [
+     "il",
+     "veut"
+    ],
+    [
+     "nous",
+     "voulons"
+    ],
+    [
+     "vous",
+     "voulez"
+    ],
+    [
+     "ils",
+     "veulent"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ venir avec nous?* (pouvoir)",
+   "a": [
+    "peux"
+   ],
+   "why": "Tu goes with peux."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ jouer ici.* (pouvoir)",
+   "a": [
+    "pouvons"
+   ],
+   "why": "Nous goes with pouvons."
+  },
+  {
+   "type": "sort",
+   "q": "Is each form from vouloir (want) or pouvoir (can)?",
+   "groups": [
+    "vouloir",
+    "pouvoir"
+   ],
+   "items": [
+    [
+     "veux",
+     0
+    ],
+    [
+     "peux",
+     1
+    ],
+    [
+     "voulons",
+     0
+    ],
+    [
+     "pouvons",
+     1
+    ],
+    [
+     "veulent",
+     0
+    ],
+    [
+     "peuvent",
+     1
+    ]
+   ],
+   "why": "Vouloir forms start with v. Pouvoir forms start with p."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Would you like an orange juice?*",
+   "words": [
+    "Voulez-vous",
+    "un",
+    "jus",
+    "d'orange"
+   ],
+   "why": "Voulez-vous un jus d'orange?",
+   "extra": [
+    "veux"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the request: *Can you open the window, please?*",
+   "words": [
+    "Pouvez-vous",
+    "ouvrir",
+    "la",
+    "fenêtre",
+    "s'il",
+    "vous",
+    "plaît"
+   ],
+   "why": "Pouvez-vous ouvrir la fenêtre, s'il vous plaît?",
+   "extra": [
+    "peux"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Samedi, Léo veut aller au parc. Mais il pleut. Il ne peut pas jouer dehors. Léo et sa sœur peuvent jouer à la maison. Ils veulent faire un gâteau.\n(dehors = outside, sa sœur = his sister, à la maison = at home)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Why can Léo not go to the park?",
+     "opts": [
+      "It is raining.",
+      "It is too cold.",
+      "He is ill.",
+      "The park is closed."
+     ],
+     "a": 0,
+     "why": "Il pleut."
+    },
+    {
+     "type": "choice",
+     "q": "Where can Léo and his sister play?",
+     "opts": [
+      "at home",
+      "at school",
+      "in the garden",
+      "at the cinema"
+     ],
+     "a": 0,
+     "why": "Ils peuvent jouer à la maison."
+    },
+    {
+     "type": "choice",
+     "q": "What do they want to make?",
+     "opts": [
+      "a cake",
+      "a film",
+      "a game",
+      "lunch"
+     ],
+     "a": 0,
+     "why": "Ils veulent faire un gâteau."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I want a cat.*",
+   "a": [
+    "je veux un chat"
+   ],
+   "why": "Je veux un chat."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Can you come?* (tu)",
+   "a": [
+    "tu peux venir",
+    "peux-tu venir"
+   ],
+   "why": "Tu peux venir? or Peux-tu venir?"
+  },
+  {
+   "type": "choice",
+   "q": "Which is the more polite way to ask?",
+   "opts": [
+    "Je voudrais un jus d'orange, s'il vous plaît.",
+    "Je veux un jus d'orange.",
+    "Donne un jus d'orange.",
+    "Un jus d'orange!"
+   ],
+   "a": 0,
+   "why": "Je voudrais with s'il vous plaît is the polite way to ask."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ au cinéma.* (aller)",
+   "a": [
+    "va"
+   ],
+   "why": "Revision of lesson 4: elle va."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ils ___ de Paris.* (venir)",
+   "a": [
+    "viennent"
+   ],
+   "why": "Revision of lesson 4: ils viennent."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences: one with je veux and one with je peux.",
+   "model": "Je veux jouer au parc. Je peux venir samedi.",
+   "checks": [
+    "I used je veux with a verb in the infinitive",
+    "I used je peux with a verb in the infinitive",
+    "I did not change the second verb",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "vouloir and pouvoir with an infinitive, and polite requests with voulez-vous and pouvez-vous",
+ "id": "french-a2-05"
+}

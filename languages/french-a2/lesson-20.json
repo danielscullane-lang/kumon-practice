@@ -1,0 +1,316 @@
+{
+ "id": "french-a2-20",
+ "title": "Revision 2: the past, routine and more",
+ "icon": "🏅",
+ "goal": "practise the past, daily routine, times, pronouns and some food all together",
+ "intro": "Hoo-hoo! Time to bring it all together. Take your time and use what you have learned in lessons 11 to 19.",
+ "teach": [
+  {
+   "heading": "Quick reminders",
+   "text": "**Avoir + past word**: j'ai mangé, j'ai fini, j'ai vendu, j'ai fait. **Être + past word** for aller, venir, arriver, partir, sortir, entrer, rester: je suis allée, il est parti. **Reflexive**: je me lève. **Pronouns** before the verb: je le vois. **Some**: du, de la, de l', des, and pas de.",
+   "table": {
+    "head": [
+     "Idea",
+     "Example"
+    ],
+    "rows": [
+     [
+      "avoir + -é, -i, -u",
+      "**J'ai mangé. Tu as fini. Il a vendu.**"
+     ],
+     [
+      "special past words",
+      "**fait, pris, vu, lu, écrit, bu**"
+     ],
+     [
+      "être + agreement",
+      "**Elle est arrivée. Ils sont partis.**"
+     ],
+     [
+      "time",
+      "**trois heures et demie, midi, minuit**"
+     ],
+     [
+      "pronoun",
+      "**Je la mange. Je ne les vois pas.**"
+     ],
+     [
+      "some / not any",
+      "**du pain, de l'eau, pas de lait**"
+     ]
+    ]
+   },
+   "tip": "If you are not sure, ask: is it a movement verb? Then être. Is it plural or a girl? Then agree."
+  },
+  {
+   "heading": "Watch out for",
+   "text": "1. **Special past words**: it is **j'ai fait**, not j'ai faire.\n2. **Être verbs** agree: **Zoé est allée**, **les garçons sont partis**.\n3. **Pas de**: after a negative, **du**, **de la** and **des** become **de**: **Je ne mange pas de pain.**\n4. **Pronouns** go before the verb: **Je les aime.**",
+   "tip": "Check each sentence once more before you move on."
+  }
+ ],
+ "words": [
+  {
+   "t": "j'ai fait",
+   "en": "I did, I made"
+  },
+  {
+   "t": "il est parti",
+   "en": "he left"
+  },
+  {
+   "t": "elle est arrivée",
+   "en": "she arrived"
+  },
+  {
+   "t": "je me lève",
+   "en": "I get up"
+  },
+  {
+   "t": "et demie",
+   "en": "half past"
+  },
+  {
+   "t": "je le vois",
+   "en": "I see it"
+  },
+  {
+   "t": "du pain",
+   "en": "some bread"
+  },
+  {
+   "t": "pas de lait",
+   "en": "no milk"
+  },
+  {
+   "t": "hier",
+   "en": "yesterday"
+  },
+  {
+   "t": "la semaine dernière",
+   "en": "last week"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which is correct? *I finished.*",
+   "opts": [
+    "J'ai fini.",
+    "Je suis fini.",
+    "J'ai finé.",
+    "Je finis hier."
+   ],
+   "a": 0,
+   "why": "Finir uses avoir and the past word fini."
+  },
+  {
+   "type": "match",
+   "q": "Match each verb to its past word.",
+   "pairs": [
+    [
+     "faire",
+     "fait"
+    ],
+    [
+     "prendre",
+     "pris"
+    ],
+    [
+     "voir",
+     "vu"
+    ],
+    [
+     "lire",
+     "lu"
+    ],
+    [
+     "écrire",
+     "écrit"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle est ___ à midi.* (arriver)",
+   "a": [
+    "arrivée"
+   ],
+   "why": "Arriver uses être, and elle is a girl: arrivée."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I get up at seven o'clock.*",
+   "words": [
+    "Je",
+    "me",
+    "lève",
+    "à",
+    "sept",
+    "heures"
+   ],
+   "extra": [
+    "lave"
+   ],
+   "why": "Je me lève à sept heures."
+  },
+  {
+   "type": "type",
+   "q": "Write 4:30 in French words. Start with Il est.",
+   "a": [
+    "il est quatre heures et demie",
+    "il est quatre heures trente"
+   ],
+   "why": "Half past is et demie."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ mange.* (the pizza, la pizza)",
+   "opts": [
+    "la",
+    "le",
+    "les",
+    "du"
+   ],
+   "a": 0,
+   "why": "Pizza is feminine, so la, and it goes before the verb."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu manges ___ pain?*",
+   "a": [
+    "du"
+   ],
+   "why": "Pain is masculine, so du."
+  },
+  {
+   "type": "sort",
+   "q": "Does each sentence use avoir or être?",
+   "groups": [
+    "avoir",
+    "être"
+   ],
+   "items": [
+    [
+     "j'ai lu",
+     0
+    ],
+    [
+     "je suis sorti",
+     1
+    ],
+    [
+     "nous avons pris",
+     0
+    ],
+    [
+     "elles sont parties",
+     1
+    ],
+    [
+     "il a fait",
+     0
+    ],
+    [
+     "tu es arrivée",
+     1
+    ]
+   ],
+   "why": "Sortir, partir and arriver are movement verbs and use être. The others use avoir."
+  },
+  {
+   "type": "read",
+   "passage": "Samedi dernier, Zoé est allée à la boulangerie à neuf heures et demie. Elle a acheté du pain et des croissants. Puis elle est arrivée à la maison et elle a lu un livre.\n(la boulangerie = the bakery, un croissant = a croissant, puis = then)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where did Zoé go?",
+     "opts": [
+      "to the bakery",
+      "to the library",
+      "to the park",
+      "to school"
+     ],
+     "a": 0,
+     "why": "Zoé est allée à la boulangerie."
+    },
+    {
+     "type": "choice",
+     "q": "At what time did she go?",
+     "opts": [
+      "9:30",
+      "9:15",
+      "8:30",
+      "10:30"
+     ],
+     "a": 0,
+     "why": "Neuf heures et demie is 9:30."
+    },
+    {
+     "type": "choice",
+     "q": "What did she do at home?",
+     "opts": [
+      "read a book",
+      "ate croissants",
+      "went out",
+      "wrote a letter"
+     ],
+     "a": 0,
+     "why": "Elle a lu un livre."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Yesterday I did my homework.*",
+   "a": [
+    "hier, j'ai fait mes devoirs",
+    "hier j'ai fait mes devoirs",
+    "j'ai fait mes devoirs hier"
+   ],
+   "why": "Hier, j'ai fait mes devoirs."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *We did not eat any bread.*",
+   "a": [
+    "nous n'avons pas mangé de pain"
+   ],
+   "why": "Nous n'avons pas mangé de pain. Du becomes de after pas."
+  },
+  {
+   "type": "choice",
+   "q": "What time is *Il est midi et demi*?",
+   "opts": [
+    "12:30",
+    "11:30",
+    "12:15",
+    "1:30"
+   ],
+   "a": 0,
+   "why": "Midi et demi is half past twelve."
+  },
+  {
+   "type": "type",
+   "q": "Write in French, as a boy: *Last week I went to Paris.*",
+   "a": [
+    "la semaine dernière, je suis allé à paris",
+    "la semaine dernière je suis allé à paris",
+    "je suis allé à paris la semaine dernière"
+   ],
+   "why": "Je suis allé à Paris la semaine dernière. A boy adds nothing."
+  },
+  {
+   "type": "write",
+   "q": "Write four short sentences about a day last week. Say what you did, where you went and what you ate or drank.",
+   "model": "Hier, je suis allée au parc. J'ai mangé du pain. J'ai bu de l'eau. J'ai lu un livre.",
+   "checks": [
+    "I used avoir or être correctly with the past word",
+    "I added an e or s after être when needed",
+    "I used du, de la, de l' or des for food",
+    "I used a time word such as hier or la semaine dernière",
+    "I used capital letters and full stops"
+   ]
+  }
+ ],
+ "recap": "revision of the passé composé, routine, times, object pronouns and the partitive"
+}

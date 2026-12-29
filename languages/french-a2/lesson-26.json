@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-26","title":"Asking the way","icon":"🧭",
+ "goal":"ask where a place is and read or write simple directions",
+ "intro":"Hoo! Are you lost? Don't worry. Today we learn to ask the way and to understand directions, so you can find the library or the station.",
+ "teach":[
+  {"heading":"Giving directions","text":"Directions use the **vous** command. Take the **vous** form of the verb and leave out vous. To a friend, use the **tu** form with no s on -er verbs and **va**.","table":{"head":["To an adult (vous)","To a friend (tu)"],"rows":[["**Tournez à gauche.**","**Tourne à gauche.**"],["**Allez tout droit.**","**Va tout droit.**"],["**Prenez la première rue.**","**Prends la première rue.**"],["**Continuez.**","**Continue.**"],["**Traversez la place.**","**Traverse la place.**"]]},"tip":"Gauche is left. Droite is right. Tout droit is straight on."},
+  {"heading":"Which street?","text":"Count the streets with **première** (first), **deuxième** (second) and **troisième** (third). Rue is feminine, so use la: **la deuxième rue**. Use **puis** (then) to join two steps.","table":{"head":["French","English"],"rows":[["**Prenez la deuxième rue à droite.**","Take the second street on the right."],["**Allez tout droit, puis tournez à gauche.**","Go straight on, then turn left."],["**La gare est près d'ici.**","The station is near here."],["**C'est loin?**","Is it far?"]]}},
+  {"heading":"Asking the way","text":"Start with **Pardon** or **Excusez-moi**. Then ask: **Où est la gare, s'il vous plaît?** The answer might be **C'est à gauche** or **C'est à côté du parc**.","tip":"Remember: à côté de + le becomes à côté du."}
+ ],
+ "words":[{"t":"Où est ...?","en":"Where is ...?"},{"t":"tournez","en":"turn"},{"t":"à gauche","en":"left"},{"t":"à droite","en":"right"},{"t":"tout droit","en":"straight on"},{"t":"prenez","en":"take"},{"t":"traversez","en":"cross"},{"t":"la première rue","en":"the first street"},{"t":"la deuxième rue","en":"the second street"},{"t":"puis","en":"then"},{"t":"près d'ici","en":"near here"},{"t":"loin","en":"far"}],
+ "activities":[
+  {"type":"choice","q":"What does *Tournez à gauche* mean?","opts":["Turn left.","Turn right.","Go straight on.","Cross the road."],"a":0,"why":"Gauche means left."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["à gauche","left"],["à droite","right"],["tout droit","straight on"],["traversez","cross"],["prenez","take"]]},
+  {"type":"type","q":"Fill the gap: *___ tout droit.* (Go, to an adult)","a":["allez"],"why":"The vous form of aller is allez."},
+  {"type":"type","q":"Fill the gap: *Tournez à ___.* (right)","a":["droite"],"why":"À droite means on the right."},
+  {"type":"order","q":"Build the sentence: *Take the first street on the left.*","words":["Prenez","la","première","rue","à","gauche"],"extra":["droite"],"why":"Prenez la première rue à gauche."},
+  {"type":"sort","q":"Do these directions change direction or keep going?","groups":["Change direction","Keep going"],"items":[["Tournez à gauche",0],["Allez tout droit",1],["Continuez",1],["Prenez la deuxième rue à droite",0],["Tournez à droite",0],["Continuez tout droit",1]],"why":"Tournez and prenez la rue mean you turn. Allez tout droit and continuez mean you keep going."},
+  {"type":"read","passage":"**Pardon, où est la bibliothèque, s'il vous plaît?**\nVous êtes devant l'école. Allez tout droit. Prenez la deuxième rue à gauche. La bibliothèque est à droite, à côté du parc. C'est près d'ici!\n**Merci beaucoup!**","items":[
+   {"type":"choice","q":"Which street do you take?","opts":["the second on the left","the first on the left","the second on the right","the first on the right"],"a":0,"why":"Prenez la deuxième rue à gauche."},
+   {"type":"choice","q":"What is the library next to?","opts":["the park","the school","the station","the cinema"],"a":0,"why":"À côté du parc."},
+   {"type":"type","q":"Fill the gap from the text: *Allez tout ___.*","a":["droit"],"why":"Allez tout droit means go straight on."}]},
+  {"type":"type","q":"Write in French (to an adult): *Turn right.*","a":["tournez à droite"],"why":"Tournez à droite."},
+  {"type":"type","q":"Write in French: *Where is the station, please?*","a":["où est la gare s'il vous plaît","s'il vous plaît où est la gare","où est la gare, s'il vous plaît"],"why":"Où est la gare, s'il vous plaît?"},
+  {"type":"order","q":"Build the sentence: *Go straight on, then turn right.*","words":["Allez","tout","droit","puis","tournez","à","droite"],"extra":["gauche"],"why":"Allez tout droit, puis tournez à droite."},
+  {"type":"choice","q":"Complete: *La piscine est ___ de l'école.*","opts":["à côté","à pied","en bus","tout droit"],"a":0,"why":"À côté de means next to (lesson 26 of A1)."},
+  {"type":"type","q":"Fill the gap: *Nous allons à Lyon ___ bus.*","a":["en"],"why":"By bus is en bus (A2 lesson 25)."},
+  {"type":"write","q":"Write three short directions from your school to a park or shop.","model":"Allez tout droit. Prenez la première rue à gauche. Le parc est à droite.","checks":["I used the vous command such as allez, tournez or prenez","I used à gauche, à droite or tout droit","I used la première rue or la deuxième rue correctly","I started each sentence with a capital letter"]}
+ ],
+ "recap":"asking where a place is and giving directions: tournez, allez tout droit, prenez la première rue"
+}

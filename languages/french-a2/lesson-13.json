@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-13","title":"Tricky past words","icon":"🧩",
+ "goal":"use the irregular past words fait, pris, eu, vu, dit, lu, écrit, bu and été",
+ "intro":"Hoo! Some very useful verbs have past words that break the pattern. The good news is that there are only a few, and you will use them all the time.",
+ "teach":[
+  {"heading":"Nine past words to learn","text":"These verbs still use **avoir**, but their past words are special. Learn each pair as a team.","table":{"head":["Verb","Past word"],"rows":[["**faire** (to do, make)","**fait**"],["**prendre** (to take)","**pris**"],["**avoir** (to have)","**eu**"],["**voir** (to see)","**vu**"],["**dire** (to say)","**dit**"],["**lire** (to read)","**lu**"],["**écrire** (to write)","**écrit**"],["**boire** (to drink)","**bu**"],["**être** (to be)","**été**"]]},"tip":"Eu sounds like the letter u. Do not add an e or an s. Je n'ai pas vu, not je n'ai pas vus."},
+  {"heading":"In sentences","text":"Put the past word after **avoir**, as always. Notice that even **être** uses **avoir** in the past.","table":{"head":["French","English"],"rows":[["**J'ai fait mes devoirs.**","I did my homework."],["**Il a pris le bus.**","He took the bus."],["**Nous avons vu un chat.**","We saw a cat."],["**Elle a lu un livre.**","She read a book."],["**J'ai écrit une lettre.**","I wrote a letter."],["**Il a été malade.**","He was ill."]]}}
+ ],
+ "words":[{"t":"fait","en":"done, made (faire)"},{"t":"pris","en":"taken (prendre)"},{"t":"eu","en":"had (avoir)"},{"t":"vu","en":"seen (voir)"},{"t":"dit","en":"said (dire)"},{"t":"lu","en":"read (lire)"},{"t":"écrit","en":"written (écrire)"},{"t":"bu","en":"drunk (boire)"},{"t":"été","en":"been (être)"},{"t":"les devoirs","en":"homework"},{"t":"une lettre","en":"a letter"},{"t":"un cadeau","en":"a present"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its past word.","pairs":[["faire","fait"],["prendre","pris"],["voir","vu"],["lire","lu"],["écrire","écrit"],["boire","bu"]]},
+  {"type":"choice","q":"Which is correct? *I did my homework.*","opts":["J'ai fait mes devoirs.","J'ai faire mes devoirs.","J'ai faisé mes devoirs.","J'ai fais mes devoirs."],"a":0,"why":"The past word of faire is fait."},
+  {"type":"type","q":"Fill the gap with the past word: *Il a ___ le bus.* (prendre)","a":["pris"],"why":"Prendre becomes pris."},
+  {"type":"type","q":"Fill the gap with the past word: *Nous avons ___ un chat.* (voir)","a":["vu"],"why":"Voir becomes vu."},
+  {"type":"type","q":"Fill the gap with the past word: *Tu as ___ une lettre.* (écrire)","a":["écrit","ecrit"],"why":"Écrire becomes écrit."},
+  {"type":"sort","q":"Which past words follow the regular pattern and which are special?","groups":["Regular","Special"],"items":[["mangé",0],["fini",0],["vendu",0],["fait",1],["pris",1],["écrit",1]],"why":"Fait, pris and écrit are special. Mangé, fini and vendu follow the -é, -i, -u pattern."},
+  {"type":"order","q":"Build the sentence: *She read a book.*","words":["Elle","a","lu","un","livre"],"extra":["lue"],"why":"Elle a lu un livre. Lire becomes lu."},
+  {"type":"read","passage":"Hier, j'ai fait mes devoirs. Puis j'ai lu un livre. Mon frère a écrit une lettre à Mamie. Nous avons pris un goûter et nous avons bu un jus d'orange.\n(puis = then, un goûter = an after-school snack, Mamie = Granny)","items":[
+   {"type":"choice","q":"What did the writer read?","opts":["a book","a letter","a comic","a menu"],"a":0,"why":"J'ai lu un livre."},
+   {"type":"choice","q":"Who wrote a letter?","opts":["the brother","the writer","Mamie","Papa"],"a":0,"why":"Mon frère a écrit une lettre."},
+   {"type":"type","q":"What did they drink? Write one word for the fruit.","a":["orange","jus d'orange","un jus d'orange"],"why":"Nous avons bu un jus d'orange."}]},
+  {"type":"choice","q":"Fill the gap: *Elle a ___ bonjour.* (dire)","opts":["dit","dité","dis","dire"],"a":0,"why":"Dire becomes dit."},
+  {"type":"type","q":"Write in French: *I saw a dog.*","a":["j'ai vu un chien"],"why":"J'ai vu un chien."},
+  {"type":"type","q":"Write in French: *He was ill.*","a":["il a été malade"],"why":"Il a été malade. Être uses avoir in the past."},
+  {"type":"order","q":"Build the sentence: *We did not take the bus.*","words":["Nous","n'avons","pas","pris","le","bus"],"extra":["prendre"],"why":"Nous n'avons pas pris le bus."},
+  {"type":"type","q":"Write in French: *They had a present.*","a":["ils ont eu un cadeau","elles ont eu un cadeau"],"why":"Ils ont eu un cadeau. Avoir becomes eu."},
+  {"type":"write","q":"Write three sentences about yesterday. Use fait, pris, lu, vu, bu or écrit.","model":"Hier, j'ai fait mes devoirs. J'ai lu un livre. J'ai bu du lait.","checks":["I used j'ai or il a before the past word","I used a special past word correctly","I spelled écrit and été with their accents or letters correctly","I used capital letters and full stops"]}
+ ],
+ "recap":"the special past words fait, pris, eu, vu, dit, lu, écrit, bu and été"
+}

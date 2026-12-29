@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-19","title":"Some food: du, de la, des","icon":"🥖",
+ "goal":"say some bread, some water and some vegetables with du, de la, de l' and des, and say pas de",
+ "intro":"Hoo! In French you cannot just say 'I eat bread'. You need a little word for 'some'. Today we learn which one.",
+ "teach":[
+  {"heading":"Du, de la, de l', des","text":"To say 'some' of something you eat or drink, use the partitive: **du** (masculine), **de la** (feminine), **de l'** (before a vowel sound), **des** (plural).","table":{"head":["Word","Example"],"rows":[["**du**","**Je mange du pain.** (some bread)"],["**de la**","**Je mange de la soupe.** (some soup)"],["**de l'**","**Je bois de l'eau.** (some water)"],["**des**","**Je mange des légumes.** (some vegetables)"]]},"tip":"After aimer and adorer, use le, la, les instead: j'aime le pain, j'adore les pommes."},
+  {"heading":"Not any: pas de","text":"In the negative, du, de la, de l' and des all become **de** (or **d'** before a vowel). Then there is no little word left.","table":{"head":["French","English"],"rows":[["**Je ne mange pas de pain.**","I do not eat bread."],["**Il ne boit pas d'eau.**","He does not drink water."],["**Nous n'avons pas de lait.**","We do not have any milk."]]}}
+ ],
+ "words":[{"t":"du pain","en":"some bread"},{"t":"du fromage","en":"some cheese"},{"t":"du lait","en":"some milk"},{"t":"de la soupe","en":"some soup"},{"t":"de la viande","en":"some meat"},{"t":"de l'eau","en":"some water"},{"t":"des légumes","en":"some vegetables"},{"t":"des pâtes","en":"some pasta"},{"t":"boire","en":"to drink"},{"t":"je bois","en":"I drink"},{"t":"pas de","en":"no, not any"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Je mange ___ pain.*","opts":["du","de la","des","de l'"],"a":0,"why":"Pain is masculine, so du."},
+  {"type":"choice","q":"Complete: *Il boit ___ eau.*","opts":["de l'","du","de la","des"],"a":0,"why":"Eau starts with a vowel, so de l'."},
+  {"type":"sort","q":"Which little word goes with each food?","groups":["du","de la","des"],"items":[["pain",0],["soupe",1],["pâtes",2],["fromage",0],["salade",1],["légumes",2],["lait",0],["viande",1]],"why":"Masculine foods take du, feminine foods take de la and plural foods take des."},
+  {"type":"type","q":"Fill the gap: *Nous mangeons ___ soupe.*","a":["de la"],"why":"Soupe is feminine, so de la."},
+  {"type":"type","q":"Fill the gap: *Je ne mange pas ___ viande.*","a":["de"],"why":"In the negative, de la becomes de."},
+  {"type":"type","q":"Fill the gap: *Il ne boit pas ___ eau.*","a":["d'","d"],"why":"De becomes d' before a vowel: pas d'eau."},
+  {"type":"order","q":"Build the sentence: *I eat some cheese.*","words":["Je","mange","du","fromage"],"extra":["de la"],"why":"Fromage is masculine: du fromage."},
+  {"type":"read","passage":"Au petit déjeuner, je mange du pain et du fromage. Je bois du lait. Ma sœur ne mange pas de pain. Elle mange des céréales et elle boit de l'eau.\n(le petit déjeuner = breakfast, les céréales = cereal)","items":[
+   {"type":"type","q":"What does the writer drink? Write one French word.","a":["lait","du lait"],"why":"Je bois du lait."},
+   {"type":"choice","q":"What does the sister NOT eat?","opts":["bread","cheese","cereal","meat"],"a":0,"why":"Ma sœur ne mange pas de pain."},
+   {"type":"choice","q":"What does the sister drink?","opts":["water","milk","orange juice","tea"],"a":0,"why":"Elle boit de l'eau."}]},
+  {"type":"choice","q":"Which is correct? *I do not eat any cheese.*","opts":["Je ne mange pas de fromage.","Je ne mange pas du fromage.","Je ne mange pas des fromage.","Je mange pas de fromage."],"a":0,"why":"After pas, du becomes de."},
+  {"type":"type","q":"Write in French: *I eat some soup.*","a":["je mange de la soupe"],"why":"Je mange de la soupe."},
+  {"type":"type","q":"Write in French: *She drinks some water.*","a":["elle boit de l'eau"],"why":"Elle boit de l'eau."},
+  {"type":"type","q":"Write in French: *We do not eat any bread.*","a":["nous ne mangeons pas de pain"],"why":"Nous ne mangeons pas de pain. Mangeons keeps its e."},
+  {"type":"order","q":"Build the sentence: *They eat some vegetables.*","words":["Ils","mangent","des","légumes"],"extra":["du"],"why":"Légumes is plural, so des."},
+  {"type":"write","q":"Write three sentences about what you eat or drink for breakfast or lunch. Use du, de la, de l' or des, and one pas de.","model":"Je mange du pain. Je bois de l'eau. Je ne mange pas de viande.","checks":["I used du, de la, de l' or des correctly","I used pas de in the negative","The little word matches the food","I used capital letters and full stops"]}
+ ],
+ "recap":"the partitive du, de la, de l' and des for some, and pas de in the negative"
+}

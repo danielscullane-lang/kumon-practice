@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-21","title":"Quantities and shopping","icon":"🛒",
+ "goal":"say how much of something you want and read and write prices in euros",
+ "intro":"Hoo hoo! Let's go shopping today. We will learn how to ask for a kilo, a bottle or a little bit of something, and how to say the price.",
+ "teach":[
+  {"heading":"How much? Words with de","text":"To say a quantity, put **de** after the quantity word. There is no **du**, **de la** or **des** after it. Before a vowel, **de** becomes **d'**.","table":{"head":["French","English"],"rows":[["**un kilo de pommes**","a kilo of apples"],["**un litre de lait**","a litre of milk"],["**une bouteille d'eau**","a bottle of water"],["**un paquet de pâtes**","a packet of pasta"]]},"tip":"After a quantity, no du or des. Say un kilo de pommes, not un kilo des pommes."},
+  {"heading":"A lot, a little, enough","text":"These little phrases work the same way: **de** (or **d'**) comes next. Remember **du pain** from lesson 19, but **beaucoup de pain**.","table":{"head":["French","English"],"rows":[["**beaucoup de**","a lot of, many"],["**un peu de**","a little of"],["**assez de**","enough of"],["**trop de**","too much, too many"],["**Je n'ai pas assez d'argent.**","I do not have enough money."]]}},
+  {"heading":"Prices in euros","text":"Ask: **Combien ça coûte?** (How much is it?). Answer with **Ça coûte** and the price. In French, a comma separates the euros and the cents: **2,50 €** is **deux euros cinquante**.","table":{"head":["Written","In words"],"rows":[["**1 €**","**un euro**"],["**3 €**","**trois euros**"],["**2,50 €**","**deux euros cinquante**"]]},"tip":"Euros has an s from two euros upwards."}
+ ],
+ "words":[{"t":"un kilo de","en":"a kilo of"},{"t":"un litre de","en":"a litre of"},{"t":"une bouteille de","en":"a bottle of"},{"t":"un paquet de","en":"a packet of"},{"t":"beaucoup de","en":"a lot of, many"},{"t":"un peu de","en":"a little of"},{"t":"assez de","en":"enough of"},{"t":"trop de","en":"too much, too many"},{"t":"Combien ça coûte?","en":"How much is it?"},{"t":"un euro","en":"one euro"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Je voudrais une bouteille ___ eau.*","opts":["d'","de","du","des"],"a":0,"why":"After a quantity we use de, and de becomes d' before a vowel: une bouteille d'eau."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["beaucoup de","a lot of"],["un peu de","a little of"],["assez de","enough of"],["un paquet de","a packet of"],["une bouteille de","a bottle of"]]},
+  {"type":"type","q":"Fill the gap: *Je voudrais un kilo ___ pommes.*","a":["de"],"why":"Un kilo de pommes. After a quantity we use de."},
+  {"type":"order","q":"Build the sentence: *I would like a litre of milk.*","words":["Je","voudrais","un","litre","de","lait"],"extra":["du"],"why":"Je voudrais un litre de lait. No du after un litre."},
+  {"type":"sort","q":"Does the word after the quantity need de or d'?","groups":["de","d'"],"items":[["pommes",0],["eau",1],["pâtes",0],["œufs",1],["amis",1],["lait",0]],"why":"Use d' before a vowel sound (eau, œufs, amis) and de before a consonant."},
+  {"type":"read","passage":"**Au marché.** Marie achète un kilo de pommes et une bouteille d'eau. Les pommes coûtent deux euros. L'eau coûte un euro cinquante. Marie a assez d'argent. Elle dit: Merci, au revoir!\n(au marché = at the market, achète = buys, l'argent = money)","items":[
+   {"type":"choice","q":"What does Marie buy?","opts":["apples and water","bread and milk","pasta and eggs","apples and milk"],"a":0,"why":"Un kilo de pommes et une bouteille d'eau."},
+   {"type":"choice","q":"How much does the water cost?","opts":["1,50 €","2 €","1 €","2,50 €"],"a":0,"why":"L'eau coûte un euro cinquante, which is 1,50 €."},
+   {"type":"choice","q":"Does Marie have enough money?","opts":["yes","no","only a little","we do not know"],"a":0,"why":"Marie a assez d'argent."}]},
+  {"type":"type","q":"Write in French: *How much is it?* (use ça coûte)","a":["combien ça coûte","ça coûte combien","combien est-ce que ça coûte"],"why":"Combien ça coûte? is the usual way to ask the price."},
+  {"type":"type","q":"Write the price in French words: *3 €*","a":["trois euros","3 euros"],"why":"3 € is trois euros. Euros takes an s."},
+  {"type":"choice","q":"Complete: *Je mange beaucoup ___ pain.*","opts":["de","du","des","de la"],"a":0,"why":"After beaucoup we use de only: beaucoup de pain, not beaucoup du pain."},
+  {"type":"type","q":"Fill the gap: *Il y a beaucoup ___ enfants au parc.*","a":["d'"],"why":"Enfants starts with a vowel, so de becomes d': beaucoup d'enfants."},
+  {"type":"order","q":"Build the sentence: *I do not have enough apples.*","words":["Je","n'ai","pas","assez","de","pommes"],"extra":["des"],"why":"Je n'ai pas assez de pommes. Ne ... pas goes round the verb."},
+  {"type":"write","q":"Write two sentences. Say what you would like to buy and how much it costs.","model":"Je voudrais un kilo de pommes. Ça coûte trois euros.","checks":["I used a quantity word such as un kilo de or une bouteille de","I wrote de or d' after it, not du or des","I wrote the price in words or with the euro sign","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"quantity words with de (un kilo de, beaucoup de, un peu de, assez de), and prices in euros"
+}

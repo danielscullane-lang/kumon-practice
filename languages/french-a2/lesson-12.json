@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-12","title":"Yesterday with -ir and -re verbs","icon":"🕰️",
+ "goal":"make the past word for -ir and -re verbs: fini, choisi, vendu, attendu",
+ "intro":"Hoo! Not every verb ends in -er. Today we meet the past words for -ir and -re verbs. The patterns are easy.",
+ "teach":[
+  {"heading":"-ir verbs end in -i","text":"For regular **-ir** verbs, take off **-ir** and add **-i**. Use **avoir** first, just like last time.","table":{"head":["Verb","Past"],"rows":[["**finir** (to finish)","**j'ai fini**"],["**choisir** (to choose)","**tu as choisi**"],["**réussir** (to succeed)","**il a réussi**"],["**dormir** (to sleep)","**nous avons dormi**"]]},"tip":"Dormir is not a regular -ir verb in the present, but its past word dormi still follows the -i pattern."},
+  {"heading":"-re verbs end in -u","text":"For regular **-re** verbs, take off **-re** and add **-u**.","table":{"head":["Verb","Past"],"rows":[["**vendre** (to sell)","**j'ai vendu**"],["**attendre** (to wait for)","**elle a attendu**"],["**répondre** (to answer)","**ils ont répondu**"],["**perdre** (to lose)","**vous avez perdu**"]]},"tip":"-er gives -é, -ir gives -i, -re gives -u. Say it as a little song."}
+ ],
+ "words":[{"t":"finir","en":"to finish"},{"t":"choisir","en":"to choose"},{"t":"réussir","en":"to succeed, to pass"},{"t":"dormir","en":"to sleep"},{"t":"vendre","en":"to sell"},{"t":"attendre","en":"to wait for"},{"t":"répondre","en":"to answer"},{"t":"perdre","en":"to lose"},{"t":"j'ai fini","en":"I finished"},{"t":"il a vendu","en":"he sold"},{"t":"elle a attendu","en":"she waited"},{"t":"nous avons perdu","en":"we lost"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its past word.","pairs":[["finir","fini"],["choisir","choisi"],["vendre","vendu"],["attendre","attendu"],["perdre","perdu"]]},
+  {"type":"choice","q":"Which is correct? *I finished my drawing.*","opts":["J'ai fini mon dessin.","J'ai finu mon dessin.","J'ai finé mon dessin.","Je fini mon dessin."],"a":0,"why":"Finir is an -ir verb, so the past word is fini."},
+  {"type":"type","q":"Fill the gap with the past word: *Il a ___ son vélo.* (vendre)","a":["vendu"],"why":"Vendre becomes vendu."},
+  {"type":"type","q":"Fill the gap with the past word: *Tu as ___ un livre.* (choisir)","a":["choisi"],"why":"Choisir becomes choisi."},
+  {"type":"sort","q":"Which ending does each past word have?","groups":["-é","-i","-u"],"items":[["mangé",0],["fini",1],["vendu",2],["joué",0],["choisi",1],["attendu",2]],"why":"-er verbs end in -é, -ir verbs in -i and -re verbs in -u."},
+  {"type":"order","q":"Build the sentence: *We waited for Mum.*","words":["Nous","avons","attendu","Maman"],"extra":["attendé"],"why":"Nous avons attendu Maman. Attendre becomes attendu."},
+  {"type":"read","passage":"Hier, Papa a vendu son vieux vélo. Un garçon a choisi le vélo bleu. J'ai attendu avec Papa. Papa a répondu au garçon. Nous avons fini à midi!\n(vieux = old, un garçon = a boy, à midi = at midday)","items":[
+   {"type":"choice","q":"What did Papa sell?","opts":["his old bike","his car","his book","his house"],"a":0,"why":"Papa a vendu son vieux vélo."},
+   {"type":"type","q":"What colour bike did the boy choose? Write it in French.","a":["bleu","le vélo bleu"],"why":"Un garçon a choisi le vélo bleu."},
+   {"type":"choice","q":"When did they finish?","opts":["at midday","at six o'clock","at midnight","at breakfast"],"a":0,"why":"Nous avons fini à midi."}]},
+  {"type":"type","q":"Fill the gap: *Nous ___ perdu le ballon.* (avoir)","a":["avons"],"why":"Nous goes with avons."},
+  {"type":"choice","q":"Which means *She did not answer*?","opts":["Elle n'a pas répondu.","Elle n'a pas répondé.","Elle ne répondu pas.","Elle a pas répondu."],"a":0,"why":"Ne and pas go round avoir, and répondre gives répondu."},
+  {"type":"type","q":"Write in French: *I finished.*","a":["j'ai fini"],"why":"J'ai fini."},
+  {"type":"type","q":"Write in French: *They sold the bike.*","a":["ils ont vendu le vélo","elles ont vendu le vélo"],"why":"Ils ont vendu le vélo."},
+  {"type":"order","q":"Build the sentence: *You did not choose the red pencil.*","words":["Tu","n'as","pas","choisi","le","crayon","rouge"],"extra":["choisu"],"why":"Tu n'as pas choisi le crayon rouge."},
+  {"type":"write","q":"Write three sentences about something you finished, chose or sold or lost. Use j'ai fini, j'ai choisi, j'ai vendu or j'ai perdu.","model":"J'ai fini mes devoirs. J'ai choisi un livre. Je n'ai pas perdu mon crayon.","checks":["I used j'ai or je n'ai pas","My past words end in -i or -u","I did not change the past word","I used capital letters and full stops"]}
+ ],
+ "recap":"past words for regular -ir verbs (fini, choisi) and -re verbs (vendu, attendu) with avoir"
+}

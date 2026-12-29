@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-25","title":"Transport and tickets","icon":"🚆",
+ "goal":"say how you travel, buy a ticket and read a simple timetable",
+ "intro":"Hoo hoo! All aboard! Today we learn how to say how you travel, ask for a ticket and read a train timetable.",
+ "teach":[
+  {"heading":"How do you travel?","text":"For most transport, use **en**: **en train**, **en bus**, **en voiture**, **en avion**. For feet and bikes, use **à**: **à pied**, **à vélo**.","table":{"head":["French","English"],"rows":[["**Je vais à l'école à pied.**","I go to school on foot."],["**Nous allons à Paris en train.**","We go to Paris by train."],["**Il va au parc à vélo.**","He goes to the park by bike."],["**Elles vont à la gare en bus.**","They go to the station by bus."]]},"tip":"En for things you sit in, à for pied and vélo."},
+  {"heading":"Buying a ticket","text":"At the station, say **Un billet pour Lyon, s'il vous plaît.** A one-way ticket is **un aller simple**. A return ticket is **un aller-retour**. To ask the time, say **À quelle heure part le train?**","table":{"head":["French","English"],"rows":[["**un billet pour Lyon**","a ticket to Lyon"],["**un aller simple**","a single ticket"],["**un aller-retour**","a return ticket"],["**le quai**","the platform"],["**Le train part à 14 h 15.**","The train leaves at 14.15."]]}},
+  {"heading":"Timetables","text":"Timetables often use the 24-hour clock, so **14 h 15** is quarter past two in the afternoon. **Départ** is leaving. **Arrivée** is arriving. **Un horaire** is a timetable.","tip":"For times after midday, take away 12: 17 h is 5 o'clock in the afternoon."}
+ ],
+ "words":[{"t":"en train","en":"by train"},{"t":"en bus","en":"by bus"},{"t":"en voiture","en":"by car"},{"t":"à pied","en":"on foot"},{"t":"à vélo","en":"by bike"},{"t":"un billet","en":"a ticket"},{"t":"un aller simple","en":"a single ticket"},{"t":"un aller-retour","en":"a return ticket"},{"t":"le quai","en":"the platform"},{"t":"le départ","en":"departure"},{"t":"l'arrivée","en":"arrival"}],
+ "activities":[
+  {"type":"choice","q":"How do you say *on foot*?","opts":["à pied","en pied","en train","à vélo"],"a":0,"why":"On foot is à pied."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["un billet","a ticket"],["un aller simple","a single ticket"],["un aller-retour","a return ticket"],["le quai","the platform"],["la gare","the station"]]},
+  {"type":"type","q":"Fill the gap: *Nous allons à Paris ___ train.*","a":["en"],"why":"By train is en train."},
+  {"type":"type","q":"Fill the gap: *Je vais à l'école ___ pied.*","a":["à"],"why":"On foot is à pied."},
+  {"type":"sort","q":"Does it go with en or with à?","groups":["en","à"],"items":[["train",0],["bus",0],["voiture",0],["pied",1],["vélo",1],["avion",0]],"why":"Use à for pied and vélo, and en for the others."},
+  {"type":"order","q":"Build the sentence: *I would like a ticket for Lyon.*","words":["Je","voudrais","un","billet","pour","Lyon"],"extra":["aller"],"why":"Je voudrais un billet pour Lyon."},
+  {"type":"read","passage":"**Horaires, Paris et Lyon**\nTrain 1: départ 8 h 15, arrivée 10 h 45\nTrain 2: départ 12 h 30, arrivée 15 h 00\nTrain 3: départ 17 h 10, arrivée 19 h 40\n(un horaire = a timetable, départ = leaving, arrivée = arriving)","items":[
+   {"type":"choice","q":"When does train 2 leave?","opts":["12 h 30","8 h 15","15 h 00","17 h 10"],"a":0,"why":"Train 2: départ 12 h 30."},
+   {"type":"choice","q":"Which train arrives at 10 h 45?","opts":["train 1","train 2","train 3","none of them"],"a":0,"why":"Train 1: arrivée 10 h 45."},
+   {"type":"choice","q":"When does train 3 arrive?","opts":["19 h 40","17 h 10","15 h 00","10 h 45"],"a":0,"why":"Train 3: arrivée 19 h 40, which is twenty to eight in the evening."}]},
+  {"type":"type","q":"Write in French: *I go to school by bike.*","a":["je vais à l'école à vélo"],"why":"Je vais à l'école à vélo."},
+  {"type":"type","q":"Write in French: *We go to Lyon by train.*","a":["nous allons à lyon en train"],"why":"Nous allons à Lyon en train."},
+  {"type":"order","q":"Build the question: *What time does the train leave?*","words":["À","quelle","heure","part","le","train"],"extra":["arrive"],"alt":[["À","quelle","heure","le","train","part"]],"why":"À quelle heure part le train?"},
+  {"type":"choice","q":"Complete: *Elle va ___ gare.*","opts":["à la","au","aux","à l'"],"a":0,"why":"Gare is feminine, so à la gare (lesson 27 of A1)."},
+  {"type":"type","q":"Fill the gap: *Un billet aller-___ pour Paris, s'il vous plaît.* (return)","a":["retour"],"why":"Un aller-retour is a return ticket."},
+  {"type":"write","q":"Write two sentences about how you travel to school and to the shops.","model":"Je vais à l'école à pied. Nous allons aux magasins en voiture.","checks":["I used je vais or nous allons","I used en or à correctly with the transport","I used au, à la, à l' or aux correctly","I started with a capital letter and finished with a full stop"]}
+ ],
+ "recap":"transport with en and à, buying a ticket, and reading a timetable"
+}

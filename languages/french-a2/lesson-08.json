@@ -1,0 +1,353 @@
+{
+ "title": "Nous, vous and on",
+ "icon": "👭",
+ "goal": "write about a group using nous, vous and on",
+ "intro": "Hoo! Talking about yourself is easy. Today you learn to talk about a group, such as you and your friends, or your whole class.",
+ "teach": [
+  {
+   "heading": "Nous and vous",
+   "text": "For **-er** verbs, **nous** ends in **-ons** and **vous** ends in **-ez**. Use **vous** for more than one person, or for one adult you do not know well.",
+   "table": {
+    "head": [
+     "Who",
+     "danser (to dance)",
+     "travailler (to work)"
+    ],
+    "rows": [
+     [
+      "nous",
+      "**nous dansons**",
+      "**nous travaillons**"
+     ],
+     [
+      "vous",
+      "**vous dansez**",
+      "**vous travaillez**"
+     ],
+     [
+      "ils / elles",
+      "**ils dansent**",
+      "**ils travaillent**"
+     ]
+    ]
+   },
+   "tip": "Nous = -ons. Vous = -ez. Both are easy to spot."
+  },
+  {
+   "heading": "Watch manger",
+   "text": "A spelling trap! With **nous**, **manger** keeps its **e** so the g stays soft: **nous mangeons**. All other forms are normal: **je mange**, **vous mangez**, **ils mangent**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Nous mangeons au restaurant.**",
+      "We eat at the restaurant."
+     ],
+     [
+      "**Vous mangez une pizza.**",
+      "You (pl.) eat a pizza."
+     ],
+     [
+      "**Ils mangent du pain.**",
+      "They eat bread."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "On means we",
+   "text": "In everyday French, **on** is a very common way to say we. It uses the **il / elle** form of the verb: **on joue**, **on danse**, **on mange**. **On** is usually less formal than **nous**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**On joue au parc.**",
+      "We play in the park."
+     ],
+     [
+      "**On danse le vendredi.**",
+      "We dance on Fridays."
+     ],
+     [
+      "**On travaille bien.**",
+      "We work well."
+     ]
+    ]
+   },
+   "tip": "Same meaning, different verb: nous dansons, on danse."
+  }
+ ],
+ "words": [
+  {
+   "t": "nous dansons",
+   "en": "we dance"
+  },
+  {
+   "t": "vous dansez",
+   "en": "you dance"
+  },
+  {
+   "t": "on danse",
+   "en": "we dance"
+  },
+  {
+   "t": "nous mangeons",
+   "en": "we eat"
+  },
+  {
+   "t": "on mange",
+   "en": "we eat"
+  },
+  {
+   "t": "nous travaillons",
+   "en": "we work"
+  },
+  {
+   "t": "vous travaillez",
+   "en": "you work"
+  },
+  {
+   "t": "on joue",
+   "en": "we play"
+  },
+  {
+   "t": "travailler",
+   "en": "to work"
+  },
+  {
+   "t": "danser",
+   "en": "to dance"
+  },
+  {
+   "t": "manger",
+   "en": "to eat"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Nous ___ au parc.*",
+   "opts": [
+    "jouons",
+    "jouez",
+    "joue",
+    "jouent"
+   ],
+   "a": 0,
+   "why": "Nous goes with -ons: jouons."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of danser.",
+   "pairs": [
+    [
+     "nous",
+     "dansons"
+    ],
+    [
+     "vous",
+     "dansez"
+    ],
+    [
+     "on",
+     "danse"
+    ],
+    [
+     "ils",
+     "dansent"
+    ],
+    [
+     "tu",
+     "danses"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Vous ___ bien.* (travailler)",
+   "a": [
+    "travaillez"
+   ],
+   "why": "Vous goes with -ez: travaillez."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ une pizza.* (manger)",
+   "a": [
+    "mangeons"
+   ],
+   "why": "Nous keeps the e: mangeons."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *On ___ au football.* (jouer)",
+   "a": [
+    "joue"
+   ],
+   "why": "On uses the il form: on joue."
+  },
+  {
+   "type": "sort",
+   "q": "Which person goes with each verb form?",
+   "groups": [
+    "nous",
+    "vous",
+    "on"
+   ],
+   "items": [
+    [
+     "mangeons",
+     0
+    ],
+    [
+     "dansons",
+     0
+    ],
+    [
+     "mangez",
+     1
+    ],
+    [
+     "travaillez",
+     1
+    ],
+    [
+     "joue",
+     2
+    ],
+    [
+     "danse",
+     2
+    ]
+   ],
+   "why": "-ons goes with nous, -ez with vous, and -e with on."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We eat at the restaurant.*",
+   "words": [
+    "Nous",
+    "mangeons",
+    "au",
+    "restaurant"
+   ],
+   "why": "Nous mangeons au restaurant.",
+   "extra": [
+    "mange"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We play in the park.*",
+   "words": [
+    "On",
+    "joue",
+    "au",
+    "parc"
+   ],
+   "why": "On joue au parc.",
+   "extra": [
+    "jouons"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Notre classe. Nous sommes vingt élèves. Nous travaillons beaucoup. Le vendredi, on joue au football et on danse. Notre maîtresse est gentille.\n(notre = our, vingt = twenty, un élève = a pupil, beaucoup = a lot, la maîtresse = the teacher)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How many pupils are in the class?",
+     "opts": [
+      "twenty",
+      "ten",
+      "twelve",
+      "thirty"
+     ],
+     "a": 0,
+     "why": "Nous sommes vingt élèves."
+    },
+    {
+     "type": "choice",
+     "q": "What do they do on Friday?",
+     "opts": [
+      "play football and dance",
+      "work a lot",
+      "eat pizza",
+      "watch a film"
+     ],
+     "a": 0,
+     "why": "Le vendredi, on joue au football et on danse."
+    },
+    {
+     "type": "type",
+     "q": "Which day do they play football? Write it in French.",
+     "a": [
+      "vendredi",
+      "le vendredi"
+     ],
+     "why": "Le vendredi, on joue au football."
+    },
+    {
+     "type": "choice",
+     "q": "What is the teacher like?",
+     "opts": [
+      "kind",
+      "strict",
+      "tired",
+      "funny"
+     ],
+     "a": 0,
+     "why": "Notre maîtresse est gentille."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *We dance.*",
+   "a": [
+    "nous dansons",
+    "on danse"
+   ],
+   "why": "Nous dansons or on danse."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Nous ___ le français.* (to learn)",
+   "opts": [
+    "apprenons",
+    "apprennent",
+    "apprends",
+    "apprend"
+   ],
+   "a": 0,
+   "why": "Revision of lesson 3: nous apprenons."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ce soir, on ___ regarder un film.* (aller)",
+   "a": [
+    "va"
+   ],
+   "why": "Revision of lesson 7: on goes with va."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences about what you and your friends do. Use nous and on.",
+   "model": "Nous jouons au parc. On mange un gâteau.",
+   "checks": [
+    "I used nous with -ons",
+    "I used on with the il form",
+    "I wrote a place or a thing to complete each idea",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "nous (-ons), vous (-ez) and on (the il form) with -er verbs, and nous mangeons",
+ "id": "french-a2-08"
+}

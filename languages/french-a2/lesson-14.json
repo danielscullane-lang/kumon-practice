@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-14","title":"Yesterday with être: going and coming","icon":"🚪",
+ "goal":"use être with verbs like aller, arriver and partir, and make the past word agree",
+ "intro":"Hoo! A small group of verbs about movement use être instead of avoir. And their past word changes to match who did it.",
+ "teach":[
+  {"heading":"Seven verbs that use être","text":"These verbs are about going, coming and staying: **aller** (allé), **venir** (venu), **arriver** (arrivé), **partir** (parti), **sortir** (sorti), **entrer** (entré), **rester** (resté). Use **être** (suis, es, est, sommes, êtes, sont) and then the past word.","table":{"head":["Who","aller (past)"],"rows":[["je","**je suis allé** (boy) / **allée** (girl)"],["tu","**tu es allé** / **allée**"],["il","**il est allé**"],["elle","**elle est allée**"],["nous","**nous sommes allés** / **allées**"],["ils / elles","**ils sont allés**, **elles sont allées**"]]}},
+  {"heading":"The past word agrees","text":"With **être**, the past word matches the person, like an adjective. Add **-e** for a girl or woman, **-s** for more than one, and **-es** for more than one girl. Negative goes round **être**: **Je ne suis pas allée au parc.**","table":{"head":["French","English"],"rows":[["**Tom est arrivé.**","Tom arrived."],["**Zoé est arrivée.**","Zoé arrived."],["**Ils sont restés.**","They stayed."],["**Elles sont parties.**","They (girls) left."]]},"tip":"A girl writing about herself adds an e: je suis allée. A boy does not: je suis allé."}
+ ],
+ "words":[{"t":"aller → allé","en":"to go, went"},{"t":"venir → venu","en":"to come, came"},{"t":"arriver → arrivé","en":"to arrive, arrived"},{"t":"partir → parti","en":"to leave, left"},{"t":"sortir → sorti","en":"to go out, went out"},{"t":"entrer → entré","en":"to enter, entered"},{"t":"rester → resté","en":"to stay, stayed"},{"t":"je suis allé(e)","en":"I went"},{"t":"elle est arrivée","en":"she arrived"},{"t":"ils sont partis","en":"they left"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its past word.","pairs":[["aller","allé"],["arriver","arrivé"],["partir","parti"],["sortir","sorti"],["rester","resté"]]},
+  {"type":"choice","q":"Which helper verb does *aller* use in the past?","opts":["être","avoir","faire","aller"],"a":0,"why":"Aller, venir, arriver, partir, sortir, entrer and rester use être."},
+  {"type":"type","q":"Fill the gap: *Elle est ___ au parc.* (aller)","a":["allée"],"hint":"Elle is a girl, so add an e.","why":"Elle is a girl, so allée."},
+  {"type":"type","q":"Fill the gap: *Tom est ___ à la maison.* (rester)","a":["resté"],"why":"Tom is a boy, so no extra letter: resté."},
+  {"type":"sort","q":"Does each sentence use avoir or être?","groups":["avoir","être"],"items":[["il a fini",0],["il est parti",1],["elle est arrivée",1],["nous avons joué",0],["ils sont sortis",1],["j'ai vu",0]],"why":"Movement verbs like partir, arriver and sortir use être. Most others use avoir."},
+  {"type":"type","q":"Fill the gap: *Mes amis sont ___.* (arriver, more than one boy)","a":["arrivés"],"why":"More than one person adds -s: arrivés."},
+  {"type":"order","q":"Build the sentence: *Zoé arrived at school.*","words":["Zoé","est","arrivée","à","l'école"],"extra":["a"],"why":"Zoé est arrivée à l'école. Zoé is a girl, so arrivée."},
+  {"type":"read","passage":"Hier, Zoé est allée à la piscine avec ses amis. Ils sont arrivés à dix heures. Tom est resté à la maison. Il est sorti à quatre heures et il est allé au parc.\n(ses amis = her friends)","items":[
+   {"type":"choice","q":"Who stayed at home in the morning?","opts":["Tom","Zoé","her friends","Papa"],"a":0,"why":"Tom est resté à la maison."},
+   {"type":"choice","q":"Where did Zoé go?","opts":["to the swimming pool","to the park","to the cinema","to the library"],"a":0,"why":"Zoé est allée à la piscine."},
+   {"type":"choice","q":"At what time did Zoé's friends arrive?","opts":["at ten o'clock","at four o'clock","at midday","at nine o'clock"],"a":0,"why":"Ils sont arrivés à dix heures."}]},
+  {"type":"choice","q":"A girl writes about herself. Which is correct?","opts":["Je suis partie.","Je suis parti.","J'ai parti.","Je suis partis."],"a":0,"why":"A girl adds -e after être: je suis partie."},
+  {"type":"type","q":"Write in French, as a girl: *I went to the cinema.*","a":["je suis allée au cinéma"],"why":"Je suis allée au cinéma. Girl, so allée."},
+  {"type":"type","q":"Write in French: *Tom went to the park.*","a":["tom est allé au parc"],"why":"Tom is a boy: allé."},
+  {"type":"order","q":"Build the sentence: *She did not stay.*","words":["Elle","n'est","pas","restée"],"extra":["resté"],"why":"Elle n'est pas restée. Ne goes round est and the past word agrees."},
+  {"type":"write","q":"Write three sentences about where you went yesterday or last weekend. Use je suis allé(e), je suis resté(e) or je suis sorti(e).","model":"Hier, je suis allée au parc. Je suis restée à la maison le soir. Je ne suis pas sortie.","checks":["I used je suis, not j'ai, with a movement verb","I added an e if I am a girl","I used à or au or à la for the place","I used capital letters and full stops"]}
+ ],
+ "recap":"the seven movement verbs that use être in the past, and how the past word agrees: allé, allée, allés"
+}

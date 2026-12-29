@@ -1,0 +1,29 @@
+{
+ "id":"french-a2-15","title":"When did it happen?","icon":"📅",
+ "goal":"use hier, ce matin, la semaine dernière and samedi dernier to say when, and ask what someone did",
+ "intro":"Hoo! A story in the past needs a time. Today we learn little words that tell us when things happened.",
+ "teach":[
+  {"heading":"Time words for the past","text":"Put these words at the start or the end of a sentence. **Dernier** (last) is masculine and **dernière** is feminine, so match it to the day or week.","table":{"head":["French","English"],"rows":[["**hier**","yesterday"],["**hier matin**, **hier soir**","yesterday morning, yesterday evening"],["**ce matin**","this morning"],["**la semaine dernière**","last week"],["**samedi dernier**","last Saturday"],["**le week-end dernier**","last weekend"]]},"tip":"Semaine is feminine, so dernière. Samedi and week-end are masculine, so dernier."},
+  {"heading":"What did you do?","text":"Ask **Qu'est-ce que tu as fait hier?** (What did you do yesterday?) and answer with the past. The time word can go first, with a comma, or last.","table":{"head":["French","English"],"rows":[["**Hier, j'ai joué au foot.**","Yesterday I played football."],["**Je suis allée à Paris la semaine dernière.**","I went to Paris last week."],["**Samedi dernier, nous avons mangé au café.**","Last Saturday we ate at the café."]]}}
+ ],
+ "words":[{"t":"hier","en":"yesterday"},{"t":"hier soir","en":"yesterday evening"},{"t":"ce matin","en":"this morning"},{"t":"la semaine dernière","en":"last week"},{"t":"samedi dernier","en":"last Saturday"},{"t":"le week-end dernier","en":"last weekend"},{"t":"Qu'est-ce que tu as fait?","en":"What did you do?"},{"t":"visiter","en":"to visit (a place)"},{"t":"un musée","en":"a museum"},{"t":"le train","en":"the train"}],
+ "activities":[
+  {"type":"match","q":"Match the French to the English.","pairs":[["hier","yesterday"],["ce matin","this morning"],["la semaine dernière","last week"],["samedi dernier","last Saturday"],["hier soir","yesterday evening"]]},
+  {"type":"sort","q":"Is each time word about the past or not?","groups":["Past","Not the past"],"items":[["hier",0],["la semaine dernière",0],["demain",1],["samedi dernier",0],["la semaine prochaine",1],["le week-end dernier",0]],"why":"Hier and dernier mean the past. Demain (tomorrow) and prochaine (next) look ahead."},
+  {"type":"choice","q":"Which is correct? *last week*","opts":["la semaine dernière","la semaine dernier","le semaine dernière","la semaine derniers"],"a":0,"why":"Semaine is feminine, so la and dernière."},
+  {"type":"type","q":"Fill the gap: *Le week-end ___, j'ai joué au foot.* (last)","a":["dernier"],"why":"Week-end is masculine, so dernier."},
+  {"type":"type","q":"Fill the gap: *Hier, j'___ mangé une pomme.*","a":["ai"],"why":"J'ai mangé."},
+  {"type":"order","q":"Build the sentence: *Yesterday we watched a film.*","words":["Hier","nous","avons","regardé","un","film"],"extra":["sommes"],"alt":[["nous","avons","regardé","un","film","Hier"]],"why":"Hier nous avons regardé un film."},
+  {"type":"read","passage":"Salut Zoé! Samedi dernier, je suis allé à Lyon avec mon père. Nous avons pris le train. Le matin, nous avons visité un musée. L'après-midi, j'ai mangé une glace. Hier, je suis resté à la maison et j'ai lu.\n(visiter = to visit, l'après-midi = in the afternoon)","items":[
+   {"type":"choice","q":"Who went to Lyon with the writer?","opts":["his father","his mother","his sister","Zoé"],"a":0,"why":"Je suis allé à Lyon avec mon père."},
+   {"type":"choice","q":"How did they travel?","opts":["by train","by bus","on foot","by bike"],"a":0,"why":"Nous avons pris le train."},
+   {"type":"choice","q":"What did the writer do yesterday?","opts":["stayed home and read","visited a museum","ate an ice cream in Lyon","went to the park"],"a":0,"why":"Hier, je suis resté à la maison et j'ai lu."}]},
+  {"type":"choice","q":"Which question means *What did you do yesterday?*","opts":["Qu'est-ce que tu as fait hier?","Qu'est-ce que tu fais demain?","Où est-ce que tu habites?","Quand est-ce que tu as mangé?"],"a":0,"why":"Qu'est-ce que tu as fait hier? = what did you do yesterday?"},
+  {"type":"type","q":"Write in French: *Yesterday I played.*","a":["hier, j'ai joué","hier j'ai joué","j'ai joué hier"],"why":"Hier, j'ai joué."},
+  {"type":"type","q":"Write in French, as a girl: *Last week I went to Paris.*","a":["la semaine dernière, je suis allée à paris","la semaine dernière je suis allée à paris","je suis allée à paris la semaine dernière"],"why":"Je suis allée à Paris la semaine dernière. Aller uses être."},
+  {"type":"type","q":"Write in French: *This morning I did my homework.*","a":["ce matin, j'ai fait mes devoirs","ce matin j'ai fait mes devoirs","j'ai fait mes devoirs ce matin"],"why":"Ce matin, j'ai fait mes devoirs."},
+  {"type":"order","q":"Build the sentence: *Last Saturday we visited a museum.*","words":["Samedi","dernier","nous","avons","visité","un","musée"],"extra":["dernière"],"alt":[["nous","avons","visité","un","musée","Samedi","dernier"]],"why":"Samedi dernier, nous avons visité un musée."},
+  {"type":"write","q":"Answer in French: Qu'est-ce que tu as fait hier? Write two or three sentences.","model":"Hier, j'ai joué avec mon amie. Nous avons mangé une glace. Je suis allée au parc.","checks":["I used hier or another time word","I used avoir or être correctly with the past word","I added an e after être if I am a girl","I used capital letters and full stops"]}
+ ],
+ "recap":"time words for the past: hier, ce matin, la semaine dernière, samedi dernier, and asking Qu'est-ce que tu as fait?"
+}

@@ -1,0 +1,31 @@
+{
+ "id":"french-a2-30","title":"Final review: reading real French","icon":"🎓",
+ "goal":"use everything from French A2 to read a menu and a notice and to write a short email",
+ "intro":"Hoo hoo hoo! You have reached the last lesson. Today we practise everything together, as you would meet it in real French: a menu, a notice and an email.",
+ "teach":[
+  {"heading":"Your A2 toolkit","text":"Now, soon and before: you can use all three. **Now**: je fais, je prends, je vais, je veux, je peux, je dois. **Soon**: je vais + infinitive. **Before**: j'ai mangé, je suis allé(e), c'était, il y avait.","table":{"head":["Time","Example"],"rows":[["Now","**Je prends le bus.**"],["Soon","**Demain, je vais jouer.**"],["Before (event)","**Hier, j'ai joué au football.**"],["Before (going)","**Elle est allée à Paris.**"],["Before (scene)","**Il faisait beau.**"]]},"tip":"Going and coming verbs like aller and partir use être in the past."},
+  {"heading":"Reading real notices","text":"On menus you meet **du, de la, des**. On notices you meet **il faut** and times such as **9 h**. **Ouvert** means open and **fermé** means closed. For a feminine thing, add an e: **ouverte**, **fermée**.","table":{"head":["French","English"],"rows":[["**Menu du jour**","set menu of the day"],["**ouvert / fermé**","open / closed"],["**Il faut prendre une douche.**","You must take a shower."],["**Départ 8 h 15**","Leaving 8.15"]]}}
+ ],
+ "words":[{"t":"ouvert / ouverte","en":"open"},{"t":"fermé / fermée","en":"closed"},{"t":"le menu du jour","en":"set menu of the day"},{"t":"il faut","en":"you must, it is necessary"},{"t":"hier","en":"yesterday"},{"t":"demain","en":"tomorrow"},{"t":"je vais + infinitive","en":"I am going to ..."},{"t":"j'ai mangé","en":"I ate"},{"t":"je suis allé(e)","en":"I went"},{"t":"à bientôt","en":"see you soon"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Hier, j'___ un gâteau.*","opts":["ai mangé","mange","vais manger","manger"],"a":0,"why":"Hier shows the past, so use j'ai mangé."},
+  {"type":"match","q":"Match the sentence to the English.","pairs":[["Hier, je suis allée au parc.","Yesterday I went to the park."],["Demain, je vais lire.","Tomorrow I am going to read."],["Je me lève à sept heures.","I get up at seven o'clock."],["Je ne peux pas venir.","I can't come."],["Il y avait un chat.","There was a cat."]]},
+  {"type":"sort","q":"Is each verb form about the past, now or the future?","groups":["Past","Now","Future"],"items":[["j'ai fini",0],["je mange",1],["je vais jouer",2],["il est parti",0],["nous prenons",1],["ils vont partir",2]],"why":"Avoir or être plus a participle is the past. Aller plus an infinitive is the future."},
+  {"type":"type","q":"Fill the gap: *Elle ___ allée à Paris.* (être)","a":["est"],"why":"Aller uses être in the past: elle est allée."},
+  {"type":"type","q":"Replace the noun: *Je mange la pomme.* becomes *Je ___ mange.*","a":["la"],"why":"The pronoun la goes before the verb: je la mange."},
+  {"type":"read","passage":"**Café Le Soleil**\nMenu du jour: soupe de légumes, poulet avec des frites, une glace ou un fruit. Boissons: eau, jus d'orange, chocolat chaud. Prix: 12 euros. Fermé le lundi.\n(le menu du jour = set menu, légumes = vegetables, poulet = chicken, une glace = an ice cream, fermé = closed)","items":[
+   {"type":"choice","q":"How much is the menu du jour?","opts":["12 euros","2 euros","10 euros","20 euros"],"a":0,"why":"Prix: 12 euros."},
+   {"type":"choice","q":"On which day is the café closed?","opts":["Monday","Sunday","Saturday","Friday"],"a":0,"why":"Fermé le lundi. Lundi is Monday."},
+   {"type":"choice","q":"Which drink is NOT on the menu?","opts":["le lait","l'eau","le jus d'orange","le chocolat chaud"],"a":0,"why":"The drinks are eau, jus d'orange and chocolat chaud. There is no lait."}]},
+  {"type":"read","passage":"**Piscine municipale**\nOuverte du mardi au dimanche. Fermée le lundi. Ouverture: 9 h. Fermeture: 18 h. Il faut prendre une douche avant la piscine.\n(ouverte = open, fermée = closed, une douche = a shower, avant = before)","items":[
+   {"type":"choice","q":"On which day is the pool closed?","opts":["Monday","Tuesday","Sunday","Saturday"],"a":0,"why":"Fermée le lundi."},
+   {"type":"choice","q":"What must you do before the pool?","opts":["take a shower","buy a ticket","bring a towel","wash your hands"],"a":0,"why":"Il faut prendre une douche avant la piscine."}]},
+  {"type":"type","q":"Write in French: *Yesterday I played football.*","a":["hier j'ai joué au football","hier, j'ai joué au football","hier j'ai joué au foot","j'ai joué au football hier","j'ai joué au foot hier"],"why":"Hier, j'ai joué au football. Jouer au is used for games and sports."},
+  {"type":"type","q":"Write in French: *She gets up at seven o'clock.*","a":["elle se lève à sept heures"],"why":"Elle se lève à sept heures. Se lever is a reflexive verb."},
+  {"type":"choice","q":"Complete: *Mon chat est plus petit ___ mon chien.*","opts":["que","de","comme","plus"],"a":0,"why":"Plus ... que means more ... than."},
+  {"type":"choice","q":"Complete: *On ___ au parc samedi.*","opts":["va","vont","allons","vais"],"a":0,"why":"On goes with the il form: on va."},
+  {"type":"type","q":"Fill the gap: *Il faut ___ à gauche.* (tourner)","a":["tourner"],"why":"After il faut we use the infinitive: il faut tourner."},
+  {"type":"write","q":"Write a short email (four sentences) to a friend. Say what you did yesterday, what you are going to do tomorrow, and invite them.","model":"Cher Tom, Hier, j'ai joué avec mon frère. Demain, je vais aller à la piscine. Tu veux venir? À bientôt! Alannah","checks":["I started with Cher or Chère and the name","I wrote about yesterday with the past tense","I wrote about tomorrow with je vais plus an infinitive","I invited my friend and ended with À bientôt"]}
+ ],
+ "recap":"the whole of French A2: verbs now, soon and before, reading menus and notices, and writing an email"
+}

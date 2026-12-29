@@ -1,0 +1,352 @@
+{
+ "title": "Prendre and meals",
+ "icon": "🥐",
+ "goal": "use prendre, apprendre and comprendre, and write about meals",
+ "intro": "Hoo! Are you hungry? Prendre means to take, and it also means to have a meal or a drink. Three verbs share its pattern.",
+ "teach": [
+  {
+   "heading": "Prendre: to take, to have",
+   "text": "**Prendre** is irregular. The stem is short in je, tu and il (**prend-**). It grows in **nous prenons**, and **ils prennent** has a double n.",
+   "table": {
+    "head": [
+     "Who",
+     "prendre"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je prends**"
+     ],
+     [
+      "tu",
+      "**tu prends**"
+     ],
+     [
+      "il / elle",
+      "**il prend**"
+     ],
+     [
+      "nous",
+      "**nous prenons**"
+     ],
+     [
+      "vous",
+      "**vous prenez**"
+     ],
+     [
+      "ils / elles",
+      "**ils prennent**"
+     ]
+    ]
+   },
+   "tip": "Je prends, tu prends, il prend. Only il has no s."
+  },
+  {
+   "heading": "Apprendre and comprendre",
+   "text": "Two verbs copy prendre exactly. **Apprendre** means to learn and **comprendre** means to understand. Just put **ap-** or **com-** in front.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**j'apprends le français**",
+      "I learn French"
+     ],
+     [
+      "**nous apprenons**",
+      "we learn"
+     ],
+     [
+      "**je comprends**",
+      "I understand"
+     ],
+     [
+      "**ils comprennent**",
+      "they understand"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Meals of the day",
+   "text": "Use **prendre** with meals and drinks: **Je prends un chocolat chaud.** Learn the four meals.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**le petit déjeuner**",
+      "breakfast"
+     ],
+     [
+      "**le déjeuner**",
+      "lunch"
+     ],
+     [
+      "**le goûter**",
+      "afternoon snack"
+     ],
+     [
+      "**le dîner**",
+      "dinner"
+     ]
+    ]
+   },
+   "tip": "Prendre also works with transport: je prends le bus, le train."
+  }
+ ],
+ "words": [
+  {
+   "t": "prendre",
+   "en": "to take, to have"
+  },
+  {
+   "t": "je prends",
+   "en": "I take"
+  },
+  {
+   "t": "il prend",
+   "en": "he takes"
+  },
+  {
+   "t": "nous prenons",
+   "en": "we take"
+  },
+  {
+   "t": "ils prennent",
+   "en": "they take"
+  },
+  {
+   "t": "apprendre",
+   "en": "to learn"
+  },
+  {
+   "t": "comprendre",
+   "en": "to understand"
+  },
+  {
+   "t": "le petit déjeuner",
+   "en": "breakfast"
+  },
+  {
+   "t": "le déjeuner",
+   "en": "lunch"
+  },
+  {
+   "t": "le goûter",
+   "en": "afternoon snack"
+  },
+  {
+   "t": "le dîner",
+   "en": "dinner"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Tu ___ un croissant.*",
+   "opts": [
+    "prends",
+    "prend",
+    "prenons",
+    "prennent"
+   ],
+   "a": 0,
+   "why": "Tu goes with prends."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of prendre.",
+   "pairs": [
+    [
+     "je",
+     "prends"
+    ],
+    [
+     "il",
+     "prend"
+    ],
+    [
+     "nous",
+     "prenons"
+    ],
+    [
+     "vous",
+     "prenez"
+    ],
+    [
+     "ils",
+     "prennent"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ le bus.* (prendre)",
+   "a": [
+    "prend"
+   ],
+   "why": "Elle goes with prend, with no s."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ le goûter à quatre heures.* (prendre)",
+   "a": [
+    "prenons"
+   ],
+   "why": "Nous goes with prenons."
+  },
+  {
+   "type": "sort",
+   "q": "Which verb is it?",
+   "groups": [
+    "prendre",
+    "apprendre",
+    "comprendre"
+   ],
+   "items": [
+    [
+     "je prends",
+     0
+    ],
+    [
+     "tu apprends",
+     1
+    ],
+    [
+     "il comprend",
+     2
+    ],
+    [
+     "nous apprenons",
+     1
+    ],
+    [
+     "ils comprennent",
+     2
+    ],
+    [
+     "elle prend",
+     0
+    ]
+   ],
+   "why": "Look at the start of the word: pr-, appr- or compr-."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *They have breakfast.*",
+   "words": [
+    "Ils",
+    "prennent",
+    "le",
+    "petit",
+    "déjeuner"
+   ],
+   "why": "Ils goes with prennent.",
+   "extra": [
+    "prend"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Le matin, je prends un chocolat chaud et un croissant. Mon frère prend un jus d'orange. Ensuite, nous prenons le bus. À l'école, nous apprenons le français. Je comprends bien!\n(le matin = in the morning, ensuite = then, bien = well)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does the brother have to drink?",
+     "opts": [
+      "orange juice",
+      "hot chocolate",
+      "milk",
+      "water"
+     ],
+     "a": 0,
+     "why": "Mon frère prend un jus d'orange."
+    },
+    {
+     "type": "choice",
+     "q": "How do they go to school?",
+     "opts": [
+      "by bus",
+      "by train",
+      "on foot",
+      "by car"
+     ],
+     "a": 0,
+     "why": "Nous prenons le bus."
+    },
+    {
+     "type": "type",
+     "q": "What do they learn at school? Write it in French.",
+     "a": [
+      "le français",
+      "français"
+     ],
+     "why": "Nous apprenons le français."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I understand.*",
+   "a": [
+    "je comprends"
+   ],
+   "why": "Je comprends. Comprendre follows prendre."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *We learn French.*",
+   "a": [
+    "nous apprenons le français",
+    "nous apprenons français"
+   ],
+   "why": "Nous apprenons le français."
+  },
+  {
+   "type": "choice",
+   "q": "Which meal is the afternoon snack?",
+   "opts": [
+    "le goûter",
+    "le dîner",
+    "le déjeuner",
+    "le petit déjeuner"
+   ],
+   "a": 0,
+   "why": "Le goûter is the snack after school."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ du sport.* (faire)",
+   "a": [
+    "faisons"
+   ],
+   "why": "Revision of lesson 2: nous faisons."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *It is cold.*",
+   "a": [
+    "il fait froid"
+   ],
+   "why": "Revision of lesson 2: il fait froid."
+  },
+  {
+   "type": "write",
+   "q": "Write two or three sentences about what you have for breakfast. Use je prends.",
+   "model": "Le matin, je prends un chocolat chaud. Mon frère prend un croissant.",
+   "checks": [
+    "I used je prends correctly",
+    "I named what I eat or drink",
+    "I used un or une with the food",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "prendre, apprendre and comprendre, and the four meals of the day",
+ "id": "french-a2-03"
+}

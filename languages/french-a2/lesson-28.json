@@ -1,0 +1,30 @@
+{
+ "id":"french-a2-28","title":"Jobs and holidays","icon":"🏖️",
+ "goal":"say what job someone does or wants to do, and write a short postcard",
+ "intro":"Hoo hoo! What do you want to be when you grow up? Today we talk about jobs and holidays, and we write a postcard.",
+ "teach":[
+  {"heading":"Jobs","text":"After **être** (and **je veux être**), we do not use un or une for a job: **Il est médecin.** Many jobs change for a woman: **boulanger / boulangère**, **infirmier / infirmière**. Others stay the same: **professeur**, **médecin**, **vétérinaire**, **pilote**.","table":{"head":["French","English"],"rows":[["**Je veux être vétérinaire.**","I want to be a vet."],["**Ma mère est infirmière.**","My mother is a nurse."],["**Il est boulanger.**","He is a baker."],["**Elle est pilote.**","She is a pilot."]]},"tip":"No un or une after être for a job. Say Il est médecin."},
+  {"heading":"Where do they work?","text":"Use **travailler** (to work, an -er verb) and **dans** (in): **Il travaille dans un hôpital.** **Elle travaille dans une école.** **Mon père travaille dans une boulangerie.**","table":{"head":["French","English"],"rows":[["**Il travaille dans un hôpital.**","He works in a hospital."],["**Elle travaille dans une école.**","She works in a school."],["**Nous travaillons dans un restaurant.**","We work in a restaurant."]]}},
+  {"heading":"A postcard","text":"Start with **Chère** for a girl or woman and **Cher** for a boy or man. End with **Bisous** (kisses) for family and friends. In the middle, say where you are and what the weather is like.","table":{"head":["French","English"],"rows":[["**Chère Mamie,**","Dear Granny,"],["**Je suis en vacances à la mer.**","I am on holiday at the seaside."],["**Il fait beau!**","The weather is nice!"],["**Bisous**","Love and kisses"]]}}
+ ],
+ "words":[{"t":"je veux être","en":"I want to be"},{"t":"professeur","en":"teacher"},{"t":"médecin","en":"doctor"},{"t":"vétérinaire","en":"vet"},{"t":"infirmier / infirmière","en":"nurse"},{"t":"boulanger / boulangère","en":"baker"},{"t":"il travaille dans","en":"he works in"},{"t":"les vacances","en":"holidays"},{"t":"la mer","en":"the sea"},{"t":"la plage","en":"the beach"},{"t":"Bisous","en":"love and kisses"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *Le boulanger travaille dans une ___.*","opts":["boulangerie","école","piscine","gare"],"a":0,"why":"A baker works in a boulangerie."},
+  {"type":"match","q":"Match the job to the English.","pairs":[["professeur","teacher"],["médecin","doctor"],["vétérinaire","vet"],["pilote","pilot"],["infirmière","nurse (a woman)"]]},
+  {"type":"type","q":"Fill the gap: *Je ___ être vétérinaire.* (vouloir)","a":["veux"],"why":"Je veux goes with je (lesson 5)."},
+  {"type":"type","q":"Fill the gap: *Il ___ dans un hôpital.* (travailler)","a":["travaille"],"why":"Il travaille. Il goes with -e."},
+  {"type":"sort","q":"Is each job for a man or a woman?","groups":["A man","A woman"],"items":[["le boulanger",0],["la boulangère",1],["l'infirmier",0],["l'infirmière",1],["le cuisinier",0],["la cuisinière",1]],"why":"The feminine ending is -ère or -ière."},
+  {"type":"order","q":"Build the sentence: *She works in a school.*","words":["Elle","travaille","dans","une","école"],"extra":["au"],"why":"Elle travaille dans une école."},
+  {"type":"read","passage":"**Chère Mamie,**\nNous sommes en vacances à la mer! Il fait chaud et il y a du soleil. Je joue sur la plage avec mon frère. Demain, nous allons au restaurant.\nBisous, Léa\n(Mamie = Granny, le soleil = the sun, sur = on)","items":[
+   {"type":"choice","q":"Where is the family on holiday?","opts":["at the seaside","in the mountains","in the city","at home"],"a":0,"why":"En vacances à la mer."},
+   {"type":"choice","q":"What is the weather like?","opts":["hot and sunny","cold","rainy","snowy"],"a":0,"why":"Il fait chaud et il y a du soleil."},
+   {"type":"type","q":"Which word at the end of the card means love and kisses?","a":["bisous"],"why":"Bisous is a friendly way to end a card."}]},
+  {"type":"type","q":"Write in French: *I want to be a teacher.*","a":["je veux être professeur","je veux être prof"],"why":"Je veux être professeur. No un or une."},
+  {"type":"type","q":"Write in French: *She works in a hospital.*","a":["elle travaille dans un hôpital"],"why":"Elle travaille dans un hôpital."},
+  {"type":"choice","q":"How do you start a postcard to your granny, Mamie?","opts":["Chère Mamie,","Cher Mamie,","Chères Mamie,","Chèr Mamie,"],"a":0,"why":"Mamie is a woman, so Chère with an e."},
+  {"type":"choice","q":"Complete: *Nous ___ en vacances à la mer.*","opts":["sommes","êtes","sont","suis"],"a":0,"why":"Nous goes with sommes (A1 lesson 8)."},
+  {"type":"type","q":"Fill the gap: *Il y a ___ soleil.*","a":["du"],"why":"Du soleil. Soleil is masculine (lesson 19)."},
+  {"type":"write","q":"Write a short postcard to a friend or relative on holiday. Say where you are and what the weather is like.","model":"Chère Mamie, Je suis en vacances à la mer. Il fait beau! Bisous, Alannah","checks":["I started with Cher or Chère","I said where I am","I said what the weather is like","I ended with Bisous and my name"]}
+ ],
+ "recap":"jobs (je veux être, il travaille dans) and writing a postcard"
+}

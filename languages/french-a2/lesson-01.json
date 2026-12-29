@@ -1,0 +1,354 @@
+{
+ "title": "Welcome back, explorers",
+ "icon": "🦉",
+ "goal": "revise être, avoir, -er verbs and articles, and describe yourself and others",
+ "intro": "Hoo hoo! Welcome to A2. First, let's wake up the French you already know. You are going to be surprised how much you remember.",
+ "teach": [
+  {
+   "heading": "Être and avoir",
+   "text": "Two verbs do a lot of work. **Être** (to be) tells us who or what someone is. **Avoir** (to have) tells us what we have, and our age: **J'ai huit ans.**",
+   "table": {
+    "head": [
+     "Who",
+     "être",
+     "avoir"
+    ],
+    "rows": [
+     [
+      "je",
+      "**je suis**",
+      "**j'ai**"
+     ],
+     [
+      "tu",
+      "**tu es**",
+      "**tu as**"
+     ],
+     [
+      "il / elle",
+      "**il est**",
+      "**il a**"
+     ],
+     [
+      "nous",
+      "**nous sommes**",
+      "**nous avons**"
+     ],
+     [
+      "vous",
+      "**vous êtes**",
+      "**vous avez**"
+     ],
+     [
+      "ils / elles",
+      "**ils sont**",
+      "**ils ont**"
+     ]
+    ]
+   },
+   "tip": "Je becomes j' before a vowel: j'ai, j'habite, j'aime."
+  },
+  {
+   "heading": "-er verbs and articles",
+   "text": "For -er verbs, drop **-er** and add the ending: **je joue**, **tu joues**, **il joue**, **nous jouons**, **vous jouez**, **ils jouent**. Remember **un / une** (a) and **le / la / l' / les** (the).",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**J'habite à Lille.**",
+      "I live in Lille."
+     ],
+     [
+      "**Nous jouons au parc.**",
+      "We play in the park."
+     ],
+     [
+      "**un chat, une souris**",
+      "a cat, a mouse"
+     ],
+     [
+      "**le livre, la table, l'école**",
+      "the book, the table, the school"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Describing with adjectives",
+   "text": "Adjectives match the person. For a girl or a feminine word, add **-e**: **petit, petite**, **content, contente**. If the word already ends in -e, it stays: **rouge**.",
+   "table": {
+    "head": [
+     "Masculine",
+     "Feminine"
+    ],
+    "rows": [
+     [
+      "**petit**",
+      "**petite**"
+     ],
+     [
+      "**grand**",
+      "**grande**"
+     ],
+     [
+      "**content**",
+      "**contente**"
+     ],
+     [
+      "**noir**",
+      "**noire**"
+     ]
+    ]
+   },
+   "tip": "Check who you describe: Léa est contente. Hugo est content."
+  }
+ ],
+ "words": [
+  {
+   "t": "je suis",
+   "en": "I am"
+  },
+  {
+   "t": "j'ai",
+   "en": "I have"
+  },
+  {
+   "t": "nous sommes",
+   "en": "we are"
+  },
+  {
+   "t": "ils ont",
+   "en": "they have"
+  },
+  {
+   "t": "j'habite",
+   "en": "I live"
+  },
+  {
+   "t": "il joue",
+   "en": "he plays"
+  },
+  {
+   "t": "petit / petite",
+   "en": "small"
+  },
+  {
+   "t": "content / contente",
+   "en": "happy"
+  },
+  {
+   "t": "noir / noire",
+   "en": "black"
+  },
+  {
+   "t": "un chat",
+   "en": "a cat"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ huit ans.*",
+   "opts": [
+    "ai",
+    "suis",
+    "as",
+    "a"
+   ],
+   "a": 0,
+   "why": "Age uses avoir: j'ai huit ans."
+  },
+  {
+   "type": "match",
+   "q": "Match each person to the correct form of être.",
+   "pairs": [
+    [
+     "je",
+     "suis"
+    ],
+    [
+     "tu",
+     "es"
+    ],
+    [
+     "il",
+     "est"
+    ],
+    [
+     "nous",
+     "sommes"
+    ],
+    [
+     "ils",
+     "sont"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nous ___ contents.* (être)",
+   "a": [
+    "sommes"
+   ],
+   "why": "Nous goes with sommes."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ un chat.* (avoir)",
+   "a": [
+    "a"
+   ],
+   "why": "Elle goes with a."
+  },
+  {
+   "type": "sort",
+   "q": "Is each form from être or avoir?",
+   "groups": [
+    "être",
+    "avoir"
+   ],
+   "items": [
+    [
+     "suis",
+     0
+    ],
+    [
+     "ai",
+     1
+    ],
+    [
+     "es",
+     0
+    ],
+    [
+     "as",
+     1
+    ],
+    [
+     "sommes",
+     0
+    ],
+    [
+     "avons",
+     1
+    ],
+    [
+     "sont",
+     0
+    ],
+    [
+     "ont",
+     1
+    ]
+   ],
+   "why": "Suis, es, sommes and sont are être. Ai, as, avons and ont are avoir."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *My sister is small.*",
+   "words": [
+    "Ma",
+    "sœur",
+    "est",
+    "petite"
+   ],
+   "why": "Sœur is feminine, so petite.",
+   "extra": [
+    "petit"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Salut! Je m'appelle Hugo. J'ai huit ans. J'habite à Lille avec ma mère et mon père. J'ai un chat. Il s'appelle Pilou. Il est noir et il est petit.\n(avec = with, noir = black)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How old is Hugo?",
+     "opts": [
+      "8",
+      "7",
+      "9",
+      "10"
+     ],
+     "a": 0,
+     "why": "J'ai huit ans."
+    },
+    {
+     "type": "choice",
+     "q": "Where does Hugo live?",
+     "opts": [
+      "Lille",
+      "Paris",
+      "Lyon",
+      "Nice"
+     ],
+     "a": 0,
+     "why": "J'habite à Lille."
+    },
+    {
+     "type": "type",
+     "q": "What colour is the cat? Write it in French.",
+     "a": [
+      "noir",
+      "il est noir"
+     ],
+     "why": "Il est noir."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *J'ai ___ chat.*",
+   "opts": [
+    "un",
+    "une",
+    "des",
+    "les"
+   ],
+   "a": 0,
+   "why": "Chat is masculine, so un chat."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Léa est ___.* (content)",
+   "a": [
+    "contente"
+   ],
+   "why": "Léa is a girl, so add -e: contente.",
+   "hint": "content + e"
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I am eight years old.*",
+   "a": [
+    "j'ai huit ans"
+   ],
+   "why": "We use avoir for age: j'ai huit ans."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *We speak English.*",
+   "a": [
+    "nous parlons anglais",
+    "nous parlons l'anglais"
+   ],
+   "why": "Nous goes with -ons: nous parlons anglais."
+  },
+  {
+   "type": "write",
+   "q": "Write three short sentences about yourself. Use je suis or j'ai, and j'habite.",
+   "model": "Je suis contente. J'ai un chat. J'habite à Londres.",
+   "checks": [
+    "I used je suis or j'ai correctly",
+    "I wrote j'habite with j'",
+    "I matched my adjective to me (content or contente)",
+    "I started with a capital letter and ended with a full stop"
+   ]
+  }
+ ],
+ "recap": "être and avoir, -er verb endings, articles and matching adjectives",
+ "id": "french-a2-01"
+}

@@ -1,0 +1,391 @@
+{
+ "title": "Revision 1: verbs and plans",
+ "icon": "🏅",
+ "goal": "revise lessons 1 to 9 and write a short message about your week",
+ "intro": "Hoo! You have learned lots of verbs. Let's check them all, then you write a message to a friend.",
+ "teach": [
+  {
+   "heading": "Verbs to remember",
+   "text": "These irregular verbs are the heart of A2. Check the forms for je, il and nous.",
+   "table": {
+    "head": [
+     "Verb",
+     "je",
+     "il",
+     "nous"
+    ],
+    "rows": [
+     [
+      "être",
+      "**suis**",
+      "**est**",
+      "**sommes**"
+     ],
+     [
+      "avoir",
+      "**ai**",
+      "**a**",
+      "**avons**"
+     ],
+     [
+      "faire",
+      "**fais**",
+      "**fait**",
+      "**faisons**"
+     ],
+     [
+      "prendre",
+      "**prends**",
+      "**prend**",
+      "**prenons**"
+     ],
+     [
+      "venir",
+      "**viens**",
+      "**vient**",
+      "**venons**"
+     ],
+     [
+      "aller",
+      "**vais**",
+      "**va**",
+      "**allons**"
+     ]
+    ]
+   },
+   "tip": "Je and tu often look alike. Il adds a t or d, and nous ends in -ons."
+  },
+  {
+   "heading": "Verb + infinitive",
+   "text": "After **vouloir**, **pouvoir**, **devoir**, **il faut** and **aller**, the next verb stays in the infinitive: **Je veux jouer. Tu peux venir. Il doit attendre. Il faut fermer. Nous allons manger.**",
+   "table": {
+    "head": [
+     "Verb",
+     "je",
+     "il",
+     "nous"
+    ],
+    "rows": [
+     [
+      "vouloir",
+      "**veux**",
+      "**veut**",
+      "**voulons**"
+     ],
+     [
+      "pouvoir",
+      "**peux**",
+      "**peut**",
+      "**pouvons**"
+     ],
+     [
+      "devoir",
+      "**dois**",
+      "**doit**",
+      "**devons**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "More to check",
+   "text": "**Lire**, **écrire**, **voir** and **dire** have short singular forms: **je lis, j'écris, je vois, je dis**. With a group, use **nous -ons**, **vous -ez** or **on** with the il form. Remember **nous mangeons**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**On joue au parc.**",
+      "We play in the park."
+     ],
+     [
+      "**Nous mangeons.**",
+      "We eat."
+     ],
+     [
+      "**Il fait chaud.**",
+      "It is hot."
+     ],
+     [
+      "**Demain, je vais écrire.**",
+      "Tomorrow I am going to write."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "je fais",
+   "en": "I do"
+  },
+  {
+   "t": "nous prenons",
+   "en": "we take"
+  },
+  {
+   "t": "je viens de",
+   "en": "I come from"
+  },
+  {
+   "t": "je veux",
+   "en": "I want"
+  },
+  {
+   "t": "je peux",
+   "en": "I can"
+  },
+  {
+   "t": "je dois",
+   "en": "I must"
+  },
+  {
+   "t": "il faut",
+   "en": "you must"
+  },
+  {
+   "t": "je vais",
+   "en": "I am going to"
+  },
+  {
+   "t": "on joue",
+   "en": "we play"
+  },
+  {
+   "t": "j'écris",
+   "en": "I write"
+  },
+  {
+   "t": "demain",
+   "en": "tomorrow"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Nous ___ du sport.*",
+   "opts": [
+    "faisons",
+    "faites",
+    "font",
+    "fait"
+   ],
+   "a": 0,
+   "why": "Nous goes with faisons."
+  },
+  {
+   "type": "match",
+   "q": "Match the verb form to its infinitive.",
+   "pairs": [
+    [
+     "je suis",
+     "être"
+    ],
+    [
+     "tu as",
+     "avoir"
+    ],
+    [
+     "il prend",
+     "prendre"
+    ],
+    [
+     "nous venons",
+     "venir"
+    ],
+    [
+     "ils vont",
+     "aller"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ de Paris.* (venir)",
+   "a": [
+    "viens"
+   ],
+   "why": "Tu goes with viens."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ le bus.* (prendre)",
+   "a": [
+    "prend"
+   ],
+   "why": "Elle goes with prend."
+  },
+  {
+   "type": "sort",
+   "q": "Which verb is each form from?",
+   "groups": [
+    "vouloir",
+    "pouvoir",
+    "devoir"
+   ],
+   "items": [
+    [
+     "je veux",
+     0
+    ],
+    [
+     "tu peux",
+     1
+    ],
+    [
+     "il doit",
+     2
+    ],
+    [
+     "nous voulons",
+     0
+    ],
+    [
+     "ils peuvent",
+     1
+    ],
+    [
+     "vous devez",
+     2
+    ]
+   ],
+   "why": "Vouloir starts v-eu or v-ou, pouvoir starts p-eu or p-ou, devoir starts d-oi or d-ev."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We are going to eat at home.*",
+   "words": [
+    "Nous",
+    "allons",
+    "manger",
+    "à",
+    "la",
+    "maison"
+   ],
+   "why": "Nous allons manger à la maison.",
+   "extra": [
+    "mangeons"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the rule: *You must close the door.*",
+   "words": [
+    "Il",
+    "faut",
+    "fermer",
+    "la",
+    "porte"
+   ],
+   "why": "Il faut fermer la porte.",
+   "extra": [
+    "doit"
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Salut Emma! Merci pour ta carte. Ce week-end, je vais voir ma grand-mère. Elle habite à Nice. Nous prenons le train samedi matin. Il fait chaud à Nice! Je veux jouer à la plage. Je dois aussi faire mes devoirs. Bisous, Zoé\n(ta carte = your card, la plage = the beach, aussi = also, samedi matin = Saturday morning)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is Zoé going to see?",
+     "opts": [
+      "her grandmother",
+      "her friend Emma",
+      "her cousin",
+      "her teacher"
+     ],
+     "a": 0,
+     "why": "Je vais voir ma grand-mère."
+    },
+    {
+     "type": "choice",
+     "q": "How do they travel?",
+     "opts": [
+      "by train",
+      "by bus",
+      "by car",
+      "on foot"
+     ],
+     "a": 0,
+     "why": "Nous prenons le train."
+    },
+    {
+     "type": "choice",
+     "q": "What is the weather like in Nice?",
+     "opts": [
+      "hot",
+      "cold",
+      "rainy",
+      "snowy"
+     ],
+     "a": 0,
+     "why": "Il fait chaud à Nice!"
+    },
+    {
+     "type": "type",
+     "q": "Where does Zoé want to play? Write the word for the place.",
+     "a": [
+      "la plage",
+      "plage",
+      "à la plage"
+     ],
+     "why": "Je veux jouer à la plage."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I want to play.*",
+   "a": [
+    "je veux jouer"
+   ],
+   "why": "Je veux jouer."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *You (tu) can come.*",
+   "a": [
+    "tu peux venir"
+   ],
+   "why": "Tu peux venir."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *They are going to read a book.*",
+   "a": [
+    "ils vont lire un livre",
+    "elles vont lire un livre"
+   ],
+   "why": "Ils vont lire un livre."
+  },
+  {
+   "type": "choice",
+   "q": "Which is correct?",
+   "opts": [
+    "Nous mangeons une pizza.",
+    "Nous mangons une pizza.",
+    "Nous mangent une pizza.",
+    "Nous mangez une pizza."
+   ],
+   "a": 0,
+   "why": "Manger keeps its e with nous: nous mangeons."
+  },
+  {
+   "type": "write",
+   "q": "Write a short message to a friend about your week (four sentences). Say where you go, what you do, what the weather is like, and a plan.",
+   "model": "Salut Maya! Le samedi, je vais au parc. Je fais du vélo. Il fait beau. Demain, je vais lire un livre. Bisous, Alannah",
+   "checks": [
+    "I started with Salut and a name",
+    "I used aller or faire correctly",
+    "I wrote about the weather with il fait",
+    "I used aller plus an infinitive for a plan",
+    "I ended with Bisous or À bientôt"
+   ]
+  }
+ ],
+ "recap": "all the main verbs of lessons 1 to 9: être, avoir, faire, prendre, venir, aller, modals, futur proche and nous, vous, on",
+ "id": "french-a2-10"
+}

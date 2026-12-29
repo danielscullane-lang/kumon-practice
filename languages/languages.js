@@ -46,7 +46,7 @@ function markText(a, list, L) {
 }
 
 /* ---------- saved state (device copy; also posted to the Google Sheet so it survives a cleared browser and syncs devices) ---------- */
-function loadState() { try { var s = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); s.lessons = s.lessons || {}; s.exams = s.exams || {}; return s; } catch (e) { return { lessons: {}, exams: {} }; } }
+function loadState() { try { var s = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); s.lessons = s.lessons || {}; s.exams = s.exams || {}; s.partial = s.partial || {}; return s; } catch (e) { return { lessons: {}, exams: {}, partial: {} }; } }
 function saveState() { try { localStorage.setItem(STATE_KEY, JSON.stringify(S)); } catch (e) {} }
 function post(rec) { try { if (window.saveToSheet) window.saveToSheet(rec); } catch (e) {} }
 function stamp() { var n = new Date(); return { date: n.toISOString().slice(0, 10), time: n.toTimeString().slice(0, 8) }; }
@@ -56,6 +56,11 @@ function recordLesson(id, stars, ok, wr) {
   saveState();
   var d = stamp();
   post({ date: d.date, time: d.time, mode: 'Language Lesson', correct: ok, wrong: wr, score: pct(ok, ok + wr), badges: stars, questions: ok + wr, rating: 'L|' + id + '|' + stars + '|' + ts });
+}
+function recordPartial(id, ok, wr) {
+  var ts = Date.now(); S.partial[id] = { ok: ok, wr: wr, ts: ts }; saveState();
+  var d = stamp();
+  post({ date: d.date, time: d.time, mode: 'Language Lesson', correct: ok, wrong: wr, score: pct(ok, ok + wr), badges: 0, questions: ok + wr, rating: 'P|' + id + '|' + ok + '|' + wr + '|' + ts });
 }
 function recordExam(rec) {
   var l = S.exams[rec.cid] = S.exams[rec.cid] || [];
@@ -75,6 +80,9 @@ function mergeRemote() {
         var o = S.lessons[p[1]], st = parseInt(p[2], 10) || 1;
         if (!o) { S.lessons[p[1]] = { stars: st, ts: parseInt(p[3], 10) || 0 }; changed = true; }
         else if (st > o.stars) { o.stars = st; changed = true; }
+      } else if (row[2] === 'Language Lesson' && p[0] === 'P' && p.length >= 5) {
+        var pt = parseInt(p[4], 10) || 0, po = S.partial[p[1]];
+        if (!po || pt > po.ts) { S.partial[p[1]] = { ok: parseInt(p[2], 10) || 0, wr: parseInt(p[3], 10) || 0, ts: pt }; changed = true; }
       } else if (row[2] === 'Language Exam' && p[0] === 'X' && p.length >= 7) {
         var ts = parseInt(p[2], 10), l = S.exams[p[1]] = S.exams[p[1]] || [];
         if (l.some(function (x) { return x.ts === ts; })) continue;
@@ -86,6 +94,7 @@ function mergeRemote() {
         } catch (e) {}
       }
     }
+    for (var pid in S.partial) { if (S.lessons[pid] && S.partial[pid].ts <= S.lessons[pid].ts) { delete S.partial[pid]; changed = true; } }
     if (changed) { saveState(); if (!playing) render(); }
   }).catch(function () {});
 }
@@ -383,7 +392,7 @@ function render() {
     var pg = el('div', 'lg-prog', '<i style="width:' + pct(dn2, c2.lessons.length) + '%"></i>'); root.appendChild(pg);
     c2.lessons.forEach(function (l, i) {
       var d = S.lessons[l.id], unlocked = i === 0 || S.lessons[c2.lessons[i - 1].id] || d;
-      var r = el('button', 'lg-row' + (d ? ' done' : '') + (unlocked ? '' : ' locked'), '<span class="n">' + (i + 1) + '</span><span class="t">' + esc(l.icon || '') + ' ' + esc(l.title) + '</span><span class="s">' + (d ? '★'.repeat(d.stars) : unlocked ? '▶' : '🔒') + '</span>');
+      var r = el('button', 'lg-row' + (d ? ' done' : '') + (unlocked ? '' : ' locked'), '<span class="n">' + (i + 1) + '</span><span class="t">' + esc(l.icon || '') + ' ' + esc(l.title) + '</span><span class="s">' + (d ? '★'.repeat(d.stars) : S.partial[l.id] ? '½ saved' : unlocked ? '▶' : '🔒') + '</span>');
       r.type = 'button'; if (unlocked) r.onclick = function () { startLesson(c2, i); };
       root.appendChild(r);
     });
@@ -418,11 +427,12 @@ function playLesson(c, idx, lesson, L) {
   (lesson.teach || []).forEach(function (t) { steps.push({ k: 'teach', t: t }); });
   if ((lesson.words || []).length) steps.push({ k: 'cards' });
   var queue = flatten(lesson.activities || []).map(function (a) { return { k: 'act', a: a }; });
-  var total = steps.length + queue.length + 1, pos = 0, ok = 0, wr = 0;
+  var half = Math.ceil(queue.length / 2), part2 = queue.slice(half); queue = queue.slice(0, half);
+  var total = steps.length + queue.length + part2.length + 1, pos = 0, ok = 0, wr = 0, partNo = 1;
   var cardsSeen = false, streak = 0, halfSaid = false, wrongSaid = false;
   function frame(inner, title) {
     clear(root);
-    root.appendChild(btn('← Leave lesson', '', function () { if (confirm('Leave this lesson? Your progress in it will not be saved.')) nav({ name: 'course', cid: c.id }); })).className = 'lg-back';
+    root.appendChild(btn('← Leave lesson', '', function () { if (confirm('Leave this lesson? Progress is saved at the halfway point only, so anything before that will be lost.')) nav({ name: 'course', cid: c.id }); })).className = 'lg-back';
     root.appendChild(el('div', 'lg-prog', '<i style="width:' + Math.min(100, pct(pos, total)) + '%"></i>'));
     var card = el('div', 'lg-card'); if (title) card.appendChild(el('h3', '', title)); card.appendChild(inner); root.appendChild(card); window.scrollTo(0, 0);
     return card;
@@ -431,7 +441,21 @@ function playLesson(c, idx, lesson, L) {
   function run() {
     if (steps.length) { var s = steps.shift(); if (s.k === 'teach') return doTeach(s.t); return doCards(); }
     if (queue.length) return doAct(queue.shift());
+    if (part2.length) return doBreak();
     return finish();
+  }
+  function doBreak() {
+    recordPartial(meta(), ok, wr);
+    clear(root);
+    root.appendChild(el('div', 'lg-prog', '<i style="width:50%"></i>'));
+    var card = el('div', 'lg-card'); card.appendChild(el('div', 'lg-big', '🌓 Halfway!'));
+    card.appendChild(poppy('Part 1 is done and your progress is **saved**, on this device and your other one. Carry on now or come back later. I will keep your place.'));
+    card.appendChild(btn('Carry on to Part 2 ▶', '', function () { queue = part2; part2 = []; partNo = 2; run(); }));
+    card.appendChild(btn('Save and finish later', 'ghost', function () { nav({ name: 'course', cid: c.id }); }));
+    root.appendChild(card); window.scrollTo(0, 0);
+  }
+  function resume() {
+    var sv = S.partial[meta()]; steps = []; ok = sv.ok; wr = sv.wr; queue = part2; part2 = []; partNo = 2; pos = total - queue.length - 1; run();
   }
   function doIntro() {
     clear(root);
@@ -439,7 +463,10 @@ function playLesson(c, idx, lesson, L) {
     root.appendChild(el('h2', '', esc(lesson.icon || '') + ' Lesson ' + (idx + 1) + ': ' + esc(lesson.title)));
     root.appendChild(poppy(lesson.intro || ('Today: ' + lesson.title + '.')));
     var card = el('div', 'lg-card'); card.appendChild(el('p', '', '<b>You will learn:</b> ' + md(lesson.goal || '')));
-    card.appendChild(btn('Start the lesson ▶', '', run)); root.appendChild(card);
+    var sv = S.partial[meta()];
+    if (sv && (c.lessons[idx].id) && part2.length) { card.appendChild(el('div', 'lg-fb near', '🌓 You have Part 1 saved. You can carry on with Part 2.')); card.appendChild(btn('Resume at Part 2 ▶', '', resume)); card.appendChild(btn('Start again', 'ghost', run)); }
+    else card.appendChild(btn('Start the lesson ▶', '', run));
+    root.appendChild(card);
   }
   function doTeach(t) {
     var d = el('div'); d.appendChild(el('p', '', md(t.text || '')));
@@ -492,13 +519,13 @@ function playLesson(c, idx, lesson, L) {
         go.textContent = 'Continue ▶'; go.disabled = false;
       } else next();
     };
-    var lab = item.again ? '<small style="font-weight:800;color:#b45309">🔁 Second try</small>' : '<small style="font-weight:800;color:#6b7280">' + (a.type === 'type' || a.type === 'order' || a.type === 'write' ? '✍️ Writing' : '👀 Reading') + '</small>';
+    var lab = item.again ? '<small style="font-weight:800;color:#b45309">🔁 Second try</small>' : '<small style="font-weight:800;color:#6b7280">Part ' + partNo + ' of 2 &bull; ' + (a.type === 'type' || a.type === 'order' || a.type === 'write' ? '✍️ Writing' : '👀 Reading') + '</small>';
     var wrap = el('div'); wrap.appendChild(el('div', '', lab)); wrap.appendChild(host); wrap.appendChild(fbHost); act.appendChild(go); wrap.appendChild(act);
     frame(wrap);
   }
   function finish() {
     var tot = ok + wr, acc = tot ? ok / tot : 1, stars = acc >= 0.9 ? 3 : acc >= 0.7 ? 2 : 1;
-    var had = earnedIds(); recordLesson(meta(), stars, ok, wr); var won = newCharms(had);
+    var had = earnedIds(); recordLesson(meta(), stars, ok, wr); delete S.partial[meta()]; saveState(); var won = newCharms(had);
     var d = el('div'); d.appendChild(el('div', 'lg-stars', '★'.repeat(stars) + '☆'.repeat(3 - stars)));
     d.appendChild(el('div', 'lg-big', 'Lesson complete!'));
     d.appendChild(poppy(lesson.recap ? 'Today you learned: ' + lesson.recap : 'Well done!'));

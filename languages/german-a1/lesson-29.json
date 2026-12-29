@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-29","title":"Die Kleidung: clothes","icon":"👗",
+ "goal":"name clothes and say what you and others are wearing",
+ "intro":"Hoo-hoo! I only wear my feathers. You have lots of clothes to learn in German.",
+ "teach":[
+  {"heading":"Clothes","text":"Learn each word with its article. **Schuhe** and **Socken** come in pairs, so we usually talk about them in the plural. The plural article is **die**.","table":{"head":["German","English"],"rows":[["**die Hose**","trousers"],["**die Jacke**","jacket"],["**das Kleid**","dress"],["**die Mütze**","hat, cap"],["**die Schuhe**","shoes"],["**die Socken**","socks"],["**das T-Shirt**","T-shirt"],["**der Rock**","skirt"]]},"tip":"Mütze has an umlaut: ü."},
+  {"heading":"Ich trage ...","text":"To say what you wear, use **tragen** (to wear). Careful: **tragen** changes in the du and er forms, where **a** becomes **ä**. **Ich trage eine Jacke.** **Du trägst eine Mütze.** **Er trägt ein T-Shirt.**","table":{"head":["Person","tragen"],"rows":[["ich","**trage**"],["du","**trägst**"],["er / sie","**trägt**"],["wir","**tragen**"]]},"tip":"Trägst and trägt have an umlaut. Trage and tragen do not."},
+  {"heading":"With colours","text":"Use **ist** for one thing and **sind** for more than one: **Die Hose ist blau.** **Die Schuhe sind schwarz.** **Der Rock ist rot.** To put the colour before a plural noun, add -e: **Ich trage blaue Socken.** **Sie trägt rote Schuhe.**","table":{"head":["German","English"],"rows":[["**Ich trage eine Hose.**","I am wearing trousers."],["**Sie trägt ein Kleid.**","She is wearing a dress."],["**Die Hose ist blau.**","The trousers are blue."],["**Ich trage blaue Socken.**","I am wearing blue socks."]]}}
+ ],
+ "words":[{"t":"die Hose","en":"trousers"},{"t":"die Jacke","en":"jacket"},{"t":"das Kleid","en":"dress"},{"t":"die Mütze","en":"hat, cap"},{"t":"die Schuhe","en":"shoes"},{"t":"die Socken","en":"socks"},{"t":"das T-Shirt","en":"T-shirt"},{"t":"der Rock","en":"skirt"},{"t":"ich trage","en":"I wear"}],
+ "activities":[
+  {"type":"match","q":"Match the clothes to English.","pairs":[["die Hose","trousers"],["die Jacke","jacket"],["das Kleid","dress"],["die Mütze","hat"],["die Schuhe","shoes"],["die Socken","socks"]]},
+  {"type":"choice","q":"Which article goes with **Mütze**?","opts":["die","der","das"],"a":0,"why":"It is die Mütze."},
+  {"type":"sort","q":"Is it one thing or more than one?","groups":["One","More than one"],"items":[["die Hose",0],["die Schuhe",1],["das Kleid",0],["die Socken",1],["die Jacke",0],["das T-Shirt",0]],"why":"Schuhe and Socken are plurals."},
+  {"type":"type","q":"Fill the gap: Ich ___ eine Jacke. (tragen)","a":["trage"],"why":"Ich trage."},
+  {"type":"type","q":"Fill the gap: Du ___ eine Mütze. (tragen)","a":["trägst"],"hint":"Remember the umlaut.","why":"Du trägst. A becomes ä with du and er."},
+  {"type":"type","q":"Fill the gap: Er ___ ein T-Shirt. (tragen)","a":["trägt"],"hint":"Remember the umlaut.","why":"Er trägt."},
+  {"type":"type","q":"Fill the gap: Die Hose ist ___. (blue)","a":["blau"],"why":"Blau is blue."},
+  {"type":"order","q":"Build the sentence: *I am wearing a dress.*","words":["Ich","trage","ein","Kleid"],"extra":["trägt"],"why":"Ich trage ein Kleid."},
+  {"type":"order","q":"Build the sentence: *She is wearing a hat.*","words":["Sie","trägt","eine","Mütze"],"extra":["trage"],"why":"Sie trägt eine Mütze."},
+  {"type":"read","passage":"**Heute**\nHeute ist es kalt. Es schneit. Ich trage eine Jacke, eine Mütze und blaue Schuhe.\nMein Bruder trägt eine Hose und rote Socken. Meine Schwester trägt ein Kleid.\n(heute = today)","items":[
+    {"type":"choice","q":"What is the weather like?","opts":["cold and snowy","warm and sunny","hot","rainy and warm"],"a":0,"why":"Heute ist es kalt. Es schneit."},
+    {"type":"choice","q":"What does the sister wear?","opts":["a dress","a hat","trousers","a skirt"],"a":0,"why":"Meine Schwester trägt ein Kleid."},
+    {"type":"type","q":"What colour are the brother's socks? Write the German word (rot or rote).","a":["rot","rote"],"why":"Mein Bruder trägt rote Socken."}]},
+  {"type":"choice","q":"Which is correct?","opts":["Mein Bruder trägt eine Mütze.","Meine Bruder trägt eine Mütze.","Mein Bruder trage eine Mütze.","Mein Bruder tragen eine Mütze."],"a":0,"why":"Bruder is a der word, so mein, and er trägt."},
+  {"type":"type","q":"Write *the dress* in German, with its article.","a":["das Kleid"],"why":"Kleid is a das word."},
+  {"type":"write","q":"Write what you are wearing. Copy: Ich trage eine Hose, ein T-Shirt und blaue Schuhe.","model":"Ich trage eine Jacke und blaue Socken.","checks":["I used ich trage","I used eine for die words and ein for das words","I wrote the clothes words with capital letters"]}
+ ],
+ "recap":"clothes words, ich trage, du trägst, er trägt, and colours"
+}

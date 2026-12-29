@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-27","title":"In der Stadt: town places","icon":"🏙️",
+ "goal":"name places in a town and say where they are",
+ "intro":"Hoo-hoo! From the sky I can see the whole town. Let us learn its places in German.",
+ "teach":[
+  {"heading":"Places in town","text":"Learn each place with its article. **Stadt** means town or city.","table":{"head":["German","English"],"rows":[["**die Stadt**","town, city"],["**die Schule**","school"],["**der Park**","park"],["**der Bahnhof**","railway station"],["**der Supermarkt**","supermarket"],["**die Kirche**","church"],["**die Bibliothek**","library"]]}},
+  {"heading":"Wo ist ...?","text":"To ask where something is, write **Wo ist** + the place. To answer, use **er** for der words, **sie** for die words and **es** for das words. **Wo ist der Park? Er ist in der Stadt.** **Wo ist die Schule? Sie ist in der Stadt.**","table":{"head":["German","English"],"rows":[["**Wo ist der Park?**","Where is the park?"],["**Er ist in der Stadt.**","It is in the town."],["**Wo ist die Kirche?**","Where is the church?"],["**Sie ist in der Stadt.**","It is in the town."]]},"tip":"In German, a der word is called er (he), a die word is sie (she). Even for things!"},
+  {"heading":"Where are you? In or im","text":"To say you are at a place, learn these as fixed phrases. **Ich bin in der Schule.** **Ich bin in der Bibliothek.** **Ich bin in der Kirche.** And with der words: **Ich bin im Park.** **Ich bin im Supermarkt.** Station is special: **am Bahnhof**.","table":{"head":["German","English"],"rows":[["**in der Schule**","at school"],["**in der Bibliothek**","in the library"],["**in der Kirche**","in the church"],["**im Park**","in the park"],["**im Supermarkt**","in the supermarket"],["**am Bahnhof**","at the station"]]},"tip":"Die words use in der. Der words use im. Bahnhof is the odd one out: am Bahnhof."}
+ ],
+ "words":[{"t":"die Stadt","en":"town, city"},{"t":"die Schule","en":"school"},{"t":"der Park","en":"park"},{"t":"der Bahnhof","en":"railway station"},{"t":"der Supermarkt","en":"supermarket"},{"t":"die Kirche","en":"church"},{"t":"die Bibliothek","en":"library"},{"t":"Wo ist ...?","en":"Where is ...?"}],
+ "activities":[
+  {"type":"match","q":"Match the places to English.","pairs":[["die Schule","school"],["der Park","park"],["der Bahnhof","railway station"],["der Supermarkt","supermarket"],["die Kirche","church"],["die Bibliothek","library"]]},
+  {"type":"choice","q":"What does **Bibliothek** mean?","opts":["library","bookshop","school","church"],"a":0,"why":"Die Bibliothek is a library, where you borrow books."},
+  {"type":"sort","q":"Which word would you use for it: er or sie?","groups":["er (der words)","sie (die words)"],"items":[["der Park",0],["die Schule",1],["der Bahnhof",0],["die Kirche",1],["der Supermarkt",0],["die Bibliothek",1]],"why":"Der words use er. Die words use sie."},
+  {"type":"type","q":"Fill the gap: Wo ist der Park? ___ ist in der Stadt.","a":["Er"],"why":"Der Park is a der word, so er."},
+  {"type":"type","q":"Fill the gap: Wo ist die Kirche? ___ ist in der Stadt.","a":["Sie"],"why":"Die Kirche is a die word, so sie."},
+  {"type":"type","q":"Fill the gap: Ich bin ___ Schule.","a":["in der"],"why":"In der Schule. Schule is a die word."},
+  {"type":"type","q":"Fill the gap: Ich bin ___ Park.","a":["im"],"why":"Im Park. Park is a der word."},
+  {"type":"order","q":"Build the question: *Where is the station?*","words":["Wo","ist","der","Bahnhof"],"extra":["die"],"why":"Wo ist der Bahnhof?"},
+  {"type":"order","q":"Build the sentence: *The library is big.*","words":["Die","Bibliothek","ist","groß"],"extra":["Der"],"why":"Die Bibliothek ist groß."},
+  {"type":"read","passage":"**Wo bist du?**\nTom: Wo bist du, Mia?\nMia: Ich bin im Park.\nTom: Und wo ist Ben?\nMia: Er ist in der Bibliothek. Ben ist nett.\n(und = and)","items":[
+    {"type":"choice","q":"Where is Mia?","opts":["in the park","in the library","at school","in the church"],"a":0,"why":"Mia: Ich bin im Park."},
+    {"type":"choice","q":"Where is Ben?","opts":["in the library","in the park","in the supermarket","at the station"],"a":0,"why":"Er ist in der Bibliothek."}]},
+  {"type":"choice","q":"Which one is NOT food?","opts":["Kirche","Brot","Käse","Kuchen"],"a":0,"why":"Kirche is a church. Brot, Käse and Kuchen are food."},
+  {"type":"type","q":"Write in German: *I am in the kitchen.*","a":["Ich bin in der Küche"],"why":"Ich bin in der Küche. Küche is a die word."},
+  {"type":"write","q":"Write two sentences about where you are. Copy: Ich bin in der Schule. Ich bin im Park.","model":"Ich bin im Park. Die Schule ist groß.","checks":["I used in der or im correctly","I wrote place words with capital letters","I wrote ich with a capital I at the start only"]}
+ ],
+ "recap":"town places, Wo ist ...?, in der Schule, im Park"
+}

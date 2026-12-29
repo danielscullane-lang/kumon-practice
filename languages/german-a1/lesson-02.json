@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-02","title":"Ich heiße: saying who you are","icon":"🙋",
+ "goal":"say and write your name, ask someone's name, and ask how someone is",
+ "intro":"Now you can say hello. Next, let us say who we are. Names always start with a capital letter in German, just like in English.",
+ "teach":[
+  {"heading":"My name is... What is your name?","text":"To say your name, write **Ich heiße** and then your name. It means 'I am called'. To ask a friend, write **Wie heißt du?** You can also say **Ich bin** (I am) and your name. Look at the special letter **ß** in heiße. It is one letter, and it is not a B.","table":{"head":["German","English"],"rows":[["**Ich heiße Alannah.**","My name is Alannah."],["**Wie heißt du?**","What is your name?"],["**Ich bin Ben.**","I am Ben."],["**Und du?**","And you?"],["**Freut mich.**","Nice to meet you."]]},"tip":"The word Ich always starts with a capital when it begins a sentence, but it is small in the middle: Hallo, ich heiße Mia."},
+  {"heading":"How are you?","text":"To ask how someone is, write **Wie geht's?** (with an apostrophe). Answer with **Gut, danke.** (fine, thanks). Then ask back with **Und dir?** (and you?). You can say **Sehr gut** (very good) or **Nicht so gut** (not so good).","table":{"head":["German","English"],"rows":[["**Wie geht's?**","How are you?"],["**Gut, danke.**","Fine, thanks."],["**Sehr gut.**","Very good."],["**Nicht so gut.**","Not so good."],["**Und dir?**","And you?"]]}}
+ ],
+ "words":[{"t":"Ich heiße","en":"my name is"},{"t":"Wie heißt du?","en":"what is your name?"},{"t":"Ich bin","en":"I am"},{"t":"Und du?","en":"and you?"},{"t":"Freut mich","en":"nice to meet you"},{"t":"Wie geht's?","en":"how are you?"},{"t":"Gut, danke","en":"fine, thanks"},{"t":"Sehr gut","en":"very good"},{"t":"Nicht so gut","en":"not so good"},{"t":"Und dir?","en":"and you? (how are you)"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ich heiße Mia** mean?","opts":["My name is Mia","I like Mia","Goodbye, Mia","Thank you, Mia"],"a":0,"why":"Ich heiße means my name is."},
+  {"type":"match","q":"Match the German to the English.","pairs":[["Ich heiße","my name is"],["Wie heißt du?","what is your name?"],["Wie geht's?","how are you?"],["Gut, danke","fine, thanks"],["Freut mich","nice to meet you"]]},
+  {"type":"order","q":"Build the question: *What is your name?*","words":["Wie","heißt","du"],"extra":["heiße"],"why":"Wie heißt du? Three words."},
+  {"type":"type","q":"Write in German: *My name is Lena.*","a":["Ich heiße Lena","Ich bin Lena"],"hint":"Do not forget the ß and the capital letters.","why":"Ich heiße Lena. Ich and Lena both start with a capital letter."},
+  {"type":"choice","q":"Which is written correctly?","opts":["Ich heiße Tom.","ich heiße tom.","Ich heiße tom.","Ich Heiße Tom."],"a":0,"why":"The sentence starts with a capital, and so does the name Tom."},
+  {"type":"read","passage":"**Mia:** Hallo! Ich heiße Mia. Wie heißt du?\n**Ben:** Hallo, Mia! Ich bin Ben. Wie geht's?\n**Mia:** Gut, danke. Und dir?\n**Ben:** Sehr gut! Tschüss!","items":[
+    {"type":"choice","q":"What is the boy's name?","opts":["Ben","Tom","Mia","Oma"],"a":0,"why":"Ben says: Ich bin Ben."},
+    {"type":"choice","q":"How is Ben?","opts":["Very good","Not so good","He is tired","He is sad"],"a":0,"why":"Ben says: Sehr gut!"}]},
+  {"type":"type","q":"Fill the gap: Ich ___ Alannah.","a":["heiße","bin"],"hint":"It has the special letter ß.","why":"Ich heiße Alannah. The ß is one letter."},
+  {"type":"type","q":"Reply in German to **Wie geht's?** Say you are fine and thank them.","a":["Gut, danke","Gut danke","Danke, gut","Sehr gut, danke"],"hint":"Start with Gut...","why":"Gut, danke. Both words are written with a small letter in the middle of a sentence."},
+  {"type":"type","q":"Write the German for **bye** (friendly, one word).","a":["Tschüss"],"hint":"It has two dots on the u.","why":"Tschüss, from Lesson 1. It has ü and ss."},
+  {"type":"sort","q":"Is it a question or an answer?","groups":["Question","Answer"],"items":[["Wie heißt du?",0],["Wie geht's?",0],["Und du?",0],["Ich heiße Mia.",1],["Gut, danke.",1],["Ich bin Ben.",1]],"why":"Questions ask something. Answers tell something."},
+  {"type":"order","q":"Build the sentence: *My name is Alannah.*","words":["Ich","heiße","Alannah"],"extra":["heißt"],"why":"Ich heiße Alannah."},
+  {"type":"choice","q":"You meet a new friend. Which phrase means nice to meet you?","opts":["Freut mich","Gute Nacht","Wie geht's?","Nein, danke"],"a":0,"why":"Freut mich is what you say when you meet someone."},
+  {"type":"write","q":"Write a short introduction to a new German friend. Say hello, say your name, and ask how they are.","model":"Hallo! Ich heiße Alannah. Wie geht's?","checks":["I said hello","I wrote Ich heiße and my name with a capital letter","I asked Wie geht's? or Wie heißt du?","I wrote the ß in heiße"]}
+ ],
+ "recap":"Ich heiße..., Wie heißt du?, Ich bin..., Und du?, Wie geht's?, Gut, danke and Freut mich"
+}

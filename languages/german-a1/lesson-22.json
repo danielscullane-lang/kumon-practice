@@ -1,0 +1,31 @@
+{
+ "id":"german-a1-22","title":"Essen und Trinken: food and drink","icon":"🍎",
+ "goal":"name common foods and drinks and say what you eat and drink",
+ "intro":"Hoo-hoo! I am hungry. I like mice, but you will like cake. Let us learn food words.",
+ "teach":[
+  {"heading":"Food and drink words","text":"Every noun has a capital letter and a gender. Learn each word with its **der, die** or **das**.","table":{"head":["German","English"],"rows":[["**das Brot**","bread"],["**der Apfel**","apple"],["**der Käse**","cheese"],["**der Kuchen**","cake"],["**das Eis**","ice cream"],["**die Milch**","milk"],["**das Wasser**","water"],["**der Saft**","juice"]]},"tip":"Käse has an umlaut: ä. Without it, the word is wrong."},
+  {"heading":"Ich esse, ich trinke","text":"Food goes with **essen** (to eat). Drinks go with **trinken** (to drink). **Essen** changes in the du and er forms: it becomes **isst**. We write **Ich esse Brot** and **Ich trinke Milch**. Add **gern** to say you like it.","table":{"head":["Person","essen","trinken"],"rows":[["ich","**esse**","**trinke**"],["du","**isst**","**trinkst**"],["er / sie","**isst**","**trinkt**"],["wir","**essen**","**trinken**"]]},"tip":"Du isst and er isst are the same. Remember: not essst or esst."},
+  {"heading":"Ich esse gern Kuchen","text":"With a food or drink you eat in general, you do not need a word for a or the. **Ich esse gern Käse.** **Ich trinke gern Saft.** To say what something is, use **ein**: **Das ist ein Apfel.** And colours still work: **Der Apfel ist rot.**","table":{"head":["German","English"],"rows":[["**Ich esse gern Kuchen.**","I like eating cake."],["**Du trinkst Wasser.**","You drink water."],["**Er isst Brot.**","He eats bread."],["**Das ist ein Apfel.**","That is an apple."]]}}
+ ],
+ "words":[{"t":"das Brot","en":"bread"},{"t":"der Apfel","en":"apple"},{"t":"der Käse","en":"cheese"},{"t":"der Kuchen","en":"cake"},{"t":"das Eis","en":"ice cream"},{"t":"die Milch","en":"milk"},{"t":"das Wasser","en":"water"},{"t":"der Saft","en":"juice"},{"t":"essen","en":"to eat"},{"t":"trinken","en":"to drink"}],
+ "activities":[
+  {"type":"match","q":"Match the German food words to English.","pairs":[["das Brot","bread"],["die Milch","milk"],["das Wasser","water"],["der Käse","cheese"],["der Kuchen","cake"],["das Eis","ice cream"]]},
+  {"type":"sort","q":"Do you eat it or drink it?","groups":["Ich esse","Ich trinke"],"items":[["Brot",0],["Milch",1],["Käse",0],["Wasser",1],["Kuchen",0],["Saft",1]],"why":"Brot, Käse and Kuchen are eaten. Milch, Wasser and Saft are drunk."},
+  {"type":"type","q":"Fill the gap: Ich ___ Milch. (trinken)","a":["trinke"],"why":"Ich trinke Milch. Ich form of trinken ends in -e."},
+  {"type":"type","q":"Fill the gap: Ich ___ Brot. (essen)","a":["esse"],"why":"Ich esse Brot."},
+  {"type":"type","q":"Fill the gap: Du ___ Käse. (essen)","a":["isst"],"why":"Du isst. Essen changes its vowel with du and er."},
+  {"type":"type","q":"Fill the gap: Du ___ Wasser. (trinken)","a":["trinkst"],"why":"Du trinkst. Trinken is regular: du + -st."},
+  {"type":"choice","q":"Which article goes with **Apfel**?","opts":["der","die","das"],"a":0,"why":"It is der Apfel."},
+  {"type":"order","q":"Build the sentence: *I like eating cake.*","words":["Ich","esse","gern","Kuchen"],"extra":["trinke"],"why":"Ich esse gern Kuchen."},
+  {"type":"order","q":"Build the sentence: *I like drinking juice.*","words":["Ich","trinke","gern","Saft"],"extra":["esse"],"why":"Ich trinke gern Saft."},
+  {"type":"read","passage":"**Am Tisch**\nMia isst Brot und Käse. Sie trinkt Milch.\nMax isst Kuchen. Er trinkt Saft.\n(am Tisch = at the table, und = and)","items":[
+    {"type":"choice","q":"What does Mia drink?","opts":["Milch","Saft","Wasser","Eis"],"a":0,"why":"Sie trinkt Milch."},
+    {"type":"type","q":"What does Max eat? Write the German word.","a":["Kuchen"],"why":"Max isst Kuchen."},
+    {"type":"choice","q":"Who drinks juice?","opts":["Max","Mia","Both","Nobody"],"a":0,"why":"Max: Er trinkt Saft."}]},
+  {"type":"choice","q":"**Der Apfel ist grün.** What colour is the apple?","opts":["green","red","yellow","blue"],"a":0,"why":"Grün is green."},
+  {"type":"type","q":"Write in German: *I drink water.*","a":["Ich trinke Wasser"],"why":"Ich trinke Wasser."},
+  {"type":"type","q":"Write *the bread* in German, with its article.","a":["das Brot"],"why":"Brot is a das word."},
+  {"type":"write","q":"Write two sentences about what you like to eat and drink. Copy: Ich esse gern Eis. Ich trinke gern Milch.","model":"Ich esse gern Kuchen. Ich trinke gern Wasser.","checks":["I used esse with a food","I used trinke with a drink","I wrote the food and drink words with capital letters"]}
+ ],
+ "recap":"food and drink words, and ich esse, du isst, ich trinke"
+}

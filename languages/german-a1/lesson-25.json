@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-25","title":"Wie ist er? Describing people","icon":"🧑",
+ "goal":"describe people with adjectives, hair and eyes",
+ "intro":"Hoo-hoo! My feathers are brown and my eyes are big and round. Today you will describe people in German.",
+ "teach":[
+  {"heading":"Er ist ..., sie ist ...","text":"Use **ist** with a person to say what they are like. For a boy or man use **er**. For a girl or woman use **sie**. Adjectives do not change here and have no capital letter.","table":{"head":["German","English"],"rows":[["**groß**","tall, big"],["**klein**","small, short"],["**nett**","nice"],["**lustig**","funny"],["**jung**","young"],["**alt**","old"]]},"tip":"Groß has ß. It is the same letter as in Fuß."},
+  {"heading":"Hair and eyes","text":"Haare (hair) is plural in German. To say what hair or eyes someone has, write **hat** (has) and add an **-e** to the colour: **Sie hat braune Haare.** **Er hat blaue Augen.** Blond works the same: **blonde Haare**.","table":{"head":["German","English"],"rows":[["**Sie hat braune Haare.**","She has brown hair."],["**Er hat blaue Augen.**","He has blue eyes."],["**Ich habe schwarze Haare.**","I have black hair."],["**Meine Oma hat graue Haare.**","My granny has grey hair."],["**Er hat blonde Haare.**","He has blond hair."]]},"tip":"Braun becomes braune, blau becomes blaue, schwarz becomes schwarze, grau becomes graue."},
+  {"heading":"Wie ist ...?","text":"To ask what someone is like, write **Wie ist dein Bruder?** Answer: **Er ist nett und lustig.** Use **und** (and) to join two words. Use **mein** and **meine** for your family.","table":{"head":["German","English"],"rows":[["**Wie ist deine Schwester?**","What is your sister like?"],["**Sie ist klein und nett.**","She is small and nice."],["**Mein Opa ist alt.**","My grandad is old."]]}}
+ ],
+ "words":[{"t":"groß","en":"tall, big"},{"t":"klein","en":"small, short"},{"t":"nett","en":"nice"},{"t":"lustig","en":"funny"},{"t":"jung","en":"young"},{"t":"alt","en":"old"},{"t":"die Haare","en":"hair"},{"t":"blond","en":"blond"}],
+ "activities":[
+  {"type":"match","q":"Match the adjectives to English.","pairs":[["groß","tall"],["klein","small"],["nett","nice"],["lustig","funny"],["jung","young"],["alt","old"]]},
+  {"type":"choice","q":"What is the opposite of **groß**?","opts":["klein","alt","nett","lustig"],"a":0,"why":"Groß is tall or big. Klein is small."},
+  {"type":"choice","q":"What is the opposite of **alt**?","opts":["jung","groß","nett","blond"],"a":0,"why":"Alt is old. Jung is young."},
+  {"type":"type","q":"Fill the gap: Mein Bruder ist ___. (funny)","a":["lustig"],"why":"Lustig means funny."},
+  {"type":"type","q":"Fill the gap: Sie ___ blaue Augen. (haben)","a":["hat"],"why":"Sie hat. Haben: er, sie, es hat."},
+  {"type":"type","q":"Fill the gap: Er hat braune ___. (hair)","a":["Haare"],"why":"Haare is plural and a noun, so a capital H."},
+  {"type":"order","q":"Build the sentence: *My sister is nice.*","words":["Meine","Schwester","ist","nett"],"extra":["Mein"],"why":"Meine Schwester ist nett. Schwester is a die word."},
+  {"type":"order","q":"Build the sentence: *She has blond hair.*","words":["Sie","hat","blonde","Haare"],"extra":["blond"],"why":"Sie hat blonde Haare."},
+  {"type":"sort","q":"Does the word describe size and age, or character?","groups":["Size or age","Character"],"items":[["groß",0],["klein",0],["nett",1],["lustig",1],["jung",0],["alt",0]],"why":"Nett and lustig describe how a person is. The others describe size or age."},
+  {"type":"read","passage":"**Meine Familie**\nDas ist meine Oma. Sie ist alt und nett. Sie hat graue Haare und blaue Augen.\nDas ist mein Bruder Ben. Er ist jung und lustig. Er hat schwarze Haare.\n(Familie = family)","items":[
+    {"type":"choice","q":"What is Ben like?","opts":["young and funny","old and nice","tall and nice","small and old"],"a":0,"why":"Ben: Er ist jung und lustig."},
+    {"type":"choice","q":"What colour is Oma's hair?","opts":["grey","black","brown","blond"],"a":0,"why":"Sie hat graue Haare."},
+    {"type":"type","q":"What colour is Ben's hair? Write the German word (schwarz or schwarze).","a":["schwarz","schwarze"],"why":"Er hat schwarze Haare."}]},
+  {"type":"choice","q":"Which is correct?","opts":["Meine Schwester ist groß.","Mein Schwester ist groß.","Meine Schwester sind groß.","Meine Schwester bist groß."],"a":0,"why":"Schwester is a die word, so meine. Sie ist is the right verb form for one girl."},
+  {"type":"type","q":"Fill the gap: Ich ___ klein. (sein)","a":["bin"],"why":"Ich bin. Sein: ich bin, du bist, er ist."},
+  {"type":"write","q":"Describe yourself. Copy: Ich bin klein und lustig. Ich habe braune Haare.","model":"Ich bin nett und lustig. Ich habe braune Haare und blaue Augen.","checks":["I used ich bin with an adjective","I used ich habe with Haare or Augen","I wrote Haare and Augen with capital letters"]}
+ ],
+ "recap":"adjectives (groß, klein, nett, lustig, jung, alt) and hair and eyes"
+}

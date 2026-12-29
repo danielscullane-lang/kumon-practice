@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-10","title":"Revision 1: lessons 1 to 9","icon":"🏆",
+ "goal":"practise greetings, names, numbers, articles, plurals, sein and haben",
+ "intro":"Super! You have finished the first nine lessons. Today is a big mix of everything, so you can see how much you know.",
+ "teach":[
+  {"heading":"Words and sentences","text":"Remember: **Guten Morgen**, **Guten Abend**, **Gute Nacht**, **Danke**, **Bitte**. **Ich heiße...** tells your name and **Wie geht's?** asks how someone is. Numbers go from **null** to **zwölf**. Every noun has a capital letter.","table":{"head":["German","English"],"rows":[["**Guten Morgen!**","Good morning!"],["**Ich heiße Mia.**","My name is Mia."],["**Wie geht's?**","How are you?"],["**sieben, acht, neun**","7, 8, 9"]]}},
+  {"heading":"Grammar so far","text":"Der, die and das mean the. Ein and eine mean a. In the plural all nouns use die. **Sein**: ich bin, du bist, er ist, wir sind, ihr seid. **Haben**: ich habe, du hast, er hat, wir haben, ihr habt.","table":{"head":["German","English"],"rows":[["**der Hund, die Katze, das Buch**","the dog, the cat, the book"],["**ein Hund, eine Katze**","a dog, a cat"],["**die Hunde, die Kinder**","the dogs, the children"],["**Ich bin acht Jahre alt.**","I am eight years old."]]},"tip":"If you make a mistake today, just look at the hint and try again. That is how you learn."}
+ ],
+ "words":[{"t":"Guten Abend","en":"good evening"},{"t":"Auf Wiedersehen","en":"goodbye"},{"t":"Wie geht's?","en":"how are you?"},{"t":"der Hund","en":"the dog"},{"t":"die Katze","en":"the cat"},{"t":"das Kind","en":"the child"},{"t":"die Kinder","en":"the children"},{"t":"ich bin","en":"I am"},{"t":"ich habe","en":"I have"},{"t":"zwölf","en":"12"}],
+ "activities":[
+  {"type":"match","q":"Match the German to the English.","pairs":[["Guten Abend","good evening"],["Gute Nacht","good night"],["Danke","thank you"],["Wie geht's?","how are you?"],["Ich heiße","my name is"]]},
+  {"type":"type","q":"Write the German for **good morning**.","a":["Guten Morgen"],"why":"Guten Morgen. Both words have capital letters."},
+  {"type":"type","q":"Write **7** in German.","a":["sieben"],"why":"Sieben is 7."},
+  {"type":"type","q":"Write **12** in German.","a":["zwölf"],"why":"Zwölf has ö."},
+  {"type":"sort","q":"Sort the nouns by their word for the.","groups":["der","die","das"],"items":[["Ball",0],["Maus",1],["Auto",2],["Apfel",0],["Tasche",1],["Kind",2]],"why":"Ball and Apfel are der. Maus and Tasche are die. Auto and Kind are das."},
+  {"type":"choice","q":"Which is correct for **a school**?","opts":["eine Schule","ein Schule","eins Schule","einen Schule"],"a":0,"why":"Die Schule is feminine, so eine Schule."},
+  {"type":"type","q":"Write the plural of **das Haus**, with die.","a":["die Häuser"],"why":"Das Haus becomes die Häuser."},
+  {"type":"read","passage":"**Hallo! Ich heiße Lena.** Ich bin neun Jahre alt. Ich habe eine Katze. Die Katze heißt Mimi. Ich habe auch ein Buch. Das Buch ist groß. Tschüss!\n(auch = also)","items":[
+    {"type":"choice","q":"How old is Lena?","opts":["nine","eight","seven","twelve"],"a":0,"why":"Ich bin neun Jahre alt."},
+    {"type":"type","q":"What is Lena's cat called?","a":["Mimi"],"why":"Die Katze heißt Mimi."},
+    {"type":"choice","q":"What is big?","opts":["the book","the cat","Lena","the house"],"a":0,"why":"Das Buch ist groß."}]},
+  {"type":"type","q":"Fill the gap: Du ___ nett.","a":["bist"],"why":"Du bist."},
+  {"type":"type","q":"Fill the gap: Wir ___ ein Haus.","a":["haben"],"why":"Wir haben."},
+  {"type":"order","q":"Build the sentence: *I am eight years old.*","words":["Ich","bin","acht","Jahre","alt"],"extra":["habe"],"why":"Ich bin acht Jahre alt."},
+  {"type":"choice","q":"Which spelling is correct?","opts":["das Mädchen","das mädchen","das Madchen","das Mädschen"],"a":0,"why":"Mädchen is a noun with a capital M and ä."},
+  {"type":"write","q":"Write a short introduction about yourself: your name, your age, and one thing you have.","model":"Hallo! Ich heiße Alannah. Ich bin acht Jahre alt. Ich habe eine Katze.","checks":["I said hello and my name","I wrote my age with Ich bin ... Jahre alt","I used Ich habe correctly","All nouns and names have capital letters"]}
+ ],
+ "recap":"greetings, names, numbers to 12, der/die/das, ein/eine, plurals, sein and haben"
+}

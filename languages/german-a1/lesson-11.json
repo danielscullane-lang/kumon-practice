@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-11","title":"Farben: colours","icon":"🎨",
+ "goal":"read and write ten colours in German and describe things with them",
+ "intro":"Hallo! Poppy the owl here. Today we paint with words. You will learn ten colours and write sentences like Der Ball ist rot.",
+ "teach":[
+  {"heading":"Ten colours","text":"A colour word is a describing word. After **ist** (is) it stays exactly the same for der, die and das words. Notice **grün** has an umlaut and **weiß** has the special letter ß. Colour words are written with a small letter when they describe something.","table":{"head":["German","English"],"rows":[["**rot**","red"],["**blau**","blue"],["**gelb**","yellow"],["**grün**","green"],["**schwarz**","black"],["**weiß**","white"],["**orange**","orange"],["**braun**","brown"],["**rosa**","pink"],["**grau**","grey"]]},"tip":"Schwarz is a tricky spelling: s, c, h, w, a, r, z. Cover it and write it from memory."},
+  {"heading":"Sentences with colours","text":"Use the pattern: the thing + **ist** + the colour. The noun keeps its capital letter and its der, die or das. The colour does not change.","table":{"head":["German","English"],"rows":[["**Der Ball ist rot.**","The ball is red."],["**Die Banane ist gelb.**","The banana is yellow."],["**Das Gras ist grün.**","The grass is green."],["**Der Schnee ist weiß.**","The snow is white."],["**Die Maus ist grau.**","The mouse is grey."]]},"tip":"Every noun starts with a capital letter in German: Ball, Banane, Gras, Schnee."}
+ ],
+ "words":[{"t":"rot","en":"red"},{"t":"blau","en":"blue"},{"t":"gelb","en":"yellow"},{"t":"grün","en":"green"},{"t":"schwarz","en":"black"},{"t":"weiß","en":"white"},{"t":"orange","en":"orange"},{"t":"braun","en":"brown"},{"t":"rosa","en":"pink"},{"t":"grau","en":"grey"}],
+ "activities":[
+  {"type":"choice","q":"What does **rot** mean?","opts":["red","blue","green","yellow"],"a":0,"why":"Rot is red."},
+  {"type":"match","q":"Match each German colour to its English meaning.","pairs":[["blau","blue"],["gelb","yellow"],["grün","green"],["schwarz","black"],["braun","brown"]]},
+  {"type":"type","q":"Write the German for **yellow**.","a":["gelb"],"why":"Gelb is yellow."},
+  {"type":"type","q":"Write the German for **green**. It has an umlaut.","a":["grün"],"hint":"Two dots over the u.","why":"Grün has an umlaut on the u."},
+  {"type":"type","q":"Write the German for **white**. It has the special letter ß.","a":["weiß"],"hint":"w, e, i, then ß.","why":"Weiß is white, spelled with ß."},
+  {"type":"sort","q":"Is each word a colour or a number?","groups":["Colour","Number"],"items":[["rot",0],["drei",1],["blau",0],["sieben",1],["gelb",0],["zwölf",1]],"why":"Rot, blau and gelb are colours. Drei, sieben and zwölf are numbers from lessons 3 and 10."},
+  {"type":"order","q":"Build the sentence: *The ball is red.*","words":["Der","Ball","ist","rot"],"extra":["blau"],"why":"Der Ball ist rot. Ball is a der word and starts with a capital."},
+  {"type":"choice","q":"Which colour is **die Banane**?","opts":["gelb","blau","grau","rosa"],"a":0,"why":"Die Banane ist gelb."},
+  {"type":"type","q":"Fill the gap: **Das Gras ist ___.** (green)","a":["grün"],"why":"Das Gras ist grün."},
+  {"type":"read","passage":"Hallo! Ich heiße Mia. Ich habe eine Katze. Die Katze ist schwarz. Ich habe auch ein Buch. Das Buch ist rot. Der Ball ist blau.\n(auch = also)","items":[
+    {"type":"choice","q":"What colour is the cat?","opts":["schwarz","rot","blau","grau"],"a":0,"why":"Die Katze ist schwarz."},
+    {"type":"type","q":"What colour is the book? Write it in German.","a":["rot"],"why":"Das Buch ist rot."}]},
+  {"type":"choice","q":"Which word fits? ___ Katze ist grau.","opts":["Die","Der","Das","Ein"],"a":0,"why":"Katze is a die word (lesson 5): Die Katze ist grau."},
+  {"type":"type","q":"Write in German: *The ball is blue.*","a":["Der Ball ist blau"],"why":"Der Ball ist blau."},
+  {"type":"write","q":"Write two sentences about the colours of things you can see. Use the pattern: Der/Die/Das ... ist ...","model":"Der Apfel ist rot. Das Gras ist grün.","checks":["I used ist in each sentence","I started each sentence with a capital letter","I wrote the noun with a capital letter","I spelled the colour correctly"]}
+ ],
+ "recap":"ten colours (rot, blau, gelb, grün, schwarz, weiß, orange, braun, rosa, grau) and sentences like Der Ball ist rot"
+}

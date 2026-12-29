@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-30","title":"Hobbys und Über mich: hobbies and about me","icon":"⚽",
+ "goal":"write about your hobbies and about yourself in German",
+ "intro":"Hoo-hoo! This is your last lesson. You will learn hobbies, then write about yourself in German. I am so proud of you!",
+ "teach":[
+  {"heading":"Hobbys","text":"**Hobby** is the same word in German, and the plural is **Hobbys**. To say which sport you play, use **Ich spiele** + the sport. **Ich spiele Fußball.** **Ich spiele Tennis.** Other hobbies use their own verb. Add **gern** to say you like it.","table":{"head":["German","English"],"rows":[["**Ich spiele Fußball.**","I play football."],["**Ich spiele Tennis.**","I play tennis."],["**Ich schwimme gern.**","I like swimming."],["**Ich tanze gern.**","I like dancing."],["**Ich lese gern.**","I like reading."],["**Ich male gern.**","I like painting."]]},"tip":"Fußball has ß. Sports are nouns, so they have capital letters."},
+  {"heading":"Verbs for hobbies","text":"Most verbs follow the pattern you know. But **lesen** (to read) changes: **du liest** and **er liest**. Not leset! And **spielen** and **schwimmen** are regular.","table":{"head":["Person","spielen","schwimmen","lesen"],"rows":[["ich","**spiele**","**schwimme**","**lese**"],["du","**spielst**","**schwimmst**","**liest**"],["er / sie","**spielt**","**schwimmt**","**liest**"],["wir","**spielen**","**schwimmen**","**lesen**"]]}},
+  {"heading":"Über mich","text":"Now you can write about yourself! Here is a model text. Change the facts to be about you. **Ich heiße Mia. Ich bin acht Jahre alt. Ich komme aus Irland. Ich habe eine Katze. Ich spiele gern Tennis.** Start every sentence with a capital letter, and keep nouns with capitals too.","table":{"head":["German","English"],"rows":[["**Ich heiße ...**","My name is ..."],["**Ich bin ... Jahre alt.**","I am ... years old."],["**Ich komme aus Irland.**","I come from Ireland."],["**Ich habe eine Katze.**","I have a cat."],["**Ich spiele gern Tennis.**","I like playing tennis."]]},"tip":"Über has an umlaut. Über mich means about me."}
+ ],
+ "words":[{"t":"das Hobby","en":"hobby"},{"t":"der Fußball","en":"football"},{"t":"das Tennis","en":"tennis"},{"t":"schwimmen","en":"to swim"},{"t":"tanzen","en":"to dance"},{"t":"lesen","en":"to read"},{"t":"malen","en":"to paint"},{"t":"gern","en":"gladly, with pleasure"},{"t":"Über mich","en":"about me"}],
+ "activities":[
+  {"type":"match","q":"Match the hobbies to English.","pairs":[["schwimmen","to swim"],["tanzen","to dance"],["lesen","to read"],["malen","to paint"],["Fußball spielen","to play football"]]},
+  {"type":"type","q":"Fill the gap: Ich ___ gern. (schwimmen)","a":["schwimme"],"why":"Ich schwimme."},
+  {"type":"type","q":"Fill the gap: Du ___ gern. (lesen)","a":["liest"],"why":"Du liest. Lesen changes e to ie with du and er."},
+  {"type":"type","q":"Fill the gap: Er ___ gern. (tanzen)","a":["tanzt"],"why":"Er tanzt. Regular: er + -t."},
+  {"type":"order","q":"Build the sentence: *I like playing tennis.*","words":["Ich","spiele","gern","Tennis"],"extra":["spielst"],"why":"Ich spiele gern Tennis."},
+  {"type":"order","q":"Build the sentence: *I come from Ireland.*","words":["Ich","komme","aus","Irland"],"extra":["in"],"why":"Ich komme aus Irland."},
+  {"type":"sort","q":"Is it a hobby or a food?","groups":["Hobby","Food"],"items":[["Tennis",0],["Eis",1],["Fußball",0],["Kuchen",1],["schwimmen",0],["Saft",1]],"why":"Tennis, Fußball and schwimmen are hobbies. Eis, Kuchen and Saft are food and drink."},
+  {"type":"read","passage":"**Über mich**\nHallo! Ich heiße Mia. Ich bin acht Jahre alt. Ich komme aus Irland. Ich habe eine Katze. Sie ist grau. Ich spiele gern Fußball und ich schwimme gern.\n(komme aus = come from, und = and)","items":[
+    {"type":"choice","q":"How old is Mia?","opts":["8","9","7","10"],"a":0,"why":"Ich bin acht Jahre alt."},
+    {"type":"type","q":"What animal does Mia have? Write the German word.","a":["Katze","eine Katze"],"why":"Ich habe eine Katze."},
+    {"type":"choice","q":"What does Mia like to play?","opts":["football","tennis","cards","the piano"],"a":0,"why":"Ich spiele gern Fußball."}]},
+  {"type":"type","q":"Fill the gap: Ich ___ eine Katze. (haben)","a":["habe"],"why":"Ich habe. Haben: ich habe, du hast, er hat."},
+  {"type":"choice","q":"How do you say *I do not have a book*?","opts":["Ich habe kein Buch.","Ich habe nicht Buch.","Ich habe keine Buch.","Ich bin kein Buch."],"a":0,"why":"Buch is a das word, so kein Buch."},
+  {"type":"type","q":"Fill the gap: 4:30 is **halb ___**.","a":["fünf"],"why":"4:30 is half way to five, so halb fünf."},
+  {"type":"type","q":"Fill the gap: Wie ___ du? (What is your name?)","a":["heißt"],"why":"Wie heißt du?"},
+  {"type":"write","q":"Über mich: write 4 or 5 sentences about yourself in German. Say your name, your age, where you come from, one pet or family member, and one hobby. Use the model text from the lesson.","model":"Ich heiße Alannah. Ich bin acht Jahre alt. Ich komme aus Irland. Ich habe eine Katze. Ich spiele gern Fußball.","checks":["I said my name with Ich heiße","I said my age with Ich bin ... Jahre alt","I wrote about a hobby with gern","Every sentence starts with a capital letter","I wrote nouns with capital letters"]}
+ ],
+ "recap":"hobbies, a mixed revision of the whole course, and writing Über mich"
+}

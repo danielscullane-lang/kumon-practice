@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-19","title":"Zahlen: numbers 13 to 100","icon":"💯",
+ "goal":"read and write the numbers 13 to 100 in German",
+ "intro":"Hallo! Poppy here. You know the numbers to 12. Now we go all the way to 100. German has a funny way to build numbers, so look closely.",
+ "teach":[
+  {"heading":"Thirteen to twenty","text":"From 13 add **-zehn** (ten) to the small number. Watch the tricky spellings: **sechzehn** drops the s of sechs, and **siebzehn** drops the en of sieben.","table":{"head":["Number","German"],"rows":[["13","**dreizehn**"],["14","**vierzehn**"],["15","**fünfzehn**"],["16","**sechzehn**"],["17","**siebzehn**"],["18","**achtzehn**"],["19","**neunzehn**"],["20","**zwanzig**"]]}},
+  {"heading":"The tens","text":"Most tens end in **-zig**. Thirty is different: **dreißig** has the special letter ß.","table":{"head":["Number","German"],"rows":[["30","**dreißig**"],["40","**vierzig**"],["50","**fünfzig**"],["60","**sechzig**"],["70","**siebzig**"],["80","**achtzig**"],["90","**neunzig**"],["100","**hundert**"]]}},
+  {"heading":"Numbers like 21 and 35","text":"German says the small number first, then **und** (and), then the ten. Write it as one long word, all lower case: 21 is **einundzwanzig** (one and twenty). 22 is **zweiundzwanzig**. 35 is **fünfunddreißig**. 42 is **zweiundvierzig**.","tip":"Say it back to front: 35 is five and thirty."}
+ ],
+ "words":[{"t":"dreizehn","en":"13"},{"t":"fünfzehn","en":"15"},{"t":"sechzehn","en":"16"},{"t":"siebzehn","en":"17"},{"t":"zwanzig","en":"20"},{"t":"einundzwanzig","en":"21"},{"t":"dreißig","en":"30"},{"t":"vierzig","en":"40"},{"t":"fünfzig","en":"50"},{"t":"sechzig","en":"60"},{"t":"siebzig","en":"70"},{"t":"hundert","en":"100"}],
+ "activities":[
+  {"type":"choice","q":"Which number is **fünfzehn**?","opts":["15","50","5","14"],"a":0,"why":"Fünfzehn is five plus ten, so 15."},
+  {"type":"match","q":"Match the number words to the digits.","pairs":[["dreizehn","13"],["sechzehn","16"],["dreißig","30"],["fünfzig","50"],["siebzig","70"]]},
+  {"type":"type","q":"Write **14** in German.","a":["vierzehn"],"why":"Vier plus zehn is vierzehn."},
+  {"type":"type","q":"Write **30** in German. It has ß.","a":["dreißig"],"why":"Dreißig has the special ß."},
+  {"type":"type","q":"Write **21** in German as one word.","a":["einundzwanzig"],"why":"Ein, und, zwanzig: einundzwanzig."},
+  {"type":"type","q":"Write **35** in German as one word.","a":["fünfunddreißig"],"hint":"fünf + und + dreißig","why":"Fünf und dreißig, joined: fünfunddreißig."},
+  {"type":"sort","q":"Is each number under 20, or 20 and over?","groups":["Under 20","20 or more"],"items":[["sechzehn",0],["vierzig",1],["neunzehn",0],["fünfzig",1],["dreizehn",0],["achtzig",1]],"why":"Sechzehn, neunzehn and dreizehn are under 20. Vierzig, fünfzig and achtzig are over."},
+  {"type":"choice","q":"Which number is **zweiundvierzig**?","opts":["42","24","22","40"],"a":0,"why":"Zwei und vierzig: two and forty, so 42."},
+  {"type":"read","passage":"Das ist meine Familie. Meine Mutter ist vierzig Jahre alt. Mein Vater ist einundvierzig Jahre alt. Meine Oma ist siebzig Jahre alt. Ich bin acht.","items":[
+    {"type":"choice","q":"How old is the grandma?","opts":["70","17","60","80"],"a":0,"why":"Meine Oma ist siebzig Jahre alt."},
+    {"type":"type","q":"How old is the mother? Write the number in German.","a":["vierzig"],"why":"Meine Mutter ist vierzig Jahre alt."}]},
+  {"type":"order","q":"Build the sentence: *My grandad is seventy years old.*","words":["Mein","Opa","ist","siebzig","Jahre","alt"],"extra":["siebzehn"],"why":"Siebzig is 70. Siebzehn is 17."},
+  {"type":"type","q":"Fill the gap: **Zehn plus zehn ist ___.**","a":["zwanzig"],"why":"10 + 10 = 20."},
+  {"type":"type","q":"Fill the gap: **Zwanzig plus zehn ist ___.**","a":["dreißig"],"why":"20 + 10 = 30."},
+  {"type":"write","q":"Write two sentences. Say how old you are and how old another person in your family is (you can make it up).","model":"Ich bin acht Jahre alt. Mein Vater ist vierzig Jahre alt.","checks":["I wrote my number as a word","I wrote Jahre with a capital letter","I used ist or bin correctly","I started each sentence with a capital letter"]}
+ ],
+ "recap":"numbers 13 to 20, the tens to 100 (dreißig ... hundert) and numbers like einundzwanzig and fünfunddreißig"
+}

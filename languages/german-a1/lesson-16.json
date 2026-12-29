@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-16","title":"Das mag ich: likes","icon":"❤️",
+ "goal":"say and write what you like and what you like doing",
+ "intro":"Hallo! Poppy here. I like mice, but I am an owl, so that is no surprise! Today you will write what you like.",
+ "teach":[
+  {"heading":"Ich mag ...","text":"To say you like something, use **Ich mag** and the thing. For more than one thing, use the plural with no article: **Ich mag Hunde.** To ask, say **Magst du Katzen?** Notice mag is special: ich mag, du magst, er mag.","table":{"head":["German","English"],"rows":[["**Ich mag Eis.**","I like ice cream."],["**Ich mag Hunde.**","I like dogs."],["**Ich mag Pferde.**","I like horses."],["**Magst du Katzen?**","Do you like cats?"],["**Was magst du?**","What do you like?"]]}},
+  {"heading":"Ich esse gern ...","text":"To say you like doing something, use the verb and **gern**. Gern goes right after the verb.","table":{"head":["German","English"],"rows":[["**Ich esse gern Kuchen.**","I like eating cake."],["**Ich spiele gern Tennis.**","I like playing tennis."],["**Ich schwimme gern.**","I like swimming."],["**Ich lese gern Bücher.**","I like reading books."]]},"tip":"Look at the word order: Ich + verb + gern + thing."}
+ ],
+ "words":[{"t":"ich mag","en":"I like"},{"t":"gern","en":"gladly (I like doing)"},{"t":"ich esse","en":"I eat"},{"t":"ich spiele","en":"I play"},{"t":"ich schwimme","en":"I swim"},{"t":"ich lese","en":"I read"},{"t":"das Eis","en":"ice cream"},{"t":"der Kuchen","en":"cake"},{"t":"Magst du ...?","en":"Do you like ...?"},{"t":"Was magst du?","en":"What do you like?"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ich mag Eis** mean?","opts":["I like ice cream","I eat cake","I play tennis","I have a cat"],"a":0,"why":"Ich mag means I like."},
+  {"type":"match","q":"Match the German sentence to the English.","pairs":[["Ich mag Hunde.","I like dogs."],["Ich esse gern Kuchen.","I like eating cake."],["Ich spiele gern Tennis.","I like playing tennis."],["Ich schwimme gern.","I like swimming."],["Ich lese gern Bücher.","I like reading books."]]},
+  {"type":"order","q":"Build the sentence: *I like cats.*","words":["Ich","mag","Katzen"],"extra":["magst"],"why":"Ich mag Katzen. Plural nouns need no article here."},
+  {"type":"order","q":"Build the sentence: *I like eating ice cream.*","words":["Ich","esse","gern","Eis"],"extra":["mag"],"why":"Ich esse gern Eis. Gern comes after the verb."},
+  {"type":"type","q":"Fill the gap: **Ich ___ Pferde.** (I like)","a":["mag"],"why":"Ich mag Pferde."},
+  {"type":"type","q":"Fill the gap: **Magst du Katzen? Ja, ich ___ Katzen.**","a":["mag"],"why":"The answer to Magst du? is Ja, ich mag."},
+  {"type":"type","q":"Write in German: *I like playing football.*","a":["Ich spiele gern Fußball"],"hint":"Ich spiele ... Fußball has ß.","why":"Ich spiele gern Fußball."},
+  {"type":"sort","q":"Which sentence pattern can each word complete?","groups":["Ich mag ...","Ich ... gern."],"items":[["Hunde",0],["Eis",0],["schwimme",1],["Katzen",0],["lese",1],["Schokolade",0]],"why":"Ich mag is followed by a thing (a noun): Ich mag Hunde. A verb goes before gern: Ich schwimme gern."},
+  {"type":"read","passage":"Hallo! Ich bin Ben. Ich mag Hunde und Katzen. Ich esse gern Pizza. Ich spiele gern Fußball. Meine Schwester Mia mag Pferde. Sie spielt gern Tennis.","items":[
+    {"type":"choice","q":"What does Ben like eating?","opts":["pizza","cake","ice cream","bread"],"a":0,"why":"Ich esse gern Pizza."},
+    {"type":"choice","q":"Who likes horses?","opts":["Mia","Ben","Ben's dad","Ben's grandma"],"a":0,"why":"Meine Schwester Mia mag Pferde."},
+    {"type":"type","q":"What does Mia like playing? Write it in German.","a":["Tennis"],"why":"Sie spielt gern Tennis."}]},
+  {"type":"type","q":"Fill the gap: **Er ___ gern Fußball.** (spielen)","a":["spielt"],"why":"With er the ending is -t (lesson 15)."},
+  {"type":"type","q":"Fill the gap: **Ich mag ___.** (cats, plural of die Katze)","a":["Katzen"],"why":"The plural of die Katze is die Katzen (lesson 13)."},
+  {"type":"write","q":"Write three sentences about what you like. Use Ich mag ... and Ich ... gern ...","model":"Ich mag Hunde. Ich esse gern Eis. Ich spiele gern Tennis.","checks":["I used Ich mag for something I like","I used gern after a verb","I wrote nouns with capital letters","I started each sentence with a capital letter"]}
+ ],
+ "recap":"Ich mag ..., Magst du ...? and gern with verbs (Ich esse gern ..., Ich spiele gern ...)"
+}

@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-06","title":"Ein and eine: a","icon":"🐱",
+ "goal":"say a or an in German with ein and eine",
+ "intro":"Last time you learned the. Now you will learn a. It follows the same gender rules, so you are nearly there!",
+ "teach":[
+  {"heading":"Ein and eine","text":"For masculine (der) and neuter (das) nouns, use **ein**. For feminine (die) nouns, use **eine**. It is the same word for a and an. Notice the extra **e** on eine, and the capital letter on every noun.","table":{"head":["German","English"],"rows":[["**ein Hund** (der Hund)","a dog"],["**ein Buch** (das Buch)","a book"],["**ein Apfel** (der Apfel)","an apple"],["**eine Katze** (die Katze)","a cat"],["**eine Schule** (die Schule)","a school"],["**ein Haus** (das Haus)","a house"]]},"tip":"Only die nouns get the extra e. Der and das nouns use ein."},
+  {"heading":"Is this a...?","text":"To ask, put **Ist das** at the start: **Ist das ein Hund?** To answer, use **Ja** or **Nein**. If you say Nein, tell what it is: **Nein, das ist eine Katze.**","table":{"head":["German","English"],"rows":[["**Ist das ein Hund?**","Is this a dog?"],["**Ja, das ist ein Hund.**","Yes, this is a dog."],["**Nein, das ist eine Katze.**","No, this is a cat."]]}}
+ ],
+ "words":[{"t":"ein Hund","en":"a dog"},{"t":"eine Katze","en":"a cat"},{"t":"ein Buch","en":"a book"},{"t":"ein Apfel","en":"an apple"},{"t":"eine Schule","en":"a school"},{"t":"ein Haus","en":"a house"},{"t":"ein Kind","en":"a child"},{"t":"ein Ball","en":"a ball"},{"t":"eine Maus","en":"a mouse"},{"t":"ein Auto","en":"a car"},{"t":"eine Tasche","en":"a bag"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct for **a cat**?","opts":["eine Katze","ein Katze","eins Katze"],"a":0,"why":"Katze is die Katze, so a cat is eine Katze."},
+  {"type":"type","q":"Fill the gap: Das ist ___ Hund.","a":["ein"],"why":"Hund is der Hund, so ein Hund."},
+  {"type":"type","q":"Fill the gap: Das ist ___ Schule.","a":["eine"],"why":"Schule is die Schule, so eine Schule."},
+  {"type":"sort","q":"Which word for a goes with each noun?","groups":["ein","eine"],"items":[["Hund",0],["Katze",1],["Buch",0],["Maus",1],["Auto",0],["Tasche",1]],"why":"Hund, Buch and Auto use ein. Katze, Maus and Tasche are die nouns, so they use eine."},
+  {"type":"match","q":"Match the for the form to the for a form.","pairs":[["der Ball","ein Ball"],["die Maus","eine Maus"],["das Haus","ein Haus"],["die Tasche","eine Tasche"],["das Kind","ein Kind"]]},
+  {"type":"order","q":"Build the sentence: *This is a book.*","words":["Das","ist","ein","Buch"],"extra":["eine"],"why":"Das ist ein Buch."},
+  {"type":"order","q":"Build the question: *Is this a cat?*","words":["Ist","das","eine","Katze"],"extra":["ein"],"why":"Ist das eine Katze?"},
+  {"type":"read","passage":"**Ben:** Ist das ein Hund?\n**Mia:** Nein, das ist eine Katze.\n**Ben:** Und das? Ist das ein Ball?\n**Mia:** Ja, das ist ein Ball.\n**Ben:** Danke!\n(und das = and this)","items":[
+    {"type":"choice","q":"What is the first animal?","opts":["a cat","a dog","a mouse","a car"],"a":0,"why":"Mia says: Nein, das ist eine Katze."},
+    {"type":"choice","q":"What is the second thing?","opts":["a ball","a book","a house","an apple"],"a":0,"why":"Mia says: Ja, das ist ein Ball."}]},
+  {"type":"type","q":"Write the German for **a house**.","a":["ein Haus"],"why":"Das Haus is neuter, so ein Haus."},
+  {"type":"type","q":"Write the German for **a mouse**.","a":["eine Maus"],"why":"Die Maus is feminine, so eine Maus."},
+  {"type":"choice","q":"Which means **the book**? (Lesson 5)","opts":["das Buch","ein Buch","die Buch","der Buch"],"a":0,"why":"Das Buch is the book. Ein Buch is a book."},
+  {"type":"type","q":"Write in German: *My name is Ben.* (Lesson 2)","a":["Ich heiße Ben","Ich bin Ben"],"why":"Ich heiße Ben."},
+  {"type":"type","q":"Write **8** in German. (Lesson 3)","a":["acht"],"why":"Acht is 8."},
+  {"type":"write","q":"Write three sentences with Das ist ein or Das ist eine. Name three things.","model":"Das ist ein Hund. Das ist eine Katze. Das ist ein Buch.","checks":["Each sentence starts with Das ist","I used ein for der and das nouns and eine for die nouns","Each noun has a capital letter"]}
+ ],
+ "recap":"ein and eine, and Ist das...? Ja/Nein, das ist..."
+}

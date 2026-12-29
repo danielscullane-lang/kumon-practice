@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-21","title":"Wie spät ist es? Telling the time","icon":"⏰",
+ "goal":"read and write the time on the hour and at half past in German",
+ "intro":"Hoo-hoo! Owls love the night, so I always know what time it is. Today you will learn to tell the time in German.",
+ "teach":[
+  {"heading":"Wie spät ist es?","text":"To ask the time, write **Wie spät ist es?** To answer, write **Es ist** + the number + **Uhr**. Uhr means o'clock (and also clock). For 1 o'clock we say **ein Uhr**, not eins Uhr. All the other hours use the numbers you know.","table":{"head":["German","English"],"rows":[["**Wie spät ist es?**","What time is it?"],["**Es ist ein Uhr.**","It is 1 o'clock."],["**Es ist zwei Uhr.**","It is 2 o'clock."],["**Es ist sieben Uhr.**","It is 7 o'clock."],["**Es ist zwölf Uhr.**","It is 12 o'clock."]]},"tip":"Uhr is a noun, so it has a capital letter. Es ist ein Uhr, but zwei Uhr, drei Uhr and so on."},
+  {"heading":"Halb and Viertel","text":"Half past is **halb**. Here comes a surprise: **halb drei** means half way TO three, so it is 2:30, not 3:30! Quarter past is **Viertel nach** and quarter to is **Viertel vor**. So **Viertel nach drei** is 3:15 and **Viertel vor vier** is 3:45.","table":{"head":["German","Time"],"rows":[["**halb drei**","2:30"],["**halb vier**","3:30"],["**Viertel nach drei**","3:15"],["**Viertel vor vier**","3:45"]]},"tip":"Halb drei = half of the way to three. Always count to the NEXT hour."},
+  {"heading":"At what time? Um ...","text":"To say when something happens, use **um**. **Um acht Uhr** means at 8 o'clock. **Um halb neun** means at 8:30. Put it at the start of a sentence and the verb comes second: **Um vier Uhr spiele ich.**","table":{"head":["German","English"],"rows":[["**Um acht Uhr lerne ich.**","At 8 o'clock I learn."],["**Ich spiele um vier Uhr.**","I play at 4 o'clock."],["**Um halb neun lerne ich.**","At 8:30 I learn."]]}}
+ ],
+ "words":[{"t":"die Uhr","en":"clock, o'clock"},{"t":"spät","en":"late"},{"t":"Wie spät ist es?","en":"What time is it?"},{"t":"Es ist ... Uhr","en":"It is ... o'clock"},{"t":"halb","en":"half (to the next hour)"},{"t":"Viertel nach","en":"quarter past"},{"t":"Viertel vor","en":"quarter to"},{"t":"um","en":"at (a time)"}],
+ "activities":[
+  {"type":"choice","q":"What time is it? **Es ist vier Uhr.**","opts":["4:00","4:30","3:30","1:00"],"a":0,"why":"Es ist vier Uhr means it is 4 o'clock."},
+  {"type":"match","q":"Match the German time to the digits.","pairs":[["Es ist ein Uhr","1:00"],["Es ist fünf Uhr","5:00"],["Es ist neun Uhr","9:00"],["Es ist zwölf Uhr","12:00"],["Es ist halb drei","2:30"]]},
+  {"type":"choice","q":"What time is **halb drei**?","opts":["2:30","3:30","3:00","2:15"],"a":0,"why":"Halb drei is half way to three, so it is 2:30."},
+  {"type":"type","q":"Write in German: *It is seven o'clock.*","a":["Es ist sieben Uhr"],"hint":"Es ist ... Uhr","why":"Es ist sieben Uhr. Uhr has a capital U."},
+  {"type":"type","q":"Write in German: *What time is it?*","a":["Wie spät ist es"],"hint":"Remember the umlaut in spät.","why":"Wie spät ist es? Spät has an umlaut."},
+  {"type":"order","q":"Build the sentence, starting with Ich: *I play at four o'clock.*","words":["Ich","spiele","um","vier","Uhr"],"extra":["halb"],"why":"Ich spiele um vier Uhr."},
+  {"type":"sort","q":"Is it exactly on the hour, or half past?","groups":["On the hour","Half past"],"items":[["Es ist drei Uhr",0],["Es ist halb vier",1],["Es ist sieben Uhr",0],["Es ist halb zehn",1],["Es ist ein Uhr",0],["Es ist halb zwölf",1]],"why":"Uhr alone means on the hour. Halb means half past (to the next hour)."},
+  {"type":"read","passage":"**Mias Tag**\nHallo! Ich heiße Mia. Ich bin acht Jahre alt.\nUm halb neun lerne ich.\nUm zehn Uhr spiele ich.\n(lerne = I learn, spiele = I play)","items":[
+    {"type":"choice","q":"When does Mia learn?","opts":["At 8:30","At 9:30","At 8:00","At 10:00"],"a":0,"why":"Um halb neun is 8:30."},
+    {"type":"type","q":"How old is Mia? Write the number word in German.","a":["acht"],"why":"Ich bin acht Jahre alt."}]},
+  {"type":"choice","q":"It is 7 in the evening and you meet a friend. Which greeting fits?","opts":["Guten Abend","Guten Morgen","Gute Nacht","Auf Wiedersehen"],"a":0,"why":"Guten Abend is the evening greeting."},
+  {"type":"type","q":"Finish the sentence with a number word: Es ist ___ Uhr. (11 o'clock)","a":["elf"],"why":"Elf is 11. Es ist elf Uhr."},
+  {"type":"type","q":"Finish: *3:30* is **halb ___**.","a":["vier"],"why":"3:30 is half way to four, so halb vier."},
+  {"type":"choice","q":"Which is the correct way to say it is 1 o'clock?","opts":["Es ist ein Uhr","Es ist eins Uhr","Es ist eine Uhr","Es ist einen Uhr"],"a":0,"why":"For 1 o'clock we write ein Uhr."},
+  {"type":"write","q":"Write a sentence about when you play. Copy the pattern: Ich spiele um vier Uhr.","model":"Ich spiele um fünf Uhr.","checks":["I used um and a number word","I wrote Uhr with a capital U","I started with a capital letter"]}
+ ],
+ "recap":"telling the time: Es ist ... Uhr, halb, Viertel nach and vor, and um"
+}

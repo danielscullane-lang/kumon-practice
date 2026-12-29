@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-03","title":"Die Zahlen: numbers 0 to 12","icon":"🔢",
+ "goal":"read and write the numbers 0 to 12 in German",
+ "intro":"Numbers are everywhere: ages, prices and scores. Today you will learn to read and spell 0 to 12.",
+ "teach":[
+  {"heading":"Zero to six","text":"Learn these first. Number words in German are written with a small letter in the middle of a sentence. Watch the spelling of **fünf** (ü with two dots) and **sechs** (ch then s).","table":{"head":["Number","German"],"rows":[["0","**null**"],["1","**eins**"],["2","**zwei**"],["3","**drei**"],["4","**vier**"],["5","**fünf**"],["6","**sechs**"]]},"tip":"Eins is the number you say when you count. In front of a noun it becomes ein, as in ein Buch."},
+  {"heading":"Seven to twelve","text":"These each have their own word. Do not mix up **sechs** (6) and **sieben** (7). **Zwölf** (12) has the two dots on the ö. Try a sum: **Zwei plus drei ist fünf.**","table":{"head":["Number","German"],"rows":[["7","**sieben**"],["8","**acht**"],["9","**neun**"],["10","**zehn**"],["11","**elf**"],["12","**zwölf**"]]}}
+ ],
+ "words":[{"t":"null","en":"0"},{"t":"eins","en":"1"},{"t":"zwei","en":"2"},{"t":"drei","en":"3"},{"t":"vier","en":"4"},{"t":"fünf","en":"5"},{"t":"sechs","en":"6"},{"t":"sieben","en":"7"},{"t":"acht","en":"8"},{"t":"neun","en":"9"},{"t":"zehn","en":"10"},{"t":"zwölf","en":"12"}],
+ "activities":[
+  {"type":"choice","q":"Which number is **sieben**?","opts":["7","6","17","5"],"a":0,"why":"Sieben is 7."},
+  {"type":"match","q":"Match the number words to the digits.","pairs":[["drei","3"],["fünf","5"],["acht","8"],["neun","9"],["elf","11"]]},
+  {"type":"type","q":"Write **4** in German.","a":["vier"],"why":"Vier. v, i, e, r."},
+  {"type":"type","q":"Write **5** in German. It needs two dots.","a":["fünf"],"why":"Fünf has ü."},
+  {"type":"sort","q":"Is each number less than 6, or 6 and more?","groups":["Less than 6","6 or more"],"items":[["zwei",0],["fünf",0],["drei",0],["sieben",1],["zehn",1],["zwölf",1]],"why":"Zwei, drei and fünf are below six. Sieben, zehn and zwölf are six or more."},
+  {"type":"order","q":"Build the sum: *two plus three is five*.","words":["Zwei","plus","drei","ist","fünf"],"extra":["sind"],"why":"Zwei plus drei ist fünf. Plus is the same word as in English."},
+  {"type":"choice","q":"What is **sechs plus zwei** in words?","opts":["acht","sieben","neun","zehn"],"a":0,"why":"6 + 2 = 8, which is acht."},
+  {"type":"type","q":"Write **12** in German.","a":["zwölf"],"hint":"It has an ö.","why":"Zwölf has ö."},
+  {"type":"read","passage":"**Spielstand** (score)\nMia: sieben\nBen: neun\nTom: elf\n(Punkte = points)","items":[
+    {"type":"choice","q":"Who has the most points?","opts":["Tom","Mia","Ben","All the same"],"a":0,"why":"Tom has elf (11), more than neun (9) and sieben (7)."},
+    {"type":"type","q":"Write Ben's score as a number word.","a":["neun"],"why":"Ben: neun."}]},
+  {"type":"type","q":"Write the German for **thank you**.","a":["Danke"],"why":"Danke, from Lesson 1."},
+  {"type":"choice","q":"Which answers **Wie heißt du?**","opts":["Ich heiße Mia.","Gut, danke.","Tschüss.","Zwölf."],"a":0,"why":"Wie heißt du? asks for your name, and Ich heiße Mia is the answer."},
+  {"type":"type","q":"Write **10** in German.","a":["zehn"],"why":"Zehn. z, e, h, n."},
+  {"type":"choice","q":"Which number word is spelled correctly?","opts":["sechs","sechz","sechss","zechs"],"a":0,"why":"Sechs is 6: s, e, c, h, s."},
+  {"type":"write","q":"Write your own sum in German, like Zwei plus drei ist fünf. Use number words.","model":"Drei plus fünf ist acht.","checks":["I used number words, not digits","I started with a capital letter","I used plus and ist","My sum is correct"]}
+ ],
+ "recap":"the numbers 0 to 12 (null, eins, zwei, drei... elf, zwölf)"
+}

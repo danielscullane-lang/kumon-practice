@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-09","title":"Haben and my age","icon":"🎂",
+ "goal":"use haben (to have) and say how old you are",
+ "intro":"Haben (to have) is the second big verb. We will also learn how to say your age. Happy birthday, Alannah!",
+ "teach":[
+  {"heading":"Haben: to have","text":"Like sein, **haben** changes with who is doing it. Ich habe, du hast, er hat, wir haben, ihr habt, sie haben. Notice **hast** and **hat** are different. For now we will use it with die and das nouns: **Ich habe ein Buch. Du hast eine Katze.**","table":{"head":["German","English"],"rows":[["**ich habe**","I have"],["**du hast**","you have"],["**er / sie / es hat**","he / she / it has"],["**wir haben**","we have"],["**ihr habt**","you have (many)"],["**sie haben**","they have"]]},"tip":"Ich habe ein Buch. Er hat ein Auto. Sie haben eine Katze."},
+  {"heading":"How old are you?","text":"To ask age, write **Wie alt bist du?** To answer, write **Ich bin acht Jahre alt.** (I am eight years old). In German you use sein (bin), not haben. You can also say just **Ich bin acht.** A year is **das Jahr** and years are **die Jahre**.","table":{"head":["German","English"],"rows":[["**Wie alt bist du?**","How old are you?"],["**Ich bin acht Jahre alt.**","I am eight years old."],["**Ich bin neun.**","I am nine."],["**das Jahr / die Jahre**","the year / the years"]]}}
+ ],
+ "words":[{"t":"ich habe","en":"I have"},{"t":"du hast","en":"you have"},{"t":"er hat","en":"he has"},{"t":"wir haben","en":"we have"},{"t":"ihr habt","en":"you have (many)"},{"t":"sie haben","en":"they have"},{"t":"Wie alt bist du?","en":"how old are you?"},{"t":"das Jahr","en":"the year"},{"t":"die Jahre","en":"the years"},{"t":"alt","en":"old"},{"t":"die Schwester","en":"the sister"},{"t":"auch","en":"also, too"}],
+ "activities":[
+  {"type":"choice","q":"Fill the gap: Ich ___ eine Katze.","opts":["habe","hast","hat","haben"],"a":0,"why":"Ich goes with habe."},
+  {"type":"type","q":"Fill the gap: Du ___ ein Buch.","a":["hast"],"why":"Du goes with hast."},
+  {"type":"type","q":"Fill the gap: Er ___ ein Auto.","a":["hat"],"why":"Er goes with hat."},
+  {"type":"type","q":"Fill the gap: Wir ___ ein Haus.","a":["haben"],"why":"Wir goes with haben."},
+  {"type":"match","q":"Match the person to the form of haben.","pairs":[["ich","habe"],["du","hast"],["er","hat"],["wir","haben"],["ihr","habt"]]},
+  {"type":"order","q":"Build the question: *How old are you?*","words":["Wie","alt","bist","du"],"extra":["hast"],"why":"Wie alt bist du? Age uses sein, so bist."},
+  {"type":"order","q":"Build the sentence: *I am eight years old.*","words":["Ich","bin","acht","Jahre","alt"],"extra":["habe"],"why":"Ich bin acht Jahre alt."},
+  {"type":"type","q":"Write in German: *I am nine years old.*","a":["Ich bin neun Jahre alt","Ich bin neun"],"why":"Ich bin neun Jahre alt."},
+  {"type":"read","passage":"**Mias Familie**\nMia ist acht Jahre alt. Sie hat eine Schwester. Die Schwester heißt Lisa. Lisa ist zwölf Jahre alt. Mia hat auch eine Katze.\n(auch = also)","items":[
+    {"type":"choice","q":"How old is Mia?","opts":["eight","nine","twelve","ten"],"a":0,"why":"Mia ist acht Jahre alt."},
+    {"type":"type","q":"How old is Lisa? Write the number word.","a":["zwölf"],"hint":"It has an ö.","why":"Lisa ist zwölf Jahre alt."},
+    {"type":"choice","q":"What does Mia have, besides a sister?","opts":["a cat","a dog","a car","a house"],"a":0,"why":"Mia hat auch eine Katze."}]},
+  {"type":"choice","q":"Fill the gap: Er ___ groß. (Lesson 8)","opts":["ist","bin","sind","hat"],"a":0,"why":"Er goes with ist."},
+  {"type":"type","q":"Fill the gap: Wir ___ müde. (Lesson 8)","a":["sind"],"why":"Wir goes with sind."},
+  {"type":"type","q":"Write **the girl** in German. (Lesson 5)","a":["das Mädchen"],"why":"Das Mädchen. Words ending in -chen are das."},
+  {"type":"write","q":"Write about yourself: say how old you are and one thing you have.","model":"Ich bin acht Jahre alt. Ich habe eine Katze.","checks":["I wrote Ich bin ... Jahre alt with a number word","I used Ich habe correctly","I started each sentence with a capital letter","Every noun has a capital letter"]}
+ ],
+ "recap":"haben: ich habe, du hast, er hat, wir haben, ihr habt, sie haben; Ich bin acht Jahre alt; Wie alt bist du?"
+}

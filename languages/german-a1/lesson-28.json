@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-28","title":"Das Wetter: weather and seasons","icon":"🌦️",
+ "goal":"talk about the weather and the four seasons",
+ "intro":"Hoo-hoo! Weather matters to an owl. Rain makes my feathers heavy. Let us learn weather words in German.",
+ "teach":[
+  {"heading":"Wie ist das Wetter?","text":"To ask about the weather, write **Wie ist das Wetter?** Weather is **das Wetter**. In German, rain and snow use the little word **es** (it) with a verb. For sunshine, write **die Sonne scheint**: the sun shines.","table":{"head":["German","English"],"rows":[["**Es regnet.**","It is raining."],["**Es schneit.**","It is snowing."],["**Die Sonne scheint.**","The sun is shining."],["**Es ist kalt.**","It is cold."],["**Es ist warm.**","It is warm."],["**Es ist heiß.**","It is hot."]]},"tip":"Heiß has ß. It is the same letter as in groß."},
+  {"heading":"The four seasons","text":"Seasons are nouns, so they have capital letters. They are all **der** words. To say in a season, use **im**: **im Frühling, im Sommer, im Herbst, im Winter**.","table":{"head":["German","English"],"rows":[["**der Frühling**","spring"],["**der Sommer**","summer"],["**der Herbst**","autumn"],["**der Winter**","winter"]]},"tip":"Frühling has an umlaut: ü."},
+  {"heading":"Im Sommer ist es warm","text":"Start a sentence with the season and the verb comes second: **Im Sommer ist es warm.** **Im Winter schneit es.** **Im Sommer scheint die Sonne.** In Ireland we say: **In Irland regnet es oft.** (oft means often.)","table":{"head":["German","English"],"rows":[["**Im Sommer ist es warm.**","In summer it is warm."],["**Im Winter ist es kalt.**","In winter it is cold."],["**Im Herbst regnet es.**","In autumn it rains."],["**In Irland regnet es oft.**","In Ireland it rains often."]]}}
+ ],
+ "words":[{"t":"das Wetter","en":"weather"},{"t":"es regnet","en":"it is raining"},{"t":"es schneit","en":"it is snowing"},{"t":"die Sonne scheint","en":"the sun is shining"},{"t":"kalt","en":"cold"},{"t":"warm","en":"warm"},{"t":"heiß","en":"hot"},{"t":"der Frühling","en":"spring"},{"t":"der Sommer","en":"summer"},{"t":"der Herbst","en":"autumn"},{"t":"der Winter","en":"winter"}],
+ "activities":[
+  {"type":"match","q":"Match the weather phrases to English.","pairs":[["Es regnet.","It is raining."],["Es schneit.","It is snowing."],["Die Sonne scheint.","The sun is shining."],["Es ist kalt.","It is cold."],["Es ist heiß.","It is hot."]]},
+  {"type":"match","q":"Match the seasons to English.","pairs":[["der Frühling","spring"],["der Sommer","summer"],["der Herbst","autumn"],["der Winter","winter"]]},
+  {"type":"choice","q":"How do you say *It is raining*?","opts":["Es regnet.","Es schneit.","Es ist heiß.","Die Sonne scheint."],"a":0,"why":"Es regnet is rain. Es schneit is snow."},
+  {"type":"type","q":"Fill the gap: Es ___. (it is snowing)","a":["schneit"],"why":"Es schneit."},
+  {"type":"type","q":"Fill the gap: Die Sonne ___.","a":["scheint"],"why":"Die Sonne scheint."},
+  {"type":"type","q":"Fill the gap: Im ___ ist es kalt. (winter)","a":["Winter"],"why":"Im Winter ist es kalt. Seasons have a capital letter."},
+  {"type":"order","q":"Build the sentence, starting with Im: *In summer it is warm.*","words":["Im","Sommer","ist","es","warm"],"extra":["kalt"],"why":"Im Sommer ist es warm. The verb is the second idea."},
+  {"type":"order","q":"Build the sentence, starting with In: *In Ireland it rains often.*","words":["In","Irland","regnet","es","oft"],"extra":["schneit"],"why":"In Irland regnet es oft."},
+  {"type":"sort","q":"Is it warm or cold?","groups":["Warm","Cold"],"items":[["der Sommer",0],["der Winter",1],["Es schneit.",1],["Die Sonne scheint.",0],["Es ist heiß.",0],["Es ist kalt.",1]],"why":"Sommer, sun and hot are warm. Winter, snow and cold are cold."},
+  {"type":"read","passage":"**Mias Brief**\nIm Sommer ist es warm. Die Sonne scheint. Ich spiele im Garten.\nIm Winter ist es kalt. Es schneit. Ich bin im Haus.\n(Brief = letter)","items":[
+    {"type":"choice","q":"Where does Mia play in summer?","opts":["in the garden","in the park","at school","in the kitchen"],"a":0,"why":"Ich spiele im Garten."},
+    {"type":"type","q":"How is the weather in winter? Write the German word.","a":["kalt"],"why":"Im Winter ist es kalt."},
+    {"type":"choice","q":"Where is Mia in winter?","opts":["in the house","in the garden","in the park","at the station"],"a":0,"why":"Ich bin im Haus."}]},
+  {"type":"choice","q":"**Dezember** is in which season?","opts":["Winter","Sommer","Frühling","Herbst"],"a":0,"why":"December is in winter. You learned the months in lesson 18."},
+  {"type":"type","q":"Write in German: *It is hot.*","a":["Es ist heiß"],"hint":"Remember the ß.","why":"Es ist heiß."},
+  {"type":"write","q":"Write two sentences about the weather. Copy: Im Sommer ist es warm. Im Winter ist es kalt.","model":"Im Herbst regnet es. Im Frühling ist es warm.","checks":["I started with Im and a season","I wrote the season with a capital letter","The verb is the second idea in my sentence"]}
+ ],
+ "recap":"weather phrases and the four seasons, Im Sommer ist es warm"
+}

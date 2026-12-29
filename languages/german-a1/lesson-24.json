@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-24","title":"Der Körper: body and face","icon":"👃",
+ "goal":"name parts of the body and use their plurals",
+ "intro":"Hoo-hoo! I have big eyes and a hooked beak. Which body words will you learn today?",
+ "teach":[
+  {"heading":"Body words","text":"Learn each word with its article. Remember that every noun has a capital letter.","table":{"head":["German","English"],"rows":[["**der Kopf**","head"],["**das Auge**","eye"],["**die Nase**","nose"],["**der Mund**","mouth"],["**das Ohr**","ear"],["**die Hand**","hand"],["**der Arm**","arm"],["**das Bein**","leg"],["**der Fuß**","foot"]]},"tip":"Fuß has the special letter ß. It sits at the end of the word."},
+  {"heading":"More than one","text":"Body parts often come in twos, so plurals matter. The plural article is always **die**. Watch the different endings, and the umlauts!","table":{"head":["Singular","Plural"],"rows":[["der Kopf","**die Köpfe**"],["das Auge","**die Augen**"],["die Nase","**die Nasen**"],["der Mund","**die Münder**"],["das Ohr","**die Ohren**"],["die Hand","**die Hände**"],["der Arm","**die Arme**"],["das Bein","**die Beine**"],["der Fuß","**die Füße**"]]},"tip":"Hand, Fuß, Kopf and Mund all add an umlaut in the plural: Hände, Füße, Köpfe, Münder."},
+  {"heading":"Ich habe zwei ...","text":"Use **haben** with the numbers you know: **Ich habe zwei Augen.** **Ich habe zwei Ohren und eine Nase.** To say something is yours, use **mein** for der and das words, and **meine** for die words and plurals: **mein Kopf, mein Bein, meine Nase, meine Hände.**"}
+ ],
+ "words":[{"t":"der Kopf","en":"head"},{"t":"das Auge","en":"eye"},{"t":"die Nase","en":"nose"},{"t":"der Mund","en":"mouth"},{"t":"das Ohr","en":"ear"},{"t":"die Hand","en":"hand"},{"t":"der Arm","en":"arm"},{"t":"das Bein","en":"leg"},{"t":"der Fuß","en":"foot"}],
+ "activities":[
+  {"type":"match","q":"Match the body words to English.","pairs":[["der Kopf","head"],["das Auge","eye"],["das Ohr","ear"],["der Mund","mouth"],["der Fuß","foot"],["das Bein","leg"]]},
+  {"type":"choice","q":"Which article goes with **Nase**?","opts":["die","der","das"],"a":0,"why":"It is die Nase."},
+  {"type":"type","q":"Write the plural of *das Auge* (use die).","a":["die Augen","Augen"],"why":"Das Auge, die Augen."},
+  {"type":"type","q":"Write the plural of *die Hand* (use die). It needs an umlaut.","a":["die Hände","Hände"],"why":"Die Hand, die Hände."},
+  {"type":"type","q":"Write the plural of *der Fuß* (use die). It needs an umlaut and ß.","a":["die Füße","Füße"],"why":"Der Fuß, die Füße."},
+  {"type":"type","q":"Fill the gap: Ich habe zwei ___. (ears)","a":["Ohren"],"why":"Das Ohr, die Ohren."},
+  {"type":"order","q":"Build the sentence: *This is my nose.*","words":["Das","ist","meine","Nase"],"extra":["mein"],"why":"Das ist meine Nase. Nase is a die word, so meine."},
+  {"type":"order","q":"Build the sentence: *I have two legs.*","words":["Ich","habe","zwei","Beine"],"extra":["hast"],"why":"Ich habe zwei Beine."},
+  {"type":"sort","q":"Is it one thing or more than one?","groups":["One","More than one"],"items":[["die Nase",0],["die Augen",1],["die Hände",1],["der Kopf",0],["die Ohren",1],["das Bein",0]],"why":"Singular words: die Nase, der Kopf, das Bein. The others are plurals."},
+  {"type":"read","passage":"**Mein Hase**\nMein Hase heißt Fips. Er hat zwei Ohren, vier Beine und eine Nase. Fips ist braun.\n(Hase = hare or rabbit)","items":[
+    {"type":"type","q":"How many ears does Fips have? Write the number word.","a":["zwei"],"why":"Er hat zwei Ohren."},
+    {"type":"choice","q":"What colour is Fips?","opts":["brown","grey","black","white"],"a":0,"why":"Braun is brown."}]},
+  {"type":"choice","q":"Which is correct?","opts":["Ich habe eine Nase.","Ich habe ein Nase.","Ich habe eine Nasen.","Ich habe der Nase."],"a":0,"why":"Nase is a die word, so eine Nase."},
+  {"type":"type","q":"Fill the gap: Der Hase hat vier ___. (legs)","a":["Beine"],"why":"Das Bein, die Beine."},
+  {"type":"write","q":"Write a sentence about your body. Copy: Ich habe zwei Augen und eine Nase.","model":"Ich habe zwei Ohren und zwei Hände.","checks":["I wrote the body words with capital letters","I used habe with zwei and a plural","I used umlauts where they are needed"]}
+ ],
+ "recap":"body words and their plurals: Augen, Ohren, Hände, Füße, Beine"
+}

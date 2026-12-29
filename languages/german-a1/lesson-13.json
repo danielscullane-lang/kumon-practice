@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-13","title":"Haustiere: pets and animals","icon":"🐱",
+ "goal":"name eight animals, say which pet you have and write their plurals",
+ "intro":"Hallo! Poppy here. Owls love animals too. Today you will learn eight animal words and write about pets.",
+ "teach":[
+  {"heading":"Eight animals","text":"Each animal has its own der, die or das. Learn the word and its article together. Always write animal words with a capital letter.","table":{"head":["German","English"],"rows":[["**der Hund**","dog"],["**die Katze**","cat"],["**das Pferd**","horse"],["**der Vogel**","bird"],["**der Fisch**","fish"],["**der Hase**","rabbit, hare"],["**die Maus**","mouse"],["**die Kuh**","cow"]]},"tip":"A pet is **das Haustier**. Ask a friend: Hast du ein Haustier?"},
+  {"heading":"I have a pet","text":"Use **Ich habe** with **ein** or **eine**: Ich habe eine Katze. Ich habe ein Pferd. To say what someone else has, use **hat**: Meine Oma hat eine Katze. Plurals use **die**. Some change a lot: der Vogel becomes die Vögel and die Maus becomes die Mäuse.","table":{"head":["Singular","Plural"],"rows":[["**der Hund**","**die Hunde**"],["**die Katze**","**die Katzen**"],["**das Pferd**","**die Pferde**"],["**der Vogel**","**die Vögel**"],["**der Fisch**","**die Fische**"],["**der Hase**","**die Hasen**"],["**die Maus**","**die Mäuse**"],["**die Kuh**","**die Kühe**"]]}}
+ ],
+ "words":[{"t":"der Hund","en":"dog"},{"t":"die Katze","en":"cat"},{"t":"das Pferd","en":"horse"},{"t":"der Vogel","en":"bird"},{"t":"der Fisch","en":"fish"},{"t":"der Hase","en":"rabbit, hare"},{"t":"die Maus","en":"mouse"},{"t":"die Kuh","en":"cow"},{"t":"das Haustier","en":"pet"}],
+ "activities":[
+  {"type":"match","q":"Match each animal to its English word.","pairs":[["der Hund","dog"],["die Katze","cat"],["das Pferd","horse"],["der Vogel","bird"],["die Kuh","cow"]]},
+  {"type":"sort","q":"Does each animal take der, die or das?","groups":["der","die","das"],"items":[["Hund",0],["Katze",1],["Pferd",2],["Vogel",0],["Maus",1],["Fisch",0]],"why":"Hund, Vogel and Fisch are der words. Katze and Maus are die words. Pferd is a das word."},
+  {"type":"type","q":"Write the German for **cat**, with its capital letter.","a":["Katze"],"why":"Katze. Nouns always start with a capital letter."},
+  {"type":"type","q":"Write **the horse** in German, with the article.","a":["das Pferd"],"why":"Pferd is a das word."},
+  {"type":"choice","q":"What is the plural of **der Vogel**?","opts":["die Vögel","die Vogels","die Vogeln","die Vogele"],"a":0,"why":"Vogel adds an umlaut: die Vögel."},
+  {"type":"type","q":"Write the plural of **die Maus** (two or more).","a":["die Mäuse","Mäuse"],"hint":"Add an umlaut and an e.","why":"Die Mäuse. The a becomes ä and we add e."},
+  {"type":"order","q":"Build the sentence: *I have a cat.*","words":["Ich","habe","eine","Katze"],"extra":["ein"],"why":"Katze is a die word, so eine Katze."},
+  {"type":"order","q":"Build the sentence: *My sister has a cat.*","words":["Meine","Schwester","hat","eine","Katze"],"extra":["mein"],"why":"Schwester is a die word, so meine. She has: hat."},
+  {"type":"read","passage":"Hallo! Ich bin Max. Ich habe ein Haustier. Es ist ein Hase. Der Hase ist weiß. Mein Bruder hat eine Katze. Die Katze ist grau. Meine Oma hat ein Pferd. Das Pferd ist braun.\n(es = it)","items":[
+    {"type":"choice","q":"What pet does Max have?","opts":["a rabbit","a cat","a horse","a fish"],"a":0,"why":"Es ist ein Hase."},
+    {"type":"choice","q":"What colour is Oma's horse?","opts":["brown","grey","white","black"],"a":0,"why":"Das Pferd ist braun."},
+    {"type":"choice","q":"Who has a cat?","opts":["Max's brother","Max's grandma","Max","Max's sister"],"a":0,"why":"Mein Bruder hat eine Katze."}]},
+  {"type":"type","q":"Fill the gap: **Die Maus ist ___.** (grey)","a":["grau"],"why":"Die Maus ist grau."},
+  {"type":"type","q":"Fill the gap: **Ich ___ ein Pferd.** (have)","a":["habe"],"why":"Ich habe, from haben (lesson 9)."},
+  {"type":"write","q":"Write about a pet you have, or one you would like. Say what it is and its colour.","model":"Ich habe eine Katze. Die Katze ist schwarz.","checks":["I used ein or eine correctly","I wrote the animal with a capital letter","I used a colour word","I started each sentence with a capital letter"]}
+ ],
+ "recap":"eight animals (Hund, Katze, Pferd, Vogel, Fisch, Hase, Maus, Kuh), das Haustier and their plurals"
+}

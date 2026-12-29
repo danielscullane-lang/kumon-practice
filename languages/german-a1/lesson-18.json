@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-18","title":"Wochentage und Monate: days and months","icon":"📅",
+ "goal":"read and write the days of the week and the months, and say when your birthday is",
+ "intro":"Hallo! Poppy here. Owls sleep in the day and wake at night, but you need the days and months. Let us learn them.",
+ "teach":[
+  {"heading":"The seven days","text":"Days of the week are nouns, so they have a capital letter. Most end in **-tag**, which means day. Look at the order carefully.","table":{"head":["German","English"],"rows":[["**Montag**","Monday"],["**Dienstag**","Tuesday"],["**Mittwoch**","Wednesday"],["**Donnerstag**","Thursday"],["**Freitag**","Friday"],["**Samstag**","Saturday"],["**Sonntag**","Sunday"]]},"tip":"Say Heute ist Montag (today is Monday) and Morgen ist Dienstag (tomorrow is Tuesday)."},
+  {"heading":"The twelve months","text":"Months also have a capital letter. They look a lot like English. Watch out for **März** with an umlaut, and for the endings.","table":{"head":["German","English"],"rows":[["**Januar**","January"],["**Februar**","February"],["**März**","March"],["**April**","April"],["**Mai**","May"],["**Juni**","June"],["**Juli**","July"],["**August**","August"],["**September**","September"],["**Oktober**","October"],["**November**","November"],["**Dezember**","December"]]}},
+  {"heading":"My birthday","text":"To say when your birthday is, use **im** (in) before the month: **Mein Geburtstag ist im Mai.** Geburtstag is a der word, so we say mein.","table":{"head":["German","English"],"rows":[["**Heute ist Freitag.**","Today is Friday."],["**Morgen ist Samstag.**","Tomorrow is Saturday."],["**Mein Geburtstag ist im Juni.**","My birthday is in June."]]}}
+ ],
+ "words":[{"t":"Montag","en":"Monday"},{"t":"Dienstag","en":"Tuesday"},{"t":"Mittwoch","en":"Wednesday"},{"t":"Donnerstag","en":"Thursday"},{"t":"Freitag","en":"Friday"},{"t":"Samstag","en":"Saturday"},{"t":"Sonntag","en":"Sunday"},{"t":"Mai","en":"May"},{"t":"März","en":"March"},{"t":"heute","en":"today"},{"t":"morgen","en":"tomorrow"},{"t":"der Geburtstag","en":"birthday"}],
+ "activities":[
+  {"type":"choice","q":"Which day comes after **Mittwoch**?","opts":["Donnerstag","Dienstag","Freitag","Montag"],"a":0,"why":"Mittwoch (Wednesday) is followed by Donnerstag (Thursday)."},
+  {"type":"match","q":"Match the German day to the English.","pairs":[["Montag","Monday"],["Dienstag","Tuesday"],["Freitag","Friday"],["Samstag","Saturday"],["Sonntag","Sunday"]]},
+  {"type":"order","q":"Put these days in the right order, Monday first.","words":["Montag","Dienstag","Mittwoch"],"why":"Montag, Dienstag, Mittwoch."},
+  {"type":"type","q":"Write the German for **Wednesday**.","a":["Mittwoch"],"why":"Mittwoch means middle of the week."},
+  {"type":"type","q":"Write the German for **Sunday**.","a":["Sonntag"],"why":"Sonntag. Sonne (sun) plus Tag (day)."},
+  {"type":"sort","q":"Is each word a day or a month?","groups":["Day","Month"],"items":[["Montag",0],["Mai",1],["Freitag",0],["Juli",1],["Sonntag",0],["März",1]],"why":"Montag, Freitag and Sonntag are days. Mai, Juli and März are months."},
+  {"type":"choice","q":"Which month is **Juni**?","opts":["June","July","January","May"],"a":0,"why":"Juni is June and Juli is July."},
+  {"type":"type","q":"Fill the gap: **Mein Geburtstag ist ___ Mai.**","a":["im"],"why":"Use im before a month: im Mai."},
+  {"type":"read","passage":"Hallo! Ich heiße Tom. Heute ist Samstag. Morgen ist Sonntag. Ich bin acht Jahre alt. Mein Geburtstag ist im Oktober. Mias Geburtstag ist im Mai.\n(Mias = Mia's)","items":[
+    {"type":"choice","q":"What day is today?","opts":["Samstag","Sonntag","Freitag","Montag"],"a":0,"why":"Heute ist Samstag."},
+    {"type":"choice","q":"When is Tom's birthday?","opts":["in October","in May","in June","in March"],"a":0,"why":"Mein Geburtstag ist im Oktober."},
+    {"type":"type","q":"What day is tomorrow? Write it in German.","a":["Sonntag"],"why":"Morgen ist Sonntag."}]},
+  {"type":"type","q":"Fill the gap: **Heute ist Montag. Morgen ist ___.**","a":["Dienstag"],"why":"After Montag comes Dienstag."},
+  {"type":"type","q":"Write in German: *I am eight years old.*","a":["Ich bin acht Jahre alt"],"why":"Ich bin acht Jahre alt (lesson 9). Jahre has a capital letter."},
+  {"type":"write","q":"Write two sentences. Say what day it is today and when your birthday is.","model":"Heute ist Montag. Mein Geburtstag ist im Juni.","checks":["I wrote the day or month with a capital letter","I used im before the month","I used Heute ist ... or Mein Geburtstag ist ...","I started each sentence with a capital letter"]}
+ ],
+ "recap":"the days Montag to Sonntag, the months Januar to Dezember, Heute ist ... and Mein Geburtstag ist im ..."
+}

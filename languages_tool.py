@@ -50,7 +50,7 @@ def check_activity(a, where, probs, in_exam=False):
         if not (2 <= len(w) <= 9) or not a.get('q'): probs.append(f'{where}: order needs q and 2 to 9 words')
         if len(a.get('extra', [])) > 3: probs.append(f'{where}: order has more than 3 extra words')
         for alt in a.get('alt', []):
-            if sorted(alt) != sorted(w): probs.append(f'{where}: an alt order uses different words')
+            if sorted(x.lower() for x in alt) != sorted(x.lower() for x in w): probs.append(f'{where}: an alt order uses different words')
     elif t == 'match':
         p = a.get('pairs', [])
         if not (3 <= len(p) <= 6) or not a.get('q'): probs.append(f'{where}: match needs q and 3 to 6 pairs')

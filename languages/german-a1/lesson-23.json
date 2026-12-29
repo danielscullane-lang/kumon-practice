@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-23","title":"Fragen: asking questions","icon":"❓",
+ "goal":"ask and understand simple questions with Wer, Was, Wo, Wann, Wie and Warum",
+ "intro":"Hoo-hoo! Wise owls ask lots of questions. Today you will learn the six question words.",
+ "teach":[
+  {"heading":"Six question words","text":"They all start with W, just like many English question words. Write them with a capital letter at the start of a question.","table":{"head":["German","English"],"rows":[["**Wer?**","Who?"],["**Was?**","What?"],["**Wo?**","Where?"],["**Wann?**","When?"],["**Wie?**","How?"],["**Warum?**","Why?"]]},"tip":"Wie means how. Wie heißt du? is really 'How are you called?', which is how we ask What is your name?"},
+  {"heading":"The verb comes second","text":"In a German question with a question word, the verb is the second word. The question word is first. Then the verb, then the person.","table":{"head":["German","English"],"rows":[["**Wie heißt du?**","What is your name?"],["**Wie alt bist du?**","How old are you?"],["**Wo wohnst du?**","Where do you live?"],["**Was isst du?**","What do you eat?"],["**Wann hast du Geburtstag?**","When is your birthday?"],["**Wer ist das?**","Who is that?"]]}},
+  {"heading":"Yes or no questions","text":"For a question with ja or nein as the answer, there is no question word. Put the verb FIRST. **Hast du eine Katze?** Answer: **Ja, ich habe eine Katze.** Or: **Nein, ich habe keine Katze.** Always end a question with a question mark.","table":{"head":["German","English"],"rows":[["**Bist du müde?**","Are you tired?"],["**Hast du eine Katze?**","Do you have a cat?"],["**Ja, ich bin müde.**","Yes, I am tired."],["**Nein, ich habe keine Katze.**","No, I do not have a cat."]]}}
+ ],
+ "words":[{"t":"wer","en":"who"},{"t":"was","en":"what"},{"t":"wo","en":"where"},{"t":"wann","en":"when"},{"t":"wie","en":"how"},{"t":"warum","en":"why"},{"t":"Wie alt bist du?","en":"How old are you?"},{"t":"Wo wohnst du?","en":"Where do you live?"}],
+ "activities":[
+  {"type":"match","q":"Match the question words to English.","pairs":[["wer","who"],["was","what"],["wo","where"],["wann","when"],["warum","why"],["wie","how"]]},
+  {"type":"choice","q":"Which word asks **where**?","opts":["Wo","Wer","Wann","Was"],"a":0,"why":"Wo means where."},
+  {"type":"order","q":"Build the question: *Where do you live?*","words":["Wo","wohnst","du"],"extra":["wohne"],"why":"Wo wohnst du? The verb is the second word."},
+  {"type":"order","q":"Build the question: *How old are you?*","words":["Wie","alt","bist","du"],"extra":["ist"],"why":"Wie alt bist du?"},
+  {"type":"order","q":"Build the question: *What do you eat?*","words":["Was","isst","du"],"extra":["esse"],"why":"Was isst du? Du isst."},
+  {"type":"type","q":"Fill the gap: ___ heißt du?","a":["Wie"],"why":"Wie heißt du? What is your name?"},
+  {"type":"type","q":"Fill the gap: ___ ist das? (What is that?)","a":["Was"],"why":"Was ist das?"},
+  {"type":"type","q":"Fill the gap: ___ hast du Geburtstag? (When?)","a":["Wann"],"why":"Wann hast du Geburtstag?"},
+  {"type":"choice","q":"Someone asks **Wie heißt du?** Which answer fits?","opts":["Ich heiße Mia.","Ich bin acht Jahre alt.","Ich wohne in Irland.","Ja, danke."],"a":0,"why":"Wie heißt du? asks for your name: Ich heiße ..."},
+  {"type":"sort","q":"Is it a question or a statement?","groups":["Question","Statement"],"items":[["Wo wohnst du?",0],["Ich wohne in Irland.",1],["Was ist das?",0],["Das ist ein Hund.",1],["Hast du eine Katze?",0],["Ich habe eine Katze.",1]],"why":"Questions end with a question mark. Statements end with a full stop."},
+  {"type":"read","passage":"**Mia und Tom**\nMia: Hallo! Wie heißt du?\nTom: Ich heiße Tom. Wie alt bist du?\nMia: Ich bin acht Jahre alt. Hast du eine Katze?\nTom: Ja, ich habe eine Katze. Und du?\nMia: Nein, ich habe ein Pferd.\n(und du = and you)","items":[
+    {"type":"choice","q":"How old is Mia?","opts":["8","7","9","10"],"a":0,"why":"Mia: Ich bin acht Jahre alt."},
+    {"type":"type","q":"What animal does Tom have? Write the German word.","a":["Katze","eine Katze"],"why":"Tom: Ja, ich habe eine Katze."}]},
+  {"type":"type","q":"Write in German: *Where is the dog?*","a":["Wo ist der Hund"],"why":"Wo ist der Hund? Der Hund is a der word."},
+  {"type":"type","q":"Write the German word for *why*.","a":["Warum"],"why":"Warum means why."},
+  {"type":"write","q":"Write two questions to ask a new friend. Copy the pattern: Wie heißt du? Wie alt bist du?","model":"Wie heißt du? Wo wohnst du?","checks":["I started each question with a capital letter","I put a question mark at the end","The verb is the second word"]}
+ ],
+ "recap":"Wer, Was, Wo, Wann, Wie, Warum, and verb second in questions"
+}

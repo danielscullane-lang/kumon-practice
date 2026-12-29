@@ -173,7 +173,7 @@ function buildActivity(a, L, mode, host) {
     words.forEach(function (w, i) { var c = el('button', 'lg-chip', esc(w)); c.type = 'button'; c.onclick = function () { if (api.locked || placed.indexOf(i) >= 0) return; placed.push(i); draw(); api.onChange(); }; chips.push(c); bank.appendChild(c); });
     api.ready = function () { return placed.length > 0; };
     api.answer = function () { return placed.map(function (i) { return words[i]; }).join(' '); };
-    api.mark = function (ans) { var list = [a.words.join(' ')]; (a.alt || []).forEach(function (x) { list.push(x.join(' ')); }); var r = markText(ans, list, L); return r; };
+    api.mark = function (ans) { var list = [a.words.join(' ')]; (a.alt || []).forEach(function (x) { list.push(x.join(' ')); }); var r = markText(ans, list, { cs: false, fold: L.fold }); return r; };
     api.reveal = function () {};
   } else if (t === 'match') {
     host.appendChild(el('div', 'lg-q', md(a.q)));

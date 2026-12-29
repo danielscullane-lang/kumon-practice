@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-04","title":"The alphabet: ä ö ü ß and capitals","icon":"🔤",
+ "goal":"write German words with ä, ö, ü and ß, and use capital letters for nouns",
+ "intro":"German uses the same 26 letters as English, plus some special ones. Today you will learn to spot them and write them correctly.",
+ "teach":[
+  {"heading":"Four special letters","text":"The letters **ä**, **ö** and **ü** have two dots on top. They are called umlauts. They change a word, so **schon** and **schön** are different words! The letter **ß** looks like a big B but it is a different letter. Words like **weiß** and **groß** use it. Never leave out the dots or swap ß for B.","table":{"head":["German","English"],"rows":[["**das Mädchen**","the girl"],["**der Käse**","the cheese"],["**der Bär**","the bear"],["**die Tür**","the door"],["**der Fuß**","the foot"],["**die Straße**","the street"],["**groß**","big, tall"],["**weiß**","white"]]},"tip":"Practise copying each word slowly and check that every dot is in the right place."},
+  {"heading":"Capital letters for nouns","text":"In English only names and the start of a sentence get a capital letter. In German **every noun** gets a capital letter too. A noun is a naming word for a person, animal or thing: **Mädchen**, **Käse**, **Bär**, **Tür**. Other words like **groß** and **weiß** use a small letter, unless they start a sentence.","table":{"head":["German","English"],"rows":[["**der Bär**","the bear (noun: capital B)"],["**groß**","big (not a noun: small g)"],["**Das Mädchen ist groß.**","The girl is big."]]},"tip":"A sentence always begins with a capital, even if the first word is not a noun."}
+ ],
+ "words":[{"t":"das Mädchen","en":"the girl"},{"t":"der Käse","en":"the cheese"},{"t":"der Bär","en":"the bear"},{"t":"die Tür","en":"the door"},{"t":"der Fuß","en":"the foot"},{"t":"die Straße","en":"the street"},{"t":"groß","en":"big, tall"},{"t":"weiß","en":"white"},{"t":"schön","en":"beautiful, nice"}],
+ "activities":[
+  {"type":"choice","q":"Which word has the letter **ß**?","opts":["weiß","Käse","Bär","Tür"],"a":0,"why":"Weiß has ß. The others have umlauts (ä, ü)."},
+  {"type":"type","q":"Write the German for **the door** (with the article).","a":["die Tür"],"hint":"Capital T and two dots.","why":"Die Tür. Tür is a noun, so it has a capital T, and it needs the two dots on the u."},
+  {"type":"type","q":"Write the German for **the cheese** (with the article).","a":["der Käse"],"hint":"Capital K and two dots.","why":"Der Käse has a capital K and ä."},
+  {"type":"choice","q":"Which is written correctly? (A noun always has a capital.)","opts":["die Straße","die straße","die Sträße","die Strase"],"a":0,"why":"Straße is a noun, so it has a capital S, and it uses ß, not B or s."},
+  {"type":"sort","q":"Which special letter does each word have?","groups":["Has ä, ö or ü","Has ß"],"items":[["Mädchen",0],["Tür",0],["Käse",0],["weiß",1],["groß",1],["Straße",1],["Bär",0]],"why":"Mädchen, Tür, Käse and Bär have umlauts. Weiß, groß and Straße have ß."},
+  {"type":"match","q":"Match the German word to the English.","pairs":[["Mädchen","girl"],["Käse","cheese"],["Bär","bear"],["Tür","door"],["Fuß","foot"]]},
+  {"type":"order","q":"Spell **Mädchen** by tapping the letters in order.","words":["M","ä","d","c","h","e","n"],"extra":["a"],"why":"M-ä-d-c-h-e-n. The ä has two dots."},
+  {"type":"read","passage":"Das ist Mia. Mia ist ein Mädchen. Sie ist groß.\nDas ist der Bär. Der Bär ist weiß.\n(das ist = this is, sie = she, ist = is)","items":[
+    {"type":"choice","q":"What colour is the bear?","opts":["white","big","girl","door"],"a":0,"why":"Der Bär ist weiß. Weiß means white."},
+    {"type":"type","q":"Write the word from the text that means big.","a":["groß"],"hint":"It has ß.","why":"Groß means big or tall."}]},
+  {"type":"type","q":"Write **5** in German. (Lesson 3)","a":["fünf"],"why":"Fünf has ü."},
+  {"type":"choice","q":"Which word from Lesson 1 has an **ü**?","opts":["Tschüss","Danke","Hallo","Bitte"],"a":0,"why":"Tschüss is spelled with ü."},
+  {"type":"type","q":"Write **white**, a word with the special letter ß.","a":["weiß"],"why":"Weiß. It is not a noun, so it has a small w."},
+  {"type":"choice","q":"Which words always start with a capital letter in German?","opts":["Nouns, like Hund and Käse","Verbs, like heißen","Numbers, like drei","Colours, like weiß"],"a":0,"why":"All nouns have a capital letter. Verbs, numbers and colours do not."},
+  {"type":"type","q":"Fill the gap: Ich ___ Mia. (Lesson 2)","a":["heiße"],"why":"Ich heiße Mia. The ß is back!"},
+  {"type":"write","q":"Write two short sentences with the pattern Das Mädchen ist groß. Use words with ä, ö, ü or ß.","model":"Das Mädchen ist groß. Die Tür ist weiß.","checks":["I started each sentence with a capital letter","I gave each noun a capital letter","I wrote the dots or the ß correctly"]}
+ ],
+ "recap":"ä, ö, ü and ß, plus capital letters for every noun"
+}

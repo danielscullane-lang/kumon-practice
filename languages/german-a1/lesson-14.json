@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-14","title":"In der Schule: classroom","icon":"🏫",
+ "goal":"name things in the classroom with the right article and write about them",
+ "intro":"Hallo! Poppy here. Owls are very wise, and wise owls go to school. Let us learn ten school words.",
+ "teach":[
+  {"heading":"School words","text":"Learn each word with its article. A teacher is **der Lehrer** if he is a man and **die Lehrerin** if she is a woman. Add **-in** to make the woman's word.","table":{"head":["German","English"],"rows":[["**die Schule**","school"],["**der Lehrer**","teacher (man)"],["**die Lehrerin**","teacher (woman)"],["**das Buch**","book"],["**das Heft**","exercise book"],["**der Stift**","pen"],["**die Tasche**","bag"],["**der Tisch**","table, desk"],["**der Stuhl**","chair"],["**die Tafel**","board"]]},"tip":"Say Das ist ein Stift for a der word and Das ist eine Tasche for a die word."},
+  {"heading":"Plurals of school words","text":"Many plurals add a letter, and some add an umlaut. Always use **die** for plurals.","table":{"head":["Singular","Plural"],"rows":[["**das Buch**","**die Bücher**"],["**das Heft**","**die Hefte**"],["**der Stift**","**die Stifte**"],["**die Tasche**","**die Taschen**"],["**der Tisch**","**die Tische**"],["**der Stuhl**","**die Stühle**"],["**die Tafel**","**die Tafeln**"]]}}
+ ],
+ "words":[{"t":"die Schule","en":"school"},{"t":"der Lehrer","en":"teacher (man)"},{"t":"die Lehrerin","en":"teacher (woman)"},{"t":"das Buch","en":"book"},{"t":"das Heft","en":"exercise book"},{"t":"der Stift","en":"pen"},{"t":"die Tasche","en":"bag"},{"t":"der Tisch","en":"table, desk"},{"t":"der Stuhl","en":"chair"},{"t":"die Tafel","en":"board"}],
+ "activities":[
+  {"type":"match","q":"Match the German school words to English.","pairs":[["die Schule","school"],["das Buch","book"],["der Stift","pen"],["die Tasche","bag"],["der Stuhl","chair"]]},
+  {"type":"choice","q":"What does **die Lehrerin** mean?","opts":["the female teacher","the male teacher","the school","the bag"],"a":0,"why":"The ending -in shows a woman."},
+  {"type":"sort","q":"Does each word take der, die or das?","groups":["der","die","das"],"items":[["Stift",0],["Tafel",1],["Heft",2],["Tisch",0],["Tasche",1],["Buch",2]],"why":"Stift and Tisch are der words. Tafel and Tasche are die words. Heft and Buch are das words."},
+  {"type":"type","q":"Write in German: *a pen*","a":["ein Stift"],"why":"Stift is a der word, so ein Stift."},
+  {"type":"type","q":"Write in German: *a bag*","a":["eine Tasche"],"why":"Tasche is a die word, so eine Tasche."},
+  {"type":"choice","q":"What is the plural of **das Buch**?","opts":["die Bücher","die Buchs","die Buchen","die Buche"],"a":0,"why":"Das Buch becomes die Bücher, with an umlaut."},
+  {"type":"type","q":"Write the plural of **der Tisch**.","a":["die Tische","Tische"],"why":"Die Tische. Add e."},
+  {"type":"order","q":"Build the sentence: *That is my exercise book.*","words":["Das","ist","mein","Heft"],"extra":["meine"],"why":"Heft is a das word, so mein."},
+  {"type":"read","passage":"Das ist meine Schule. Das ist meine Lehrerin. Sie heißt Frau Becker. Das ist ein Tisch. Das ist ein Stuhl. Die Tasche ist rot. Ich habe ein Buch und ein Heft.\n(Frau = Mrs)","items":[
+    {"type":"choice","q":"What is the teacher called?","opts":["Frau Becker","Mia","Frau Tom","Anna Becker"],"a":0,"why":"Sie heißt Frau Becker."},
+    {"type":"choice","q":"What colour is the bag?","opts":["red","blue","green","brown"],"a":0,"why":"Die Tasche ist rot."}]},
+  {"type":"type","q":"Write in German: *The board is green.*","a":["Die Tafel ist grün"],"why":"Die Tafel ist grün. Colours stay the same after ist."},
+  {"type":"type","q":"Fill the gap: **Meine Mutter ___ Lehrerin.** (is)","a":["ist"],"why":"Meine Mutter ist Lehrerin. Jobs need no article in German."},
+  {"type":"choice","q":"Which is correct?","opts":["ein Buch","eine Buch","ein Tasche","eine Stuhl"],"a":0,"why":"Buch is a das word, so ein Buch."},
+  {"type":"write","q":"Write two or three sentences about things in your classroom. Use Das ist ein/eine/mein/meine ...","model":"Das ist mein Buch. Das ist meine Tasche. Die Tasche ist blau.","checks":["I used the right article or mein/meine for each word","I wrote every noun with a capital letter","I used a colour word","I started each sentence with a capital letter"]}
+ ],
+ "recap":"school words (Schule, Lehrer, Lehrerin, Buch, Heft, Stift, Tasche, Tisch, Stuhl, Tafel) with their articles and plurals"
+}

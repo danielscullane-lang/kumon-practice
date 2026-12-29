@@ -783,6 +783,202 @@
     "mins": 40,
     "pass": 50
    }
+  },
+  {
+   "id": "german-a1",
+   "lang": "german",
+   "level": "A1",
+   "title": "German A1: Erste Schritte",
+   "blurb": "Greetings, numbers, family, food, school, town and everyday sentences in German. 30 short lessons, then the A1 test.",
+   "lessons": [
+    {
+     "id": "german-a1-01",
+     "title": "Hallo! Hello and goodbye",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "german-a1-02",
+     "title": "Ich heiße: saying who you are",
+     "icon": "🙋",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "german-a1-03",
+     "title": "Die Zahlen: numbers 0 to 12",
+     "icon": "🔢",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "german-a1-04",
+     "title": "The alphabet: ä ö ü ß and capitals",
+     "icon": "🔤",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "german-a1-05",
+     "title": "Der, die, das: the",
+     "icon": "📚",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "german-a1-06",
+     "title": "Ein and eine: a",
+     "icon": "🐱",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "german-a1-07",
+     "title": "Plurals: more than one",
+     "icon": "🐶",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "german-a1-08",
+     "title": "Sein: to be",
+     "icon": "🌟",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "german-a1-09",
+     "title": "Haben and my age",
+     "icon": "🎂",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "german-a1-10",
+     "title": "Revision 1: lessons 1 to 9",
+     "icon": "🏆",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "german-a1-11",
+     "title": "Farben: colours",
+     "icon": "🎨",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "german-a1-12",
+     "title": "Meine Familie: family",
+     "icon": "👨‍👩‍👧",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "german-a1-13",
+     "title": "Haustiere: pets and animals",
+     "icon": "🐱",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "german-a1-14",
+     "title": "In der Schule: classroom",
+     "icon": "🏫",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "german-a1-15",
+     "title": "Verben: spielen, wohnen, lernen, machen",
+     "icon": "🏃",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "german-a1-16",
+     "title": "Das mag ich: likes",
+     "icon": "❤️",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "german-a1-17",
+     "title": "Nicht und kein: saying no",
+     "icon": "🚫",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "german-a1-18",
+     "title": "Wochentage und Monate: days and months",
+     "icon": "📅",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "german-a1-19",
+     "title": "Zahlen: numbers 13 to 100",
+     "icon": "💯",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "german-a1-20",
+     "title": "Revision 2: lessons 11 to 19",
+     "icon": "⭐",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "german-a1-21",
+     "title": "Wie spät ist es? Telling the time",
+     "icon": "⏰",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "german-a1-22",
+     "title": "Essen und Trinken: food and drink",
+     "icon": "🍎",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "german-a1-23",
+     "title": "Fragen: asking questions",
+     "icon": "❓",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "german-a1-24",
+     "title": "Der Körper: body and face",
+     "icon": "👃",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "german-a1-25",
+     "title": "Wie ist er? Describing people",
+     "icon": "🧑",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "german-a1-26",
+     "title": "Mein Haus: house and rooms",
+     "icon": "🏠",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "german-a1-27",
+     "title": "In der Stadt: town places",
+     "icon": "🏙️",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "german-a1-28",
+     "title": "Das Wetter: weather and seasons",
+     "icon": "🌦️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "german-a1-29",
+     "title": "Die Kleidung: clothes",
+     "icon": "👗",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "german-a1-30",
+     "title": "Hobbys und Über mich: hobbies and about me",
+     "icon": "⚽",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "German A1 Test",
+    "questions": 40,
+    "marks": 40,
+    "mins": 35,
+    "pass": 50
+   }
   }
  ]
 }

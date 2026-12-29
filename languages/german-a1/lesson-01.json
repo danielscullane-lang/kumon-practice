@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-01","title":"Hallo! Hello and goodbye","icon":"👋",
+ "goal":"say hello and goodbye in German, and say thank you and please",
+ "intro":"Hallo! I am Poppy an Ulchabhán, your owl guide. Let us learn the words German speakers use every single day.",
+ "teach":[
+  {"heading":"Hello and goodbye","text":"**Hallo** works at any time of day. For the morning, afternoon and evening there are special greetings. Look: in German, the word after **Guten** starts with a capital letter, because it is a noun (a naming word). **Gute Nacht** is only for going to bed.","table":{"head":["German","English"],"rows":[["**Hallo**","hello"],["**Guten Morgen**","good morning"],["**Guten Tag**","good day (hello)"],["**Guten Abend**","good evening"],["**Gute Nacht**","good night"],["**Tschüss**","bye (friendly)"],["**Auf Wiedersehen**","goodbye (polite)"]]},"tip":"Look closely at the two dots in Tschüss. They are part of the spelling. Cover the word and try to write it from memory."},
+  {"heading":"Thank you, please, yes and no","text":"**Danke** means thank you. **Bitte** is clever: it means please, and it also means you're welcome when someone says Danke to you. **Ja** is yes and **Nein** is no. Notice that all German words in this table start with a capital letter only because they begin the line.","table":{"head":["German","English"],"rows":[["**Danke**","thank you"],["**Bitte**","please / you're welcome"],["**Ja**","yes"],["**Nein**","no"]]},"tip":"Only nouns and the first word of a sentence get a capital letter in German. Danke and Bitte are written with a small letter in the middle of a sentence."}
+ ],
+ "words":[{"t":"Hallo","en":"hello"},{"t":"Guten Morgen","en":"good morning"},{"t":"Guten Tag","en":"good day, hello"},{"t":"Guten Abend","en":"good evening"},{"t":"Gute Nacht","en":"good night"},{"t":"Tschüss","en":"bye"},{"t":"Auf Wiedersehen","en":"goodbye (polite)"},{"t":"Danke","en":"thank you"},{"t":"Bitte","en":"please, you're welcome"},{"t":"Ja","en":"yes"},{"t":"Nein","en":"no"}],
+ "activities":[
+  {"type":"choice","q":"What does **Guten Morgen** mean?","opts":["good morning","good evening","good night","thank you"],"a":0,"why":"Morgen means morning, so Guten Morgen is good morning."},
+  {"type":"match","q":"Match each German word to its English meaning.","pairs":[["Hallo","hello"],["Tschüss","bye"],["Danke","thank you"],["Ja","yes"],["Nein","no"]]},
+  {"type":"choice","q":"It is time for bed. What do you say?","opts":["Gute Nacht","Guten Morgen","Guten Tag","Hallo"],"a":0,"why":"Gute Nacht means good night."},
+  {"type":"type","q":"Write the German for **thank you**.","a":["Danke"],"why":"Danke. Easy to spell and you will use it every day."},
+  {"type":"sort","q":"Is it a hello or a goodbye?","groups":["Saying hello","Saying goodbye or goodnight"],"items":[["Hallo",0],["Guten Tag",0],["Guten Abend",0],["Tschüss",1],["Auf Wiedersehen",1],["Gute Nacht",1]],"why":"Hallo, Guten Tag and Guten Abend greet people. Tschüss, Auf Wiedersehen and Gute Nacht say goodbye."},
+  {"type":"order","q":"Build the greeting: *Good morning, Tom*","words":["Guten","Morgen,","Tom"],"extra":["Gute"],"why":"Guten Morgen, Tom. Morgen and names start with a capital letter."},
+  {"type":"type","q":"Write the polite German for **goodbye** (three words).","a":["Auf Wiedersehen"],"hint":"Auf Wieder... Look at the third word carefully.","why":"Auf Wiedersehen. It really means until we see each other again."},
+  {"type":"read","passage":"**Oma:** Guten Morgen, Mia!\n**Mia:** Guten Morgen, Oma!\n**Oma:** Hier, bitte.\n**Mia:** Danke! Tschüss!\n(Oma = granny, hier = here)","items":[
+    {"type":"choice","q":"What does Mia say when Oma gives her something?","opts":["Danke","Nein","Gute Nacht","Auf Wiedersehen"],"a":0,"why":"Mia says Danke, thank you."},
+    {"type":"choice","q":"Is it morning, evening or night in this chat?","opts":["morning","evening","night","we cannot tell"],"a":0,"why":"They say Guten Morgen, so it is morning."}]},
+  {"type":"choice","q":"Which spelling is correct?","opts":["Auf Wiedersehen","Auf Wiedersehn","Auf Weidersehen","Auf Wiederseen"],"a":0,"why":"Auf Wiedersehen has a long second word: Wie-der-se-hen."},
+  {"type":"type","q":"Write the German for **no**.","a":["Nein"],"why":"Nein. Nein starts with a capital N here because it begins the answer."},
+  {"type":"choice","q":"Someone says **Danke!** to you. What do you reply?","opts":["Bitte","Nein","Gute Nacht","Hallo"],"a":0,"why":"Bitte also means you're welcome."},
+  {"type":"type","q":"Write the German for **good evening**.","a":["Guten Abend"],"why":"Guten Abend. Both words start with a capital letter."},
+  {"type":"write","q":"Write a short message to a German friend. Say hello, say thank you, and say bye.","model":"Hallo! Danke! Tschüss!","checks":["I said hello (Hallo or Guten Tag)","I said Danke","I said bye (Tschüss or Auf Wiedersehen)","I started each greeting with a capital letter"]}
+ ],
+ "recap":"Hallo, Guten Morgen, Guten Tag, Guten Abend, Gute Nacht, Tschüss, Auf Wiedersehen, Danke, Bitte, Ja and Nein"
+}

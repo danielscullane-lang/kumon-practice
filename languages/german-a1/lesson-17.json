@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-17","title":"Nicht und kein: saying no","icon":"🚫",
+ "goal":"say what you are not and what you do not have, using nicht, kein and keine",
+ "intro":"Hallo! Poppy here. Today we learn to say no in a sentence. German has two little words for it. Let us find out when to use each.",
+ "teach":[
+  {"heading":"Nicht means not","text":"Use **nicht** with sein and with describing words, or to say a thing is not a certain way. It goes after ist or bin.","table":{"head":["German","English"],"rows":[["**Ich bin nicht müde.**","I am not tired."],["**Ich bin nicht hungrig.**","I am not hungry."],["**Ich bin nicht traurig.**","I am not sad."],["**Das Auto ist nicht rot.**","The car is not red."]]},"tip":"müde = tired, hungrig = hungry, traurig = sad."},
+  {"heading":"Kein and keine mean no or not a","text":"Use **kein** or **keine** with a noun. It works like ein and eine: ein Buch becomes **kein Buch** and eine Katze becomes **keine Katze**. For plurals use keine.","table":{"head":["German","English"],"rows":[["**Ich habe kein Buch.**","I have no book."],["**Ich habe kein Pferd.**","I have no horse."],["**Ich habe keine Katze.**","I have no cat."],["**Ich habe keine Hefte.**","I have no exercise books."]]},"tip":"Kein goes with ein words and keine with eine words, just like mein and meine."}
+ ],
+ "words":[{"t":"nicht","en":"not"},{"t":"kein","en":"no, not a (der and das words)"},{"t":"keine","en":"no, not a (die words and plurals)"},{"t":"müde","en":"tired"},{"t":"hungrig","en":"hungry"},{"t":"traurig","en":"sad"},{"t":"Ich bin nicht müde.","en":"I am not tired."},{"t":"Ich habe kein Buch.","en":"I have no book."}],
+ "activities":[
+  {"type":"choice","q":"What does **Ich bin nicht müde** mean?","opts":["I am not tired","I am hungry","I have no book","I am sad"],"a":0,"why":"Nicht means not and müde means tired."},
+  {"type":"match","q":"Match the German to the English.","pairs":[["nicht","not"],["kein","no, not a"],["müde","tired"],["hungrig","hungry"],["traurig","sad"]]},
+  {"type":"choice","q":"Which word fits? **Ich habe ___ Buch.** (I have no book)","opts":["kein","keine","nicht","nein"],"a":0,"why":"Buch is a das word, so kein Buch."},
+  {"type":"type","q":"Fill the gap: **Ich habe ___ Katze.** (no)","a":["keine"],"why":"Katze is a die word, so keine Katze."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ müde.** (not)","a":["nicht"],"why":"Use nicht after bin: Ich bin nicht müde."},
+  {"type":"sort","q":"Does each sentence use nicht or kein/keine?","groups":["nicht","kein / keine"],"items":[["Ich bin ___ müde",0],["Ich habe ___ Pferd",1],["Das Auto ist ___ blau",0],["Ich habe ___ Maus",1],["Ich bin ___ traurig",0],["Ich habe ___ Heft",1]],"why":"Use nicht with bin or ist and a describing word. Use kein or keine before a noun."},
+  {"type":"order","q":"Build the sentence: *I have no cat.*","words":["Ich","habe","keine","Katze"],"extra":["kein"],"why":"Katze is a die word, so keine."},
+  {"type":"order","q":"Build the sentence: *I am not tired.*","words":["Ich","bin","nicht","müde"],"extra":["kein"],"why":"Ich bin nicht müde."},
+  {"type":"read","passage":"Hallo! Ich bin Lea. Heute bin ich nicht müde. Ich bin hungrig. Ich habe kein Brot. Ich habe keine Banane. Aber ich habe ein Eis.\n(heute = today, Brot = bread, aber = but)","items":[
+    {"type":"choice","q":"Is Lea tired?","opts":["No, she is not tired","Yes, she is tired","She is sad","She is angry"],"a":0,"why":"Heute bin ich nicht müde."},
+    {"type":"choice","q":"What does Lea not have?","opts":["bread","ice cream","a bag","a pen"],"a":0,"why":"Ich habe kein Brot."},
+    {"type":"choice","q":"What does Lea have?","opts":["an ice cream","a banana","bread","a horse"],"a":0,"why":"Aber ich habe ein Eis."}]},
+  {"type":"type","q":"Write in German: *I have no exercise book.*","a":["Ich habe kein Heft"],"why":"Heft is a das word, so kein Heft."},
+  {"type":"type","q":"Fill the gap: **Die Katze ist ___ schwarz. Sie ist weiß.**","a":["nicht"],"why":"Die Katze ist nicht schwarz."},
+  {"type":"type","q":"Fill the gap: **Ich ___ keine Schwester.** (I have)","a":["habe"],"why":"Ich habe, from haben (lesson 9)."},
+  {"type":"write","q":"Write two sentences with nicht or kein/keine. For example, say what you are not or what you do not have.","model":"Ich habe keine Maus. Ich bin nicht müde.","checks":["I used nicht with bin or ist","I used kein or keine with a noun, and the right one","I wrote nouns with capital letters","I started each sentence with a capital letter"]}
+ ],
+ "recap":"nicht with bin/ist and describing words; kein and keine with nouns (Ich habe kein Buch, Ich habe keine Katze)"
+}

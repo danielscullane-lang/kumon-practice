@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-12","title":"Meine Familie: family","icon":"👨‍👩‍👧",
+ "goal":"name family members and say my and your correctly (mein, meine, dein, deine)",
+ "intro":"Hallo! Poppy here. Today we meet the family. You will write about your mum, dad, brother, sister and grandparents.",
+ "teach":[
+  {"heading":"Family words","text":"Remember, every noun has a capital letter and belongs to der, die or das. Oma and Mutter are die words. Opa, Vater and Bruder are der words.","table":{"head":["German","English"],"rows":[["**die Mutter**","mother"],["**der Vater**","father"],["**der Bruder**","brother"],["**die Schwester**","sister"],["**die Oma**","grandma"],["**der Opa**","grandad"]]},"tip":"Mutter and Bruder look a bit like English mother and brother. Spot the difference in the spelling."},
+  {"heading":"Mein and meine, dein and deine","text":"**Mein** means my and **dein** means your. They work like ein and eine. For der and das words use **mein** and **dein**. For die words add an e: **meine** and **deine**. To say who someone is, use **Er heißt ...** (he is called) or **Sie heißt ...** (she is called).","table":{"head":["German","English"],"rows":[["**mein Vater**","my father"],["**meine Mutter**","my mother"],["**dein Bruder**","your brother"],["**deine Schwester**","your sister"],["**Das ist meine Oma.**","That is my grandma."],["**Mein Bruder heißt Ben.**","My brother is called Ben."]]}}
+ ],
+ "words":[{"t":"die Mutter","en":"mother"},{"t":"der Vater","en":"father"},{"t":"der Bruder","en":"brother"},{"t":"die Schwester","en":"sister"},{"t":"die Oma","en":"grandma"},{"t":"der Opa","en":"grandad"},{"t":"mein","en":"my (der and das words)"},{"t":"meine","en":"my (die words)"},{"t":"dein","en":"your (der and das words)"},{"t":"deine","en":"your (die words)"}],
+ "activities":[
+  {"type":"choice","q":"What does **die Schwester** mean?","opts":["the sister","the brother","the mother","the grandma"],"a":0,"why":"Schwester is sister."},
+  {"type":"match","q":"Match the German family word to English.","pairs":[["die Mutter","mother"],["der Vater","father"],["der Bruder","brother"],["die Oma","grandma"],["der Opa","grandad"]]},
+  {"type":"choice","q":"Which word fits? ___ Schwester heißt Mia.","opts":["Meine","Mein","Ein","Dein"],"a":0,"why":"Schwester is a die word, so use meine."},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Vater.** (my)","a":["mein"],"why":"Vater is a der word, so it is mein Vater."},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Mutter.** (my)","a":["meine"],"why":"Mutter is a die word, so it is meine Mutter."},
+  {"type":"sort","q":"Does each word go with mein or meine?","groups":["mein","meine"],"items":[["Vater",0],["Mutter",1],["Bruder",0],["Schwester",1],["Opa",0],["Oma",1]],"why":"Vater, Bruder and Opa are der words (mein). Mutter, Schwester and Oma are die words (meine)."},
+  {"type":"order","q":"Build the sentence: *That is my grandma.*","words":["Das","ist","meine","Oma"],"extra":["mein"],"why":"Oma is a die word, so meine."},
+  {"type":"read","passage":"Hallo! Ich heiße Lea. Das ist meine Familie. Das ist mein Vater. Er heißt Tom. Das ist meine Mutter. Sie heißt Anna. Mein Bruder heißt Ben. Er ist acht Jahre alt.","items":[
+    {"type":"choice","q":"What is Lea's father called?","opts":["Tom","Ben","Anna","Lea"],"a":0,"why":"Das ist mein Vater. Er heißt Tom."},
+    {"type":"choice","q":"Who is Anna?","opts":["Lea's mother","Lea's sister","Lea's grandma","Lea's father"],"a":0,"why":"Das ist meine Mutter. Sie heißt Anna."},
+    {"type":"type","q":"How old is Ben? Write the number word in German.","a":["acht"],"why":"Er ist acht Jahre alt."}]},
+  {"type":"type","q":"Write in German: *My sister is called Mia.*","a":["Meine Schwester heißt Mia"],"why":"Meine Schwester heißt Mia. Schwester is a die word."},
+  {"type":"type","q":"Write in German: *your mother*","a":["deine Mutter"],"why":"Mutter is a die word, so deine Mutter."},
+  {"type":"choice","q":"Which article goes with **Opa**?","opts":["der","die","das","eine"],"a":0,"why":"It is der Opa."},
+  {"type":"type","q":"Fill the gap: **Mein Bruder ___ zehn Jahre alt.** (is)","a":["ist"],"why":"Er ist: sein (lessons 8 and 9). Mein Bruder ist zehn Jahre alt."},
+  {"type":"write","q":"Write two or three sentences about your family. Use Das ist ... and Er heißt ... or Sie heißt ...","model":"Das ist meine Mutter. Sie heißt Anna. Mein Bruder heißt Tom.","checks":["I used mein for der words and meine for die words","I wrote the family words with capital letters","I used Er heißt or Sie heißt correctly","I started each sentence with a capital letter"]}
+ ],
+ "recap":"family words (Mutter, Vater, Bruder, Schwester, Oma, Opa) and mein, meine, dein, deine"
+}

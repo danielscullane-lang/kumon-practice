@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-08","title":"Sein: to be","icon":"🌟",
+ "goal":"use ich bin, du bist, er ist, wir sind, ihr seid and sie sind",
+ "intro":"Sein (to be) is the most important verb in German. It changes a lot, so we will take it step by step.",
+ "teach":[
+  {"heading":"Sein: ich bin, du bist...","text":"A verb changes its form to match who is doing it. **Sein** is irregular, which means you simply learn it. **Er** means he, **sie** means she, and **es** means it. **Wir** is we, **ihr** is you (more than one person) and **sie** (they) is the same word as she, but it goes with **sind**.","table":{"head":["German","English"],"rows":[["**ich bin**","I am"],["**du bist**","you are"],["**er / sie / es ist**","he / she / it is"],["**wir sind**","we are"],["**ihr seid**","you are (many)"],["**sie sind**","they are"]]},"tip":"Ihr seid is spelled with a d at the end. Do not write seit."},
+  {"heading":"Using sein with describing words","text":"After sein you can use a describing word, which keeps a small letter. For example: **Ich bin müde.** **Du bist nett.** **Er ist groß.** **Wir sind Freunde.** Freunde is a noun (friends), so it has a capital letter.","table":{"head":["German","English"],"rows":[["**müde**","tired"],["**nett**","nice, kind"],["**groß**","big, tall"],["**klein**","small"],["**glücklich**","happy"],["**der Freund**","the friend"]]}}
+ ],
+ "words":[{"t":"ich bin","en":"I am"},{"t":"du bist","en":"you are"},{"t":"er ist","en":"he is"},{"t":"sie ist","en":"she is"},{"t":"wir sind","en":"we are"},{"t":"ihr seid","en":"you are (many)"},{"t":"sie sind","en":"they are"},{"t":"müde","en":"tired"},{"t":"nett","en":"nice"},{"t":"klein","en":"small"},{"t":"glücklich","en":"happy"},{"t":"der Freund","en":"the friend"}],
+ "activities":[
+  {"type":"choice","q":"Fill the gap: Ich ___ müde.","opts":["bin","bist","ist","sind"],"a":0,"why":"Ich goes with bin."},
+  {"type":"type","q":"Fill the gap: Du ___ nett.","a":["bist"],"why":"Du goes with bist."},
+  {"type":"type","q":"Fill the gap: Wir ___ Freunde.","a":["sind"],"why":"Wir goes with sind."},
+  {"type":"type","q":"Fill the gap: Ihr ___ klein.","a":["seid"],"hint":"It ends in d.","why":"Ihr goes with seid."},
+  {"type":"match","q":"Match the person to the form of sein.","pairs":[["ich","bin"],["du","bist"],["er","ist"],["wir","sind"],["ihr","seid"]]},
+  {"type":"order","q":"Build the sentence: *The dog is big.*","words":["Der","Hund","ist","groß"],"extra":["sind"],"why":"Der Hund ist groß. Der Hund is he, so ist."},
+  {"type":"order","q":"Build the sentence: *They are friends.*","words":["Sie","sind","Freunde"],"extra":["ist"],"why":"Sie sind Freunde. They goes with sind."},
+  {"type":"choice","q":"Which word could replace **die Katze**?","opts":["sie","er","es","wir"],"a":0,"why":"Die Katze is feminine, so sie (she)."},
+  {"type":"sort","q":"One person or more than one?","groups":["One person","More than one"],"items":[["ich bin",0],["du bist",0],["er ist",0],["wir sind",1],["ihr seid",1],["sie sind",1]],"why":"Ich, du and er are one person. Wir, ihr and sie sind are more than one."},
+  {"type":"read","passage":"**Ben und Mia**\nBen und Mia sind Freunde. Ben ist groß. Mia ist klein. Mia ist müde. Ben ist glücklich.\n(und = and)","items":[
+    {"type":"choice","q":"Who is tired?","opts":["Mia","Ben","Both","Nobody"],"a":0,"why":"Mia ist müde."},
+    {"type":"choice","q":"How is Ben?","opts":["happy","tired","small","sad"],"a":0,"why":"Ben ist glücklich, which means happy."},
+    {"type":"type","q":"Write the word that means big from the text.","a":["groß"],"why":"Ben ist groß."}]},
+  {"type":"type","q":"Write in German: *My name is Mia.* (Lesson 2)","a":["Ich heiße Mia","Ich bin Mia"],"why":"Ich heiße Mia."},
+  {"type":"type","q":"Write the plural of **das Kind**, with die. (Lesson 7)","a":["die Kinder"],"why":"Das Kind becomes die Kinder."},
+  {"type":"choice","q":"Which means **the school**? (Lesson 5)","opts":["die Schule","der Schule","ein Schule","die Schulen"],"a":0,"why":"Die Schule is the school. Die Schulen is the plural."},
+  {"type":"write","q":"Write three sentences using sein. Tell about you, a friend and both of you.","model":"Ich bin glücklich. Mia ist nett. Wir sind Freunde.","checks":["I used bin, ist and sind correctly","I started each sentence with a capital letter","I gave nouns like Freunde a capital letter"]}
+ ],
+ "recap":"sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-07","title":"Plurals: more than one","icon":"🐶",
+ "goal":"write the plural of common German nouns",
+ "intro":"One dog, two dogs! In German the plural (more than one) can change the end of the word, and sometimes the vowel too.",
+ "teach":[
+  {"heading":"The plural word is always die","text":"In the plural, every noun uses **die**, whether it was der, die or das. The noun usually changes its ending: add **-e**, **-n** or **-en**, or **-s**. Each noun has its own plural, so learn them together.","table":{"head":["German (one)","German (more)"],"rows":[["**der Hund**","**die Hunde** (the dogs)"],["**der Tisch**","**die Tische** (the tables)"],["**die Katze**","**die Katzen** (the cats)"],["**die Schule**","**die Schulen** (the schools)"],["**die Tasche**","**die Taschen** (the bags)"],["**das Auto**","**die Autos** (the cars)"]]},"tip":"To say these are, write Das sind: Das sind die Hunde."},
+  {"heading":"-er, umlaut and no change","text":"Some nouns add **-er**, and often an umlaut appears on the vowel. Some only get an umlaut. A few do not change at all. Check the dots carefully when you write them!","table":{"head":["German (one)","German (more)"],"rows":[["**das Kind**","**die Kinder** (the children)"],["**das Buch**","**die Bücher** (the books)"],["**das Haus**","**die Häuser** (the houses)"],["**der Apfel**","**die Äpfel** (the apples)"],["**die Maus**","**die Mäuse** (the mice)"],["**das Mädchen**","**die Mädchen** (the girls)"]]}}
+ ],
+ "words":[{"t":"die Hunde","en":"the dogs"},{"t":"die Katzen","en":"the cats"},{"t":"die Kinder","en":"the children"},{"t":"die Autos","en":"the cars"},{"t":"die Bücher","en":"the books"},{"t":"die Häuser","en":"the houses"},{"t":"die Äpfel","en":"the apples"},{"t":"die Mäuse","en":"the mice"},{"t":"die Schulen","en":"the schools"},{"t":"die Tische","en":"the tables"},{"t":"die Taschen","en":"the bags"},{"t":"die Mädchen","en":"the girls"}],
+ "activities":[
+  {"type":"choice","q":"What is the plural of **das Auto**?","opts":["die Autos","die Auten","die Äuter","die Autoe"],"a":0,"why":"Auto adds -s: die Autos."},
+  {"type":"match","q":"Match one to many.","pairs":[["der Hund","die Hunde"],["die Katze","die Katzen"],["das Kind","die Kinder"],["das Buch","die Bücher"],["die Maus","die Mäuse"]]},
+  {"type":"type","q":"Write the plural of **das Haus** (with die).","a":["die Häuser"],"hint":"Add -er and two dots.","why":"Das Haus becomes die Häuser, with ä and -er."},
+  {"type":"type","q":"Write the plural of **der Apfel** (with die).","a":["die Äpfel"],"hint":"The first letter has two dots.","why":"Der Apfel becomes die Äpfel. The capital Ä has two dots."},
+  {"type":"sort","q":"How does each plural end?","groups":["-e, -n or -en","-er","-s or no change"],"items":[["Hunde",0],["Katzen",0],["Kinder",1],["Bücher",1],["Autos",2],["Mädchen",2],["Tische",0],["Häuser",1]],"why":"Hunde, Katzen and Tische use -e, -n or -en. Kinder, Bücher and Häuser use -er. Autos adds -s and Mädchen does not change."},
+  {"type":"order","q":"Build the sentence: *These are the dogs.*","words":["Das","sind","die","Hunde"],"extra":["ist"],"why":"Das sind die Hunde. Sind goes with more than one."},
+  {"type":"type","q":"Write in German: *These are the schools.*","a":["Das sind die Schulen","Das sind Schulen"],"hint":"Das sind...","why":"Das sind die Schulen. Schule becomes Schulen."},
+  {"type":"read","passage":"**Im Park** (in the park)\nDas sind die Kinder. Das sind die Hunde.\nDas ist ein Ball. Das sind drei Bälle.","items":[
+    {"type":"choice","q":"How many balls are there at the end?","opts":["three","one","two","four"],"a":0,"why":"Drei Bälle means three balls."},
+    {"type":"type","q":"Write the German for **the dogs**.","a":["die Hunde"],"why":"Das sind die Hunde."}]},
+  {"type":"choice","q":"Which is the correct plural of **das Mädchen**?","opts":["die Mädchen","die Mädchens","die Mädcher","die Mädchene"],"a":0,"why":"Words ending in -chen do not change in the plural."},
+  {"type":"type","q":"Write the plural of **das Kind** (with die).","a":["die Kinder"],"why":"Das Kind becomes die Kinder."},
+  {"type":"choice","q":"Which means **a book**? (Lesson 6)","opts":["ein Buch","eine Buch","das Buch","die Bücher"],"a":0,"why":"Buch is das Buch, so a book is ein Buch."},
+  {"type":"type","q":"Write **6** in German. (Lesson 3)","a":["sechs"],"why":"Sechs is 6."},
+  {"type":"write","q":"Write two sentences with Das sind die. Name two groups of things (for example dogs, cats or books).","model":"Das sind die Katzen. Das sind die Bücher.","checks":["Each sentence starts with Das sind die","I wrote the plural form of each noun","Each noun has a capital letter","I put the umlaut dots in the right place"]}
+ ],
+ "recap":"the plural: die + -e, -n/-en, -er, umlaut, -s or no change"
+}

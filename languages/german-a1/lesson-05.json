@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-05","title":"Der, die, das: the","icon":"📚",
+ "goal":"choose the right word for the in German: der, die or das",
+ "intro":"In German every noun is masculine, feminine or neuter, even a book or a door! Today you will learn the three little words for the.",
+ "teach":[
+  {"heading":"Der, die and das","text":"English has one word for the. German has three. **der** goes with masculine nouns, **die** with feminine nouns and **das** with neuter nouns. There is no trick that always works, so learn each noun with its word: say der Hund, not just Hund.","table":{"head":["German","English"],"rows":[["**der Hund**","the dog"],["**die Katze**","the cat"],["**das Buch**","the book"],["**der Apfel**","the apple"],["**die Schule**","the school"],["**das Haus**","the house"]]},"tip":"Nouns that end in -chen are always das, like das Mädchen."},
+  {"heading":"More nouns, and Das ist...","text":"To say what something is, write **Das ist** and then the noun with its word. Remember the capital letter on every noun.","table":{"head":["German","English"],"rows":[["**der Tisch**","the table"],["**die Tasche**","the bag"],["**das Kind**","the child"],["**der Ball**","the ball"],["**die Maus**","the mouse"],["**das Auto**","the car"],["**Das ist die Katze.**","This is the cat."]]}}
+ ],
+ "words":[{"t":"der Hund","en":"the dog"},{"t":"die Katze","en":"the cat"},{"t":"das Buch","en":"the book"},{"t":"der Apfel","en":"the apple"},{"t":"die Schule","en":"the school"},{"t":"das Haus","en":"the house"},{"t":"der Tisch","en":"the table"},{"t":"die Tasche","en":"the bag"},{"t":"das Kind","en":"the child"},{"t":"der Ball","en":"the ball"},{"t":"die Maus","en":"the mouse"},{"t":"das Auto","en":"the car"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct for **the cat**?","opts":["die Katze","der Katze","das Katze"],"a":0,"why":"Katze is feminine, so it uses die."},
+  {"type":"sort","q":"Sort the nouns by their word for the.","groups":["der","die","das"],"items":[["Hund",0],["Katze",1],["Buch",2],["Tisch",0],["Schule",1],["Haus",2]],"why":"Hund and Tisch are der. Katze and Schule are die. Buch and Haus are das."},
+  {"type":"match","q":"Match the German to the English.","pairs":[["der Ball","the ball"],["die Maus","the mouse"],["das Auto","the car"],["die Tasche","the bag"],["der Apfel","the apple"]]},
+  {"type":"type","q":"Write the German for **the apple**.","a":["der Apfel"],"hint":"Capital A on the noun.","why":"Der Apfel. Apfel is masculine."},
+  {"type":"type","q":"Fill the gap: ___ Kind (the child)","a":["das"],"why":"Kind is neuter, so das Kind."},
+  {"type":"order","q":"Build the sentence: *This is the cat.*","words":["Das","ist","die","Katze"],"extra":["der"],"why":"Das ist die Katze."},
+  {"type":"read","passage":"**Das ist Max.**\nDas ist der Hund. Der Hund heißt Rex.\nDas ist die Katze. Die Katze heißt Mimi.\nDas ist das Haus.\n(heißt = is called)","items":[
+    {"type":"type","q":"What is the cat called? Write her name.","a":["Mimi"],"why":"Die Katze heißt Mimi."},
+    {"type":"choice","q":"What does **das Haus** mean?","opts":["the house","the dog","the cat","the school"],"a":0,"why":"Das Haus means the house."},
+    {"type":"choice","q":"Which animal is Rex?","opts":["the dog","the cat","the mouse","the child"],"a":0,"why":"Der Hund heißt Rex."}]},
+  {"type":"choice","q":"Which is spelled correctly? (Lesson 4)","opts":["das Mädchen","das mädchen","das Madchen","das Mädschen"],"a":0,"why":"Mädchen is a noun, so it has a capital M and the ä."},
+  {"type":"type","q":"Write **11** in German. (Lesson 3)","a":["elf"],"why":"Elf is 11."},
+  {"type":"type","q":"Write the German for **the school**.","a":["die Schule"],"why":"Die Schule. Schule is feminine."},
+  {"type":"choice","q":"Which word for the goes with **Mädchen**?","opts":["das","der","die"],"a":0,"why":"Words ending in -chen are always das."},
+  {"type":"type","q":"Reply in German to **Wie heißt du?** (Lesson 2) Write: My name is Mia.","a":["Ich heiße Mia","Ich bin Mia"],"why":"Ich heiße Mia."},
+  {"type":"write","q":"Write three sentences that start with Das ist. Name three things with the right word for the.","model":"Das ist der Tisch. Das ist die Tasche. Das ist das Buch.","checks":["Each sentence starts with Das ist","I used der, die or das before each noun","Each noun has a capital letter"]}
+ ],
+ "recap":"der, die and das, and Das ist... with a noun"
+}

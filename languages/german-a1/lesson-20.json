@@ -1,0 +1,29 @@
+{
+ "id":"german-a1-20","title":"Revision 2: lessons 11 to 19","icon":"⭐",
+ "goal":"practise colours, family, animals, school, verbs, nicht and kein, days, months and numbers",
+ "intro":"Hallo! Poppy here. You have learned so much! Let us put colours, family, pets, school, verbs, days and numbers together.",
+ "teach":[
+  {"heading":"Words to remember","text":"Remember to learn each noun with its article, and to write every noun with a capital letter. Use mein for der and das words and meine for die words.","table":{"head":["German","English"],"rows":[["**rot, blau, gelb, grün**","red, blue, yellow, green"],["**meine Mutter, mein Vater**","my mother, my father"],["**die Katze, das Pferd**","the cat, the horse"],["**das Buch, die Tasche**","the book, the bag"]]}},
+  {"heading":"Verbs, nicht and kein","text":"Verb endings: ich -e, du -st, er/sie -t, wir -en. Use nicht with bin or ist and a describing word. Use kein or keine with a noun. Dates: Heute ist Montag. Mein Geburtstag ist im Mai.","table":{"head":["German","English"],"rows":[["**Ich spiele gern Tennis.**","I like playing tennis."],["**Ich bin nicht müde.**","I am not tired."],["**Ich habe keine Katze.**","I have no cat."],["**Ich bin acht Jahre alt.**","I am eight years old."]]}}
+ ],
+ "words":[{"t":"rot","en":"red"},{"t":"die Schwester","en":"sister"},{"t":"das Pferd","en":"horse"},{"t":"die Tasche","en":"bag"},{"t":"wohnen","en":"to live"},{"t":"nicht","en":"not"},{"t":"kein","en":"no, not a"},{"t":"Dienstag","en":"Tuesday"},{"t":"der Geburtstag","en":"birthday"},{"t":"vierzig","en":"40"}],
+ "activities":[
+  {"type":"match","q":"Match the German to the English.","pairs":[["die Schwester","sister"],["das Pferd","horse"],["die Tasche","bag"],["Dienstag","Tuesday"],["vierzig","40"]]},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Schwester.** (my)","a":["meine"],"why":"Schwester is a die word, so meine."},
+  {"type":"sort","q":"Does each school word take der, die or das?","groups":["der","die","das"],"items":[["Tisch",0],["Tafel",1],["Buch",2],["Stuhl",0],["Tasche",1],["Heft",2]],"why":"Tisch and Stuhl are der words. Tafel and Tasche are die words. Buch and Heft are das words."},
+  {"type":"type","q":"Fill the gap: **Wir ___ Deutsch.** (lernen)","a":["lernen"],"why":"With wir the ending is -en."},
+  {"type":"type","q":"Fill the gap: **Ich habe ___ Pferd.** (no)","a":["kein"],"why":"Pferd is a das word, so kein Pferd."},
+  {"type":"choice","q":"Which word fits? **Ich bin ___ müde.**","opts":["nicht","kein","keine","nein"],"a":0,"why":"Use nicht with bin and a describing word."},
+  {"type":"order","q":"Build the sentence: *My brother likes playing football.*","words":["Mein","Bruder","spielt","gern","Fußball"],"extra":["spiele"],"why":"Er spielt: the er form ends in -t."},
+  {"type":"type","q":"Write **Tuesday** in German.","a":["Dienstag"],"why":"Dienstag comes after Montag."},
+  {"type":"type","q":"Write **40** in German.","a":["vierzig"],"why":"Vierzig is 40."},
+  {"type":"read","passage":"Hallo! Ich heiße Emma. Ich bin zehn Jahre alt. Mein Geburtstag ist im Juli. Ich wohne in Irland. Ich habe eine Katze. Sie ist grau. Ich habe kein Pferd. Ich spiele gern Tennis.","items":[
+    {"type":"choice","q":"How old is Emma?","opts":["ten","eight","twelve","twenty"],"a":0,"why":"Ich bin zehn Jahre alt."},
+    {"type":"choice","q":"What colour is her cat?","opts":["grey","black","white","brown"],"a":0,"why":"Sie ist grau. Sie means the cat here."},
+    {"type":"type","q":"Which month is Emma's birthday in? Write the month in German.","a":["Juli"],"why":"Mein Geburtstag ist im Juli."}]},
+  {"type":"type","q":"Write the plural of **die Maus**.","a":["die Mäuse","Mäuse"],"why":"Die Mäuse, with an umlaut."},
+  {"type":"type","q":"Fill the gap: **Mein Geburtstag ist ___ Mai.**","a":["im"],"why":"Use im before a month."},
+  {"type":"write","q":"Write three short sentences about yourself. Say your age, where you live and one thing you like.","model":"Ich bin acht Jahre alt. Ich wohne in Irland. Ich mag Katzen.","checks":["I wrote my age with Jahre","I used wohne for where I live","I said something I like with mag or gern","I used capital letters for names and nouns"]}
+ ],
+ "recap":"colours, family, animals, school words, regular verbs, nicht and kein, days, months and numbers to 100"
+}

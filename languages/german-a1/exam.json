@@ -1,0 +1,663 @@
+{
+ "title": "German A1 Test",
+ "version": 1,
+ "mins": 35,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which greeting do you say when you go to bed?",
+     "opts": [
+      "Gute Nacht",
+      "Guten Morgen",
+      "Guten Tag",
+      "Guten Abend"
+     ],
+     "a": 0,
+     "why": "Gute Nacht means good night and is only for going to bed.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "choice",
+     "q": "What does *Wie heißt du?* mean?",
+     "opts": [
+      "What is your name?",
+      "How are you?",
+      "How old are you?",
+      "Where do you live?"
+     ],
+     "a": 0,
+     "why": "Wie heißt du? asks your name. Wie geht's? asks how you are.",
+     "topic": "Greetings and names",
+     "lesson": 2
+    },
+    {
+     "type": "choice",
+     "q": "Which number is *elf*?",
+     "opts": [
+      "11",
+      "12",
+      "10",
+      "5"
+     ],
+     "a": 0,
+     "why": "Elf is 11 and zwölf is 12.",
+     "topic": "Numbers",
+     "lesson": 3
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence is written correctly?",
+     "opts": [
+      "Das Mädchen ist groß.",
+      "das Mädchen ist groß.",
+      "Das mädchen ist groß.",
+      "Das Mädchen ist Groß."
+     ],
+     "a": 0,
+     "why": "A sentence starts with a capital, every noun (Mädchen) has a capital, and groß is not a noun so it has a small g.",
+     "topic": "Greetings and names",
+     "lesson": 4
+    },
+    {
+     "type": "choice",
+     "q": "Which word goes with *Stuhl* (chair)?",
+     "opts": [
+      "der",
+      "die",
+      "das",
+      "den"
+     ],
+     "a": 0,
+     "why": "Stuhl is a der word: der Stuhl, and the plural is die Stühle.",
+     "topic": "Der die das and plurals",
+     "lesson": 14
+    },
+    {
+     "type": "choice",
+     "q": "What is the plural of *das Pferd*?",
+     "opts": [
+      "die Pferde",
+      "die Pferden",
+      "die Pferds",
+      "die Pferder"
+     ],
+     "a": 0,
+     "why": "Pferd adds -e in the plural: die Pferde.",
+     "topic": "Der die das and plurals",
+     "lesson": 13
+    },
+    {
+     "type": "sort",
+     "q": "Which little word goes with each noun: ein or eine?",
+     "groups": [
+      "ein",
+      "eine"
+     ],
+     "items": [
+      [
+       "Hund",
+       0
+      ],
+      [
+       "Katze",
+       1
+      ],
+      [
+       "Buch",
+       0
+      ],
+      [
+       "Schule",
+       1
+      ],
+      [
+       "Haus",
+       0
+      ],
+      [
+       "Tasche",
+       1
+      ]
+     ],
+     "why": "Der and das words use ein. Die words use eine.",
+     "topic": "Der die das and plurals",
+     "lesson": 6
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct? *Wir ___ Freunde.*",
+     "opts": [
+      "sind",
+      "seid",
+      "ist",
+      "bist"
+     ],
+     "a": 0,
+     "why": "Wir goes with sind: wir sind. Ihr goes with seid.",
+     "topic": "Sein and haben",
+     "lesson": 8
+    },
+    {
+     "type": "match",
+     "q": "Match each animal to its meaning.",
+     "pairs": [
+      [
+       "die Kuh",
+       "cow"
+      ],
+      [
+       "der Hase",
+       "rabbit"
+      ],
+      [
+       "der Vogel",
+       "bird"
+      ],
+      [
+       "die Maus",
+       "mouse"
+      ],
+      [
+       "der Fisch",
+       "fish"
+      ]
+     ],
+     "why": "Learn each animal with der, die or das.",
+     "topic": "Colours family and animals",
+     "lesson": 13
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct? *___ Schwester heißt Anna.*",
+     "opts": [
+      "Meine",
+      "Mein",
+      "Meiner",
+      "Meinen"
+     ],
+     "a": 0,
+     "why": "Schwester is a die word, so use meine: meine Schwester.",
+     "topic": "Colours family and animals",
+     "lesson": 12
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *I have no cat*?",
+     "opts": [
+      "Ich habe keine Katze.",
+      "Ich habe kein Katze.",
+      "Ich habe nicht Katze.",
+      "Ich bin keine Katze."
+     ],
+     "a": 0,
+     "why": "Use keine with die words like Katze, and kein with der and das words.",
+     "topic": "Nicht and kein",
+     "lesson": 17
+    },
+    {
+     "type": "choice",
+     "q": "What time is it? *Es ist halb vier.*",
+     "opts": [
+      "3:30",
+      "4:30",
+      "4:00",
+      "3:45"
+     ],
+     "a": 0,
+     "why": "Halb vier means half way TO four, so it is 3:30.",
+     "topic": "Days months and time",
+     "lesson": 21
+    },
+    {
+     "type": "sort",
+     "q": "Which verb goes with each food or drink: essen or trinken?",
+     "groups": [
+      "Ich esse",
+      "Ich trinke"
+     ],
+     "items": [
+      [
+       "Brot",
+       0
+      ],
+      [
+       "Milch",
+       1
+      ],
+      [
+       "Käse",
+       0
+      ],
+      [
+       "Saft",
+       1
+      ],
+      [
+       "Kuchen",
+       0
+      ],
+      [
+       "Wasser",
+       1
+      ]
+     ],
+     "why": "Food goes with essen and drinks go with trinken.",
+     "topic": "Food and questions",
+     "lesson": 22
+    },
+    {
+     "type": "choice",
+     "q": "What is the plural of *der Fuß*?",
+     "opts": [
+      "die Füße",
+      "die Fuße",
+      "die Füsse",
+      "die Fußen"
+     ],
+     "a": 0,
+     "why": "Fuß adds an umlaut and -e: die Füße. The ß stays.",
+     "topic": "Body and people",
+     "lesson": 24
+    },
+    {
+     "type": "match",
+     "q": "Match each piece of clothing to its meaning.",
+     "pairs": [
+      [
+       "die Hose",
+       "trousers"
+      ],
+      [
+       "die Jacke",
+       "jacket"
+      ],
+      [
+       "die Mütze",
+       "hat"
+      ],
+      [
+       "der Rock",
+       "skirt"
+      ],
+      [
+       "das Kleid",
+       "dress"
+      ]
+     ],
+     "why": "Learn each clothing word with its article.",
+     "topic": "House town weather and clothes",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Hallo! Ich heiße Mia und ich bin acht Jahre alt. Ich habe eine Katze. Die Katze ist grau. Mein Bruder heißt Ben. Er hat ein Pferd.",
+     "topic": "Colours family and animals",
+     "lesson": 13,
+     "items": [
+      {
+       "type": "choice",
+       "q": "How old is Mia?",
+       "opts": [
+        "Eight",
+        "Nine",
+        "Seven",
+        "Ten"
+       ],
+       "a": 0,
+       "why": "Ich bin acht Jahre alt means I am eight years old.",
+       "topic": "Sein and haben",
+       "lesson": 9
+      },
+      {
+       "type": "choice",
+       "q": "What colour is Mia's cat?",
+       "opts": [
+        "Grey",
+        "Black",
+        "White",
+        "Brown"
+       ],
+       "a": 0,
+       "why": "Die Katze ist grau. Grau means grey.",
+       "topic": "Colours family and animals",
+       "lesson": 11
+      },
+      {
+       "type": "choice",
+       "q": "Who has a horse?",
+       "opts": [
+        "Ben",
+        "Mia",
+        "Mia's grandma",
+        "Nobody"
+       ],
+       "a": 0,
+       "why": "Er hat ein Pferd: Ben has a horse. Mia has a cat.",
+       "topic": "Colours family and animals",
+       "lesson": 12
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Es ist Winter. Es ist kalt und es schneit. Ich trage eine Jacke und eine Mütze. Ich bin im Garten.",
+     "topic": "House town weather and clothes",
+     "lesson": 28,
+     "items": [
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "It is cold and snowing",
+        "It is warm and sunny",
+        "It is raining",
+        "It is hot"
+       ],
+       "a": 0,
+       "why": "Es ist kalt und es schneit means it is cold and it is snowing.",
+       "topic": "House town weather and clothes",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What does the writer wear?",
+       "opts": [
+        "A jacket and a hat",
+        "Trousers and socks",
+        "A dress",
+        "A skirt and shoes"
+       ],
+       "a": 0,
+       "why": "Eine Jacke und eine Mütze is a jacket and a hat.",
+       "topic": "House town weather and clothes",
+       "lesson": 29
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Heute ist Samstag. Ich bin nicht in der Schule. Ich spiele um zehn Uhr Tennis. Ich esse gern Kuchen und ich trinke Saft.",
+     "topic": "Days months and time",
+     "lesson": 18,
+     "items": [
+      {
+       "type": "choice",
+       "q": "Which day is it?",
+       "opts": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Monday"
+       ],
+       "a": 0,
+       "why": "Samstag is Saturday and Sonntag is Sunday.",
+       "topic": "Days months and time",
+       "lesson": 18
+      },
+      {
+       "type": "choice",
+       "q": "When does the writer play tennis?",
+       "opts": [
+        "At 10 o'clock",
+        "At 2 o'clock",
+        "At 12 o'clock",
+        "At half past ten"
+       ],
+       "a": 0,
+       "why": "Um zehn Uhr means at 10 o'clock.",
+       "topic": "Days months and time",
+       "lesson": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type or build each answer. Remember capital letters on nouns and the dots on ä, ö, ü and ß.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write in German: *Good morning.*",
+     "a": [
+      "Guten Morgen"
+     ],
+     "why": "Good morning is Guten Morgen, with capital letters on Guten and Morgen.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *This is a cat.*",
+     "words": [
+      "Das",
+      "ist",
+      "eine",
+      "Katze"
+     ],
+     "extra": [
+      "ein"
+     ],
+     "why": "Katze is a die word, so it uses eine. Das ist eine Katze.",
+     "topic": "Der die das and plurals",
+     "lesson": 6
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the colour green: *Das Gras ist ___.*",
+     "a": [
+      "grün"
+     ],
+     "why": "Green is grün, with an umlaut.",
+     "topic": "Colours family and animals",
+     "lesson": 11
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Ihr ___ Freunde.* (sein)",
+     "a": [
+      "seid"
+     ],
+     "why": "Ihr goes with seid: ihr seid.",
+     "topic": "Sein and haben",
+     "lesson": 8
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Er ___ eine Schwester.* (haben)",
+     "a": [
+      "hat"
+     ],
+     "why": "Er goes with hat: er hat.",
+     "topic": "Sein and haben",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Write the plural: *das Haus, die ___*",
+     "a": [
+      "Häuser"
+     ],
+     "why": "Haus adds an umlaut and -er: die Häuser. Plurals are nouns, so they start with a capital.",
+     "topic": "Der die das and plurals",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Write 21 in German, as one word.",
+     "a": [
+      "einundzwanzig"
+     ],
+     "why": "One and twenty: ein + und + zwanzig = einundzwanzig, all in one lower case word.",
+     "topic": "Numbers",
+     "lesson": 19
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Ich habe ___ Pferd.* (no)",
+     "a": [
+      "kein"
+     ],
+     "why": "Pferd is a das word, so use kein: kein Pferd.",
+     "topic": "Nicht and kein",
+     "lesson": 17
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *My birthday is in May.*",
+     "words": [
+      "Mein",
+      "Geburtstag",
+      "ist",
+      "im",
+      "Mai"
+     ],
+     "extra": [
+      "in"
+     ],
+     "why": "Use im before a month: im Mai.",
+     "topic": "Days months and time",
+     "lesson": 18,
+     "alt": [
+      [
+       "Im",
+       "Mai",
+       "ist",
+       "mein",
+       "Geburtstag"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Es ist ___ Uhr.* (1 o'clock)",
+     "a": [
+      "ein"
+     ],
+     "why": "For one o'clock we say ein Uhr, not eins Uhr.",
+     "topic": "Days months and time",
+     "lesson": 21
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Ich ___ Milch.* (trinken)",
+     "a": [
+      "trinke"
+     ],
+     "why": "Ich goes with -e: ich trinke.",
+     "topic": "Food and questions",
+     "lesson": 22
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *Where do you live?*",
+     "words": [
+      "Wo",
+      "wohnst",
+      "du"
+     ],
+     "extra": [
+      "ist"
+     ],
+     "why": "In a question with a question word the verb is second: Wo wohnst du?",
+     "topic": "Food and questions",
+     "lesson": 23
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Ich habe zwei ___.* (eyes)",
+     "a": [
+      "Augen"
+     ],
+     "why": "Das Auge becomes die Augen in the plural.",
+     "topic": "Body and people",
+     "lesson": 24
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Sie hat ___ Haare.* (brown)",
+     "a": [
+      "braune"
+     ],
+     "why": "Add -e to the colour before plural Haare: braune Haare.",
+     "topic": "Body and people",
+     "lesson": 25
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Ich bin ___ Park.* (in the)",
+     "a": [
+      "im"
+     ],
+     "why": "Park is a der word, so in the is im.",
+     "topic": "House town weather and clothes",
+     "lesson": 27
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *I am wearing a jacket.*",
+     "words": [
+      "Ich",
+      "trage",
+      "eine",
+      "Jacke"
+     ],
+     "extra": [
+      "trägst"
+     ],
+     "why": "Ich goes with trage. Jacke is a die word, so eine Jacke.",
+     "topic": "House town weather and clothes",
+     "lesson": 29,
+     "alt": [
+      [
+       "Eine",
+       "Jacke",
+       "trage",
+       "ich"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: *Du ___ gern Bücher.* (lesen)",
+     "a": [
+      "liest"
+     ],
+     "why": "Lesen is special: du liest, er liest.",
+     "topic": "Verbs and likes",
+     "lesson": 30
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *I am in the garden.*",
+     "words": [
+      "Ich",
+      "bin",
+      "im",
+      "Garten"
+     ],
+     "extra": [
+      "in"
+     ],
+     "why": "Garten is a der word, so in the is im: Ich bin im Garten.",
+     "topic": "House town weather and clothes",
+     "lesson": 26,
+     "alt": [
+      [
+       "Im",
+       "Garten",
+       "bin",
+       "ich"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

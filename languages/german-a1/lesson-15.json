@@ -1,0 +1,28 @@
+{
+ "id":"german-a1-15","title":"Verben: spielen, wohnen, lernen, machen","icon":"🏃",
+ "goal":"use four regular verbs with ich, du, er/sie, wir, ihr and sie",
+ "intro":"Hallo! Poppy here. Verbs are doing words. In German they change their ending depending on who does the action. Let us find the pattern.",
+ "teach":[
+  {"heading":"Four useful verbs","text":"The dictionary form ends in -en. It is called the infinitive. Take off the -en to find the stem: spiel-, wohn-, lern-, mach-.","table":{"head":["German","English"],"rows":[["**spielen**","to play"],["**wohnen**","to live (in a place)"],["**lernen**","to learn"],["**machen**","to do, to make"]]},"tip":"Ich wohne in Irland. Ich lerne Deutsch. Ich mache Hausaufgaben (homework)."},
+  {"heading":"The endings","text":"Add an ending to the stem. The pattern is the same for every regular verb.","table":{"head":["Who","spielen","Ending"],"rows":[["ich","**spiele**","-e"],["du","**spielst**","-st"],["er, sie, es","**spielt**","-t"],["wir","**spielen**","-en"],["ihr","**spielt**","-t"],["sie (they)","**spielen**","-en"]]},"tip":"Wohnen works the same: ich wohne, du wohnst, er wohnt, wir wohnen."}
+ ],
+ "words":[{"t":"spielen","en":"to play"},{"t":"wohnen","en":"to live"},{"t":"lernen","en":"to learn"},{"t":"machen","en":"to do, to make"},{"t":"ich spiele","en":"I play"},{"t":"du wohnst","en":"you live"},{"t":"er lernt","en":"he learns"},{"t":"wir machen","en":"we do"},{"t":"Irland","en":"Ireland"},{"t":"Deutsch","en":"German"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? **Ich ___ Fußball.** (spielen)","opts":["spiele","spielst","spielt","spielen"],"a":0,"why":"With ich the ending is -e: ich spiele."},
+  {"type":"type","q":"Fill the gap: **Du ___ in Irland.** (wohnen)","a":["wohnst"],"why":"With du the ending is -st: du wohnst."},
+  {"type":"type","q":"Fill the gap: **Er ___ Deutsch.** (lernen)","a":["lernt"],"why":"With er the ending is -t: er lernt."},
+  {"type":"type","q":"Fill the gap: **Wir ___ Hausaufgaben.** (machen)","a":["machen"],"why":"With wir the ending is -en: wir machen."},
+  {"type":"match","q":"Match each word to its verb ending.","pairs":[["ich","-e"],["du","-st"],["er","-t"],["wir","-en"]]},
+  {"type":"sort","q":"Who goes with each verb form?","groups":["ich","du","er/sie"],"items":[["spiele",0],["wohnst",1],["lernt",2],["mache",0],["spielst",1],["macht",2]],"why":"Ich -e, du -st, er/sie -t."},
+  {"type":"order","q":"Build the sentence: *I live in Ireland.*","words":["Ich","wohne","in","Irland"],"extra":["wohnst"],"why":"Ich wohne in Irland."},
+  {"type":"order","q":"Build the sentence: *She does homework.*","words":["Sie","macht","Hausaufgaben"],"extra":["mache"],"why":"Sie macht Hausaufgaben. With sie (she) use -t."},
+  {"type":"read","passage":"Hallo! Ich heiße Mia. Ich wohne in Irland. Ich lerne Deutsch. Mein Bruder heißt Ben. Er spielt Fußball. Wir machen Hausaufgaben.\n(Fußball = football)","items":[
+    {"type":"choice","q":"Where does Mia live?","opts":["in Ireland","in Germany","in France","in Spain"],"a":0,"why":"Ich wohne in Irland."},
+    {"type":"choice","q":"What does Ben play?","opts":["football","tennis","the piano","chess"],"a":0,"why":"Er spielt Fußball."},
+    {"type":"type","q":"What does Mia learn? Write it in German.","a":["Deutsch"],"why":"Ich lerne Deutsch."}]},
+  {"type":"type","q":"Fill the gap: **Meine Schwester ___ in Dublin.** (wohnen)","a":["wohnt"],"why":"Sie wohnt: with sie (she) use -t."},
+  {"type":"type","q":"Write in German: *We learn German.*","a":["Wir lernen Deutsch"],"why":"Wir lernen Deutsch. German is Deutsch, with a capital letter."},
+  {"type":"write","q":"Write two sentences about yourself. Say where you live and what you learn.","model":"Ich wohne in Irland. Ich lerne Deutsch.","checks":["I used ich with a verb ending in -e","I wrote Irland and Deutsch with capital letters","I started each sentence with a capital letter"]}
+ ],
+ "recap":"regular verbs: ich -e, du -st, er/sie -t, wir -en with spielen, wohnen, lernen, machen"
+}

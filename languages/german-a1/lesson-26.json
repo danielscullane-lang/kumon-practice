@@ -1,0 +1,30 @@
+{
+ "id":"german-a1-26","title":"Mein Haus: house and rooms","icon":"🏠",
+ "goal":"name the rooms of a house and say where you are",
+ "intro":"Hoo-hoo! My home is a hollow tree. Yours has rooms. Let us visit them in German.",
+ "teach":[
+  {"heading":"Rooms","text":"Learn each room with its article. Two are joined words: **Wohnzimmer** is wohnen (to live) + Zimmer (room), and **Schlafzimmer** is the room for sleeping.","table":{"head":["German","English"],"rows":[["**das Haus**","house"],["**das Zimmer**","room"],["**die Küche**","kitchen"],["**das Bad**","bathroom"],["**der Garten**","garden"],["**das Wohnzimmer**","living room"],["**das Schlafzimmer**","bedroom"]]},"tip":"Küche has an umlaut, just like Käse."},
+  {"heading":"Es gibt ...","text":"**Es gibt** means there is or there are. It is a handy phrase for describing a house. **Es gibt ein Bad.** **Es gibt eine Küche.** You can also start with the place: **Im Haus gibt es eine Küche.** To say how many rooms, write **Das Haus hat vier Zimmer.**","table":{"head":["German","English"],"rows":[["**Es gibt eine Küche.**","There is a kitchen."],["**Es gibt ein Bad.**","There is a bathroom."],["**Im Haus gibt es ein Wohnzimmer.**","In the house there is a living room."],["**Das Haus hat vier Zimmer.**","The house has four rooms."]]}},
+  {"heading":"Where are you?","text":"To say where you are inside, learn these as fixed phrases. For die words use **in der**. For der and das words use **im** (it squashes in + dem together). **Ich bin in der Küche.** **Ich bin im Garten.** **Ich bin im Bad.** **Ich bin im Schlafzimmer.**","table":{"head":["German","English"],"rows":[["**in der Küche**","in the kitchen"],["**im Bad**","in the bathroom"],["**im Garten**","in the garden"],["**im Wohnzimmer**","in the living room"],["**im Schlafzimmer**","in the bedroom"],["**im Haus**","in the house"]]},"tip":"No need to worry about why yet. Just remember: Küche is in der, the rest are im."}
+ ],
+ "words":[{"t":"das Haus","en":"house"},{"t":"das Zimmer","en":"room"},{"t":"die Küche","en":"kitchen"},{"t":"das Bad","en":"bathroom"},{"t":"der Garten","en":"garden"},{"t":"das Wohnzimmer","en":"living room"},{"t":"das Schlafzimmer","en":"bedroom"},{"t":"es gibt","en":"there is, there are"}],
+ "activities":[
+  {"type":"match","q":"Match the rooms to English.","pairs":[["das Haus","house"],["das Zimmer","room"],["die Küche","kitchen"],["das Bad","bathroom"],["der Garten","garden"],["das Schlafzimmer","bedroom"]]},
+  {"type":"choice","q":"Where do you sleep?","opts":["im Schlafzimmer","in der Küche","im Garten","im Bad"],"a":0,"why":"Schlafzimmer is the bedroom, the room for sleeping."},
+  {"type":"sort","q":"Is it a der, a die or a das word?","groups":["der","die","das"],"items":[["Garten",0],["Küche",1],["Haus",2],["Bad",2],["Zimmer",2],["Wohnzimmer",2]],"why":"Garten is der. Küche is die. Haus, Bad, Zimmer and Wohnzimmer are das."},
+  {"type":"type","q":"Fill the gap: Ich bin ___ Küche.","a":["in der"],"why":"In der Küche. Küche is a die word."},
+  {"type":"type","q":"Fill the gap: Ich bin ___ Garten.","a":["im"],"why":"Im Garten. Im is in + dem squashed together."},
+  {"type":"type","q":"Fill the gap: Es ___ ein Bad.","a":["gibt"],"why":"Es gibt means there is."},
+  {"type":"order","q":"Build the sentence: *I am in the living room.*","words":["Ich","bin","im","Wohnzimmer"],"extra":["Küche"],"why":"Ich bin im Wohnzimmer."},
+  {"type":"order","q":"Build the sentence: *There is a kitchen.*","words":["Es","gibt","eine","Küche"],"extra":["ein"],"why":"Es gibt eine Küche. Küche is a die word."},
+  {"type":"read","passage":"**Mein Haus**\nDas ist mein Haus. Im Haus gibt es vier Zimmer: ein Wohnzimmer, eine Küche, ein Bad und ein Schlafzimmer. Der Garten ist groß. Im Garten ist meine Katze.\n(vier Zimmer = four rooms)","items":[
+    {"type":"type","q":"How many rooms does the house have? Write the number word.","a":["vier"],"why":"Es gibt vier Zimmer."},
+    {"type":"choice","q":"Where is the cat?","opts":["im Garten","in der Küche","im Bad","im Schlafzimmer"],"a":0,"why":"Im Garten ist meine Katze."},
+    {"type":"choice","q":"What is the garden like?","opts":["big","small","old","funny"],"a":0,"why":"Der Garten ist groß."}]},
+  {"type":"type","q":"Fill the gap with a number word: Das Haus hat ___ Zimmer. (3)","a":["drei"],"why":"Drei is 3."},
+  {"type":"choice","q":"**Das Haus ist klein.** What does it say?","opts":["The house is small.","The house is old.","The house is big.","The house is nice."],"a":0,"why":"Klein means small."},
+  {"type":"type","q":"Write *the kitchen* in German, with its article.","a":["die Küche"],"why":"Die Küche, with the umlaut."},
+  {"type":"write","q":"Write two sentences about your home. Copy: Ich bin im Garten. Es gibt ein Wohnzimmer.","model":"Ich bin in der Küche. Es gibt ein Bad.","checks":["I used in der or im correctly","I used Es gibt or ich bin","I wrote room words with capital letters"]}
+ ],
+ "recap":"rooms of the house, es gibt, in der Küche, im Garten"
+}

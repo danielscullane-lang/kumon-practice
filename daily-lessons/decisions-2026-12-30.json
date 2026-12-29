@@ -1,0 +1,82 @@
+{
+ "id": "decisions-2026-12-30",
+ "title": "Pros and Cons: Weighing Up a Choice",
+ "icon": "⚖️",
+ "subject": "Decisions",
+ "date": "2026-12-30",
+ "desc": "Learn a simple way to compare your options before you choose.",
+ "subtitle": "How to weigh up the good and not so good points of a choice",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "decisions",
+  "choices",
+  "pros",
+  "cons",
+  "weighing up",
+  "options",
+  "thinking",
+  "fairness"
+ ],
+ "visual": "⚖️🤔✅",
+ "intro": {
+  "heading": "Two good choices, only one turn",
+  "text": "Sometimes you want two things at once and can only have one. Which film to watch? Which club to join? Today you will learn a simple way to compare your options, so that when a choice is tricky you have a plan to follow."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "You have 5 pounds to spend. A comic costs 3 pounds, a bag of sweets costs 2 pounds and a puzzle book costs 4 pounds. You can only buy things that add up to 5 pounds or less. Which two things could you buy together?",
+  "reveal": "The comic and the sweets, because 3 + 2 = 5. The puzzle book costs 4 pounds, so there is only 1 pound left, and nothing costs that little. Having a limit like money or time is why choices can be hard."
+ },
+ "steps": [
+  {
+   "heading": "1. Say the choice out loud",
+   "text": "Start by saying exactly what you are choosing between. For example: should I go to the swimming club or the art club on Saturday morning? When you name the options clearly, the problem stops feeling like a big fog. Often there are only two or three real options."
+  },
+  {
+   "heading": "2. List the pros and cons",
+   "text": "A **pro** is a good point for an option. A **con** is a point against it. Draw a line down a page and write the pros on one side and the cons on the other. For the swimming club, a pro might be that you get stronger, and a con might be that it starts early."
+  },
+  {
+   "heading": "3. Weigh them up",
+   "text": "Counting is not enough, because some points matter more than others. One big pro can be worth more than three tiny cons. Put a star next to the points that matter most to you. Then look at which option has the most stars on its good side."
+  },
+  {
+   "heading": "4. Stretch: ask more, then check",
+   "text": "Before you decide, ask whether anyone else is affected, like a friend who is counting on you. Ask whether you know enough facts, or whether a grown-up could help you find out more. After you choose, notice how you feel. Feeling a little relieved is a good sign, and you can learn from it either way."
+  }
+ ],
+ "words": [
+  {
+   "word": "option",
+   "meaning": "One of the things you could choose."
+  },
+  {
+   "word": "pro",
+   "meaning": "A good point in favour of a choice."
+  },
+  {
+   "word": "con",
+   "meaning": "A point against a choice."
+  },
+  {
+   "word": "weigh up",
+   "meaning": "To think carefully about how important each point is before deciding."
+  }
+ ],
+ "think": [
+  {
+   "q": "What is a pro, and what is a con?",
+   "a": "A pro is a good point for a choice. A con is a point against it."
+  },
+  {
+   "q": "You list 3 cons for a choice, but they are all very small. You list 1 pro that matters a lot to you. Which side is likely to win?",
+   "a": "The pro, because one big point can be worth more than three tiny ones."
+  },
+  {
+   "q": "Stretch: Why might it help to ask a friend who is affected by your choice before you decide?",
+   "a": "They might tell you something you had not thought of, and it shows you care about how your choice affects them."
+  }
+ ],
+ "closing": "Time to try the Decisions questions!"
+}

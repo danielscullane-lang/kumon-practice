@@ -1,0 +1,315 @@
+{
+ "title": "Marcus in horto: story and revision",
+ "icon": "📖",
+ "goal": "read a short Latin story and write a short Latin message about yourself",
+ "intro": "You have come a long way! Today you will read a whole story in Latin, then write a message of your own. Poppy is proud of you.",
+ "teach": [
+  {
+   "heading": "What you can do now",
+   "text": "You can say I, you, he, she, we and they with verbs. You can mark the object with -am, -um, -em, -as and -os. You can ask questions and answer with ita, minime and non.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo, amas, amat, amamus, amatis, amant**",
+      "I love, you love, he or she loves, we love, you all love, they love"
+     ],
+     [
+      "**puellam, canem, equos, puellas**",
+      "object forms"
+     ],
+     [
+      "**Quis? Quid? Ubi? Cur? -ne**",
+      "question words"
+     ],
+     [
+      "**Ita. Minime. Non.**",
+      "yes, no, not"
+     ],
+     [
+      "**in villa, ad portam**",
+      "phrases for where and to"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "How to read a story",
+   "text": "Look for the verb first. It often comes last. Then find the object. It ends in -m (one object) or in -as or -os (many objects). The doer is the other noun, such as Marcus, puella or canis. Read slowly and take your time.",
+   "tip": "Poppy says: small steps. One sentence at a time."
+  },
+  {
+   "heading": "Your message",
+   "text": "At the end you will write a short message about yourself. Use these starters: **Salve! Puella sum.** (Hello! I am a girl.) **Habito in Hibernia.** (I live in Ireland.) **Equos amo.** (I love horses.) You can swap in your own favourite animal from the course.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Salve!**",
+      "Hello!"
+     ],
+     [
+      "**Puella sum.**",
+      "I am a girl."
+     ],
+     [
+      "**Habito in Hibernia.**",
+      "I live in Ireland."
+     ],
+     [
+      "**Canem amo.**",
+      "I love the dog."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "salve",
+   "en": "hello"
+  },
+  {
+   "t": "vale",
+   "en": "goodbye"
+  },
+  {
+   "t": "amo",
+   "en": "I love"
+  },
+  {
+   "t": "video",
+   "en": "I see"
+  },
+  {
+   "t": "ambulo",
+   "en": "I walk"
+  },
+  {
+   "t": "quid",
+   "en": "what"
+  },
+  {
+   "t": "ubi",
+   "en": "where"
+  },
+  {
+   "t": "non",
+   "en": "not"
+  },
+  {
+   "t": "ita",
+   "en": "yes"
+  },
+  {
+   "t": "minime",
+   "en": "no"
+  },
+  {
+   "t": "in horto",
+   "en": "in the garden"
+  }
+ ],
+ "activities": [
+  {
+   "type": "read",
+   "passage": "Marcus puer est. Marcus in villa habitat. Marcus laetus est.\nMarcus in horto ambulat. Canis magnus in horto est.\nMarcus canem videt. Canis currit et Marcus currit.\nMater ad portam ambulat. Mater cenam portat.\nMarcus: Salve, mater! Quid portas?\nMater: Cenam porto.\nMarcus: Optime! Cenam amo.\nCanis non dormit. Canis cenam spectat. Canis laetus est.\n(cena = dinner)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does Marcus live?",
+     "opts": [
+      "in the villa",
+      "in the garden",
+      "at the gate",
+      "under water"
+     ],
+     "a": 0,
+     "why": "Marcus in villa habitat."
+    },
+    {
+     "type": "choice",
+     "q": "Who is in the garden with Marcus?",
+     "opts": [
+      "a big dog",
+      "a horse",
+      "a fish",
+      "a friend"
+     ],
+     "a": 0,
+     "why": "Canis magnus in horto est."
+    },
+    {
+     "type": "type",
+     "q": "What does the mother carry? Write one Latin word.",
+     "a": [
+      "cenam"
+     ],
+     "why": "Mater cenam portat."
+    },
+    {
+     "type": "type",
+     "q": "Is the dog asleep? Answer with Ita or Minime.",
+     "a": [
+      "minime"
+     ],
+     "why": "Canis non dormit, so the answer is Minime."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word does Marcus use for great?",
+     "a": [
+      "optime"
+     ],
+     "why": "Optime means very good or great."
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "q": "Revision: match the Latin to the English.",
+   "pairs": [
+    [
+     "salve",
+     "hello"
+    ],
+    [
+     "amo",
+     "I love"
+    ],
+    [
+     "quid",
+     "what"
+    ],
+    [
+     "minime",
+     "no"
+    ],
+    [
+     "in horto",
+     "in the garden"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we love.*",
+   "a": [
+    "amamus",
+    "nos amamus"
+   ],
+   "why": "Amamus ends in -mus."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural object form of **equus**.",
+   "a": [
+    "equos"
+   ],
+   "why": "Equus becomes equos."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means **The girl does not run**?",
+   "opts": [
+    "Puella non currit.",
+    "Puella currit.",
+    "Puellae currunt.",
+    "Non puella amat."
+   ],
+   "a": 0,
+   "why": "Non goes before currit."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus sees the dog.*",
+   "words": [
+    "Marcus",
+    "canem",
+    "videt"
+   ],
+   "alt": [
+    [
+     "Marcus",
+     "videt",
+     "canem"
+    ],
+    [
+     "canem",
+     "Marcus",
+     "videt"
+    ],
+    [
+     "canem",
+     "videt",
+     "Marcus"
+    ],
+    [
+     "videt",
+     "Marcus",
+     "canem"
+    ],
+    [
+     "videt",
+     "canem",
+     "Marcus"
+    ]
+   ],
+   "why": "Marcus canem videt."
+  },
+  {
+   "type": "sort",
+   "q": "Which verb means one doer, and which means many?",
+   "groups": [
+    "One",
+    "Many"
+   ],
+   "items": [
+    [
+     "amat",
+     0
+    ],
+    [
+     "ambulant",
+     1
+    ],
+    [
+     "videt",
+     0
+    ],
+    [
+     "currunt",
+     1
+    ],
+    [
+     "dormit",
+     0
+    ],
+    [
+     "audiunt",
+     1
+    ]
+   ],
+   "why": "-t is one doer. -nt, -unt and -iunt are many."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin message about yourself. Say hello, say you are a girl, say where you live, and say what you love.",
+   "model": "Salve! Puella sum. Habito in Hibernia. Canem amo. Vale!",
+   "checks": [
+    "I wrote Salve and Vale",
+    "I wrote Puella sum",
+    "I wrote where I live with in",
+    "I used amo with an object ending in -m or -s"
+   ]
+  }
+ ],
+ "recap": "You can read a short Latin story and write a message about yourself: ita, minime, non, verbs, objects and questions",
+ "id": "latin-a1-30"
+}

@@ -1,0 +1,390 @@
+{
+ "id": "latin-a2-09",
+ "title": "Commands to many people",
+ "icon": "📢",
+ "goal": "read and write commands for many people",
+ "intro": "Poppy says: now you are the teacher! How do you tell the whole class what to do?",
+ "teach": [
+  {
+   "heading": "Adding -te",
+   "text": "To tell **many people**, add **-te** to the command. In the third conjugation, the **e** becomes **i**: curre, currite.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**veni, venite**",
+      "come"
+     ],
+     [
+      "**audi, audite**",
+      "listen"
+     ],
+     [
+      "**specta, spectate**",
+      "look"
+     ],
+     [
+      "**ambula, ambulate**",
+      "walk"
+     ],
+     [
+      "**curre, currite**",
+      "run"
+     ],
+     [
+      "**lege, legite**",
+      "read"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Old friends",
+   "text": "You already know two plural commands. They are **Salvete** and **Valete**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Vale! Valete!**",
+      "Goodbye (one, many)"
+     ],
+     [
+      "**Salve! Salvete!**",
+      "Hello (one, many)"
+     ],
+     [
+      "**vide, videte**",
+      "look, see"
+     ],
+     [
+      "**scribe, scribite**",
+      "write"
+     ],
+     [
+      "**dormi, dormite**",
+      "sleep"
+     ],
+     [
+      "**porta, portate**",
+      "carry"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Name the people first.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Pueri, venite!**",
+      "Boys, come!"
+     ],
+     [
+      "**Puellae, audite!**",
+      "Girls, listen!"
+     ],
+     [
+      "**Spectate equos!**",
+      "Look at the horses!"
+     ],
+     [
+      "**Legite libros!**",
+      "Read the books!"
+     ],
+     [
+      "**Currite ad portam!**",
+      "Run to the door!"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "venite",
+   "en": "come! (many)"
+  },
+  {
+   "t": "audite",
+   "en": "listen! (many)"
+  },
+  {
+   "t": "spectate",
+   "en": "look! (many)"
+  },
+  {
+   "t": "ambulate",
+   "en": "walk! (many)"
+  },
+  {
+   "t": "currite",
+   "en": "run! (many)"
+  },
+  {
+   "t": "legite",
+   "en": "read! (many)"
+  },
+  {
+   "t": "videte",
+   "en": "see! (many)"
+  },
+  {
+   "t": "scribite",
+   "en": "write! (many)"
+  },
+  {
+   "t": "dormite",
+   "en": "sleep! (many)"
+  },
+  {
+   "t": "portate",
+   "en": "carry! (many)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the command for one to the command for many.",
+   "pairs": [
+    [
+     "Veni!",
+     "Venite!"
+    ],
+    [
+     "Audi!",
+     "Audite!"
+    ],
+    [
+     "Curre!",
+     "Currite!"
+    ],
+    [
+     "Lege!",
+     "Legite!"
+    ],
+    [
+     "Specta!",
+     "Spectate!"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Walk!* (to many people)",
+   "a": [
+    "ambulate"
+   ],
+   "why": "Ambula plus -te: ambulate."
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Run!* (to many people)",
+   "a": [
+    "currite"
+   ],
+   "why": "Curre becomes curri- with -te: currite."
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Come!* (to many people)",
+   "a": [
+    "venite"
+   ],
+   "why": "Veni plus -te: venite."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Pueri, ___ ad villam!* (curro)",
+   "a": [
+    "currite"
+   ],
+   "why": "Pueri is many, so currite."
+  },
+  {
+   "type": "choice",
+   "q": "You speak to the whole class. Which is right?",
+   "opts": [
+    "Pueri, audite!",
+    "Pueri, audi!",
+    "Pueri, audit!",
+    "Pueri, audimus!"
+   ],
+   "a": 0,
+   "why": "Many people, so audite."
+  },
+  {
+   "type": "sort",
+   "q": "Is the command for one person or many?",
+   "groups": [
+    "One person",
+    "Many people"
+   ],
+   "items": [
+    [
+     "lege",
+     0
+    ],
+    [
+     "spectate",
+     1
+    ],
+    [
+     "veni",
+     0
+    ],
+    [
+     "currite",
+     1
+    ],
+    [
+     "audi",
+     0
+    ],
+    [
+     "ambulate",
+     1
+    ],
+    [
+     "curre",
+     0
+    ],
+    [
+     "legite",
+     1
+    ]
+   ],
+   "why": "Commands to many end in -te."
+  },
+  {
+   "type": "order",
+   "q": "Build the command: *Boys, come!*",
+   "words": [
+    "Pueri",
+    "venite"
+   ],
+   "why": "Pueri, venite!",
+   "extra": [
+    "veni"
+   ],
+   "alt": [
+    [
+     "venite",
+     "Pueri"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the command: *Girls, listen!*",
+   "words": [
+    "Puellae",
+    "audite"
+   ],
+   "why": "Puellae, audite!",
+   "extra": [
+    "audi"
+   ],
+   "alt": [
+    [
+     "audite",
+     "Puellae"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the command: *Look at the horses!*",
+   "words": [
+    "Spectate",
+    "equos"
+   ],
+   "why": "Spectate equos!",
+   "alt": [
+    [
+     "equos",
+     "Spectate"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Pater: Salvete, pueri!\nPater: Venite ad villam!\nMarcus et Iulia currunt.\nPater: Audite! Spectate equos!\nPueri equos spectant.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How does the father greet the boys?",
+     "opts": [
+      "Salvete, pueri!",
+      "Vale, pueri!",
+      "Salve, puer!",
+      "Cave, pueri!"
+     ],
+     "a": 0,
+     "why": "Salvete is hello to many."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **Look!** (to many)?",
+     "a": [
+      "spectate"
+     ],
+     "why": "Spectate means look to many people."
+    },
+    {
+     "type": "choice",
+     "q": "Who runs?",
+     "opts": [
+      "Marcus and Iulia",
+      "the father",
+      "the horses",
+      "nobody"
+     ],
+     "a": 0,
+     "why": "Marcus et Iulia currunt."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 8. Write **Run!** to one person.",
+   "a": [
+    "curre"
+   ],
+   "why": "Curre is the command to one person."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 5. Which means **we read**?",
+   "opts": [
+    "legimus",
+    "legitis",
+    "legunt",
+    "legit"
+   ],
+   "a": 0,
+   "why": "-imus means we."
+  },
+  {
+   "type": "write",
+   "q": "Write two commands: one to one friend and one to two friends. Use Latin names.",
+   "model": "Specta, Marcus! Audite, Marcus et Iulia!",
+   "checks": [
+    "The command to one friend has no -te",
+    "The command to two friends ends in -te",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Commands to many end in -te: venite, audite, spectate, ambulate, currite, legite"
+}

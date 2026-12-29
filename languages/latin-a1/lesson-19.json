@@ -1,0 +1,30 @@
+{
+ "id":"latin-a1-19","title":"Puella laeta est: whole sentences","icon":"📝",
+ "goal":"read and write full Latin sentences with est and sunt and a matching adjective",
+ "intro":"Salve! Poppy here. Now you know the nouns, the adjectives and the verb sum. Time to put them together into real Latin sentences.",
+ "teach":[
+  {"heading":"Noun, adjective, est","text":"A sentence with **est** says what someone or something is like. The adjective matches the noun. Latin has no words for a or the, so we choose the English words that fit.","table":{"head":["Latin","English"],"rows":[["**Puella laeta est.**","The girl is happy."],["**Canis magnus est.**","The dog is big."],["**Villa magna est.**","The house is big."],["**Puer tristis est.**","The boy is sad."],["**Cubiculum parvum est.**","The bedroom is small."]]}},
+  {"heading":"More than one: sunt","text":"For a plural noun, use **sunt**, and give the adjective a plural ending. For boys and masculine words, the plural ends in **-i**. For girls and feminine words, it ends in **-ae**.","table":{"head":["Latin","English"],"rows":[["**Pueri laeti sunt.**","The boys are happy."],["**Puellae laetae sunt.**","The girls are happy."],["**Equi magni sunt.**","The horses are big."],["**Villae magnae sunt.**","The houses are big."]]},"tip":"Check the noun first, then match the adjective ending to it."},
+  {"heading":"Free word order","text":"The verb often goes last, but Latin word order is free. **Puella laeta est** and **Laeta est puella** are both fine. The endings tell you which word describes which.","table":{"head":["Latin","English"],"rows":[["**Marcus laetus est.**","Marcus is happy."],["**Laetus est Marcus.**","Marcus is happy."],["**Mater bona est.**","Mother is good."]]}}
+ ],
+ "words":[{"t":"Puella laeta est.","en":"The girl is happy."},{"t":"Canis magnus est.","en":"The dog is big."},{"t":"Villa magna est.","en":"The house is big."},{"t":"Puer tristis est.","en":"The boy is sad."},{"t":"Pueri laeti sunt.","en":"The boys are happy."},{"t":"Puellae laetae sunt.","en":"The girls are happy."},{"t":"Mater bona est.","en":"Mother is good."}],
+ "activities":[
+  {"type":"choice","q":"What does **Puella laeta est** mean?","opts":["The girl is happy.","The girl is sad.","The boy is happy.","The girl is big."],"a":0,"why":"Puella is girl, laeta is happy and est is is."},
+  {"type":"choice","q":"What does **Canis magnus est** mean?","opts":["The dog is big.","The dog is small.","The horse is big.","The dog is happy."],"a":0,"why":"Canis is dog and magnus is big."},
+  {"type":"type","q":"Fill the gap: *Villa ___ est.* (The house is big.)","a":["magna"],"why":"Villa is feminine, so magna."},
+  {"type":"type","q":"Fill the gap: *Puer ___ est.* (The boy is sad.)","a":["tristis"],"why":"Tristis stays the same for a boy."},
+  {"type":"type","q":"Fill the gap: *Pueri ___ sunt.* (The boys are happy.)","a":["laeti"],"why":"A masculine plural adjective ends in -i: laeti."},
+  {"type":"type","q":"Fill the gap: *Puellae ___ sunt.* (The girls are happy.)","a":["laetae"],"why":"A feminine plural adjective ends in -ae: laetae."},
+  {"type":"order","q":"Build the sentence: *The girl is happy.*","words":["Puella","laeta","est"],"extra":["laetus"],"alt":[["Puella","est","laeta"],["laeta","puella","est"],["laeta","est","puella"],["est","puella","laeta"],["est","laeta","puella"]],"why":"Puella laeta est. Latin word order is free but the endings must match."},
+  {"type":"order","q":"Build the sentence: *The horses are big.*","words":["Equi","magni","sunt"],"extra":["est"],"alt":[["Equi","sunt","magni"],["magni","equi","sunt"],["magni","sunt","equi"],["sunt","equi","magni"],["sunt","magni","equi"]],"why":"Equi magni sunt. Plural noun, plural adjective, sunt."},
+  {"type":"match","q":"Match each Latin sentence to its English meaning.","pairs":[["Puer tristis est.","The boy is sad."],["Villa magna est.","The house is big."],["Mater bona est.","Mother is good."],["Pueri laeti sunt.","The boys are happy."],["Puellae laetae sunt.","The girls are happy."]]},
+  {"type":"read","passage":"**Iulia:** Salve! Ego sum Iulia. Sum puella laeta. Marcus est frater. Marcus est puer tristis. Canis parvus est. Canis est laetus.","items":[
+    {"type":"choice","q":"Is Iulia happy?","opts":["Yes, she is happy","No, she is sad","She is big","She is a boy"],"a":0,"why":"Iulia says Sum puella laeta."},
+    {"type":"choice","q":"Who is sad?","opts":["Marcus","Iulia","The dog","Nobody"],"a":0,"why":"Marcus est puer tristis."},
+    {"type":"type","q":"Write the Latin word that tells us the size of the dog.","a":["parvus"],"why":"Canis parvus est: the dog is small."}]},
+  {"type":"type","q":"Revision: write the Latin for **you are** (to more than one person).","a":["estis"],"why":"Estis is you all are."},
+  {"type":"choice","q":"Revision: which Latin word means daughter?","opts":["filia","filius","soror","mater"],"a":0,"why":"Filia is daughter."},
+  {"type":"write","q":"Write three Latin sentences using est or sunt. They can be about people, animals or places.","model":"Mater laeta est. Canis magnus est. Pueri laeti sunt.","checks":["I used est or sunt in each sentence","My adjective endings match my nouns","I used a plural noun with sunt","I started each sentence with a capital letter"]}
+ ],
+ "recap":"sentences like Puella laeta est and Pueri laeti sunt, with the adjective matching the noun"
+}

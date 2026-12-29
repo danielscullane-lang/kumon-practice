@@ -1,0 +1,307 @@
+{
+ "id": "latin-a1-06",
+ "title": "First declension: nouns ending in -a",
+ "icon": "🏡",
+ "goal": "recognise first declension nouns ending in -a and write puella, aqua, terra, familia and villa",
+ "intro": "Latin sorts its nouns into families called declensions. Today we meet the first declension, the nouns that end in -a.",
+ "teach": [
+  {
+   "heading": "The -a family",
+   "text": "Many Latin nouns end in **-a**, and most of them are feminine. They belong to the **first declension**. You have already met some of them: **puella**, **aqua**, **terra**, **luna**, **stella**. Today we add **familia** (family) and **villa** (a country house).",
+   "table": {
+    "head": [
+     "Latin",
+     "English",
+     "English word from it"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "girl",
+      "(none)"
+     ],
+     [
+      "**aqua**",
+      "water",
+      "aquarium"
+     ],
+     [
+      "**terra**",
+      "land, earth",
+      "terrain"
+     ],
+     [
+      "**familia**",
+      "family",
+      "family"
+     ],
+     [
+      "**villa**",
+      "country house",
+      "villa"
+     ]
+    ]
+   },
+   "tip": "Famil-ia and family begin the same way. The Latin word is the grandparent of the English one."
+  },
+  {
+   "heading": "Using the nouns",
+   "text": "We call the form you see in a word list the **nominative singular**. Singular means one. You can already build tiny phrases. When you call to a person in the first declension, the word stays the same.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Salve, puella!**",
+      "Hello, girl!"
+     ],
+     [
+      "**Salvete, puella et femina!**",
+      "Hello, girl and woman!"
+     ],
+     [
+      "**familia et villa**",
+      "a family and a house"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puella",
+   "en": "girl"
+  },
+  {
+   "t": "aqua",
+   "en": "water"
+  },
+  {
+   "t": "terra",
+   "en": "land, earth"
+  },
+  {
+   "t": "familia",
+   "en": "family"
+  },
+  {
+   "t": "villa",
+   "en": "country house"
+  },
+  {
+   "t": "luna",
+   "en": "moon"
+  },
+  {
+   "t": "stella",
+   "en": "star"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which letter do first declension nouns end in?",
+   "opts": [
+    "-a",
+    "-us",
+    "-er",
+    "-um"
+   ],
+   "a": 0,
+   "why": "First declension nouns end in -a."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin to the English.",
+   "pairs": [
+    [
+     "familia",
+     "family"
+    ],
+    [
+     "villa",
+     "country house"
+    ],
+    [
+     "terra",
+     "land, earth"
+    ],
+    [
+     "aqua",
+     "water"
+    ],
+    [
+     "stella",
+     "star"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **family**.",
+   "a": [
+    "familia"
+   ],
+   "why": "Familia ends in -ia."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **country house**.",
+   "a": [
+    "villa"
+   ],
+   "why": "Villa is a country house."
+  },
+  {
+   "type": "sort",
+   "q": "Which nouns end in -a (first declension)?",
+   "groups": [
+    "Ends in -a",
+    "Does not end in -a"
+   ],
+   "items": [
+    [
+     "villa",
+     0
+    ],
+    [
+     "aqua",
+     0
+    ],
+    [
+     "luna",
+     0
+    ],
+    [
+     "puer",
+     1
+    ],
+    [
+     "vir",
+     1
+    ],
+    [
+     "sol",
+     1
+    ]
+   ],
+   "why": "Villa, aqua and luna end in -a. Puer, vir and sol do not."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *a family and a country house*",
+   "words": [
+    "familia",
+    "et",
+    "villa"
+   ],
+   "alt": [
+    [
+     "villa",
+     "et",
+     "familia"
+    ]
+   ],
+   "why": "Familia et villa."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **terra**?",
+   "opts": [
+    "territory",
+    "aquarium",
+    "solar",
+    "marine"
+   ],
+   "a": 0,
+   "why": "Territory comes from terra, land."
+  },
+  {
+   "type": "read",
+   "passage": "Villa et terra. Aqua et luna. Puella et familia.\n(et = and)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What are the first two things in the passage?",
+     "opts": [
+      "a house and land",
+      "water and moon",
+      "a girl and a family",
+      "a star and a sea"
+     ],
+     "a": 0,
+     "why": "Villa et terra means a house and land."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **water**?",
+     "a": [
+      "aqua"
+     ],
+     "why": "Aqua is water."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the greeting: *Hello, girl and woman!* (to two people)",
+   "words": [
+    "Salvete",
+    "puella",
+    "et",
+    "femina"
+   ],
+   "why": "Salvete is for many people, so use it for two.",
+   "alt": [
+    [
+     "Salvete",
+     "femina",
+     "et",
+     "puella"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **boy**.",
+   "a": [
+    "puer"
+   ],
+   "why": "Puer means boy."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **six**.",
+   "a": [
+    "sex"
+   ],
+   "why": "Sex is 6."
+  },
+  {
+   "type": "choice",
+   "q": "Revision: how do you say thanks?",
+   "opts": [
+    "gratias",
+    "quaeso",
+    "vale",
+    "male"
+   ],
+   "a": 0,
+   "why": "Gratias means thanks."
+  },
+  {
+   "type": "write",
+   "q": "Write the Latin for your family and a country house, joined with et. Then write hello to the girl.",
+   "model": "familia et villa. Salve, puella!",
+   "checks": [
+    "I wrote familia",
+    "I wrote villa",
+    "I used et",
+    "I wrote salve and puella"
+   ]
+  }
+ ],
+ "recap": "first declension nouns end in -a: puella, aqua, terra, familia, villa"
+}

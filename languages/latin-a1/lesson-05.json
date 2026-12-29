@@ -1,0 +1,284 @@
+{
+ "id": "latin-a1-05",
+ "title": "Girls, boys, women and men",
+ "icon": "👧",
+ "goal": "read and write puella, puer, femina and vir, and know that Latin nouns have a gender",
+ "intro": "Every Latin noun is masculine, feminine or neuter. Let us meet four people words and find out what that means.",
+ "teach": [
+  {
+   "heading": "Four people words",
+   "text": "A noun is a naming word. In Latin every noun has a **gender**. Girls and women are **feminine**. Boys and men are **masculine**. Here are four nouns.",
+   "table": {
+    "head": [
+     "Latin",
+     "English",
+     "Gender"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "girl",
+      "feminine"
+     ],
+     [
+      "**femina**",
+      "woman",
+      "feminine"
+     ],
+     [
+      "**puer**",
+      "boy",
+      "masculine"
+     ],
+     [
+      "**vir**",
+      "man",
+      "masculine"
+     ]
+    ]
+   },
+   "tip": "English words from these: feminine from femina, and virile from vir."
+  },
+  {
+   "heading": "Gender is a grammar idea",
+   "text": "Latin has a third gender called **neuter**. Neuter means neither masculine nor feminine. Many things have a gender in Latin, even when they are not people. For example, **templum** (temple) is neuter. You do not need to guess: you will learn the gender of each noun as you meet it. There is no word for the or a in Latin. **Puella** can mean girl, a girl or the girl.",
+   "table": {
+    "head": [
+     "Gender",
+     "Latin example"
+    ],
+    "rows": [
+     [
+      "feminine",
+      "**puella**"
+     ],
+     [
+      "masculine",
+      "**puer**"
+     ],
+     [
+      "neuter",
+      "**templum**"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puella",
+   "en": "girl"
+  },
+  {
+   "t": "puer",
+   "en": "boy"
+  },
+  {
+   "t": "femina",
+   "en": "woman"
+  },
+  {
+   "t": "vir",
+   "en": "man"
+  },
+  {
+   "t": "et",
+   "en": "and"
+  },
+  {
+   "t": "templum",
+   "en": "temple"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **puella** mean?",
+   "opts": [
+    "girl",
+    "boy",
+    "woman",
+    "man"
+   ],
+   "a": 0,
+   "why": "Puella is a girl."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin to the English.",
+   "pairs": [
+    [
+     "puella",
+     "girl"
+    ],
+    [
+     "puer",
+     "boy"
+    ],
+    [
+     "femina",
+     "woman"
+    ],
+    [
+     "vir",
+     "man"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin word for **boy**.",
+   "a": [
+    "puer"
+   ],
+   "why": "Puer means boy."
+  },
+  {
+   "type": "type",
+   "q": "What does **vir** mean in English?",
+   "a": [
+    "man",
+    "a man",
+    "the man"
+   ],
+   "why": "Vir is a man."
+  },
+  {
+   "type": "sort",
+   "q": "Masculine or feminine?",
+   "groups": [
+    "Masculine",
+    "Feminine"
+   ],
+   "items": [
+    [
+     "puer",
+     0
+    ],
+    [
+     "vir",
+     0
+    ],
+    [
+     "puella",
+     1
+    ],
+    [
+     "femina",
+     1
+    ]
+   ],
+   "why": "Puer and vir are masculine. Puella and femina are feminine."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *a girl and a boy*",
+   "words": [
+    "puella",
+    "et",
+    "puer"
+   ],
+   "alt": [
+    [
+     "puer",
+     "et",
+     "puella"
+    ]
+   ],
+   "why": "Puella et puer. Latin has no word for a."
+  },
+  {
+   "type": "choice",
+   "q": "Which gender is **templum**?",
+   "opts": [
+    "neuter",
+    "masculine",
+    "feminine",
+    "plural"
+   ],
+   "a": 0,
+   "why": "Templum is neuter."
+  },
+  {
+   "type": "read",
+   "passage": "Puella et puer. Femina et vir.\n(et = and)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is in the second sentence?",
+     "opts": [
+      "a woman and a man",
+      "a girl and a boy",
+      "a boy and a man",
+      "a girl and a woman"
+     ],
+     "a": 0,
+     "why": "Femina et vir means a woman and a man."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **boy**?",
+     "a": [
+      "puer"
+     ],
+     "why": "Puer is a boy."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the greeting: *Hello, girl!*",
+   "words": [
+    "Salve",
+    "puella"
+   ],
+   "why": "Salve, puella!",
+   "alt": [
+    [
+     "puella",
+     "Salve"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **hello** to many people.",
+   "a": [
+    "salvete"
+   ],
+   "why": "Salvete ends in -te for many people."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **moon**.",
+   "a": [
+    "luna"
+   ],
+   "why": "Luna is the moon."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **femina**?",
+   "opts": [
+    "feminine",
+    "virile",
+    "lunar",
+    "aquarium"
+   ],
+   "a": 0,
+   "why": "Feminine comes from femina."
+  },
+  {
+   "type": "write",
+   "q": "Write the Latin for woman and man, joined with et. Then write the Latin for girl.",
+   "model": "femina et vir. puella",
+   "checks": [
+    "I wrote femina",
+    "I wrote vir",
+    "I used et",
+    "I wrote puella"
+   ]
+  }
+ ],
+ "recap": "puella, femina, puer, vir, the idea of gender, and no word for a or the"
+}

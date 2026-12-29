@@ -1,0 +1,413 @@
+{
+ "id": "latin-a2-03",
+ "title": "First conjugation: six forms",
+ "icon": "🅰️",
+ "goal": "read and write all six forms of amo and similar verbs",
+ "intro": "Poppy says: one verb, six endings, six little hats. Now you can wear them all!",
+ "teach": [
+  {
+   "heading": "Six forms of amo",
+   "text": "The first conjugation has **a** before most endings. The endings are **-o, -s, -t, -mus, -tis, -nt**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo**",
+      "I love"
+     ],
+     [
+      "**amas**",
+      "you love (one person)"
+     ],
+     [
+      "**amat**",
+      "he or she loves"
+     ],
+     [
+      "**amamus**",
+      "we love"
+     ],
+     [
+      "**amatis**",
+      "you all love"
+     ],
+     [
+      "**amant**",
+      "they love"
+     ]
+    ]
+   },
+   "tip": "Look at **-amus** and **-atis**: the **a** shows up again."
+  },
+  {
+   "heading": "More first conjugation verbs",
+   "text": "These verbs use the very same endings.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ambulo**",
+      "I walk"
+     ],
+     [
+      "**laudo**",
+      "I praise"
+     ],
+     [
+      "**specto**",
+      "I watch, I look at"
+     ],
+     [
+      "**porto**",
+      "I carry"
+     ],
+     [
+      "**habito**",
+      "I live"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Small words: ego, tu, nos, vos",
+   "text": "You may leave out the small words, because the ending already tells you who. Use them to stress.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ego**",
+      "I"
+     ],
+     [
+      "**tu**",
+      "you (one person)"
+     ],
+     [
+      "**nos**",
+      "we"
+     ],
+     [
+      "**vos**",
+      "you all"
+     ],
+     [
+      "**Tu aquam portas.**",
+      "You carry water."
+     ],
+     [
+      "**Nos equum laudamus.**",
+      "We praise the horse."
+     ],
+     [
+      "**Pueri puellam amant.**",
+      "The boys love the girl."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amo",
+   "en": "I love"
+  },
+  {
+   "t": "amas",
+   "en": "you love"
+  },
+  {
+   "t": "amat",
+   "en": "he or she loves"
+  },
+  {
+   "t": "amamus",
+   "en": "we love"
+  },
+  {
+   "t": "amatis",
+   "en": "you all love"
+  },
+  {
+   "t": "amant",
+   "en": "they love"
+  },
+  {
+   "t": "ego",
+   "en": "I"
+  },
+  {
+   "t": "tu",
+   "en": "you (one)"
+  },
+  {
+   "t": "nos",
+   "en": "we"
+  },
+  {
+   "t": "vos",
+   "en": "you all"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each form of laudo to its meaning.",
+   "pairs": [
+    [
+     "laudo",
+     "I praise"
+    ],
+    [
+     "laudas",
+     "you praise"
+    ],
+    [
+     "laudamus",
+     "we praise"
+    ],
+    [
+     "laudatis",
+     "you all praise"
+    ],
+    [
+     "laudant",
+     "they praise"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *you (one person) carry*.",
+   "a": [
+    "portas",
+    "tu portas"
+   ],
+   "why": "Portas. The ending -s means you."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we watch*.",
+   "a": [
+    "spectamus",
+    "nos spectamus"
+   ],
+   "why": "Spectamus. The ending -mus means we."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Pueri equum ___.* (specto: they watch)",
+   "a": [
+    "spectant"
+   ],
+   "why": "Many boys, so the ending is -nt: spectant."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Vos hortum ___.* (laudo)",
+   "a": [
+    "laudatis"
+   ],
+   "why": "Vos means you all, so the ending is -tis: laudatis."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We carry the water.*",
+   "words": [
+    "Nos",
+    "aquam",
+    "portamus"
+   ],
+   "why": "Nos aquam portamus.",
+   "alt": [
+    [
+     "Nos",
+     "portamus",
+     "aquam"
+    ],
+    [
+     "aquam",
+     "Nos",
+     "portamus"
+    ],
+    [
+     "aquam",
+     "portamus",
+     "Nos"
+    ],
+    [
+     "portamus",
+     "Nos",
+     "aquam"
+    ],
+    [
+     "portamus",
+     "aquam",
+     "Nos"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *You love the horse.*",
+   "words": [
+    "Tu",
+    "equum",
+    "amas"
+   ],
+   "why": "Tu equum amas.",
+   "alt": [
+    [
+     "Tu",
+     "amas",
+     "equum"
+    ],
+    [
+     "equum",
+     "Tu",
+     "amas"
+    ],
+    [
+     "equum",
+     "amas",
+     "Tu"
+    ],
+    [
+     "amas",
+     "Tu",
+     "equum"
+    ],
+    [
+     "amas",
+     "equum",
+     "Tu"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Who is doing it?",
+   "groups": [
+    "I (-o)",
+    "We (-mus)",
+    "They (-nt)"
+   ],
+   "items": [
+    [
+     "portant",
+     2
+    ],
+    [
+     "laudo",
+     0
+    ],
+    [
+     "specto",
+     0
+    ],
+    [
+     "ambulamus",
+     1
+    ],
+    [
+     "laudamus",
+     1
+    ],
+    [
+     "amant",
+     2
+    ]
+   ],
+   "why": "-o means I, -mus means we, -nt means they."
+  },
+  {
+   "type": "choice",
+   "q": "Which form means **you all walk**?",
+   "opts": [
+    "ambulatis",
+    "ambulamus",
+    "ambulat",
+    "ambulant"
+   ],
+   "a": 0,
+   "why": "-tis means you all."
+  },
+  {
+   "type": "read",
+   "passage": "Iulia: Ego aquam porto.\nMarcus: Ego equum specto.\nPater: Optime, pueri!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who carries the water?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "Pater",
+      "the horse"
+     ],
+     "a": 0,
+     "why": "Iulia says Ego aquam porto."
+    },
+    {
+     "type": "choice",
+     "q": "What does Marcus watch?",
+     "opts": [
+      "the horse",
+      "the water",
+      "the father",
+      "the girl"
+     ],
+     "a": 0,
+     "why": "Marcus says Ego equum specto."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **I carry**?",
+     "a": [
+      "porto"
+     ],
+     "why": "Porto means I carry."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at Latin A1. Which means **they are**?",
+   "opts": [
+    "sunt",
+    "sumus",
+    "est",
+    "es"
+   ],
+   "a": 0,
+   "why": "Sunt means they are."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 2. Fill the gap: *Puella ___ est.* (happy)",
+   "a": [
+    "laeta"
+   ],
+   "why": "Puella is feminine, so laeta."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about what you and a friend do. Use a **-mus** verb such as ambulamus or laudamus.",
+   "model": "Nos ambulamus. Nos aquam portamus.",
+   "checks": [
+    "My verbs end in -mus",
+    "I started each sentence with a capital letter",
+    "My sentences make sense"
+   ]
+  }
+ ],
+ "recap": "Six endings of the first conjugation: -o, -as, -at, -amus, -atis, -ant"
+}

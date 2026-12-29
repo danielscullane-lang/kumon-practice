@@ -1,0 +1,489 @@
+{
+ "title": "Roman numerals to one hundred",
+ "icon": "💯",
+ "goal": "read Roman numerals up to C and the Latin tens",
+ "intro": "Poppy says: Romans wrote numbers on stone with just a few letters. Let us crack the code up to one hundred.",
+ "teach": [
+  {
+   "heading": "The tens",
+   "text": "These letters give you every ten up to one hundred.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**X**",
+      "10"
+     ],
+     [
+      "**XX**",
+      "20"
+     ],
+     [
+      "**XXX**",
+      "30"
+     ],
+     [
+      "**XL**",
+      "40"
+     ],
+     [
+      "**L**",
+      "50"
+     ],
+     [
+      "**LX**",
+      "60"
+     ],
+     [
+      "**LXX**",
+      "70"
+     ],
+     [
+      "**LXXX**",
+      "80"
+     ],
+     [
+      "**XC**",
+      "90"
+     ],
+     [
+      "**C**",
+      "100"
+     ]
+    ]
+   },
+   "tip": "A small letter before a big one is taken away: XL is fifty take away ten."
+  },
+  {
+   "heading": "The Latin words",
+   "text": "Learn these tens in Latin.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**XXX triginta**",
+      "30"
+     ],
+     [
+      "**XL quadraginta**",
+      "40"
+     ],
+     [
+      "**L quinquaginta**",
+      "50"
+     ],
+     [
+      "**LX sexaginta**",
+      "60"
+     ],
+     [
+      "**XC nonaginta**",
+      "90"
+     ],
+     [
+      "**C centum**",
+      "100"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Sums and years",
+   "text": "You can do sums with numerals: **X + X = XX**, **L + L = C**. Big numbers need M, which is 1000. The year 2027 is **MMXXVII**: MM is 2000, XX is 20 and VII is 7.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**XL + X**",
+      "L"
+     ],
+     [
+      "**L + L**",
+      "C"
+     ],
+     [
+      "**MMXXVII**",
+      "2027"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "triginta",
+   "en": "thirty (XXX)"
+  },
+  {
+   "t": "quadraginta",
+   "en": "forty (XL)"
+  },
+  {
+   "t": "quinquaginta",
+   "en": "fifty (L)"
+  },
+  {
+   "t": "sexaginta",
+   "en": "sixty (LX)"
+  },
+  {
+   "t": "nonaginta",
+   "en": "ninety (XC)"
+  },
+  {
+   "t": "centum",
+   "en": "one hundred (C)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each numeral to its number.",
+   "pairs": [
+    [
+     "XL",
+     "40"
+    ],
+    [
+     "L",
+     "50"
+    ],
+    [
+     "LX",
+     "60"
+    ],
+    [
+     "XC",
+     "90"
+    ],
+    [
+     "C",
+     "100"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Roman numeral for **50**.",
+   "a": [
+    "L"
+   ],
+   "why": "L is fifty."
+  },
+  {
+   "type": "type",
+   "q": "Write the Roman numeral for **90**.",
+   "a": [
+    "XC"
+   ],
+   "why": "XC is one hundred take away ten."
+  },
+  {
+   "type": "type",
+   "q": "What number is **LXX**? Write it in digits.",
+   "a": [
+    "70",
+    "seventy"
+   ],
+   "why": "L is 50 and XX is 20, so LXX is 70."
+  },
+  {
+   "type": "sort",
+   "q": "Is the number less than fifty, or fifty and more?",
+   "groups": [
+    "Less than 50",
+    "50 or more"
+   ],
+   "items": [
+    [
+     "XL",
+     0
+    ],
+    [
+     "XX",
+     0
+    ],
+    [
+     "XXX",
+     0
+    ],
+    [
+     "L",
+     1
+    ],
+    [
+     "XC",
+     1
+    ],
+    [
+     "C",
+     1
+    ],
+    [
+     "LX",
+     1
+    ]
+   ],
+   "why": "XX, XXX and XL are below 50. L, LX, XC and C are 50 or more."
+  },
+  {
+   "type": "choice",
+   "q": "What is **L + L**?",
+   "opts": [
+    "C",
+    "XC",
+    "CL",
+    "LL"
+   ],
+   "a": 0,
+   "why": "Fifty and fifty make one hundred, which is C."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Quinquaginta et quinquaginta sunt ___.*",
+   "a": [
+    "centum"
+   ],
+   "why": "Fifty and fifty are one hundred: centum."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus has fifty horses.*",
+   "words": [
+    "Marcus",
+    "quinquaginta",
+    "equos",
+    "habet"
+   ],
+   "why": "Marcus quinquaginta equos habet.",
+   "alt": [
+    [
+     "Marcus",
+     "quinquaginta",
+     "habet",
+     "equos"
+    ],
+    [
+     "Marcus",
+     "equos",
+     "quinquaginta",
+     "habet"
+    ],
+    [
+     "Marcus",
+     "equos",
+     "habet",
+     "quinquaginta"
+    ],
+    [
+     "Marcus",
+     "habet",
+     "quinquaginta",
+     "equos"
+    ],
+    [
+     "Marcus",
+     "habet",
+     "equos",
+     "quinquaginta"
+    ],
+    [
+     "quinquaginta",
+     "Marcus",
+     "equos",
+     "habet"
+    ],
+    [
+     "quinquaginta",
+     "Marcus",
+     "habet",
+     "equos"
+    ],
+    [
+     "quinquaginta",
+     "equos",
+     "Marcus",
+     "habet"
+    ],
+    [
+     "quinquaginta",
+     "equos",
+     "habet",
+     "Marcus"
+    ],
+    [
+     "quinquaginta",
+     "habet",
+     "Marcus",
+     "equos"
+    ],
+    [
+     "quinquaginta",
+     "habet",
+     "equos",
+     "Marcus"
+    ],
+    [
+     "equos",
+     "Marcus",
+     "quinquaginta",
+     "habet"
+    ],
+    [
+     "equos",
+     "Marcus",
+     "habet",
+     "quinquaginta"
+    ],
+    [
+     "equos",
+     "quinquaginta",
+     "Marcus",
+     "habet"
+    ],
+    [
+     "equos",
+     "quinquaginta",
+     "habet",
+     "Marcus"
+    ],
+    [
+     "equos",
+     "habet",
+     "Marcus",
+     "quinquaginta"
+    ],
+    [
+     "equos",
+     "habet",
+     "quinquaginta",
+     "Marcus"
+    ],
+    [
+     "habet",
+     "Marcus",
+     "quinquaginta",
+     "equos"
+    ],
+    [
+     "habet",
+     "Marcus",
+     "equos",
+     "quinquaginta"
+    ],
+    [
+     "habet",
+     "quinquaginta",
+     "Marcus",
+     "equos"
+    ],
+    [
+     "habet",
+     "quinquaginta",
+     "equos",
+     "Marcus"
+    ],
+    [
+     "habet",
+     "equos",
+     "Marcus",
+     "quinquaginta"
+    ],
+    [
+     "habet",
+     "equos",
+     "quinquaginta",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus quinquaginta equos habet.\nIulia centum equos habet.\nMarcus et Iulia in villa sunt.\nHodie quadraginta pueri in horto sunt.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who has more horses?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "They have the same",
+      "The boys"
+     ],
+     "a": 0,
+     "why": "Iulia has centum, Marcus has quinquaginta."
+    },
+    {
+     "type": "type",
+     "q": "Write **centum** as a Roman numeral.",
+     "a": [
+      "C"
+     ],
+     "why": "Centum is C."
+    },
+    {
+     "type": "type",
+     "q": "How many boys are in the garden? Write the number in digits.",
+     "a": [
+      "40",
+      "forty"
+     ],
+     "why": "Quadraginta is forty."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What year is **MMXXVII**?",
+   "opts": [
+    "2027",
+    "2017",
+    "1027",
+    "2007"
+   ],
+   "a": 0,
+   "why": "MM is 2000, XX is 20 and VII is 7: 2027."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 22. Which Roman numeral is **16**?",
+   "opts": [
+    "XVI",
+    "XIV",
+    "XVII",
+    "XIX"
+   ],
+   "a": 0,
+   "why": "X + V + I = XVI."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 21. Write **always** in Latin.",
+   "a": [
+    "semper"
+   ],
+   "why": "Semper means always."
+  },
+  {
+   "type": "write",
+   "q": "Write two lines. First, a Latin sentence that uses a number word from triginta to centum. Second, a sum with Roman numerals.",
+   "model": "Hodie quinquaginta equos specto. X + X = XX.",
+   "checks": [
+    "I used a Latin number word",
+    "My sum uses Roman numerals and the answer is right",
+    "I started the sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "L 50, C 100, XL 40, XC 90. A small letter before a big one is taken away. MMXXVII is 2027",
+ "id": "latin-a2-23"
+}

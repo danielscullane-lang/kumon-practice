@@ -1,0 +1,385 @@
+{
+ "title": "Was and were: eram, erat",
+ "icon": "📜",
+ "goal": "read and write eram, eras and erat, the past of sum",
+ "intro": "Poppy says: sum means I am. What if you want to say I was? Latin has a different word for that!",
+ "teach": [
+  {
+   "heading": "Eram, eras, erat",
+   "text": "These words say **was** and **were**. They are the past of sum.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**eram**",
+      "I was"
+     ],
+     [
+      "**eras**",
+      "you were"
+     ],
+     [
+      "**erat**",
+      "he, she or it was"
+     ]
+    ]
+   },
+   "tip": "Plural: eramus (we were), eratis (you all were), erant (they were)."
+  },
+  {
+   "heading": "Sentences with erat",
+   "text": "Adjectives agree with the noun, just as before.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Roma magna erat.**",
+      "Rome was big."
+     ],
+     [
+      "**Marcus laetus erat.**",
+      "Marcus was happy."
+     ],
+     [
+      "**Puella laeta erat.**",
+      "The girl was happy."
+     ],
+     [
+      "**Villa parva erat.**",
+      "The villa was small."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Now and then",
+   "text": "Put est next to erat, and sunt next to erant.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Hodie laetus sum.**",
+      "Today I am happy."
+     ],
+     [
+      "**Heri tristis eram.**",
+      "Yesterday I was sad."
+     ],
+     [
+      "**Nunc villa magna est.**",
+      "Now the villa is big."
+     ],
+     [
+      "**Pueri laeti erant.**",
+      "The boys were happy."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "eram",
+   "en": "I was"
+  },
+  {
+   "t": "eras",
+   "en": "you were"
+  },
+  {
+   "t": "erat",
+   "en": "he, she or it was"
+  },
+  {
+   "t": "eramus",
+   "en": "we were"
+  },
+  {
+   "t": "eratis",
+   "en": "you all were"
+  },
+  {
+   "t": "erant",
+   "en": "they were"
+  },
+  {
+   "t": "heri",
+   "en": "yesterday"
+  },
+  {
+   "t": "nunc",
+   "en": "now"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **eram** mean?",
+   "opts": [
+    "I was",
+    "I am",
+    "you were",
+    "he was"
+   ],
+   "a": 0,
+   "why": "Eram means I was."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English.",
+   "pairs": [
+    [
+     "sum",
+     "I am"
+    ],
+    [
+     "eram",
+     "I was"
+    ],
+    [
+     "es",
+     "you are"
+    ],
+    [
+     "eras",
+     "you were"
+    ],
+    [
+     "est",
+     "he or she is"
+    ],
+    [
+     "erat",
+     "he or she was"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *I was.*",
+   "a": [
+    "eram",
+    "ego eram"
+   ],
+   "why": "Eram means I was."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Roma magna ___.* (was)",
+   "a": [
+    "erat"
+   ],
+   "why": "Erat means was."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Heri laeta ___.* (I was happy)",
+   "a": [
+    "eram"
+   ],
+   "why": "Eram means I was."
+  },
+  {
+   "type": "sort",
+   "q": "Is it now, or then?",
+   "groups": [
+    "Now",
+    "Then"
+   ],
+   "items": [
+    [
+     "est",
+     0
+    ],
+    [
+     "erat",
+     1
+    ],
+    [
+     "sum",
+     0
+    ],
+    [
+     "eram",
+     1
+    ],
+    [
+     "sunt",
+     0
+    ],
+    [
+     "erant",
+     1
+    ]
+   ],
+   "why": "Est, sum and sunt are now. Erat, eram and erant are then."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Rome was big.*",
+   "words": [
+    "Roma",
+    "magna",
+    "erat"
+   ],
+   "why": "Roma magna erat.",
+   "alt": [
+    [
+     "Roma",
+     "erat",
+     "magna"
+    ],
+    [
+     "magna",
+     "Roma",
+     "erat"
+    ],
+    [
+     "magna",
+     "erat",
+     "Roma"
+    ],
+    [
+     "erat",
+     "Roma",
+     "magna"
+    ],
+    [
+     "erat",
+     "magna",
+     "Roma"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The villa was small.*",
+   "words": [
+    "Villa",
+    "parva",
+    "erat"
+   ],
+   "why": "Villa parva erat.",
+   "alt": [
+    [
+     "Villa",
+     "erat",
+     "parva"
+    ],
+    [
+     "parva",
+     "Villa",
+     "erat"
+    ],
+    [
+     "parva",
+     "erat",
+     "Villa"
+    ],
+    [
+     "erat",
+     "Villa",
+     "parva"
+    ],
+    [
+     "erat",
+     "parva",
+     "Villa"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What does **Marcus tristis erat** mean?",
+   "opts": [
+    "Marcus was sad.",
+    "Marcus is sad.",
+    "Marcus was happy.",
+    "We were sad."
+   ],
+   "a": 0,
+   "why": "Tristis is sad. Erat is was."
+  },
+  {
+   "type": "read",
+   "passage": "Heri Marcus in horto erat.\nHortus magnus erat.\nMarcus laetus erat.\nHodie Marcus in villa est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where was Marcus yesterday?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the gate",
+      "in Rome"
+     ],
+     "a": 0,
+     "why": "Heri Marcus in horto erat."
+    },
+    {
+     "type": "choice",
+     "q": "What was the garden like?",
+     "opts": [
+      "big",
+      "small",
+      "sad",
+      "new"
+     ],
+     "a": 0,
+     "why": "Hortus magnus erat."
+    },
+    {
+     "type": "choice",
+     "q": "Where is Marcus today?",
+     "opts": [
+      "in the villa",
+      "in the garden",
+      "at the gate",
+      "in Rome"
+     ],
+     "a": 0,
+     "why": "Hodie Marcus in villa est."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 7. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 21. Write **yesterday** in Latin.",
+   "a": [
+    "heri"
+   ],
+   "why": "Heri means yesterday."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences. One tells how something was yesterday. One tells how it is today.",
+   "model": "Heri villa parva erat. Hodie villa magna est.",
+   "checks": [
+    "One sentence uses erat or eram",
+    "One sentence uses est or sum",
+    "I used heri and hodie",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Eram, eras, erat mean I was, you were, he or she was. Est is now, erat is then",
+ "id": "latin-a2-26"
+}

@@ -1,0 +1,396 @@
+{
+ "id": "latin-a2-10",
+ "title": "Revision 1: verbs and commands",
+ "icon": "🏅",
+ "goal": "revise the four conjugations, sum and commands from lessons 1 to 9",
+ "intro": "Poppy says: time to show what you know, Alannah. You have learned a lot of verbs!",
+ "teach": [
+  {
+   "heading": "The four families",
+   "text": "Every verb in the present tense has six forms. The they-form shows the family.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo, amas, amat**",
+      "first: -a-"
+     ],
+     [
+      "**video, vides, videt**",
+      "second: -e-"
+     ],
+     [
+      "**curro, curris, currit**",
+      "third: -i-"
+     ],
+     [
+      "**audio, audis, audit**",
+      "fourth: -i-"
+     ],
+     [
+      "**amant, vident**",
+      "they: -ant, -ent"
+     ],
+     [
+      "**currunt, audiunt**",
+      "they: -unt, -iunt"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Sum",
+   "text": "Sum has six forms to learn by heart.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**sum, es, est**",
+      "I am, you are, he or she is"
+     ],
+     [
+      "**sumus, estis, sunt**",
+      "we are, you all are, they are"
+     ],
+     [
+      "**Puellae laetae sunt.**",
+      "The girls are happy."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Commands",
+   "text": "One person: veni. Many people: venite.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Veni! Venite!**",
+      "Come! (one, many)"
+     ],
+     [
+      "**Audi! Audite!**",
+      "Listen!"
+     ],
+     [
+      "**Curre! Currite!**",
+      "Run!"
+     ],
+     [
+      "**Lege! Legite!**",
+      "Read!"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amant",
+   "en": "they love"
+  },
+  {
+   "t": "vident",
+   "en": "they see"
+  },
+  {
+   "t": "currunt",
+   "en": "they run"
+  },
+  {
+   "t": "audiunt",
+   "en": "they hear"
+  },
+  {
+   "t": "sum",
+   "en": "I am"
+  },
+  {
+   "t": "sunt",
+   "en": "they are"
+  },
+  {
+   "t": "veni",
+   "en": "come! (one)"
+  },
+  {
+   "t": "venite",
+   "en": "come! (many)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the verb to its meaning.",
+   "pairs": [
+    [
+     "timeo",
+     "I fear"
+    ],
+    [
+     "scribo",
+     "I write"
+    ],
+    [
+     "dormio",
+     "I sleep"
+    ],
+    [
+     "duco",
+     "I lead"
+    ],
+    [
+     "habeo",
+     "I have"
+    ],
+    [
+     "lego",
+     "I read"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Which person is it?",
+   "groups": [
+    "I",
+    "you (one)",
+    "they"
+   ],
+   "items": [
+    [
+     "duco",
+     0
+    ],
+    [
+     "vides",
+     1
+    ],
+    [
+     "audiunt",
+     2
+    ],
+    [
+     "dormio",
+     0
+    ],
+    [
+     "currunt",
+     2
+    ],
+    [
+     "habes",
+     1
+    ]
+   ],
+   "why": "-o is I, -s is you, and -nt is they."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *they have*.",
+   "a": [
+    "habent"
+   ],
+   "why": "Habent means they have."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *you (one person) hear*.",
+   "a": [
+    "audis",
+    "tu audis"
+   ],
+   "why": "Audis means you hear."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nos laeti ___.*",
+   "a": [
+    "sumus"
+   ],
+   "why": "Nos means we, so sumus."
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Listen!* (to many people)",
+   "a": [
+    "audite"
+   ],
+   "why": "Audi plus -te: audite."
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Look!* (to one person)",
+   "a": [
+    "specta"
+   ],
+   "why": "Specta is for one person."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girls hear the dog.*",
+   "words": [
+    "Puellae",
+    "canem",
+    "audiunt"
+   ],
+   "why": "Puellae canem audiunt.",
+   "alt": [
+    [
+     "Puellae",
+     "audiunt",
+     "canem"
+    ],
+    [
+     "canem",
+     "Puellae",
+     "audiunt"
+    ],
+    [
+     "canem",
+     "audiunt",
+     "Puellae"
+    ],
+    [
+     "audiunt",
+     "Puellae",
+     "canem"
+    ],
+    [
+     "audiunt",
+     "canem",
+     "Puellae"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus is sad.*",
+   "words": [
+    "Marcus",
+    "tristis",
+    "est"
+   ],
+   "why": "Marcus tristis est.",
+   "alt": [
+    [
+     "Marcus",
+     "est",
+     "tristis"
+    ],
+    [
+     "tristis",
+     "Marcus",
+     "est"
+    ],
+    [
+     "tristis",
+     "est",
+     "Marcus"
+    ],
+    [
+     "est",
+     "Marcus",
+     "tristis"
+    ],
+    [
+     "est",
+     "tristis",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which means **The boys fear the dog**?",
+   "opts": [
+    "Pueri canem timent.",
+    "Pueri canem timet.",
+    "Pueri canem times.",
+    "Pueri canem timemus."
+   ],
+   "a": 0,
+   "why": "Pueri is many, so timent."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus et Iulia in villa sunt.\nMarcus librum legit. Iulia scribit.\nCanis dormit.\nPater venit: Salvete, pueri! Currite ad hortum!\nPueri currunt.\n(hortus = garden)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Marcus read?",
+     "opts": [
+      "a book",
+      "a dog",
+      "a horse",
+      "water"
+     ],
+     "a": 0,
+     "why": "Marcus librum legit."
+    },
+    {
+     "type": "choice",
+     "q": "Who sleeps?",
+     "opts": [
+      "the dog",
+      "Marcus",
+      "Iulia",
+      "the father"
+     ],
+     "a": 0,
+     "why": "Canis dormit."
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin command that tells many people to run.",
+     "a": [
+      "currite"
+     ],
+     "why": "Currite! is the plural of curre."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 1. What does **VIII** say in Latin?",
+   "opts": [
+    "octo",
+    "novem",
+    "septem",
+    "sex"
+   ],
+   "a": 0,
+   "why": "VIII is eight, octo."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 2. Write the object form of **villa magna**.",
+   "a": [
+    "villam magnam"
+   ],
+   "why": "Both words take the object ending."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin message for a friend: say hello, say what you see, and give one command.",
+   "model": "Salve, Marcus! Equum video. Veni!",
+   "checks": [
+    "I said hello",
+    "I used a verb ending in -o",
+    "I used a command",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Four verb families, sum, and commands for one person and for many"
+}

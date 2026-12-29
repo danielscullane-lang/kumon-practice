@@ -1,0 +1,622 @@
+{
+ "title": "Numbers eleven to twenty",
+ "icon": "🔢",
+ "goal": "read and write undecim to viginti and the Roman numerals XI to XX",
+ "intro": "Poppy says: you can already count to ten. Today we count all the way to twenty!",
+ "teach": [
+  {
+   "heading": "Eleven to fifteen",
+   "text": "Here are the next five numbers, with their Roman numerals.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**XI undecim**",
+      "11"
+     ],
+     [
+      "**XII duodecim**",
+      "12"
+     ],
+     [
+      "**XIII tredecim**",
+      "13"
+     ],
+     [
+      "**XIV quattuordecim**",
+      "14"
+     ],
+     [
+      "**XV quindecim**",
+      "15"
+     ]
+    ]
+   },
+   "tip": "Undecim is unus plus decim. Duodecim is duo plus decim."
+  },
+  {
+   "heading": "Sixteen to twenty",
+   "text": "Sixteen and seventeen are built up from ten. Eighteen and nineteen are built by taking away from twenty.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**XVI sedecim**",
+      "16"
+     ],
+     [
+      "**XVII septendecim**",
+      "17"
+     ],
+     [
+      "**XVIII duodeviginti**",
+      "18 (two from twenty)"
+     ],
+     [
+      "**XIX undeviginti**",
+      "19 (one from twenty)"
+     ],
+     [
+      "**XX viginti**",
+      "20"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Reading the numerals",
+   "text": "X is ten. Add a small number after X to make a bigger one: **X and I is XI**. A small number before a big one is taken away: **XIV** is ten and four, and **IV** means four.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**XV**",
+      "X + V = 15"
+     ],
+     [
+      "**XVIII**",
+      "X + V + I + I + I = 18"
+     ],
+     [
+      "**XX**",
+      "X + X = 20"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "undecim",
+   "en": "eleven"
+  },
+  {
+   "t": "duodecim",
+   "en": "twelve"
+  },
+  {
+   "t": "tredecim",
+   "en": "thirteen"
+  },
+  {
+   "t": "quattuordecim",
+   "en": "fourteen"
+  },
+  {
+   "t": "quindecim",
+   "en": "fifteen"
+  },
+  {
+   "t": "sedecim",
+   "en": "sixteen"
+  },
+  {
+   "t": "septendecim",
+   "en": "seventeen"
+  },
+  {
+   "t": "duodeviginti",
+   "en": "eighteen"
+  },
+  {
+   "t": "undeviginti",
+   "en": "nineteen"
+  },
+  {
+   "t": "viginti",
+   "en": "twenty"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each numeral to its Latin word.",
+   "pairs": [
+    [
+     "XI",
+     "undecim"
+    ],
+    [
+     "XII",
+     "duodecim"
+    ],
+    [
+     "XV",
+     "quindecim"
+    ],
+    [
+     "XVI",
+     "sedecim"
+    ],
+    [
+     "XX",
+     "viginti"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What does **quindecim** mean?",
+   "opts": [
+    "fifteen",
+    "five",
+    "fifty",
+    "fourteen"
+   ],
+   "a": 0,
+   "why": "Quindecim means fifteen, or XV."
+  },
+  {
+   "type": "type",
+   "q": "Write the Roman numeral for **14**.",
+   "a": [
+    "XIV"
+   ],
+   "why": "XIV is X (ten) and IV (four)."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin word for **20**.",
+   "a": [
+    "viginti"
+   ],
+   "why": "Viginti means twenty, or XX."
+  },
+  {
+   "type": "sort",
+   "q": "Is the number eleven to fifteen, or sixteen to twenty?",
+   "groups": [
+    "Eleven to fifteen",
+    "Sixteen to twenty"
+   ],
+   "items": [
+    [
+     "XII",
+     0
+    ],
+    [
+     "XIV",
+     0
+    ],
+    [
+     "XVII",
+     1
+    ],
+    [
+     "XX",
+     1
+    ],
+    [
+     "XI",
+     0
+    ],
+    [
+     "XIX",
+     1
+    ]
+   ],
+   "why": "XI to XV are in the first group. XVI to XX are in the second."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus has twenty horses.*",
+   "words": [
+    "Marcus",
+    "viginti",
+    "equos",
+    "habet"
+   ],
+   "why": "Marcus viginti equos habet.",
+   "alt": [
+    [
+     "Marcus",
+     "viginti",
+     "habet",
+     "equos"
+    ],
+    [
+     "Marcus",
+     "equos",
+     "viginti",
+     "habet"
+    ],
+    [
+     "Marcus",
+     "equos",
+     "habet",
+     "viginti"
+    ],
+    [
+     "Marcus",
+     "habet",
+     "viginti",
+     "equos"
+    ],
+    [
+     "Marcus",
+     "habet",
+     "equos",
+     "viginti"
+    ],
+    [
+     "viginti",
+     "Marcus",
+     "equos",
+     "habet"
+    ],
+    [
+     "viginti",
+     "Marcus",
+     "habet",
+     "equos"
+    ],
+    [
+     "viginti",
+     "equos",
+     "Marcus",
+     "habet"
+    ],
+    [
+     "viginti",
+     "equos",
+     "habet",
+     "Marcus"
+    ],
+    [
+     "viginti",
+     "habet",
+     "Marcus",
+     "equos"
+    ],
+    [
+     "viginti",
+     "habet",
+     "equos",
+     "Marcus"
+    ],
+    [
+     "equos",
+     "Marcus",
+     "viginti",
+     "habet"
+    ],
+    [
+     "equos",
+     "Marcus",
+     "habet",
+     "viginti"
+    ],
+    [
+     "equos",
+     "viginti",
+     "Marcus",
+     "habet"
+    ],
+    [
+     "equos",
+     "viginti",
+     "habet",
+     "Marcus"
+    ],
+    [
+     "equos",
+     "habet",
+     "Marcus",
+     "viginti"
+    ],
+    [
+     "equos",
+     "habet",
+     "viginti",
+     "Marcus"
+    ],
+    [
+     "habet",
+     "Marcus",
+     "viginti",
+     "equos"
+    ],
+    [
+     "habet",
+     "Marcus",
+     "equos",
+     "viginti"
+    ],
+    [
+     "habet",
+     "viginti",
+     "Marcus",
+     "equos"
+    ],
+    [
+     "habet",
+     "viginti",
+     "equos",
+     "Marcus"
+    ],
+    [
+     "habet",
+     "equos",
+     "Marcus",
+     "viginti"
+    ],
+    [
+     "habet",
+     "equos",
+     "viginti",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Iulia has fifteen friends.*",
+   "words": [
+    "Iulia",
+    "quindecim",
+    "amicos",
+    "habet"
+   ],
+   "why": "Iulia quindecim amicos habet.",
+   "alt": [
+    [
+     "Iulia",
+     "quindecim",
+     "habet",
+     "amicos"
+    ],
+    [
+     "Iulia",
+     "amicos",
+     "quindecim",
+     "habet"
+    ],
+    [
+     "Iulia",
+     "amicos",
+     "habet",
+     "quindecim"
+    ],
+    [
+     "Iulia",
+     "habet",
+     "quindecim",
+     "amicos"
+    ],
+    [
+     "Iulia",
+     "habet",
+     "amicos",
+     "quindecim"
+    ],
+    [
+     "quindecim",
+     "Iulia",
+     "amicos",
+     "habet"
+    ],
+    [
+     "quindecim",
+     "Iulia",
+     "habet",
+     "amicos"
+    ],
+    [
+     "quindecim",
+     "amicos",
+     "Iulia",
+     "habet"
+    ],
+    [
+     "quindecim",
+     "amicos",
+     "habet",
+     "Iulia"
+    ],
+    [
+     "quindecim",
+     "habet",
+     "Iulia",
+     "amicos"
+    ],
+    [
+     "quindecim",
+     "habet",
+     "amicos",
+     "Iulia"
+    ],
+    [
+     "amicos",
+     "Iulia",
+     "quindecim",
+     "habet"
+    ],
+    [
+     "amicos",
+     "Iulia",
+     "habet",
+     "quindecim"
+    ],
+    [
+     "amicos",
+     "quindecim",
+     "Iulia",
+     "habet"
+    ],
+    [
+     "amicos",
+     "quindecim",
+     "habet",
+     "Iulia"
+    ],
+    [
+     "amicos",
+     "habet",
+     "Iulia",
+     "quindecim"
+    ],
+    [
+     "amicos",
+     "habet",
+     "quindecim",
+     "Iulia"
+    ],
+    [
+     "habet",
+     "Iulia",
+     "quindecim",
+     "amicos"
+    ],
+    [
+     "habet",
+     "Iulia",
+     "amicos",
+     "quindecim"
+    ],
+    [
+     "habet",
+     "quindecim",
+     "Iulia",
+     "amicos"
+    ],
+    [
+     "habet",
+     "quindecim",
+     "amicos",
+     "Iulia"
+    ],
+    [
+     "habet",
+     "amicos",
+     "Iulia",
+     "quindecim"
+    ],
+    [
+     "habet",
+     "amicos",
+     "quindecim",
+     "Iulia"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus duodecim equos habet.\nIulia sedecim pueros spectat.\nIn villa viginti servi sunt.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How many horses has Marcus?",
+     "opts": [
+      "12",
+      "16",
+      "20",
+      "11"
+     ],
+     "a": 0,
+     "why": "Duodecim is twelve."
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin number for how many slaves are in the villa.",
+     "a": [
+      "viginti"
+     ],
+     "why": "In villa viginti servi sunt: twenty slaves."
+    },
+    {
+     "type": "choice",
+     "q": "Who watches sixteen boys?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "the slaves",
+      "the horses"
+     ],
+     "a": 0,
+     "why": "Iulia sedecim pueros spectat."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 1. Write **seven** in Latin.",
+   "a": [
+    "septem"
+   ],
+   "why": "Septem means seven, or VII."
+  },
+  {
+   "type": "type",
+   "q": "Ten plus five. Write the answer as a Roman numeral.",
+   "a": [
+    "XV"
+   ],
+   "why": "X + V = XV."
+  },
+  {
+   "type": "choice",
+   "q": "Which Roman numeral is **18**?",
+   "opts": [
+    "XVIII",
+    "XVII",
+    "XIX",
+    "XIIX"
+   ],
+   "a": 0,
+   "why": "X + V + I + I + I = XVIII."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 21. Which Latin word means **now**?",
+   "opts": [
+    "nunc",
+    "heri",
+    "cras",
+    "semper"
+   ],
+   "a": 0,
+   "why": "Nunc means now."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences that use numbers from eleven to twenty.",
+   "model": "Hodie duodecim equos specto. Nunc sedecim amicos habeo.",
+   "checks": [
+    "I used a number from undecim to viginti",
+    "Each sentence has a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Undecim 11 to viginti 20 (XI to XX). Eighteen and nineteen are two or one from twenty",
+ "id": "latin-a2-22"
+}

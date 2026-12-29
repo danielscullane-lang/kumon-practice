@@ -1,0 +1,316 @@
+{
+ "title": "Verbs 2, 3 and 4: see, run, hear, sleep",
+ "icon": "👀",
+ "goal": "use four more Latin verbs for he, she and they",
+ "intro": "There are more verb families in Latin. Poppy loves them, because the endings look a little different but still follow a pattern.",
+ "teach": [
+  {
+   "heading": "Four new verbs",
+   "text": "Each verb below has an I form, a he or she form and a they form. Notice that the they form ends in **-nt** every time.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**video, videt, vident**",
+      "I see, he or she sees, they see"
+     ],
+     [
+      "**curro, currit, currunt**",
+      "I run, he or she runs, they run"
+     ],
+     [
+      "**audio, audit, audiunt**",
+      "I hear, he or she hears, they hear"
+     ],
+     [
+      "**dormio, dormit, dormiunt**",
+      "I sleep, he or she sleeps, they sleep"
+     ]
+    ]
+   },
+   "tip": "Watch the vowel: vident, currunt and audiunt do not all look alike."
+  },
+  {
+   "heading": "Using them",
+   "text": "The same rule applies. One doer uses the he or she form. Many doers use the they form.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puer videt.**",
+      "The boy sees."
+     ],
+     [
+      "**Pueri vident.**",
+      "The boys see."
+     ],
+     [
+      "**Equus currit.**",
+      "The horse runs."
+     ],
+     [
+      "**Equi currunt.**",
+      "The horses run."
+     ],
+     [
+      "**Puella audit.**",
+      "The girl hears."
+     ],
+     [
+      "**Servi dormiunt.**",
+      "The slaves sleep."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "**Video** is the Latin for I see, and **audio** is the Latin for I hear. **Dormio** gives dormitory, a room for sleeping. **Curro** gives current, because a river current runs along."
+  }
+ ],
+ "words": [
+  {
+   "t": "video",
+   "en": "I see"
+  },
+  {
+   "t": "videt",
+   "en": "he or she sees"
+  },
+  {
+   "t": "vident",
+   "en": "they see"
+  },
+  {
+   "t": "curro",
+   "en": "I run"
+  },
+  {
+   "t": "currit",
+   "en": "he or she runs"
+  },
+  {
+   "t": "currunt",
+   "en": "they run"
+  },
+  {
+   "t": "audio",
+   "en": "I hear"
+  },
+  {
+   "t": "audit",
+   "en": "he or she hears"
+  },
+  {
+   "t": "dormio",
+   "en": "I sleep"
+  },
+  {
+   "t": "dormit",
+   "en": "he or she sleeps"
+  },
+  {
+   "t": "dormiunt",
+   "en": "they sleep"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **videt** mean?",
+   "opts": [
+    "he or she sees",
+    "they see",
+    "I see",
+    "we see"
+   ],
+   "a": 0,
+   "why": "Videt ends in -t, so one person sees."
+  },
+  {
+   "type": "match",
+   "q": "Match the he or she forms.",
+   "pairs": [
+    [
+     "videt",
+     "he or she sees"
+    ],
+    [
+     "currit",
+     "he or she runs"
+    ],
+    [
+     "audit",
+     "he or she hears"
+    ],
+    [
+     "dormit",
+     "he or she sleeps"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *They run.*",
+   "a": [
+    "currunt"
+   ],
+   "why": "Currunt. The they form of curro."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *He sleeps.*",
+   "a": [
+    "dormit"
+   ],
+   "why": "Dormit. One sleeper ends in -t."
+  },
+  {
+   "type": "sort",
+   "q": "Is it one doer or many?",
+   "groups": [
+    "One",
+    "Many"
+   ],
+   "items": [
+    [
+     "videt",
+     0
+    ],
+    [
+     "audiunt",
+     1
+    ],
+    [
+     "currit",
+     0
+    ],
+    [
+     "dormiunt",
+     1
+    ],
+    [
+     "vident",
+     1
+    ],
+    [
+     "audit",
+     0
+    ]
+   ],
+   "why": "The endings -t and -it mean one. The endings -nt, -unt and -iunt mean many."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The horses run.*",
+   "words": [
+    "Equi",
+    "currunt"
+   ],
+   "extra": [
+    "currit"
+   ],
+   "alt": [
+    [
+     "currunt",
+     "Equi"
+    ]
+   ],
+   "why": "Equi currunt."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girl hears.*",
+   "words": [
+    "Puella",
+    "audit"
+   ],
+   "extra": [
+    "audiunt"
+   ],
+   "alt": [
+    [
+     "audit",
+     "Puella"
+    ]
+   ],
+   "why": "Puella audit."
+  },
+  {
+   "type": "read",
+   "passage": "Pueri currunt.\nPuella ambulat.\nCanis audit.\nServus dormit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who sleeps?",
+     "opts": [
+      "the slave",
+      "the dog",
+      "the girl",
+      "the boys"
+     ],
+     "a": 0,
+     "why": "Servus dormit."
+    },
+    {
+     "type": "type",
+     "q": "What do the boys do? Write the Latin verb.",
+     "a": [
+      "currunt"
+     ],
+     "why": "Pueri currunt means the boys run."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 3. Write **7** in Latin.",
+   "a": [
+    "septem"
+   ],
+   "why": "Septem is seven."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 18. Which is correct?",
+   "opts": [
+    "servus bonus",
+    "servus bona",
+    "servus bonum",
+    "servus bonae"
+   ],
+   "a": 0,
+   "why": "Servus is masculine, so the adjective is bonus."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **dormio**?",
+   "opts": [
+    "dormitory",
+    "doorbell",
+    "dolphin",
+    "dinner"
+   ],
+   "a": 0,
+   "why": "A dormitory is a room for sleeping."
+  },
+  {
+   "type": "write",
+   "q": "Write three short Latin sentences: what a boy, a girl and the horses do.",
+   "model": "Puer dormit. Puella currit. Equi audiunt.",
+   "checks": [
+    "I used -t for one doer",
+    "I used a they form for the horses",
+    "I used verbs from this lesson"
+   ]
+  }
+ ],
+ "recap": "video, curro, audio, dormio: the he or she forms end in -t and the they forms end in -nt, -unt or -iunt",
+ "id": "latin-a1-23"
+}

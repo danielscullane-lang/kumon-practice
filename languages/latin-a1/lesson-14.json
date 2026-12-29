@@ -1,0 +1,349 @@
+{
+ "id": "latin-a1-14",
+ "title": "Domus: the Roman house",
+ "icon": "🏠",
+ "goal": "read and write Latin words for the house and its rooms, and meet your first neuter noun",
+ "intro": "Salve! Let us go inside a Roman house, a domus. We will visit the garden, the kitchen and the bedroom.",
+ "teach": [
+  {
+   "heading": "Parts of the house",
+   "text": "A **domus** is a house or a home. A **villa** is a house in the country. Here are the places you might find in one.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**domus**",
+      "house, home"
+     ],
+     [
+      "**villa**",
+      "country house"
+     ],
+     [
+      "**hortus**",
+      "garden"
+     ],
+     [
+      "**porta**",
+      "door, gate"
+     ],
+     [
+      "**cena**",
+      "dinner"
+     ],
+     [
+      "**cubiculum**",
+      "bedroom"
+     ],
+     [
+      "**mensa**",
+      "table"
+     ],
+     [
+      "**culina**",
+      "kitchen"
+     ],
+     [
+      "**fenestra**",
+      "window"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Three patterns and a tricky one",
+   "text": "**Villa, porta, cena, mensa, culina** and **fenestra** end in **-a** like puella. **Hortus** ends in **-us** like servus. **Cubiculum** ends in **-um**. It is a **neuter** noun, which is neither a boy word nor a girl word. **Domus** ends in -us, but it is tricky and does not follow servus. For now, just write **domus** for one house and leave its other forms for later.",
+   "table": {
+    "head": [
+     "Ends in",
+     "Latin words"
+    ],
+    "rows": [
+     [
+      "-a",
+      "**villa, porta, cena, mensa, culina, fenestra**"
+     ],
+     [
+      "-us",
+      "**hortus**"
+     ],
+     [
+      "-um (neuter)",
+      "**cubiculum**"
+     ],
+     [
+      "tricky",
+      "**domus**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "Which English words hide in a Roman house?",
+   "table": {
+    "head": [
+     "Latin",
+     "English word"
+    ],
+    "rows": [
+     [
+      "**domus**",
+      "domestic (to do with the home)"
+     ],
+     [
+      "**cubiculum**",
+      "cubicle (a small room)"
+     ],
+     [
+      "**culina**",
+      "culinary (to do with cooking)"
+     ],
+     [
+      "**porta**",
+      "portal (a grand door)"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "domus",
+   "en": "house, home"
+  },
+  {
+   "t": "villa",
+   "en": "country house"
+  },
+  {
+   "t": "hortus",
+   "en": "garden"
+  },
+  {
+   "t": "porta",
+   "en": "door, gate"
+  },
+  {
+   "t": "cena",
+   "en": "dinner"
+  },
+  {
+   "t": "cubiculum",
+   "en": "bedroom"
+  },
+  {
+   "t": "mensa",
+   "en": "table"
+  },
+  {
+   "t": "culina",
+   "en": "kitchen"
+  },
+  {
+   "t": "fenestra",
+   "en": "window"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **domus** mean?",
+   "opts": [
+    "house, home",
+    "garden",
+    "dinner",
+    "window"
+   ],
+   "a": 0,
+   "why": "Domus is a house or home. Domestic comes from it."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English meaning.",
+   "pairs": [
+    [
+     "porta",
+     "door"
+    ],
+    [
+     "cena",
+     "dinner"
+    ],
+    [
+     "cubiculum",
+     "bedroom"
+    ],
+    [
+     "mensa",
+     "table"
+    ],
+    [
+     "culina",
+     "kitchen"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **kitchen**.",
+   "a": [
+    "culina"
+   ],
+   "why": "Culina. Culinary comes from it."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **bedroom**.",
+   "a": [
+    "cubiculum"
+   ],
+   "hint": "It ends in -um.",
+   "why": "Cubiculum, a neuter noun ending in -um."
+  },
+  {
+   "type": "sort",
+   "q": "How does each word end?",
+   "groups": [
+    "Ends in -a",
+    "Ends in -us or -um"
+   ],
+   "items": [
+    [
+     "villa",
+     0
+    ],
+    [
+     "porta",
+     0
+    ],
+    [
+     "cena",
+     0
+    ],
+    [
+     "hortus",
+     1
+    ],
+    [
+     "cubiculum",
+     1
+    ],
+    [
+     "mensa",
+     0
+    ]
+   ],
+   "why": "Villa, porta, cena and mensa end in -a. Hortus ends in -us and cubiculum in -um."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **porta** (doors).",
+   "a": [
+    "portae"
+   ],
+   "why": "Porta follows puella, so the plural is portae."
+  },
+  {
+   "type": "read",
+   "passage": "**Villa:** porta, culina, mensa, cubiculum, hortus.\n**Culina:** cena.\n**Cubiculum:** Marcus.\n(Each line names a place, then what or who is there.)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which place has the dinner (cena)?",
+     "opts": [
+      "culina",
+      "hortus",
+      "cubiculum",
+      "porta"
+     ],
+     "a": 0,
+     "why": "The line says Culina: cena."
+    },
+    {
+     "type": "type",
+     "q": "Who is in the cubiculum?",
+     "a": [
+      "marcus"
+     ],
+     "why": "The line says Cubiculum: Marcus."
+    },
+    {
+     "type": "choice",
+     "q": "Which part of the villa is outdoors?",
+     "opts": [
+      "hortus",
+      "mensa",
+      "culina",
+      "cubiculum"
+     ],
+     "a": 0,
+     "why": "A hortus is a garden, so it is outdoors."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *the garden and the house*",
+   "words": [
+    "hortus",
+    "et",
+    "domus"
+   ],
+   "extra": [
+    "villa"
+   ],
+   "why": "Hortus et domus.",
+   "alt": [
+    [
+     "domus",
+     "et",
+     "hortus"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from the Latin **domus**?",
+   "opts": [
+    "domestic",
+    "cubicle",
+    "culinary",
+    "portal"
+   ],
+   "a": 0,
+   "why": "Domestic means to do with the home. It comes from domus."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **hen**.",
+   "a": [
+    "gallina"
+   ],
+   "why": "Gallina, a hen."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **mother**.",
+   "a": [
+    "mater"
+   ],
+   "why": "Mater, as in maternal."
+  },
+  {
+   "type": "write",
+   "q": "Draw a plan of a Roman house in your head. Write four Latin labels for places in it, with et between two of them.",
+   "model": "Villa. Culina. Hortus et cubiculum.",
+   "checks": [
+    "I used at least four Latin place words",
+    "I used et to join two words",
+    "I spelled cubiculum and fenestra correctly",
+    "I did not change the form of domus"
+   ]
+  }
+ ],
+ "recap": "domus, villa, hortus, porta, cena, cubiculum, mensa, culina and fenestra, and that cubiculum is neuter"
+}

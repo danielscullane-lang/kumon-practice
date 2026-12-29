@@ -1,0 +1,355 @@
+{
+ "id": "latin-a1-13",
+ "title": "Animalia: animals",
+ "icon": "🐴",
+ "goal": "read and write Latin words for animals and spot the English words that come from them",
+ "intro": "Salve! Poppy here. Today is all about animals. My own Latin word is noctua, which means owl. Hoo hoo!",
+ "teach": [
+  {
+   "heading": "Nine animals",
+   "text": "Here are nine animals. Learn each one as a whole word. We only use the single form today. **Noctua** is my word, the owl.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**canis**",
+      "dog"
+     ],
+     [
+      "**equus**",
+      "horse"
+     ],
+     [
+      "**avis**",
+      "bird"
+     ],
+     [
+      "**piscis**",
+      "fish"
+     ],
+     [
+      "**lupus**",
+      "wolf"
+     ],
+     [
+      "**vacca**",
+      "cow"
+     ],
+     [
+      "**ovis**",
+      "sheep"
+     ],
+     [
+      "**gallina**",
+      "hen"
+     ],
+     [
+      "**noctua**",
+      "owl"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Which pattern?",
+   "text": "Some animal words follow patterns you already know. The plural of **equus** is **equi**. The plural of **vacca** is **vaccae**. **Canis**, **avis**, **piscis** and **ovis** end in **-is**. They are a new pattern, so just learn them as whole words for now.",
+   "table": {
+    "head": [
+     "Pattern",
+     "Animals"
+    ],
+    "rows": [
+     [
+      "like puella (-a)",
+      "**vacca, gallina, noctua**"
+     ],
+     [
+      "like servus (-us)",
+      "**equus, lupus**"
+     ],
+     [
+      "new pattern (-is)",
+      "**canis, avis, piscis, ovis**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "These Latin words live on in English.",
+   "table": {
+    "head": [
+     "Latin",
+     "English word"
+    ],
+    "rows": [
+     [
+      "**canis**",
+      "canine (about dogs)"
+     ],
+     [
+      "**avis**",
+      "aviary (a home for birds)"
+     ],
+     [
+      "**piscis**",
+      "Pisces (the fish star sign)"
+     ],
+     [
+      "**equus**",
+      "equine (about horses)"
+     ],
+     [
+      "**lupus**",
+      "lupine (like a wolf)"
+     ],
+     [
+      "**vacca**",
+      "vaccine (from the Latin for cow)"
+     ]
+    ]
+   },
+   "tip": "A canine tooth is a pointed tooth, like a dog's."
+  }
+ ],
+ "words": [
+  {
+   "t": "canis",
+   "en": "dog"
+  },
+  {
+   "t": "equus",
+   "en": "horse"
+  },
+  {
+   "t": "avis",
+   "en": "bird"
+  },
+  {
+   "t": "piscis",
+   "en": "fish"
+  },
+  {
+   "t": "lupus",
+   "en": "wolf"
+  },
+  {
+   "t": "vacca",
+   "en": "cow"
+  },
+  {
+   "t": "ovis",
+   "en": "sheep"
+  },
+  {
+   "t": "gallina",
+   "en": "hen"
+  },
+  {
+   "t": "noctua",
+   "en": "owl"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **avis** mean?",
+   "opts": [
+    "bird",
+    "fish",
+    "dog",
+    "horse"
+   ],
+   "a": 0,
+   "why": "Avis is a bird. Think of aviary."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin animal to its English word.",
+   "pairs": [
+    [
+     "canis",
+     "dog"
+    ],
+    [
+     "piscis",
+     "fish"
+    ],
+    [
+     "lupus",
+     "wolf"
+    ],
+    [
+     "vacca",
+     "cow"
+    ],
+    [
+     "gallina",
+     "hen"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **horse**.",
+   "a": [
+    "equus"
+   ],
+   "hint": "Two u letters.",
+   "why": "Equus, with qu then us."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **equus** (horses).",
+   "a": [
+    "equi"
+   ],
+   "why": "Equus follows servus, so the plural is equi."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **vacca** (cows).",
+   "a": [
+    "vaccae"
+   ],
+   "why": "Vacca follows puella, so the plural is vaccae."
+  },
+  {
+   "type": "sort",
+   "q": "Which pattern does each animal follow?",
+   "groups": [
+    "Ends in -a (like puella)",
+    "Ends in -us (like servus)"
+   ],
+   "items": [
+    [
+     "vacca",
+     0
+    ],
+    [
+     "gallina",
+     0
+    ],
+    [
+     "noctua",
+     0
+    ],
+    [
+     "equus",
+     1
+    ],
+    [
+     "lupus",
+     1
+    ]
+   ],
+   "why": "Vacca, gallina and noctua end in -a. Equus and lupus end in -us."
+  },
+  {
+   "type": "read",
+   "passage": "**Villa:** equus, vacca, gallina, canis.\n**Aqua:** piscis.\n**Hortus:** avis, noctua.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which animal goes with the aqua (water)?",
+     "opts": [
+      "piscis",
+      "canis",
+      "equus",
+      "vacca"
+     ],
+     "a": 0,
+     "why": "Aqua is water, and the fish (piscis) lives there."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin animal is in the hortus along with the avis? Poppy's kind!",
+     "a": [
+      "noctua"
+     ],
+     "hint": "Poppy's own word.",
+     "why": "Noctua is the owl."
+    },
+    {
+     "type": "choice",
+     "q": "How many animals are listed for the villa?",
+     "opts": [
+      "4",
+      "3",
+      "2",
+      "5"
+     ],
+     "a": 0,
+     "why": "Equus, vacca, gallina and canis make four."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from the Latin **canis**?",
+   "opts": [
+    "canine",
+    "avian",
+    "equine",
+    "lupine"
+   ],
+   "a": 0,
+   "why": "Canine comes from canis. Avian is from avis, equine from equus and lupine from lupus."
+  },
+  {
+   "type": "choice",
+   "q": "Revision: which Latin word means garden?",
+   "opts": [
+    "hortus",
+    "ager",
+    "villa",
+    "aqua"
+   ],
+   "a": 0,
+   "why": "Hortus is a garden. Ager is a field."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **father**.",
+   "a": [
+    "pater"
+   ],
+   "why": "Pater, as in paternal."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *the dog and the horse*",
+   "words": [
+    "canis",
+    "et",
+    "equus"
+   ],
+   "extra": [
+    "avis"
+   ],
+   "why": "Canis et equus.",
+   "alt": [
+    [
+     "equus",
+     "et",
+     "canis"
+    ]
+   ]
+  },
+  {
+   "type": "write",
+   "q": "Write the Latin names of three animals you might see on a farm.",
+   "model": "Equus, vacca, gallina.",
+   "checks": [
+    "I wrote three Latin animal words",
+    "I spelled each word as in the lesson",
+    "I did not use English animal words",
+    "I started with a capital letter or wrote them as a list"
+   ]
+  }
+ ],
+ "recap": "canis, equus, avis, piscis, lupus, vacca, ovis, gallina and noctua, and their English cousins canine, aviary and vaccine"
+}

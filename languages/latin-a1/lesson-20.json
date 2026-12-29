@@ -1,0 +1,29 @@
+{
+ "id":"latin-a1-20","title":"Revision 2: family, house, sum and adjectives","icon":"🏆",
+ "goal":"show what you remember from lessons 11 to 19",
+ "intro":"Salve! Poppy here. You have learned so much: -er nouns, family, animals, the house, sum and adjectives. Let us see how much you remember.",
+ "teach":[
+  {"heading":"Nouns to remember","text":"These are the nouns from lessons 11 to 14. Remember that **puer** keeps its e (pueri), but **ager** loses it (agri). **Domus** and the -is animals are learned as whole words.","table":{"head":["Latin","English"],"rows":[["**puer, pueri**","boy, boys"],["**ager, agri**","field, fields"],["**mater, pater**","mother, father"],["**frater, soror**","brother, sister"],["**canis, avis, piscis**","dog, bird, fish"],["**domus, cubiculum**","house, bedroom"]]}},
+  {"heading":"Sum and adjectives","text":"Remember the whole of sum. Then remember that adjectives match their nouns.","table":{"head":["Latin","English"],"rows":[["**sum, es, est**","I am, you are, he/she/it is"],["**sumus, estis, sunt**","we are, you all are, they are"],["**bonus, bona, bonum**","good (boy, girl, neuter)"],["**tristis**","sad (boy or girl)"]]},"tip":"Check the gender of the noun, then choose the ending."}
+ ],
+ "words":[{"t":"puer","en":"boy"},{"t":"agri","en":"fields"},{"t":"mater","en":"mother"},{"t":"canis","en":"dog"},{"t":"domus","en":"house, home"},{"t":"sunt","en":"they are"},{"t":"sumus","en":"we are"},{"t":"bona","en":"good (with a girl word)"},{"t":"tristis","en":"sad"}],
+ "activities":[
+  {"type":"match","q":"Match each family word to its English meaning.","pairs":[["mater","mother"],["pater","father"],["frater","brother"],["soror","sister"],["filia","daughter"]]},
+  {"type":"match","q":"Match each animal or place to its English meaning.","pairs":[["canis","dog"],["piscis","fish"],["equus","horse"],["culina","kitchen"],["hortus","garden"]]},
+  {"type":"type","q":"Write the Latin plural of **ager** (fields).","a":["agri"],"why":"Ager loses its e: agri."},
+  {"type":"choice","q":"What does **domus** mean?","opts":["house, home","dinner","window","table"],"a":0,"why":"Domus is a house or home."},
+  {"type":"type","q":"Write the Latin for **kitchen**.","a":["culina"],"why":"Culina. Culinary comes from it."},
+  {"type":"sort","q":"Is each form of sum about one or more than one?","groups":["One","More than one"],"items":[["sum",0],["es",0],["sumus",1],["estis",1],["est",0],["sunt",1]],"why":"Sumus, estis and sunt are plural."},
+  {"type":"type","q":"Fill the gap: *Nos ___ amici.* (We are friends.)","a":["sumus"],"why":"Nos goes with sumus."},
+  {"type":"type","q":"Fill the gap: *villa ___* (a small house)","a":["parva"],"why":"Villa is feminine, so parva."},
+  {"type":"choice","q":"Which adjective fits **cubiculum**? (a big bedroom)","opts":["magnum","magnus","magna","laeta"],"a":0,"why":"Cubiculum is neuter, so use magnum."},
+  {"type":"order","q":"Build the sentence: *The dog is big.*","words":["Canis","magnus","est"],"extra":["sunt"],"alt":[["Canis","est","magnus"],["magnus","canis","est"],["magnus","est","canis"],["est","canis","magnus"],["est","magnus","canis"]],"why":"Canis magnus est. The adjective matches the noun."},
+  {"type":"read","passage":"**Marcus:** Salvete! Ego sum Marcus. Sum puer laetus. Pater est Lucius. Mater est Iulia. Soror est Cornelia. Villa est magna. Hortus est parvus. Equus est magnus. Canis est parvus.","items":[
+    {"type":"choice","q":"Who is Marcus's father?","opts":["Lucius","Iulia","Cornelia","Marcus"],"a":0,"why":"Pater est Lucius."},
+    {"type":"type","q":"Write the Latin word for what Cornelia is to Marcus.","a":["soror"],"why":"Soror est Cornelia: she is his sister."},
+    {"type":"choice","q":"Is the hortus big or small?","opts":["Small","Big","Sad","Happy"],"a":0,"why":"Hortus est parvus: the garden is small."},
+    {"type":"choice","q":"What is Marcus like?","opts":["A happy boy","A sad boy","A big dog","A happy girl"],"a":0,"why":"Marcus says Sum puer laetus."}]},
+  {"type":"write","q":"Write three Latin sentences about a family or animals. Use sum, an adjective and a noun, and make the endings match.","model":"Mater bona est. Pueri laeti sunt. Canis parvus est.","checks":["I wrote three sentences","I used est or sunt","My adjective endings match my nouns","I spelled my words correctly"]}
+ ],
+ "recap":"lessons 11 to 19: -er nouns, family, animals, the house, sum and adjective agreement"
+}

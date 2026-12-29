@@ -1,0 +1,288 @@
+{
+ "id": "latin-a1-01",
+ "title": "Salve! Hello and goodbye",
+ "icon": "👋",
+ "goal": "say hello and goodbye in Latin, to one person and to many people",
+ "intro": "Salve! I am Poppy an Ulchabhán, and I will be your guide. Latin was the language of ancient Rome, and today you will write your first Latin words.",
+ "teach": [
+  {
+   "heading": "Hello and goodbye",
+   "text": "Latin is the language the Romans spoke and wrote. To say hello to **one** person, write **salve**. To say goodbye to **one** person, write **vale**. Roman names are easy to read, so you can write them just as they are.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**salve**",
+      "hello (to one person)"
+     ],
+     [
+      "**vale**",
+      "goodbye (to one person)"
+     ],
+     [
+      "**Salve, Livia!**",
+      "Hello, Livia!"
+     ],
+     [
+      "**Vale, Iulia!**",
+      "Goodbye, Iulia!"
+     ]
+    ]
+   },
+   "tip": "Latin has no letter J, so Iulia starts with an I. We will learn why in lesson 4."
+  },
+  {
+   "heading": "Saying it to many people",
+   "text": "When you speak to **more than one** person, the word changes its ending. **Salve** becomes **salvete**, and **vale** becomes **valete**. The ending **-te** tells you that many people are listening.",
+   "table": {
+    "head": [
+     "One person",
+     "Many people"
+    ],
+    "rows": [
+     [
+      "**salve**",
+      "**salvete**"
+     ],
+     [
+      "**vale**",
+      "**valete**"
+     ]
+    ]
+   },
+   "tip": "Look for the -te ending. It means more than one."
+  }
+ ],
+ "words": [
+  {
+   "t": "salve",
+   "en": "hello (to one person)"
+  },
+  {
+   "t": "salvete",
+   "en": "hello (to many people)"
+  },
+  {
+   "t": "vale",
+   "en": "goodbye (to one person)"
+  },
+  {
+   "t": "valete",
+   "en": "goodbye (to many people)"
+  },
+  {
+   "t": "Roma",
+   "en": "Rome"
+  },
+  {
+   "t": "lingua Latina",
+   "en": "the Latin language"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **salve** mean?",
+   "opts": [
+    "hello",
+    "goodbye",
+    "thank you",
+    "please"
+   ],
+   "a": 0,
+   "why": "Salve is the Latin hello for one person."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English meaning.",
+   "pairs": [
+    [
+     "salve",
+     "hello (one person)"
+    ],
+    [
+     "vale",
+     "goodbye (one person)"
+    ],
+    [
+     "salvete",
+     "hello (many people)"
+    ],
+    [
+     "valete",
+     "goodbye (many people)"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "You wave goodbye to a whole class. Which word fits?",
+   "opts": [
+    "valete",
+    "vale",
+    "salve",
+    "salvete"
+   ],
+   "a": 0,
+   "why": "Valete ends in -te, so it is goodbye to many people."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **hello** to one person.",
+   "a": [
+    "salve"
+   ],
+   "why": "Salve: s, a, l, v, e. It has a v, not a u."
+  },
+  {
+   "type": "sort",
+   "q": "Is it hello or goodbye?",
+   "groups": [
+    "Hello",
+    "Goodbye"
+   ],
+   "items": [
+    [
+     "salve",
+     0
+    ],
+    [
+     "salvete",
+     0
+    ],
+    [
+     "vale",
+     1
+    ],
+    [
+     "valete",
+     1
+    ]
+   ],
+   "why": "Salve and salvete are hellos. Vale and valete are goodbyes."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Hello, Livia!*",
+   "words": [
+    "Salve",
+    "Livia"
+   ],
+   "why": "Salve, Livia! The hello comes first.",
+   "alt": [
+    [
+     "Livia",
+     "Salve"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the word you use to say hello to **many** people.",
+   "a": [
+    "salvete"
+   ],
+   "hint": "It ends in -te.",
+   "why": "Salvete is hello to many people."
+  },
+  {
+   "type": "sort",
+   "q": "Who are you talking to?",
+   "groups": [
+    "One person",
+    "Many people"
+   ],
+   "items": [
+    [
+     "salve",
+     0
+    ],
+    [
+     "vale",
+     0
+    ],
+    [
+     "salvete",
+     1
+    ],
+    [
+     "valete",
+     1
+    ]
+   ],
+   "why": "The ending -te means more than one person."
+  },
+  {
+   "type": "read",
+   "passage": "**Livia:** Salve, Iulia!\n**Iulia:** Salve, Livia!\n**Livia:** Vale, Iulia!\n**Iulia:** Vale, Livia!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who says **Salve** first?",
+     "opts": [
+      "Livia",
+      "Iulia",
+      "Both at once",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Livia begins: Salve, Iulia!"
+    },
+    {
+     "type": "choice",
+     "q": "What do the girls say at the end?",
+     "opts": [
+      "Goodbye",
+      "Hello",
+      "Thank you",
+      "Please"
+     ],
+     "a": 0,
+     "why": "Vale means goodbye."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Goodbye, Iulia!*",
+   "words": [
+    "Vale",
+    "Iulia"
+   ],
+   "why": "Vale, Iulia!",
+   "alt": [
+    [
+     "Iulia",
+     "Vale"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which city's language was Latin?",
+   "opts": [
+    "Rome",
+    "Paris",
+    "Dublin",
+    "Madrid"
+   ],
+   "a": 0,
+   "why": "Latin was the language of Rome. Roma is the Latin name."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin message to your friend Livia. Say hello, then say goodbye.",
+   "model": "Salve, Livia! Vale!",
+   "checks": [
+    "I wrote salve for hello",
+    "I wrote vale for goodbye",
+    "I wrote the name Livia",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "salve and salvete for hello, vale and valete for goodbye, and -te means many people"
+}

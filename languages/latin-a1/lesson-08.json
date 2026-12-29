@@ -1,0 +1,284 @@
+{
+ "id": "latin-a1-08",
+ "title": "Second declension: -us nouns",
+ "icon": "🐴",
+ "goal": "recognise second declension nouns ending in -us and write servus, dominus, amicus, hortus and equus",
+ "intro": "Now we meet a second family of nouns. Look for the ending -us, and see how many of them you can already guess.",
+ "teach": [
+  {
+   "heading": "The -us family",
+   "text": "Many masculine nouns end in **-us**. They belong to the **second declension**. Here are five of them. **Servus** means an enslaved person (a slave), and **dominus** means the master of the house. Romans kept many slaves.",
+   "table": {
+    "head": [
+     "Latin",
+     "English",
+     "English word from it"
+    ],
+    "rows": [
+     [
+      "**amicus**",
+      "friend",
+      "amicable"
+     ],
+     [
+      "**hortus**",
+      "garden",
+      "horticulture"
+     ],
+     [
+      "**equus**",
+      "horse",
+      "equestrian"
+     ],
+     [
+      "**dominus**",
+      "master",
+      "dominate"
+     ],
+     [
+      "**servus**",
+      "slave",
+      "servant"
+     ]
+    ]
+   },
+   "tip": "Amicable means friendly. Amicus and amicable share the same start."
+  },
+  {
+   "heading": "Calling to a friend",
+   "text": "When you talk straight to a person, a second declension noun ending in -us changes to **-e**. This is how you say hello. For example, **Salve, amice!** means Hello, friend! The word **amicus** itself is used when you are talking about a friend.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amicus et equus**",
+      "a friend and a horse"
+     ],
+     [
+      "**hortus et villa**",
+      "a garden and a country house"
+     ],
+     [
+      "**Salve, amice!**",
+      "Hello, friend!"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amicus",
+   "en": "friend"
+  },
+  {
+   "t": "hortus",
+   "en": "garden"
+  },
+  {
+   "t": "equus",
+   "en": "horse"
+  },
+  {
+   "t": "dominus",
+   "en": "master"
+  },
+  {
+   "t": "servus",
+   "en": "slave"
+  },
+  {
+   "t": "amice",
+   "en": "friend (when calling to him)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which ending do these second declension nouns have?",
+   "opts": [
+    "-us",
+    "-a",
+    "-ae",
+    "-te"
+   ],
+   "a": 0,
+   "why": "Amicus, hortus and equus all end in -us."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin to the English.",
+   "pairs": [
+    [
+     "amicus",
+     "friend"
+    ],
+    [
+     "hortus",
+     "garden"
+    ],
+    [
+     "equus",
+     "horse"
+    ],
+    [
+     "dominus",
+     "master"
+    ],
+    [
+     "servus",
+     "slave"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **horse**.",
+   "a": [
+    "equus"
+   ],
+   "why": "Equus has qu, and then us. It gives us equestrian."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **garden**.",
+   "a": [
+    "hortus"
+   ],
+   "why": "Hortus is a garden."
+  },
+  {
+   "type": "sort",
+   "q": "Which nouns end in -a and which end in -us?",
+   "groups": [
+    "-a (first declension)",
+    "-us (second declension)"
+   ],
+   "items": [
+    [
+     "villa",
+     0
+    ],
+    [
+     "terra",
+     0
+    ],
+    [
+     "familia",
+     0
+    ],
+    [
+     "hortus",
+     1
+    ],
+    [
+     "equus",
+     1
+    ],
+    [
+     "amicus",
+     1
+    ]
+   ],
+   "why": "Villa, terra and familia end in -a. Hortus, equus and amicus end in -us."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *a garden and a country house*",
+   "words": [
+    "hortus",
+    "et",
+    "villa"
+   ],
+   "alt": [
+    [
+     "villa",
+     "et",
+     "hortus"
+    ]
+   ],
+   "why": "Hortus et villa."
+  },
+  {
+   "type": "choice",
+   "q": "You see a friend and say hello. Which is right?",
+   "opts": [
+    "Salve, amice!",
+    "Salve, amicus!",
+    "Salvete, amice!",
+    "Vale, amicus!"
+   ],
+   "a": 0,
+   "why": "One friend needs salve, and the -us ending turns to -e when you call to him."
+  },
+  {
+   "type": "read",
+   "passage": "Hortus et villa. Amicus et equus. Puella et amicus.\n(et = and)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What are the first two things in the passage?",
+     "opts": [
+      "a garden and a country house",
+      "a friend and a horse",
+      "a girl and a friend",
+      "a family and a star"
+     ],
+     "a": 0,
+     "why": "Hortus et villa means a garden and a country house."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **horse**?",
+     "a": [
+      "equus"
+     ],
+     "why": "Equus is a horse."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **equus**?",
+   "opts": [
+    "equestrian",
+    "horticulture",
+    "amicable",
+    "servant"
+   ],
+   "a": 0,
+   "why": "Equestrian is about horses, from equus."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **girls**.",
+   "a": [
+    "puellae"
+   ],
+   "why": "Puellae is the plural of puella."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **family**.",
+   "a": [
+    "familia"
+   ],
+   "why": "Familia is family."
+  },
+  {
+   "type": "write",
+   "q": "Write the Latin for a friend and a horse, joined with et. Then say hello to your friend.",
+   "model": "amicus et equus. Salve, amice!",
+   "checks": [
+    "I wrote amicus",
+    "I wrote equus",
+    "I used et",
+    "I wrote Salve, amice"
+   ]
+  }
+ ],
+ "recap": "second declension nouns end in -us: amicus, hortus, equus, dominus, servus"
+}

@@ -1,0 +1,300 @@
+{
+ "id": "latin-a1-07",
+ "title": "More than one: -ae",
+ "icon": "👧",
+ "goal": "make first declension plurals with -ae and write puellae, villae, familiae and more",
+ "intro": "One girl is puella. What about two girls, or ten? In Latin the ending changes, and today you will find out how.",
+ "teach": [
+  {
+   "heading": "Singular and plural",
+   "text": "**Singular** means one and **plural** means more than one. In the first declension, change the **-a** at the end to **-ae**. This is the nominative plural. Say the ending as a spelling clue: a plus e.",
+   "table": {
+    "head": [
+     "One (singular)",
+     "Many (plural)",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "**puellae**",
+      "girls"
+     ],
+     [
+      "**villa**",
+      "**villae**",
+      "country houses"
+     ],
+     [
+      "**familia**",
+      "**familiae**",
+      "families"
+     ],
+     [
+      "**terra**",
+      "**terrae**",
+      "lands"
+     ],
+     [
+      "**femina**",
+      "**feminae**",
+      "women"
+     ],
+     [
+      "**stella**",
+      "**stellae**",
+      "stars"
+     ]
+    ]
+   },
+   "tip": "Say -ae as one ending. Never drop the e, or you will write the singular by mistake."
+  },
+  {
+   "heading": "Hello to many",
+   "text": "Remember that **salvete** is hello to many people. So **Salvete, puellae!** says hello to several girls. The word **aquae** is also a plural. It means waters, but we will mostly use **aqua**, one lot of water.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Salvete, puellae!**",
+      "Hello, girls!"
+     ],
+     [
+      "**Valete, feminae!**",
+      "Goodbye, women!"
+     ],
+     [
+      "**puellae et feminae**",
+      "girls and women"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellae",
+   "en": "girls"
+  },
+  {
+   "t": "feminae",
+   "en": "women"
+  },
+  {
+   "t": "villae",
+   "en": "country houses"
+  },
+  {
+   "t": "familiae",
+   "en": "families"
+  },
+  {
+   "t": "terrae",
+   "en": "lands"
+  },
+  {
+   "t": "stellae",
+   "en": "stars"
+  },
+  {
+   "t": "aquae",
+   "en": "waters"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What ending shows more than one in the first declension?",
+   "opts": [
+    "-ae",
+    "-a",
+    "-us",
+    "-i"
+   ],
+   "a": 0,
+   "why": "First declension plurals end in -ae."
+  },
+  {
+   "type": "match",
+   "q": "Match each plural to its meaning.",
+   "pairs": [
+    [
+     "puellae",
+     "girls"
+    ],
+    [
+     "villae",
+     "country houses"
+    ],
+    [
+     "stellae",
+     "stars"
+    ],
+    [
+     "feminae",
+     "women"
+    ],
+    [
+     "familiae",
+     "families"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **villa** in Latin.",
+   "a": [
+    "villae"
+   ],
+   "why": "Villa becomes villae."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **stella** in Latin.",
+   "a": [
+    "stellae"
+   ],
+   "why": "Stella becomes stellae."
+  },
+  {
+   "type": "sort",
+   "q": "Is the word singular or plural?",
+   "groups": [
+    "One",
+    "More than one"
+   ],
+   "items": [
+    [
+     "puella",
+     0
+    ],
+    [
+     "familia",
+     0
+    ],
+    [
+     "villa",
+     0
+    ],
+    [
+     "puellae",
+     1
+    ],
+    [
+     "terrae",
+     1
+    ],
+    [
+     "feminae",
+     1
+    ]
+   ],
+   "why": "Words ending in -a are one thing. Words ending in -ae are many."
+  },
+  {
+   "type": "order",
+   "q": "Build the greeting: *Hello, girls!*",
+   "words": [
+    "Salvete",
+    "puellae"
+   ],
+   "why": "Salvete is for many people, and puellae means girls.",
+   "alt": [
+    [
+     "puellae",
+     "Salvete"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "**Livia:** Salvete, puellae! Quid agitis?\n**Puellae:** Bene, gratias! Salve, Livia!\n**Livia:** Valete, puellae!\n(puellae = the girls)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How many people does Livia greet?",
+     "opts": [
+      "Several girls",
+      "One girl",
+      "One woman",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Salvete and puellae are both plural."
+    },
+    {
+     "type": "choice",
+     "q": "How do the girls say they are?",
+     "opts": [
+      "Well",
+      "Badly",
+      "Very well",
+      "Sleepy"
+     ],
+     "a": 0,
+     "why": "They answer Bene, gratias."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *girls and women*",
+   "words": [
+    "puellae",
+    "et",
+    "feminae"
+   ],
+   "alt": [
+    [
+     "feminae",
+     "et",
+     "puellae"
+    ]
+   ],
+   "why": "Puellae et feminae."
+  },
+  {
+   "type": "choice",
+   "q": "Which is the right goodbye to several women?",
+   "opts": [
+    "Valete, feminae!",
+    "Vale, feminae!",
+    "Valete, femina!",
+    "Vale, femina!"
+   ],
+   "a": 0,
+   "why": "Both the greeting and the noun must be plural: valete, feminae."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **very well**.",
+   "a": [
+    "optime"
+   ],
+   "why": "Optime means very well."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Roman numeral for **5**.",
+   "a": [
+    "V"
+   ],
+   "why": "V is 5."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin greeting to several girls and then ask how they are.",
+   "model": "Salvete, puellae! Quid agitis?",
+   "checks": [
+    "I used salvete",
+    "I wrote puellae with -ae",
+    "I asked Quid agitis?",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "first declension plural: -a becomes -ae, so puella becomes puellae"
+}

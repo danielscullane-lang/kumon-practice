@@ -1,0 +1,356 @@
+{
+ "title": "Roma, Italia, Britannia, Hibernia",
+ "icon": "🏛️",
+ "goal": "read and write the Latin names of some places and a few short sentences about them",
+ "intro": "Hoo-hoo! The Romans spoke Latin, and they had Latin names for places. One of them is the Latin name for Ireland!",
+ "teach": [
+  {
+   "heading": "Latin place names",
+   "text": "**Roma** is the city of Rome. **Italia** is the country where Rome is. **Britannia** is the Latin name for Britain. **Hibernia** is the Latin name for Ireland. The word **insula** means island.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Roma**",
+      "Rome"
+     ],
+     [
+      "**Italia**",
+      "Italy"
+     ],
+     [
+      "**Britannia**",
+      "Britain"
+     ],
+     [
+      "**Hibernia**",
+      "Ireland"
+     ],
+     [
+      "**insula**",
+      "island"
+     ]
+    ]
+   },
+   "tip": "Poppy says: you live in Hibernia!"
+  },
+  {
+   "heading": "Short sentences",
+   "text": "You can already read sentences about places. Notice the plural verb **sunt** after two places joined by **et**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Roma magna est.**",
+      "Rome is big."
+     ],
+     [
+      "**Roma in Italia est.**",
+      "Rome is in Italy."
+     ],
+     [
+      "**Hibernia insula est.**",
+      "Ireland is an island."
+     ],
+     [
+      "**Britannia et Hibernia insulae sunt.**",
+      "Britain and Ireland are islands."
+     ],
+     [
+      "**Habito in Hibernia.**",
+      "I live in Ireland."
+     ],
+     [
+      "**Romani in Roma habitant.**",
+      "The Romans live in Rome."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Day and night",
+   "text": "**Dies** means day and **nox** means night. **Romani** means the Romans. People in Rome slept in a **cubiculum** and ate **cena**, just like you know from lesson 14.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dies est.**",
+      "It is day."
+     ],
+     [
+      "**Nox est.**",
+      "It is night."
+     ],
+     [
+      "**Nox est. Puer in cubiculo dormit.**",
+      "It is night. The boy sleeps in the bedroom."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "Roma",
+   "en": "Rome"
+  },
+  {
+   "t": "Italia",
+   "en": "Italy"
+  },
+  {
+   "t": "Britannia",
+   "en": "Britain"
+  },
+  {
+   "t": "Hibernia",
+   "en": "Ireland"
+  },
+  {
+   "t": "insula",
+   "en": "island"
+  },
+  {
+   "t": "Romani",
+   "en": "the Romans"
+  },
+  {
+   "t": "dies",
+   "en": "day"
+  },
+  {
+   "t": "nox",
+   "en": "night"
+  },
+  {
+   "t": "habito in Hibernia",
+   "en": "I live in Ireland"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the Latin place to its English name.",
+   "pairs": [
+    [
+     "Roma",
+     "Rome"
+    ],
+    [
+     "Italia",
+     "Italy"
+    ],
+    [
+     "Britannia",
+     "Britain"
+    ],
+    [
+     "Hibernia",
+     "Ireland"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "**Hibernia** is the Latin name for which place?",
+   "opts": [
+    "Ireland",
+    "Italy",
+    "Rome",
+    "Britain"
+   ],
+   "a": 0,
+   "why": "Hibernia is the Latin name for Ireland."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin word for **Ireland**.",
+   "a": [
+    "hibernia"
+   ],
+   "why": "Hibernia is Ireland."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *It is night.*",
+   "a": [
+    "nox est",
+    "est nox"
+   ],
+   "why": "Nox est."
+  },
+  {
+   "type": "choice",
+   "q": "**Roma in Italia est.** What does it say?",
+   "opts": [
+    "Rome is in Italy.",
+    "Italy is in Rome.",
+    "Rome is big.",
+    "Rome is an island."
+   ],
+   "a": 0,
+   "why": "In Italia means in Italy."
+  },
+  {
+   "type": "sort",
+   "q": "City or country, or a time?",
+   "groups": [
+    "A place",
+    "A time"
+   ],
+   "items": [
+    [
+     "Roma",
+     0
+    ],
+    [
+     "dies",
+     1
+    ],
+    [
+     "Italia",
+     0
+    ],
+    [
+     "nox",
+     1
+    ],
+    [
+     "Hibernia",
+     0
+    ],
+    [
+     "Britannia",
+     0
+    ]
+   ],
+   "why": "Roma, Italia, Hibernia and Britannia are places. Dies and nox are times."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Rome is big.*",
+   "words": [
+    "Roma",
+    "magna",
+    "est"
+   ],
+   "alt": [
+    [
+     "Roma",
+     "est",
+     "magna"
+    ],
+    [
+     "magna",
+     "Roma",
+     "est"
+    ],
+    [
+     "magna",
+     "est",
+     "Roma"
+    ],
+    [
+     "est",
+     "Roma",
+     "magna"
+    ],
+    [
+     "est",
+     "magna",
+     "Roma"
+    ]
+   ],
+   "why": "Roma magna est."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I live in Ireland.*",
+   "words": [
+    "Habito",
+    "in",
+    "Hibernia"
+   ],
+   "alt": [
+    [
+     "In",
+     "Hibernia",
+     "habito"
+    ]
+   ],
+   "why": "Habito in Hibernia."
+  },
+  {
+   "type": "read",
+   "passage": "Roma magna est. Roma in Italia est.\nBritannia et Hibernia insulae sunt.\nRomani in Roma habitant.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which two places are islands?",
+     "opts": [
+      "Britannia and Hibernia",
+      "Roma and Italia",
+      "Roma and Hibernia",
+      "Italia and Britannia"
+     ],
+     "a": 0,
+     "why": "Britannia et Hibernia insulae sunt."
+    },
+    {
+     "type": "choice",
+     "q": "Where do the Romani live?",
+     "opts": [
+      "in Roma",
+      "in Hibernia",
+      "in a garden",
+      "under water"
+     ],
+     "a": 0,
+     "why": "Romani in Roma habitant."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 16. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 26. Which question means **Where is Rome?**",
+   "opts": [
+    "Ubi est Roma?",
+    "Quis est Roma?",
+    "Cur est Roma?",
+    "Quid est Roma?"
+   ],
+   "a": 0,
+   "why": "Ubi means where."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about yourself: say you are a girl and say where you live.",
+   "model": "Puella sum. Habito in Hibernia.",
+   "checks": [
+    "I wrote Puella sum or my name with sum",
+    "I wrote Habito in Hibernia",
+    "I used capital letters"
+   ]
+  }
+ ],
+ "recap": "Roma, Italia, Britannia and Hibernia are Latin place names. Dies is day and nox is night",
+ "id": "latin-a1-29"
+}

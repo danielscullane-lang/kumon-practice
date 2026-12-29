@@ -1,0 +1,390 @@
+{
+ "title": "Many! Describing words in the plural",
+ "icon": "🔢",
+ "goal": "use multi, multae and multa with plural nouns",
+ "intro": "Poppy says: one owl is lovely, but many owls are even better! Today you describe plural things.",
+ "teach": [
+  {
+   "heading": "Many",
+   "text": "**Multi** means many. For many boys-type words, use multi. For many girls-type words, use multae. For many gifts-type words, use multa.",
+   "table": {
+    "head": [
+     "Noun",
+     "Many",
+     "English"
+    ],
+    "rows": [
+     [
+      "**pueri**",
+      "**multi**",
+      "many boys"
+     ],
+     [
+      "**puellae**",
+      "**multae**",
+      "many girls"
+     ],
+     [
+      "**dona**",
+      "**multa**",
+      "many gifts"
+     ]
+    ]
+   },
+   "tip": "Neuter plural: donum becomes dona."
+  },
+  {
+   "heading": "More plural describing words",
+   "text": "Other describing words follow the same pattern.",
+   "table": {
+    "head": [
+     "Masculine",
+     "Feminine",
+     "Neuter",
+     "English"
+    ],
+    "rows": [
+     [
+      "**boni**",
+      "**bonae**",
+      "**bona**",
+      "good"
+     ],
+     [
+      "**magni**",
+      "**magnae**",
+      "**magna**",
+      "big"
+     ],
+     [
+      "**novi**",
+      "**novae**",
+      "**nova**",
+      "new"
+     ],
+     [
+      "**pulchri**",
+      "**pulchrae**",
+      "**pulchra**",
+      "beautiful"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Objects: **multos** (masculine), **multas** (feminine), **multa** (neuter).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Multi servi in villa sunt.**",
+      "Many slaves are in the villa."
+     ],
+     [
+      "**Multae puellae in horto ambulant.**",
+      "Many girls walk in the garden."
+     ],
+     [
+      "**Multa dona in villa sunt.**",
+      "Many gifts are in the villa."
+     ],
+     [
+      "**Multos equos video.**",
+      "I see many horses."
+     ],
+     [
+      "**Villae pulchrae sunt.**",
+      "The villas are beautiful."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "multi",
+   "en": "many (masculine)"
+  },
+  {
+   "t": "multae",
+   "en": "many (feminine)"
+  },
+  {
+   "t": "multa",
+   "en": "many (neuter)"
+  },
+  {
+   "t": "multos",
+   "en": "many (object, masculine)"
+  },
+  {
+   "t": "multas",
+   "en": "many (object, feminine)"
+  },
+  {
+   "t": "dona",
+   "en": "gifts"
+  },
+  {
+   "t": "libri",
+   "en": "books"
+  },
+  {
+   "t": "magni, magnae, magna",
+   "en": "big (plural)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which word fits **puellae** (many)?",
+   "opts": [
+    "multae",
+    "multi",
+    "multa",
+    "multos"
+   ],
+   "a": 0,
+   "why": "Puellae is feminine plural, so multae."
+  },
+  {
+   "type": "choice",
+   "q": "Which word fits **dona** (many)?",
+   "opts": [
+    "multa",
+    "multi",
+    "multae",
+    "multas"
+   ],
+   "a": 0,
+   "why": "Dona is neuter plural, so multa."
+  },
+  {
+   "type": "match",
+   "q": "Match each phrase to its meaning.",
+   "pairs": [
+    [
+     "pueri multi",
+     "many boys"
+    ],
+    [
+     "puellae multae",
+     "many girls"
+    ],
+    [
+     "dona multa",
+     "many gifts"
+    ],
+    [
+     "servi boni",
+     "good slaves"
+    ],
+    [
+     "villae magnae",
+     "big villas"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *___ equi in horto sunt.* (Many)",
+   "a": [
+    "multi"
+   ],
+   "why": "Equi is masculine plural, so multi."
+  },
+  {
+   "type": "type",
+   "q": "Write **many books** in Latin (libri is books).",
+   "a": [
+    "libri multi",
+    "multi libri"
+   ],
+   "why": "Libri is masculine plural, so multi."
+  },
+  {
+   "type": "sort",
+   "q": "Which plural form is it?",
+   "groups": [
+    "Masculine plural",
+    "Feminine plural",
+    "Neuter plural"
+   ],
+   "items": [
+    [
+     "multi",
+     0
+    ],
+    [
+     "multae",
+     1
+    ],
+    [
+     "multa",
+     2
+    ],
+    [
+     "bonae",
+     1
+    ],
+    [
+     "boni",
+     0
+    ],
+    [
+     "magna",
+     2
+    ]
+   ],
+   "why": "-i is masculine, -ae is feminine and -a is neuter in the plural."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Many horses run.*",
+   "words": [
+    "Multi",
+    "equi",
+    "currunt"
+   ],
+   "why": "Multi equi currunt.",
+   "alt": [
+    [
+     "Multi",
+     "currunt",
+     "equi"
+    ],
+    [
+     "equi",
+     "Multi",
+     "currunt"
+    ],
+    [
+     "equi",
+     "currunt",
+     "Multi"
+    ],
+    [
+     "currunt",
+     "Multi",
+     "equi"
+    ],
+    [
+     "currunt",
+     "equi",
+     "Multi"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I see many horses.*",
+   "words": [
+    "Multos",
+    "equos",
+    "video"
+   ],
+   "why": "Multos equos video.",
+   "alt": [
+    [
+     "Multos",
+     "video",
+     "equos"
+    ],
+    [
+     "equos",
+     "Multos",
+     "video"
+    ],
+    [
+     "equos",
+     "video",
+     "Multos"
+    ],
+    [
+     "video",
+     "Multos",
+     "equos"
+    ],
+    [
+     "video",
+     "equos",
+     "Multos"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Multi pueri in horto sunt.\nMultae puellae in villa sunt.\nMulta dona in villa sunt.\nMultos amicos video!\n(dona = gifts)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where are the many boys?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the table",
+      "with the king"
+     ],
+     "a": 0,
+     "why": "Multi pueri in horto sunt."
+    },
+    {
+     "type": "choice",
+     "q": "Where are the gifts?",
+     "opts": [
+      "in the villa",
+      "in the garden",
+      "at the table",
+      "out of the villa"
+     ],
+     "a": 0,
+     "why": "Multa dona in villa sunt."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **gifts**?",
+     "a": [
+      "dona"
+     ],
+     "why": "Dona is the plural of donum."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 18. Which word fits **villa** (old)?",
+   "opts": [
+    "antiqua",
+    "antiquus",
+    "antiquum",
+    "antiqui"
+   ],
+   "a": 0,
+   "why": "Villa is feminine, so antiqua."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 16. Write **night** in Latin.",
+   "a": [
+    "nox"
+   ],
+   "why": "Nox means night."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about many things you see (friends, horses or villas).",
+   "model": "Multos equos video. Multae villae pulchrae sunt.",
+   "checks": [
+    "I used multi, multae, multa, multos or multas",
+    "The describing word matched the noun",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Many: multi, multae, multa. Plural describing words end in -i, -ae, -a to match the noun",
+ "id": "latin-a2-19"
+}

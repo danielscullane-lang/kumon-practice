@@ -1,0 +1,337 @@
+{
+ "title": "Little words: in, ad, ex, cum, sub",
+ "icon": "🚪",
+ "goal": "read and write short phrases that tell where, to, from, with and under",
+ "intro": "Hoo! Tiny words can tell you where things are. Learn them as whole phrases, and you will not go wrong.",
+ "teach": [
+  {
+   "heading": "in and ad",
+   "text": "**in** tells you where something is. **ad** tells you where someone goes to. The noun after them has its own ending, so learn each one as a whole phrase.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**in villa**",
+      "in the villa"
+     ],
+     [
+      "**in horto**",
+      "in the garden"
+     ],
+     [
+      "**in cubiculo**",
+      "in the bedroom"
+     ],
+     [
+      "**ad portam**",
+      "to the door or gate"
+     ],
+     [
+      "**ad villam**",
+      "to the villa"
+     ],
+     [
+      "**ad hortum**",
+      "to the garden"
+     ]
+    ]
+   },
+   "tip": "Poppy says: in is where you are. ad is where you are going."
+  },
+  {
+   "heading": "ex, cum and sub",
+   "text": "**ex** means out of or from. **cum** means with. **sub** means under.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ex villa**",
+      "out of the villa"
+     ],
+     [
+      "**ex horto**",
+      "out of the garden"
+     ],
+     [
+      "**cum amico**",
+      "with a friend"
+     ],
+     [
+      "**cum matre**",
+      "with the mother"
+     ],
+     [
+      "**sub aqua**",
+      "under the water"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Put the little phrase near the verb.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Marcus in horto ambulat.**",
+      "Marcus walks in the garden."
+     ],
+     [
+      "**Puella ad portam currit.**",
+      "The girl runs to the gate."
+     ],
+     [
+      "**Canis ex villa currit.**",
+      "The dog runs out of the villa."
+     ],
+     [
+      "**Marcus cum amico ambulat.**",
+      "Marcus walks with a friend."
+     ],
+     [
+      "**Piscis sub aqua est.**",
+      "The fish is under the water."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "in villa",
+   "en": "in the villa"
+  },
+  {
+   "t": "in horto",
+   "en": "in the garden"
+  },
+  {
+   "t": "ad portam",
+   "en": "to the gate"
+  },
+  {
+   "t": "ad villam",
+   "en": "to the villa"
+  },
+  {
+   "t": "ex villa",
+   "en": "out of the villa"
+  },
+  {
+   "t": "cum amico",
+   "en": "with a friend"
+  },
+  {
+   "t": "cum matre",
+   "en": "with the mother"
+  },
+  {
+   "t": "sub aqua",
+   "en": "under the water"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the phrase to its meaning.",
+   "pairs": [
+    [
+     "in villa",
+     "in the villa"
+    ],
+    [
+     "ad portam",
+     "to the gate"
+    ],
+    [
+     "ex horto",
+     "out of the garden"
+    ],
+    [
+     "cum amico",
+     "with a friend"
+    ],
+    [
+     "sub aqua",
+     "under the water"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "**Marcus in horto ambulat.** Where does Marcus walk?",
+   "opts": [
+    "in the garden",
+    "to the gate",
+    "with a friend",
+    "under the water"
+   ],
+   "a": 0,
+   "why": "In horto means in the garden."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ambulo ___ horto.* (in)",
+   "a": [
+    "in"
+   ],
+   "why": "In means in."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Puer ___ portam currit.* (to)",
+   "a": [
+    "ad"
+   ],
+   "why": "Ad means to."
+  },
+  {
+   "type": "choice",
+   "q": "Which phrase means **with a friend**?",
+   "opts": [
+    "cum amico",
+    "ad amicum",
+    "in amico",
+    "ex amico"
+   ],
+   "a": 0,
+   "why": "Cum means with."
+  },
+  {
+   "type": "sort",
+   "q": "Which little word fits the meaning?",
+   "groups": [
+    "in: where you are",
+    "ad: where you go to"
+   ],
+   "items": [
+    [
+     "in villa",
+     0
+    ],
+    [
+     "ad portam",
+     1
+    ],
+    [
+     "in horto",
+     0
+    ],
+    [
+     "ad villam",
+     1
+    ],
+    [
+     "in cubiculo",
+     0
+    ],
+    [
+     "ad hortum",
+     1
+    ]
+   ],
+   "why": "In shows where you are and ad shows where you go to."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I live in the villa.*",
+   "words": [
+    "Habito",
+    "in",
+    "villa"
+   ],
+   "alt": [
+    [
+     "In",
+     "villa",
+     "habito"
+    ]
+   ],
+   "why": "Habito in villa."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *to the gate*",
+   "words": [
+    "ad",
+    "portam"
+   ],
+   "extra": [
+    "in"
+   ],
+   "why": "Ad portam."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus in villa habitat.\nMarcus ex villa currit.\nMarcus ad portam ambulat.\nMarcus cum amico ambulat.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does Marcus live?",
+     "opts": [
+      "in the villa",
+      "in the garden",
+      "under the water",
+      "at the gate"
+     ],
+     "a": 0,
+     "why": "Marcus in villa habitat."
+    },
+    {
+     "type": "choice",
+     "q": "Who walks with Marcus?",
+     "opts": [
+      "a friend",
+      "the dog",
+      "the mother",
+      "the horse"
+     ],
+     "a": 0,
+     "why": "Cum amico means with a friend."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **out of**?",
+     "a": [
+      "ex"
+     ],
+     "why": "Ex means out of."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 14. What does **cubiculum** mean?",
+   "opts": [
+    "bedroom",
+    "kitchen",
+    "garden",
+    "gate"
+   ],
+   "a": 0,
+   "why": "Cubiculum is a bedroom."
+  },
+  {
+   "type": "write",
+   "q": "Pretend you live in a Roman villa. Write two Latin sentences about where you live and where you walk.",
+   "model": "Habito in villa. Ambulo in horto.",
+   "checks": [
+    "I used in with a place",
+    "I used a verb ending in -o",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "in villa, ad portam, ex horto, cum amico, sub aqua: little words tell where",
+ "id": "latin-a1-28"
+}

@@ -1,0 +1,358 @@
+{
+ "title": "Time words: today, yesterday, always",
+ "icon": "⏰",
+ "goal": "read and write the Latin time words hodie, heri, cras, nunc and semper",
+ "intro": "Poppy says: owls watch the clock all night! Let us learn five little words about time.",
+ "teach": [
+  {
+   "heading": "Five time words",
+   "text": "These little words tell us **when**. They never change their endings, so they are easy to learn.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**hodie**",
+      "today"
+     ],
+     [
+      "**heri**",
+      "yesterday"
+     ],
+     [
+      "**cras**",
+      "tomorrow"
+     ],
+     [
+      "**nunc**",
+      "now"
+     ],
+     [
+      "**semper**",
+      "always"
+     ]
+    ]
+   },
+   "tip": "Remember the order: heri, hodie, cras. Yesterday, today, tomorrow."
+  },
+  {
+   "heading": "Time words in sentences",
+   "text": "A time word often comes first in the sentence, but it can go in other places too.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Hodie ambulo.**",
+      "Today I walk."
+     ],
+     [
+      "**Nunc Iulia spectat.**",
+      "Now Iulia watches."
+     ],
+     [
+      "**Semper canem amo.**",
+      "I always love the dog."
+     ],
+     [
+      "**Semper amamus.**",
+      "We always love."
+     ]
+    ]
+   },
+   "tip": "Heri and cras need verbs that show past or future. You will meet the past in lesson 24."
+  },
+  {
+   "heading": "Not always",
+   "text": "Put **non** before semper to say **not always**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**non semper**",
+      "not always"
+     ],
+     [
+      "**Marcus non semper ambulat.**",
+      "Marcus does not always walk."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "hodie",
+   "en": "today"
+  },
+  {
+   "t": "heri",
+   "en": "yesterday"
+  },
+  {
+   "t": "cras",
+   "en": "tomorrow"
+  },
+  {
+   "t": "nunc",
+   "en": "now"
+  },
+  {
+   "t": "semper",
+   "en": "always"
+  },
+  {
+   "t": "non semper",
+   "en": "not always"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **hodie** mean?",
+   "opts": [
+    "today",
+    "yesterday",
+    "tomorrow",
+    "always"
+   ],
+   "a": 0,
+   "why": "Hodie means today."
+  },
+  {
+   "type": "match",
+   "q": "Match each time word to its meaning.",
+   "pairs": [
+    [
+     "hodie",
+     "today"
+    ],
+    [
+     "heri",
+     "yesterday"
+    ],
+    [
+     "cras",
+     "tomorrow"
+    ],
+    [
+     "nunc",
+     "now"
+    ],
+    [
+     "semper",
+     "always"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *yesterday*",
+   "a": [
+    "heri"
+   ],
+   "why": "Heri means yesterday."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *___ amamus canem.* (We always love the dog.)",
+   "a": [
+    "semper"
+   ],
+   "why": "Semper means always."
+  },
+  {
+   "type": "sort",
+   "q": "When does it happen?",
+   "groups": [
+    "Before today",
+    "Today or now",
+    "After today"
+   ],
+   "items": [
+    [
+     "heri",
+     0
+    ],
+    [
+     "hodie",
+     1
+    ],
+    [
+     "nunc",
+     1
+    ],
+    [
+     "cras",
+     2
+    ]
+   ],
+   "why": "Heri is before today, hodie and nunc are now, cras is after today."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Now Marcus walks.*",
+   "words": [
+    "Nunc",
+    "Marcus",
+    "ambulat"
+   ],
+   "why": "Nunc Marcus ambulat.",
+   "alt": [
+    [
+     "Nunc",
+     "ambulat",
+     "Marcus"
+    ],
+    [
+     "Marcus",
+     "Nunc",
+     "ambulat"
+    ],
+    [
+     "Marcus",
+     "ambulat",
+     "Nunc"
+    ],
+    [
+     "ambulat",
+     "Nunc",
+     "Marcus"
+    ],
+    [
+     "ambulat",
+     "Marcus",
+     "Nunc"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Today I carry water.*",
+   "words": [
+    "Hodie",
+    "aquam",
+    "porto"
+   ],
+   "why": "Hodie aquam porto.",
+   "alt": [
+    [
+     "Hodie",
+     "porto",
+     "aquam"
+    ],
+    [
+     "aquam",
+     "Hodie",
+     "porto"
+    ],
+    [
+     "aquam",
+     "porto",
+     "Hodie"
+    ],
+    [
+     "porto",
+     "Hodie",
+     "aquam"
+    ],
+    [
+     "porto",
+     "aquam",
+     "Hodie"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means **Marcus always praises the girl**?",
+   "opts": [
+    "Marcus semper puellam laudat.",
+    "Marcus nunc puellam laudat.",
+    "Marcus hodie puellam laudat.",
+    "Marcus non puellam laudat."
+   ],
+   "a": 0,
+   "why": "Semper means always."
+  },
+  {
+   "type": "read",
+   "passage": "Hodie Iulia in horto est.\nNunc Iulia aquam portat.\nSemper Iulia hortum amat.\nMarcus in villa est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where is Iulia today?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "in the house of the king",
+      "at the gate"
+     ],
+     "a": 0,
+     "why": "Hodie Iulia in horto est."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **now**?",
+     "a": [
+      "nunc"
+     ],
+     "why": "Nunc means now."
+    },
+    {
+     "type": "choice",
+     "q": "What does Iulia always love?",
+     "opts": [
+      "the garden",
+      "the villa",
+      "the water",
+      "Marcus"
+     ],
+     "a": 0,
+     "why": "Semper Iulia hortum amat."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 7. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 3. Which verb means **they walk**?",
+   "opts": [
+    "ambulant",
+    "ambulat",
+    "ambulamus",
+    "ambulatis"
+   ],
+   "a": 0,
+   "why": "The ending -nt means they."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences. Use **hodie** in one and **semper** in the other.",
+   "model": "Hodie ambulo. Semper canem amo.",
+   "checks": [
+    "I used hodie in one sentence",
+    "I used semper in the other",
+    "Each sentence has a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Hodie today, heri yesterday, cras tomorrow, nunc now, semper always. Time words never change",
+ "id": "latin-a2-21"
+}

@@ -1,0 +1,300 @@
+{
+ "title": "Latin mottoes",
+ "icon": "🏅",
+ "goal": "read six famous Latin sayings and what they mean",
+ "intro": "Poppy says: people still use Latin sayings today. Let us read six of them.",
+ "teach": [
+  {
+   "heading": "Three famous sayings",
+   "text": "Each saying is a short sentence.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Carpe diem.**",
+      "Seize the day."
+     ],
+     [
+      "**Veni, vidi, vici.**",
+      "I came, I saw, I conquered."
+     ],
+     [
+      "**Semper fidelis.**",
+      "Always faithful."
+     ]
+    ]
+   },
+   "tip": "Veni, vidi, vici is said to have been written by Julius Caesar. Carpe diem was written by the poet Horace."
+  },
+  {
+   "heading": "Three more",
+   "text": "Here are three more sayings.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Per ardua ad astra.**",
+      "Through hard things to the stars."
+     ],
+     [
+      "**E pluribus unum.**",
+      "Out of many, one."
+     ],
+     [
+      "**Festina lente.**",
+      "Hurry slowly."
+     ]
+    ]
+   },
+   "tip": "Per ardua ad astra is the motto of the Royal Air Force. E pluribus unum is on United States coins."
+  },
+  {
+   "heading": "Word clues",
+   "text": "Look for words you know. **Semper** is always. **Ad** is to. **E** means out of, like **ex**. **Unum** is like unus, one. **Veni, vidi, vici** are three past verbs, like amavi."
+  }
+ ],
+ "words": [
+  {
+   "t": "Carpe diem",
+   "en": "Seize the day"
+  },
+  {
+   "t": "Veni, vidi, vici",
+   "en": "I came, I saw, I conquered"
+  },
+  {
+   "t": "Semper fidelis",
+   "en": "Always faithful"
+  },
+  {
+   "t": "Per ardua ad astra",
+   "en": "Through hard things to the stars"
+  },
+  {
+   "t": "E pluribus unum",
+   "en": "Out of many, one"
+  },
+  {
+   "t": "Festina lente",
+   "en": "Hurry slowly"
+  },
+  {
+   "t": "fidelis",
+   "en": "faithful"
+  },
+  {
+   "t": "astra",
+   "en": "stars"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each saying to its meaning.",
+   "pairs": [
+    [
+     "Carpe diem",
+     "Seize the day"
+    ],
+    [
+     "Veni, vidi, vici",
+     "I came, I saw, I conquered"
+    ],
+    [
+     "Semper fidelis",
+     "Always faithful"
+    ],
+    [
+     "Per ardua ad astra",
+     "Through hard things to the stars"
+    ],
+    [
+     "E pluribus unum",
+     "Out of many, one"
+    ],
+    [
+     "Festina lente",
+     "Hurry slowly"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "In **Semper fidelis**, what does semper mean?",
+   "opts": [
+    "always",
+    "never",
+    "today",
+    "now"
+   ],
+   "a": 0,
+   "why": "Semper means always."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Veni, vidi, ___.*",
+   "a": [
+    "vici"
+   ],
+   "why": "Veni, vidi, vici: I came, I saw, I conquered."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Carpe ___.* (day)",
+   "a": [
+    "diem"
+   ],
+   "why": "Carpe diem means seize the day."
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order to make the saying *Always faithful*.",
+   "words": [
+    "Semper",
+    "fidelis"
+   ],
+   "why": "Semper fidelis.",
+   "extra": [
+    "heri"
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Put the words in order to make the saying *Through hard things to the stars*.",
+   "words": [
+    "Per",
+    "ardua",
+    "ad",
+    "astra"
+   ],
+   "why": "Per ardua ad astra."
+  },
+  {
+   "type": "sort",
+   "q": "Are these words past verbs?",
+   "groups": [
+    "Past verb (like amavi)",
+    "Not a past verb"
+   ],
+   "items": [
+    [
+     "veni",
+     0
+    ],
+    [
+     "vidi",
+     0
+    ],
+    [
+     "vici",
+     0
+    ],
+    [
+     "semper",
+     1
+    ],
+    [
+     "diem",
+     1
+    ],
+    [
+     "astra",
+     1
+    ]
+   ],
+   "why": "Veni, vidi and vici are past verbs. Semper, diem and astra are not."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus: Veni, vidi, vici!\nIulia: Semper fidelis sum.\nNoctua: Festina lente.\n(noctua = owl)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who says **I came, I saw, I conquered**?",
+     "opts": [
+      "Marcus",
+      "Iulia",
+      "the owl",
+      "nobody"
+     ],
+     "a": 0,
+     "why": "Marcus says Veni, vidi, vici."
+    },
+    {
+     "type": "choice",
+     "q": "What does Iulia say she is?",
+     "opts": [
+      "always faithful",
+      "always happy",
+      "always late",
+      "always hungry"
+     ],
+     "a": 0,
+     "why": "Semper fidelis sum: I am always faithful."
+    },
+    {
+     "type": "choice",
+     "q": "What does the owl say?",
+     "opts": [
+      "Hurry slowly.",
+      "Seize the day.",
+      "Out of many, one.",
+      "Always faithful."
+     ],
+     "a": 0,
+     "why": "Festina lente means hurry slowly."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 24. Write **I walked** in Latin.",
+   "a": [
+    "ambulavi"
+   ],
+   "why": "Ambulavi means I walked."
+  },
+  {
+   "type": "choice",
+   "q": "Which saying is the motto of the Royal Air Force?",
+   "opts": [
+    "Per ardua ad astra",
+    "Carpe diem",
+    "Festina lente",
+    "Semper fidelis"
+   ],
+   "a": 0,
+   "why": "Per ardua ad astra is the RAF motto."
+  },
+  {
+   "type": "choice",
+   "q": "Which saying is on United States coins?",
+   "opts": [
+    "E pluribus unum",
+    "Veni, vidi, vici",
+    "Carpe diem",
+    "Festina lente"
+   ],
+   "a": 0,
+   "why": "E pluribus unum means out of many, one."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin sentence of your own with **semper**, for example about how you always feel.",
+   "model": "Semper laeta sum.",
+   "checks": [
+    "I used semper",
+    "My sentence has a verb",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Carpe diem, Veni vidi vici, Semper fidelis, Per ardua ad astra, E pluribus unum, Festina lente",
+ "id": "latin-a2-28"
+}

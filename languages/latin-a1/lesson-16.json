@@ -1,0 +1,29 @@
+{
+ "id":"latin-a1-16","title":"Sumus, estis, sunt: we, you all, they","icon":"👭",
+ "goal":"read and write the whole of sum: sum, es, est, sumus, estis, sunt",
+ "intro":"Salvete! That is hello to more than one person. Last time you met sum, es and est. Today the verb grows to include many people.",
+ "teach":[
+  {"heading":"Three more forms","text":"**Sumus** means we are. **Estis** means you are, when you talk to more than one person. **Sunt** means they are. Latin has two words for you. **Es** is for one person and **estis** is for a group. The words **nos** (we) and **vos** (you, more than one) can be added but are not needed.","table":{"head":["Latin","English"],"rows":[["**sumus**","we are"],["**estis**","you are (more than one)"],["**sunt**","they are"],["**nos**","we"],["**vos**","you (more than one)"]]},"tip":"Look at the endings. -mus is we, -tis is you all, and -nt is they."},
+  {"heading":"The whole verb","text":"Now you know all six forms of sum. Learn them in this order. It is the same order every Latin verb will follow.","table":{"head":["Latin","English"],"rows":[["**sum**","I am"],["**es**","you are (one person)"],["**est**","he, she, it is"],["**sumus**","we are"],["**estis**","you are (more than one)"],["**sunt**","they are"]]}},
+  {"heading":"In sentences","text":"With a plural noun, use **sunt**. Latin has no words for a or the, so **pueri** can be boys or the boys.","table":{"head":["Latin","English"],"rows":[["**Nos sumus amici.**","We are friends."],["**Vos estis pueri.**","You (all) are boys."],["**Pueri sunt.**","They are boys."],["**Marcus et Lucius sunt pueri.**","Marcus and Lucius are boys."]]}}
+ ],
+ "words":[{"t":"sumus","en":"we are"},{"t":"estis","en":"you are (more than one)"},{"t":"sunt","en":"they are"},{"t":"nos","en":"we"},{"t":"vos","en":"you (more than one)"},{"t":"sum","en":"I am"},{"t":"es","en":"you are (one person)"},{"t":"est","en":"he, she or it is"}],
+ "activities":[
+  {"type":"choice","q":"What does **sumus** mean?","opts":["we are","they are","I am","you are (more than one)"],"a":0,"why":"Sumus means we are. Remember -mus for we."},
+  {"type":"match","q":"Match each form of sum to its meaning.","pairs":[["sum","I am"],["es","you are (one person)"],["est","he, she or it is"],["sumus","we are"],["estis","you are (more than one)"],["sunt","they are"]]},
+  {"type":"type","q":"Write the Latin for **we are**.","a":["sumus"],"why":"Sumus is we are."},
+  {"type":"type","q":"Write the Latin for **they are**.","a":["sunt"],"why":"Sunt is they are."},
+  {"type":"type","q":"Fill the gap: *Nos ___ amici.* (We are friends.)","a":["sumus"],"why":"Nos goes with sumus."},
+  {"type":"choice","q":"Fill the gap: *Vos ___ pueri.* (You, all of you, are boys.)","opts":["estis","es","sunt","sum"],"a":0,"why":"Vos is you (more than one), so the verb is estis."},
+  {"type":"order","q":"Build the sentence: *We are friends.*","words":["Sumus","amici"],"extra":["sunt"],"alt":[["amici","sumus"]],"why":"Sumus amici. The ending -mus shows we."},
+  {"type":"sort","q":"Is each form about one person or more than one?","groups":["One","More than one"],"items":[["sum",0],["es",0],["est",0],["sumus",1],["estis",1],["sunt",1]],"why":"Sum, es and est are single. Sumus, estis and sunt are plural."},
+  {"type":"read","passage":"**Iulia:** Salvete! Ego sum Iulia. Cornelia est soror. Nos sumus puellae.\n**Marcus:** Salvete! Ego sum Marcus. Lucius est frater. Nos sumus pueri.\n(salvete = hello to more than one person)","items":[
+    {"type":"choice","q":"Who is Lucius to Marcus?","opts":["His brother","His father","His sister","His son"],"a":0,"why":"Marcus says Lucius est frater, Lucius is a brother."},
+    {"type":"type","q":"Write the Latin word that means **we are**.","a":["sumus"],"why":"Both children say Nos sumus."},
+    {"type":"choice","q":"Who is Cornelia?","opts":["Iulia's sister","Iulia's mother","Marcus's sister","Marcus's daughter"],"a":0,"why":"Iulia says Cornelia est soror."}]},
+  {"type":"choice","q":"Revision: which Latin word means fish?","opts":["piscis","avis","canis","lupus"],"a":0,"why":"Piscis is a fish, as in Pisces."},
+  {"type":"type","q":"Revision: write the Latin for **brother**.","a":["frater"],"why":"Frater, as in fraternal."},
+  {"type":"write","q":"Write two Latin sentences. Use sumus in one and sunt in the other, for example about you and your friends or about your family.","model":"Nos sumus amici. Marcus et Lucius sunt pueri.","checks":["I used sumus in one sentence","I used sunt in another sentence","My sentences make sense in Latin","I started each sentence with a capital letter"]}
+ ],
+ "recap":"all six forms of sum: sum, es, est, sumus, estis, sunt"
+}

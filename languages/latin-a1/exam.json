@@ -1,0 +1,731 @@
+{
+ "title": "Latin A1 Test",
+ "version": 1,
+ "mins": 35,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does *Quid agitis?* mean?",
+     "opts": [
+      "How are you? (to many people)",
+      "How are you? (to one person)",
+      "Where are you going?",
+      "Thank you very much"
+     ],
+     "a": 0,
+     "why": "Quid agitis? asks many people how they are. To one person you write Quid agis?",
+     "topic": "Greetings and numbers",
+     "lesson": 2
+    },
+    {
+     "type": "match",
+     "q": "Match each Roman numeral to its Latin number word.",
+     "pairs": [
+      [
+       "IV",
+       "quattuor"
+      ],
+      [
+       "VI",
+       "sex"
+      ],
+      [
+       "VII",
+       "septem"
+      ],
+      [
+       "IX",
+       "novem"
+      ],
+      [
+       "X",
+       "decem"
+      ]
+     ],
+     "why": "IV is 4 (quattuor), VI is 6 (sex), VII is 7 (septem), IX is 9 (novem) and X is 10 (decem).",
+     "topic": "Greetings and numbers",
+     "lesson": 3
+    },
+    {
+     "type": "choice",
+     "q": "Which of these letters did the Roman alphabet **not** have?",
+     "opts": [
+      "W",
+      "Q",
+      "I",
+      "V"
+     ],
+     "a": 0,
+     "why": "The Romans had no W (and no J). Q, I and V were all in their alphabet.",
+     "topic": "Alphabet and derivatives",
+     "lesson": 4
+    },
+    {
+     "type": "choice",
+     "q": "The English word *solar* comes from a Latin word. Which one?",
+     "opts": [
+      "sol",
+      "luna",
+      "stella",
+      "terra"
+     ],
+     "a": 0,
+     "why": "Sol means sun, and solar means to do with the sun. Luna gives lunar and stella gives stellar.",
+     "topic": "Alphabet and derivatives",
+     "lesson": 4
+    },
+    {
+     "type": "sort",
+     "q": "Sort these nouns by gender.",
+     "groups": [
+      "Feminine (girl or woman word)",
+      "Masculine (boy or man word)"
+     ],
+     "items": [
+      [
+       "puella",
+       0
+      ],
+      [
+       "vir",
+       1
+      ],
+      [
+       "femina",
+       0
+      ],
+      [
+       "puer",
+       1
+      ],
+      [
+       "soror",
+       0
+      ],
+      [
+       "frater",
+       1
+      ]
+     ],
+     "why": "Puella, femina and soror are girl and woman words, so they are feminine. Vir, puer and frater are boy and man words, so they are masculine.",
+     "topic": "Gender and first declension",
+     "lesson": 5
+    },
+    {
+     "type": "choice",
+     "q": "What does *dominus* mean?",
+     "opts": [
+      "master (of the house)",
+      "friend",
+      "garden",
+      "horse"
+     ],
+     "a": 0,
+     "why": "Dominus means master of the house. Amicus is friend, hortus is garden and equus is horse.",
+     "topic": "Second declension",
+     "lesson": 8
+    },
+    {
+     "type": "choice",
+     "q": "Which Latin word means *sister*?",
+     "opts": [
+      "soror",
+      "frater",
+      "filia",
+      "mater"
+     ],
+     "a": 0,
+     "why": "Soror is sister. Frater is brother, filia is daughter and mater is mother.",
+     "topic": "Family and animals",
+     "lesson": 12
+    },
+    {
+     "type": "match",
+     "q": "Match each Latin animal to its English word.",
+     "pairs": [
+      [
+       "canis",
+       "dog"
+      ],
+      [
+       "avis",
+       "bird"
+      ],
+      [
+       "piscis",
+       "fish"
+      ],
+      [
+       "vacca",
+       "cow"
+      ],
+      [
+       "ovis",
+       "sheep"
+      ]
+     ],
+     "why": "Canis is dog, avis is bird, piscis is fish, vacca is cow and ovis is sheep.",
+     "topic": "Family and animals",
+     "lesson": 13
+    },
+    {
+     "type": "choice",
+     "q": "What is a *cubiculum*?",
+     "opts": [
+      "a bedroom",
+      "a kitchen",
+      "a garden",
+      "a window"
+     ],
+     "a": 0,
+     "why": "Cubiculum means bedroom. Culina is the kitchen, hortus is the garden and fenestra is the window.",
+     "topic": "House",
+     "lesson": 14
+    },
+    {
+     "type": "choice",
+     "q": "Which Latin word means *they are*?",
+     "opts": [
+      "sunt",
+      "sumus",
+      "estis",
+      "sum"
+     ],
+     "a": 0,
+     "why": "Sunt means they are. Sumus is we are, estis is you all are and sum is I am.",
+     "topic": "Sum",
+     "lesson": 16
+    },
+    {
+     "type": "sort",
+     "q": "Does each verb tell us about one doer or many doers?",
+     "groups": [
+      "One doer",
+      "Many doers"
+     ],
+     "items": [
+      [
+       "amat",
+       0
+      ],
+      [
+       "ambulant",
+       1
+      ],
+      [
+       "videt",
+       0
+      ],
+      [
+       "dormiunt",
+       1
+      ],
+      [
+       "portant",
+       1
+      ],
+      [
+       "currit",
+       0
+      ]
+     ],
+     "why": "Verbs ending in -t (amat, videt, currit) have one doer. Verbs ending in -nt (ambulant, dormiunt, portant) have many doers.",
+     "topic": "Verbs",
+     "lesson": 23
+    },
+    {
+     "type": "choice",
+     "q": "In *Servus equum laudat*, who is praised?",
+     "opts": [
+      "The horse",
+      "The slave",
+      "The master",
+      "The friend"
+     ],
+     "a": 0,
+     "why": "Equum ends in -um, so the horse is the object and gets the praise. The slave (servus) is the doer.",
+     "topic": "Accusative",
+     "lesson": 24
+    },
+    {
+     "type": "choice",
+     "q": "Which Latin question means *Where is the dog?*",
+     "opts": [
+      "Ubi est canis?",
+      "Quis est canis?",
+      "Cur est canis?",
+      "Quid est canis?"
+     ],
+     "a": 0,
+     "why": "Ubi means where. Quis is who, cur is why and quid is what.",
+     "topic": "Questions and negatives",
+     "lesson": 26
+    },
+    {
+     "type": "choice",
+     "q": "Which Latin word is the name for Ireland?",
+     "opts": [
+      "Hibernia",
+      "Britannia",
+      "Italia",
+      "Roma"
+     ],
+     "a": 0,
+     "why": "Hibernia is Ireland. Britannia is Britain, Italia is Italy and Roma is Rome.",
+     "topic": "Prepositions and Rome",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Salve! Marcus sum. Habito in villa. Villa magna est. In horto sunt equus et canis. Equus magnus est. Canis parvus est. Mater et pater in villa sunt. Mater cenam portat. Vale!",
+     "topic": "Prepositions and Rome",
+     "lesson": 30,
+     "items": [
+      {
+       "type": "choice",
+       "q": "Where does Marcus live?",
+       "opts": [
+        "In a villa (a country house)",
+        "In a garden",
+        "In a bedroom",
+        "On an island"
+       ],
+       "a": 0,
+       "why": "Habito in villa means I live in a villa.",
+       "topic": "Prepositions and Rome",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "Which animal is small?",
+       "opts": [
+        "The dog",
+        "The horse",
+        "The cow",
+        "The bird"
+       ],
+       "a": 0,
+       "why": "Canis parvus est means the dog is small. Equus magnus est says the horse is big.",
+       "topic": "Adjectives",
+       "lesson": 17
+      },
+      {
+       "type": "choice",
+       "q": "What does Marcus's mother carry?",
+       "opts": [
+        "Dinner",
+        "Water",
+        "A book",
+        "A horse"
+       ],
+       "a": 0,
+       "why": "Cenam is the object form of cena, so Mater cenam portat means Mother carries dinner.",
+       "topic": "Accusative",
+       "lesson": 24
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Lucius et Iulia amici sunt. Lucius laetus est. Lucius in horto ambulat. Canem videt. Canis ad portam currit. Iulia in cubiculo dormit.",
+     "topic": "Verbs",
+     "lesson": 30,
+     "items": [
+      {
+       "type": "choice",
+       "q": "Who sleeps?",
+       "opts": [
+        "Iulia",
+        "Lucius",
+        "The dog",
+        "The mother"
+       ],
+       "a": 0,
+       "why": "Iulia in cubiculo dormit means Iulia sleeps in the bedroom.",
+       "topic": "Verbs",
+       "lesson": 23
+      },
+      {
+       "type": "choice",
+       "q": "What does Lucius see?",
+       "opts": [
+        "A dog",
+        "A horse",
+        "A fish",
+        "A bird"
+       ],
+       "a": 0,
+       "why": "Canem is the object form of canis, so Canem videt means he sees the dog.",
+       "topic": "Accusative",
+       "lesson": 24
+      },
+      {
+       "type": "choice",
+       "q": "Where does the dog run?",
+       "opts": [
+        "To the gate",
+        "Out of the garden",
+        "Under the water",
+        "In the bedroom"
+       ],
+       "a": 0,
+       "why": "Ad portam means to the gate.",
+       "topic": "Prepositions and Rome",
+       "lesson": 28
+      },
+      {
+       "type": "type",
+       "q": "Write the Latin word from the passage that means *happy* (for a boy).",
+       "a": [
+        "laetus"
+       ],
+       "why": "Lucius laetus est means Lucius is happy. Laetus is the boy form.",
+       "topic": "Adjectives",
+       "lesson": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type the answer or tap the words in order. Latin has no accents to worry about.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write the Latin word for *please*.",
+     "a": [
+      "quaeso"
+     ],
+     "why": "Quaeso means please. It really means I ask.",
+     "topic": "Greetings and numbers",
+     "lesson": 2
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin number word for *VIII* (8).",
+     "a": [
+      "octo"
+     ],
+     "why": "VIII is 8, and the Latin word is octo, as in October.",
+     "topic": "Greetings and numbers",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "You say goodbye to a group of friends. Write the Latin word you use.",
+     "a": [
+      "valete"
+     ],
+     "why": "Valete is goodbye to many people. Vale is for one person.",
+     "topic": "Greetings and numbers",
+     "lesson": 1
+    },
+    {
+     "type": "type",
+     "q": "Write the plural (more than one) of *stella*.",
+     "a": [
+      "stellae"
+     ],
+     "why": "First declension nouns change -a to -ae in the plural: stella becomes stellae.",
+     "topic": "Gender and first declension",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Write the plural (more than one) of *servus*.",
+     "a": [
+      "servi"
+     ],
+     "why": "Second declension nouns ending in -us change to -i in the plural: servus becomes servi.",
+     "topic": "Second declension",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Write the plural (more than one) of *magister* (teacher).",
+     "a": [
+      "magistri"
+     ],
+     "why": "Magister drops its e in the plural: magister becomes magistri.",
+     "topic": "Second declension",
+     "lesson": 11
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin word for *daughter*.",
+     "a": [
+      "filia"
+     ],
+     "why": "Filia is daughter. Filius is son.",
+     "topic": "Family and animals",
+     "lesson": 12
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Tu ___ laetus.* (You are happy.)",
+     "a": [
+      "es"
+     ],
+     "why": "Es means you are (to one person). Estis is for many people.",
+     "topic": "Sum",
+     "lesson": 15
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *filia ___* (a small daughter)",
+     "a": [
+      "parva"
+     ],
+     "why": "Filia is feminine, so the adjective ends in -a: parvus becomes parva.",
+     "topic": "Adjectives",
+     "lesson": 18
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Ego in horto ___.* (I walk in the garden.)",
+     "a": [
+      "ambulo"
+     ],
+     "why": "The I form of a first conjugation verb ends in -o: ambulo.",
+     "topic": "Verbs",
+     "lesson": 21
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Puella aquam ___.* (The girl carries the water.)",
+     "a": [
+      "portat"
+     ],
+     "why": "One doer uses the -t ending, so porto becomes portat.",
+     "topic": "Verbs",
+     "lesson": 22
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Marcus ___ videt.* (Marcus sees the friend.)",
+     "a": [
+      "amicum"
+     ],
+     "why": "The object of a second declension noun ends in -um: amicus becomes amicum.",
+     "topic": "Accusative",
+     "lesson": 24
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Pueri ___ vident.* (The boys see the horses.)",
+     "a": [
+      "equos"
+     ],
+     "why": "Plural objects of -us nouns end in -os: equus becomes equos.",
+     "topic": "Accusative",
+     "lesson": 25
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Puer ___ ambulat.* (The boy does not walk.)",
+     "a": [
+      "non"
+     ],
+     "why": "Non goes before the verb to say not.",
+     "topic": "Questions and negatives",
+     "lesson": 27
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Canis ___ horto currit.* (The dog runs out of the garden.)",
+     "a": [
+      "ex",
+      "e"
+     ],
+     "why": "Ex means out of. Ad means to, in means in and sub means under.",
+     "topic": "Prepositions and Rome",
+     "lesson": 28
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The boys are big.*",
+     "words": [
+      "Pueri",
+      "magni",
+      "sunt"
+     ],
+     "extra": [
+      "magnae",
+      "est"
+     ],
+     "alt": [
+      [
+       "Pueri",
+       "sunt",
+       "magni"
+      ],
+      [
+       "magni",
+       "Pueri",
+       "sunt"
+      ],
+      [
+       "magni",
+       "sunt",
+       "Pueri"
+      ],
+      [
+       "sunt",
+       "Pueri",
+       "magni"
+      ],
+      [
+       "sunt",
+       "magni",
+       "Pueri"
+      ]
+     ],
+     "why": "Pueri is plural, so use sunt, and the adjective ends in -i: magni. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Adjectives",
+     "lesson": 19
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The girl loves the horse.*",
+     "words": [
+      "Puella",
+      "equum",
+      "amat"
+     ],
+     "extra": [
+      "equos",
+      "amant"
+     ],
+     "alt": [
+      [
+       "Puella",
+       "amat",
+       "equum"
+      ],
+      [
+       "equum",
+       "Puella",
+       "amat"
+      ],
+      [
+       "equum",
+       "amat",
+       "Puella"
+      ],
+      [
+       "amat",
+       "Puella",
+       "equum"
+      ],
+      [
+       "amat",
+       "equum",
+       "Puella"
+      ]
+     ],
+     "why": "Puella is the doer, equum (-um) is the object and amat means she loves. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Accusative",
+     "lesson": 24
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The friends see the horses.*",
+     "words": [
+      "Amici",
+      "equos",
+      "vident"
+     ],
+     "extra": [
+      "equi",
+      "videt"
+     ],
+     "alt": [
+      [
+       "Amici",
+       "vident",
+       "equos"
+      ],
+      [
+       "equos",
+       "Amici",
+       "vident"
+      ],
+      [
+       "equos",
+       "vident",
+       "Amici"
+      ],
+      [
+       "vident",
+       "Amici",
+       "equos"
+      ],
+      [
+       "vident",
+       "equos",
+       "Amici"
+      ]
+     ],
+     "why": "Amici is the doer, equos (-os) is the object and vident goes with many doers. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Accusative",
+     "lesson": 25
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The dog sleeps in the garden.*",
+     "words": [
+      "Canis",
+      "in",
+      "horto",
+      "dormit"
+     ],
+     "extra": [
+      "hortum",
+      "dormiunt"
+     ],
+     "alt": [
+      [
+       "Canis",
+       "dormit",
+       "in",
+       "horto"
+      ],
+      [
+       "In",
+       "horto",
+       "canis",
+       "dormit"
+      ],
+      [
+       "In",
+       "horto",
+       "dormit",
+       "canis"
+      ],
+      [
+       "Dormit",
+       "canis",
+       "in",
+       "horto"
+      ],
+      [
+       "Dormit",
+       "in",
+       "horto",
+       "canis"
+      ]
+     ],
+     "why": "In horto means in the garden. Latin word order is free, but in stays right before horto.",
+     "topic": "Prepositions and Rome",
+     "lesson": 28
+    }
+   ]
+  }
+ ]
+}

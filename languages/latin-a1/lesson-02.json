@@ -1,0 +1,279 @@
+{
+ "id": "latin-a1-02",
+ "title": "Quid agis? How are you?",
+ "icon": "😊",
+ "goal": "ask how someone is, answer, and say thank you and please in Latin",
+ "intro": "Salve again! Now you can greet a friend. Let us ask how they are and be polite too.",
+ "teach": [
+  {
+   "heading": "How are you?",
+   "text": "To ask one person how they are, write **Quid agis?** It really means 'What are you doing?' To ask many people, write **Quid agitis?** You can answer **Bene** (well) or **Optime** (very well, excellent). If you are not well, write **Male** (badly).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quid agis?**",
+      "How are you? (to one person)"
+     ],
+     [
+      "**Quid agitis?**",
+      "How are you? (to many people)"
+     ],
+     [
+      "**Bene.**",
+      "Well."
+     ],
+     [
+      "**Optime.**",
+      "Very well!"
+     ],
+     [
+      "**Male.**",
+      "Badly."
+     ]
+    ]
+   },
+   "tip": "Quid has qu, which is always written together in Latin."
+  },
+  {
+   "heading": "Thank you and please",
+   "text": "To say thank you, write **Gratias**. A fuller way is **Gratias tibi ago**, which means 'I thank you'. To say please, write **Quaeso**. It really means 'I ask'.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Gratias.**",
+      "Thanks."
+     ],
+     [
+      "**Gratias tibi ago.**",
+      "I thank you."
+     ],
+     [
+      "**Quaeso.**",
+      "Please."
+     ]
+    ]
+   },
+   "tip": "Gratias looks like the English word grateful. They are related."
+  }
+ ],
+ "words": [
+  {
+   "t": "quid agis?",
+   "en": "how are you? (to one)"
+  },
+  {
+   "t": "quid agitis?",
+   "en": "how are you? (to many)"
+  },
+  {
+   "t": "bene",
+   "en": "well"
+  },
+  {
+   "t": "optime",
+   "en": "very well"
+  },
+  {
+   "t": "male",
+   "en": "badly"
+  },
+  {
+   "t": "gratias",
+   "en": "thanks"
+  },
+  {
+   "t": "gratias tibi ago",
+   "en": "I thank you"
+  },
+  {
+   "t": "quaeso",
+   "en": "please"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Quid agis?** mean?",
+   "opts": [
+    "How are you?",
+    "Goodbye",
+    "Thank you",
+    "Hello"
+   ],
+   "a": 0,
+   "why": "Quid agis? asks one person how they are."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin to the English.",
+   "pairs": [
+    [
+     "bene",
+     "well"
+    ],
+    [
+     "optime",
+     "very well"
+    ],
+    [
+     "male",
+     "badly"
+    ],
+    [
+     "gratias",
+     "thanks"
+    ],
+    [
+     "quaeso",
+     "please"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **please**.",
+   "a": [
+    "quaeso"
+   ],
+   "hint": "It starts with qu.",
+   "why": "Quaeso. The letters ae are written together."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *How are you?* (to one person)",
+   "words": [
+    "Quid",
+    "agis"
+   ],
+   "why": "Quid agis? Two words."
+  },
+  {
+   "type": "choice",
+   "q": "You ask three friends how they are. Which question is right?",
+   "opts": [
+    "Quid agitis?",
+    "Quid agis?",
+    "Bene agis?",
+    "Gratias agitis?"
+   ],
+   "a": 0,
+   "why": "Agitis has the -tis ending for many people."
+  },
+  {
+   "type": "sort",
+   "q": "Does the phrase ask a question, or say thanks and please?",
+   "groups": [
+    "Asking how you are",
+    "Thanks and please"
+   ],
+   "items": [
+    [
+     "quid agis",
+     0
+    ],
+    [
+     "quid agitis",
+     0
+    ],
+    [
+     "gratias",
+     1
+    ],
+    [
+     "quaeso",
+     1
+    ]
+   ],
+   "why": "Quid agis and quid agitis ask how you are. Gratias and quaeso are polite words."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **thanks**.",
+   "a": [
+    "gratias"
+   ],
+   "why": "Gratias means thanks."
+  },
+  {
+   "type": "read",
+   "passage": "**Livia:** Salve, Iulia! Quid agis?\n**Iulia:** Optime, gratias! Quid agis?\n**Livia:** Bene, gratias. Vale!\n**Iulia:** Vale!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How is Iulia?",
+     "opts": [
+      "Very well",
+      "Badly",
+      "Just well",
+      "Sleepy"
+     ],
+     "a": 0,
+     "why": "Iulia says Optime."
+    },
+    {
+     "type": "choice",
+     "q": "What does Livia answer when she is asked how she is?",
+     "opts": [
+      "Bene, gratias",
+      "Male",
+      "Optime",
+      "Salvete"
+     ],
+     "a": 0,
+     "why": "Livia says Bene, gratias, so she is well and says thanks."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Hello, Iulia! How are you?*",
+   "words": [
+    "Salve",
+    "Iulia",
+    "Quid",
+    "agis"
+   ],
+   "why": "Salve, Iulia! Quid agis?"
+  },
+  {
+   "type": "type",
+   "q": "Write one Latin word that means **very well**.",
+   "a": [
+    "optime"
+   ],
+   "why": "Optime means very well."
+  },
+  {
+   "type": "choice",
+   "q": "Which word do you write for goodbye to a group (lesson 1)?",
+   "opts": [
+    "valete",
+    "salve",
+    "quaeso",
+    "optime"
+   ],
+   "a": 0,
+   "why": "Valete is goodbye to many people."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin chat. Say hello to Livia, ask how she is, and say thanks.",
+   "model": "Salve, Livia! Quid agis? Gratias.",
+   "checks": [
+    "I wrote salve and a name",
+    "I asked Quid agis?",
+    "I wrote gratias",
+    "I used capital letters for names"
+   ]
+  }
+ ],
+ "recap": "Quid agis?, bene, optime, male, gratias, gratias tibi ago and quaeso"
+}

@@ -1,0 +1,30 @@
+{
+ "id":"latin-a1-18","title":"Puella bona, servus bonus: agreement","icon":"🤝",
+ "goal":"choose the right ending for an adjective so that it matches its noun",
+ "intro":"Salve! Poppy here. A Latin adjective is a copycat. It changes its ending to match the noun it describes. Let us find out how.",
+ "teach":[
+  {"heading":"One adjective, three endings","text":"Look at the noun first. Is it a boy word, a girl word or a neuter word? Then pick the matching ending: **-us** for masculine, **-a** for feminine and **-um** for neuter.","table":{"head":["Masculine (-us)","Feminine (-a)","Neuter (-um)"],"rows":[["**bonus**","**bona**","**bonum**"],["**magnus**","**magna**","**magnum**"],["**parvus**","**parva**","**parvum**"],["**laetus**","**laeta**","**laetum**"],["**malus**","**mala**","**malum**"]]},"tip":"The ending of the adjective matches the gender of the noun, not its last letter."},
+  {"heading":"Matching in phrases","text":"**Servus** and **hortus** are masculine. **Puella**, **villa** and **filia** are feminine. **Cubiculum** is neuter.","table":{"head":["Latin","English"],"rows":[["**servus bonus**","a good slave"],["**hortus magnus**","a big garden"],["**puella bona**","a good girl"],["**villa magna**","a big house"],["**filia laeta**","a happy daughter"],["**cubiculum parvum**","a small bedroom"]]}},
+  {"heading":"Tristis is special","text":"**Tristis** does not change between a boy and a girl. So you write **puer tristis** and **puella tristis**. A neuter noun uses **triste**, as in **cubiculum triste** (a sad bedroom).","table":{"head":["Latin","English"],"rows":[["**puer tristis**","a sad boy"],["**puella tristis**","a sad girl"],["**cubiculum triste**","a sad bedroom"]]}}
+ ],
+ "words":[{"t":"puella bona","en":"a good girl"},{"t":"servus bonus","en":"a good slave"},{"t":"villa magna","en":"a big house"},{"t":"hortus magnus","en":"a big garden"},{"t":"cubiculum parvum","en":"a small bedroom"},{"t":"filia laeta","en":"a happy daughter"},{"t":"puer tristis","en":"a sad boy"},{"t":"puella tristis","en":"a sad girl"}],
+ "activities":[
+  {"type":"choice","q":"Which adjective fits **puella**? (a good girl)","opts":["bona","bonus","bonum","magnus"],"a":0,"why":"Puella is feminine, so use the -a form: bona."},
+  {"type":"choice","q":"Which adjective fits **hortus**? (a big garden)","opts":["magnus","magna","magnum","laeta"],"a":0,"why":"Hortus is masculine, so use magnus."},
+  {"type":"choice","q":"Which adjective fits **cubiculum**? (a small bedroom)","opts":["parvum","parvus","parva","tristis"],"a":0,"why":"Cubiculum is neuter, so use the -um form: parvum."},
+  {"type":"type","q":"Fill the gap: *villa ___* (a big house)","a":["magna"],"why":"Villa is feminine, so magna."},
+  {"type":"type","q":"Fill the gap: *servus ___* (a good slave)","a":["bonus"],"why":"Servus is masculine, so bonus."},
+  {"type":"type","q":"Fill the gap: *filia ___* (a happy daughter)","a":["laeta"],"why":"Filia is feminine, so laeta."},
+  {"type":"match","q":"Match each Latin phrase to its English meaning.","pairs":[["puella bona","a good girl"],["hortus magnus","a big garden"],["villa parva","a small house"],["filius laetus","a happy son"],["cubiculum parvum","a small bedroom"]]},
+  {"type":"sort","q":"Which gender does each adjective ending match?","groups":["-us (masculine)","-a (feminine)","-um (neuter)"],"items":[["bonus",0],["laeta",1],["magnum",2],["parvus",0],["bona",1],["laetum",2]],"why":"-us goes with boy words, -a with girl words and -um with neuter words."},
+  {"type":"order","q":"Build the phrase: *a happy girl*","words":["puella","laeta"],"extra":["laetus"],"alt":[["laeta","puella"]],"why":"Puella is feminine, so it takes laeta."},
+  {"type":"read","passage":"**Villa Romana**\nVilla est magna. Hortus est magnus. Porta est parva. Cubiculum est parvum. Culina est magna.","items":[
+    {"type":"choice","q":"Which word describes the cubiculum?","opts":["parvum","parvus","parva","magna"],"a":0,"why":"Cubiculum est parvum: the bedroom is small."},
+    {"type":"type","q":"Write the form of **parvus** that matches **porta** in the text.","a":["parva"],"why":"Porta is feminine: Porta est parva."},
+    {"type":"choice","q":"Is the hortus big or small?","opts":["Big","Small","Sad","Happy"],"a":0,"why":"Hortus est magnus: the garden is big."}]},
+  {"type":"type","q":"Revision: write the Latin for **they are**.","a":["sunt"],"why":"Sunt is they are."},
+  {"type":"choice","q":"Revision: which Latin word means dog?","opts":["canis","equus","avis","lupus"],"a":0,"why":"Canis is a dog, as in canine."},
+  {"type":"write","q":"Write three Latin phrases, each a noun plus an adjective. Make sure the endings match.","model":"puella laeta, hortus magnus, cubiculum parvum","checks":["I wrote three phrases","My adjective endings match the noun","I used -us, -a or -um correctly","I spelled my words correctly"]}
+ ],
+ "recap":"adjectives match their nouns: bonus, bona, bonum, and the same for magnus, parvus, laetus and malus"
+}

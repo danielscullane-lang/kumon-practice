@@ -1,0 +1,370 @@
+{
+ "title": "The accusative: who gets the action",
+ "icon": "🎯",
+ "goal": "read and write the accusative singular endings -am and -um",
+ "intro": "Hoo! Who sees whom? Latin does not use word order to tell you. It changes the end of the noun instead.",
+ "teach": [
+  {
+   "heading": "The object ending",
+   "text": "The doer is the subject. The one who gets the action is the object. In Latin the object takes an ending called the accusative. Words like puella change to **-am** and words like servus change to **-um**.",
+   "table": {
+    "head": [
+     "Doer (nominative)",
+     "Object (accusative)"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "**puellam**"
+     ],
+     [
+      "**villa**",
+      "**villam**"
+     ],
+     [
+      "**aqua**",
+      "**aquam**"
+     ],
+     [
+      "**servus**",
+      "**servum**"
+     ],
+     [
+      "**equus**",
+      "**equum**"
+     ],
+     [
+      "**hortus**",
+      "**hortum**"
+     ]
+    ]
+   },
+   "tip": "Poppy says: look for the m at the end. An m often shows the object."
+  },
+  {
+   "heading": "Some special ones",
+   "text": "Some nouns have their own accusative. **Canis** becomes **canem**. **Puer** becomes **puerum**. **Pater** becomes **patrem** and **mater** becomes **matrem**. Learn these as you meet them.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**canem**",
+      "the dog (object)"
+     ],
+     [
+      "**puerum**",
+      "the boy (object)"
+     ],
+     [
+      "**patrem**",
+      "the father (object)"
+     ],
+     [
+      "**matrem**",
+      "the mother (object)"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Who does what?",
+   "text": "The endings tell you who is the doer, even if the words move. The verb often comes last.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puer canem videt.**",
+      "The boy sees the dog."
+     ],
+     [
+      "**Canis puerum videt.**",
+      "The dog sees the boy."
+     ],
+     [
+      "**Servus aquam portat.**",
+      "The slave carries water."
+     ],
+     [
+      "**Puellam amo.**",
+      "I love the girl."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellam",
+   "en": "the girl (object)"
+  },
+  {
+   "t": "puerum",
+   "en": "the boy (object)"
+  },
+  {
+   "t": "canem",
+   "en": "the dog (object)"
+  },
+  {
+   "t": "equum",
+   "en": "the horse (object)"
+  },
+  {
+   "t": "servum",
+   "en": "the slave (object)"
+  },
+  {
+   "t": "aquam",
+   "en": "the water (object)"
+  },
+  {
+   "t": "villam",
+   "en": "the villa (object)"
+  },
+  {
+   "t": "hortum",
+   "en": "the garden (object)"
+  },
+  {
+   "t": "patrem",
+   "en": "the father (object)"
+  },
+  {
+   "t": "matrem",
+   "en": "the mother (object)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "**Puella equum videt.** Who sees?",
+   "opts": [
+    "the girl",
+    "the horse",
+    "the water",
+    "the garden"
+   ],
+   "a": 0,
+   "why": "Puella has no m, so she is the doer. Equum is the object."
+  },
+  {
+   "type": "match",
+   "q": "Match each doer to its object form.",
+   "pairs": [
+    [
+     "puella",
+     "puellam"
+    ],
+    [
+     "servus",
+     "servum"
+    ],
+    [
+     "aqua",
+     "aquam"
+    ],
+    [
+     "hortus",
+     "hortum"
+    ],
+    [
+     "equus",
+     "equum"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the object form of **villa**.",
+   "a": [
+    "villam"
+   ],
+   "why": "Villa becomes villam."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Marcus ___ videt.* (the girl)",
+   "a": [
+    "puellam"
+   ],
+   "why": "The object takes -am: puellam."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Puer ___ amat.* (the horse)",
+   "a": [
+    "equum"
+   ],
+   "why": "The object of equus is equum."
+  },
+  {
+   "type": "sort",
+   "q": "Is the word the doer or the object?",
+   "groups": [
+    "Doer",
+    "Object"
+   ],
+   "items": [
+    [
+     "puella",
+     0
+    ],
+    [
+     "puellam",
+     1
+    ],
+    [
+     "servum",
+     1
+    ],
+    [
+     "canis",
+     0
+    ],
+    [
+     "canem",
+     1
+    ],
+    [
+     "dominus",
+     0
+    ]
+   ],
+   "why": "The object forms end in -m."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boy sees the dog.*",
+   "words": [
+    "Puer",
+    "canem",
+    "videt"
+   ],
+   "alt": [
+    [
+     "Puer",
+     "videt",
+     "canem"
+    ],
+    [
+     "canem",
+     "Puer",
+     "videt"
+    ],
+    [
+     "canem",
+     "videt",
+     "Puer"
+    ],
+    [
+     "videt",
+     "Puer",
+     "canem"
+    ],
+    [
+     "videt",
+     "canem",
+     "Puer"
+    ]
+   ],
+   "why": "Puer canem videt."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The slave carries water.*",
+   "words": [
+    "Servus",
+    "aquam",
+    "portat"
+   ],
+   "alt": [
+    [
+     "Servus",
+     "portat",
+     "aquam"
+    ],
+    [
+     "aquam",
+     "Servus",
+     "portat"
+    ],
+    [
+     "aquam",
+     "portat",
+     "Servus"
+    ],
+    [
+     "portat",
+     "Servus",
+     "aquam"
+    ],
+    [
+     "portat",
+     "aquam",
+     "Servus"
+    ]
+   ],
+   "why": "Servus aquam portat."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus puer est.\nMarcus canem amat.\nCanis puerum amat.\nMater cenam portat.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who loves the dog?",
+     "opts": [
+      "Marcus",
+      "the mother",
+      "the slave",
+      "nobody"
+     ],
+     "a": 0,
+     "why": "Marcus canem amat."
+    },
+    {
+     "type": "choice",
+     "q": "What does the mother carry?",
+     "opts": [
+      "dinner",
+      "water",
+      "a horse",
+      "a garden"
+     ],
+     "a": 0,
+     "why": "Cenam portat means carries dinner."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 18. Which is correct?",
+   "opts": [
+    "puella bona",
+    "puella bonus",
+    "puella bonum",
+    "puella boni"
+   ],
+   "a": 0,
+   "why": "Puella is feminine, so the adjective is bona."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about what you see. Use video and an object form.",
+   "model": "Canem video. Puellam video.",
+   "checks": [
+    "I used video",
+    "I used an object form ending in -m",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "The object ends in -am or -um (puellam, equum), and canis becomes canem",
+ "id": "latin-a1-24"
+}

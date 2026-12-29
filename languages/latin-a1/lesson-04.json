@@ -1,0 +1,28 @@
+{
+ "id":"latin-a1-04","title":"The Latin alphabet and words we still use","icon":"🔤",
+ "goal":"know the Latin alphabet, spot Latin words in English, and write aqua, terra, luna, sol and stella",
+ "intro":"Hoot hoot! Latin letters are almost the same as the ones you already know. Today we spot the differences and find Latin hiding in English.",
+ "teach":[
+  {"heading":"The Latin alphabet","text":"The Romans used 23 letters. They had **no J** and **no W**. The letter **I** did the job of J, so Julia was written **Iulia**. The Romans also wrote **V** for both the vowel U and the consonant V, so on stones you see V where we sometimes write u. In our lessons we write **v** for the v sound, as in **vale**, and **u** for the u sound, as in **luna**.","table":{"head":["Latin","What to remember"],"rows":[["**no J**","write I instead: Iulia"],["**no W**","there is no w in Latin words"],["**v**","the v sound, as in vale"],["**qu**","always written together: aqua, quid"]]},"tip":"The letter q is always followed by u in Latin, just like in English."},
+  {"heading":"Latin words hiding in English","text":"Many English words grow from Latin words. If you know the Latin word, you can guess the English one. The word **et** means 'and'.","table":{"head":["Latin","English","English word from it"],"rows":[["**aqua**","water","aquarium"],["**terra**","land, earth","territory"],["**luna**","moon","lunar"],["**sol**","sun","solar"],["**stella**","star","stellar"],["**mare**","sea","marine"],["**vita**","life","vital"]]},"tip":"An aquarium is a place full of water. Now you know where the word comes from."}
+ ],
+ "words":[{"t":"aqua","en":"water"},{"t":"terra","en":"land, earth"},{"t":"luna","en":"moon"},{"t":"sol","en":"sun"},{"t":"stella","en":"star"},{"t":"mare","en":"sea"},{"t":"vita","en":"life"},{"t":"et","en":"and"}],
+ "activities":[
+  {"type":"choice","q":"Which letters did the Latin alphabet **not** have?","opts":["J and W","A and B","Q and X","I and V"],"a":0,"why":"Classical Latin had no J and no W."},
+  {"type":"match","q":"Match the Latin word to its English meaning.","pairs":[["aqua","water"],["terra","land, earth"],["luna","moon"],["sol","sun"],["stella","star"]]},
+  {"type":"type","q":"Write the Latin word for **water**.","a":["aqua"],"why":"Aqua. Remember qu together."},
+  {"type":"choice","q":"Which English word comes from **aqua**?","opts":["aquarium","lunar","solar","marine"],"a":0,"why":"An aquarium holds water."},
+  {"type":"type","q":"Write the Latin word for **moon**.","a":["luna"],"why":"Luna means moon, and gives us lunar."},
+  {"type":"sort","q":"Is it in the sky or on the Earth?","groups":["Sky","Earth and sea"],"items":[["sol",0],["luna",0],["stella",0],["terra",1],["aqua",1],["mare",1]],"why":"Sol, luna and stella are in the sky. Terra, aqua and mare are on the Earth."},
+  {"type":"order","q":"Build the phrase: *water and land*","words":["aqua","et","terra"],"alt":[["terra","et","aqua"]],"why":"Aqua et terra. Et means and."},
+  {"type":"sort","q":"Is the letter in the Latin alphabet?","groups":["In Latin","Not in Latin"],"items":[["Q",0],["V",0],["X",0],["J",1],["W",1]],"why":"Latin used Q, V and X. It had no J or W."},
+  {"type":"read","passage":"Luna et stella. Sol et aqua. Terra et mare.\n(luna = moon, stella = star, sol = sun)","items":[
+    {"type":"choice","q":"Which two things are in the first sentence?","opts":["moon and star","sun and water","land and sea","life and star"],"a":0,"why":"Luna et stella means moon and star."},
+    {"type":"type","q":"Which Latin word in the passage means **sea**?","a":["mare"],"why":"Mare is the sea."}]},
+  {"type":"type","q":"Which letter did the Romans use where we write **J** in names like Julia? Write the letter.","a":["i"],"why":"Julia was written Iulia."},
+  {"type":"choice","q":"Revision: you say goodbye to many people. Which word do you use?","opts":["valete","vale","salve","bene"],"a":0,"why":"Valete is goodbye to many people."},
+  {"type":"type","q":"Revision: write the Latin for **7**.","a":["septem"],"why":"Septem is 7."},
+  {"type":"write","q":"Write the Latin for water, land and moon, with et between them.","model":"aqua, terra et luna","checks":["I wrote aqua","I wrote terra","I wrote luna","I used et for and"]}
+ ],
+ "recap":"23 letters, no J or W, qu together, and Latin words like aqua, terra and luna in English"
+}

@@ -1,0 +1,364 @@
+{
+ "title": "Kings and soldiers: a new kind of noun",
+ "icon": "👑",
+ "goal": "read and write rex, regis and miles, militis",
+ "intro": "Poppy says: some Latin nouns do not fit the girl or slave types at all. Today we meet two grand ones, a king and a soldier!",
+ "teach": [
+  {
+   "heading": "Third declension nouns",
+   "text": "These nouns form a third group. Their owner form (genitive) ends in **-is**. A Latin dictionary lists both forms together.",
+   "table": {
+    "head": [
+     "Doer",
+     "Owner (of the ...)",
+     "English"
+    ],
+    "rows": [
+     [
+      "**rex**",
+      "**regis**",
+      "king"
+     ],
+     [
+      "**miles**",
+      "**militis**",
+      "soldier"
+     ]
+    ]
+   },
+   "tip": "The stem is the part before -is. For regis it is reg-, for militis it is milit-."
+  },
+  {
+   "heading": "Many kings, many soldiers",
+   "text": "The doers (many) are **reges** and **milites**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**rex**",
+      "one king"
+     ],
+     [
+      "**reges**",
+      "kings"
+     ],
+     [
+      "**miles**",
+      "one soldier"
+     ],
+     [
+      "**milites**",
+      "soldiers"
+     ],
+     [
+      "**villa regis**",
+      "the king's villa"
+     ],
+     [
+      "**equus militis**",
+      "the soldier's horse"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Use them like any noun.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Rex in villa est.**",
+      "The king is in the villa."
+     ],
+     [
+      "**Miles in horto ambulat.**",
+      "The soldier walks in the garden."
+     ],
+     [
+      "**Equus regis magnus est.**",
+      "The king's horse is big."
+     ],
+     [
+      "**Villa militis parva est.**",
+      "The soldier's villa is small."
+     ]
+    ]
+   },
+   "tip": "English cousins: **regal** (like a king) and **military** (about soldiers)."
+  }
+ ],
+ "words": [
+  {
+   "t": "rex",
+   "en": "king"
+  },
+  {
+   "t": "regis",
+   "en": "of the king"
+  },
+  {
+   "t": "reges",
+   "en": "kings"
+  },
+  {
+   "t": "miles",
+   "en": "soldier"
+  },
+  {
+   "t": "militis",
+   "en": "of the soldier"
+  },
+  {
+   "t": "milites",
+   "en": "soldiers"
+  },
+  {
+   "t": "equus regis",
+   "en": "the king's horse"
+  },
+  {
+   "t": "villa militis",
+   "en": "the soldier's villa"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **regis** mean?",
+   "opts": [
+    "of the king",
+    "the king",
+    "kings",
+    "the king sees"
+   ],
+   "a": 0,
+   "why": "Regis is the owner form: of the king."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its meaning.",
+   "pairs": [
+    [
+     "rex",
+     "king"
+    ],
+    [
+     "regis",
+     "of the king"
+    ],
+    [
+     "miles",
+     "soldier"
+    ],
+    [
+     "militis",
+     "of the soldier"
+    ],
+    [
+     "milites",
+     "soldiers"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **of the king** in Latin.",
+   "a": [
+    "regis"
+   ],
+   "why": "Rex has the owner form regis."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Villa ___ parva est.* (of the soldier)",
+   "a": [
+    "militis"
+   ],
+   "why": "Militis means of the soldier."
+  },
+  {
+   "type": "sort",
+   "q": "Is it the word on its own, or the owner form?",
+   "groups": [
+    "On its own (rex, miles)",
+    "Owner form (of the ...)"
+   ],
+   "items": [
+    [
+     "rex",
+     0
+    ],
+    [
+     "militis",
+     1
+    ],
+    [
+     "miles",
+     0
+    ],
+    [
+     "regis",
+     1
+    ]
+   ],
+   "why": "Rex and miles are the basic forms. Regis and militis show who owns."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The king's horse runs.*",
+   "words": [
+    "Equus",
+    "regis",
+    "currit"
+   ],
+   "why": "Equus regis currit.",
+   "alt": [
+    [
+     "Equus",
+     "currit",
+     "regis"
+    ],
+    [
+     "regis",
+     "Equus",
+     "currit"
+    ],
+    [
+     "regis",
+     "currit",
+     "Equus"
+    ],
+    [
+     "currit",
+     "Equus",
+     "regis"
+    ],
+    [
+     "currit",
+     "regis",
+     "Equus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The soldier is in the villa.*",
+   "words": [
+    "Miles",
+    "in",
+    "villa",
+    "est"
+   ],
+   "why": "Miles in villa est.",
+   "alt": [
+    [
+     "Miles",
+     "est",
+     "in",
+     "villa"
+    ],
+    [
+     "in",
+     "villa",
+     "Miles",
+     "est"
+    ],
+    [
+     "in",
+     "villa",
+     "est",
+     "Miles"
+    ],
+    [
+     "est",
+     "Miles",
+     "in",
+     "villa"
+    ],
+    [
+     "est",
+     "in",
+     "villa",
+     "Miles"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Rex in villa magna est.\nMiles ex horto venit.\nEquus militis bonus est.\nRex laetus est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is in the big villa?",
+     "opts": [
+      "the king",
+      "the soldier",
+      "the slave",
+      "the boy"
+     ],
+     "a": 0,
+     "why": "Rex in villa magna est."
+    },
+    {
+     "type": "choice",
+     "q": "Whose horse is good?",
+     "opts": [
+      "the soldier's",
+      "the king's",
+      "Marcus's",
+      "the slave's"
+     ],
+     "a": 0,
+     "why": "Equus militis bonus est."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **soldier**?",
+     "a": [
+      "miles"
+     ],
+     "why": "Miles means soldier."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 14. Write **in the garden** in Latin.",
+   "a": [
+    "in horto"
+   ],
+   "why": "In horto means in the garden."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 11. Which means **of the boy**?",
+   "opts": [
+    "pueri",
+    "puero",
+    "puer",
+    "puerorum"
+   ],
+   "a": 0,
+   "why": "Pueri is the one-owner form."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences, one about a king and one about a soldier.",
+   "model": "Rex in villa est. Miles in horto ambulat.",
+   "checks": [
+    "I used rex and miles (or regis or militis)",
+    "I used est or a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Third declension: rex, regis (king) and miles, militis (soldier). The owner form ends in -is",
+ "id": "latin-a2-15"
+}

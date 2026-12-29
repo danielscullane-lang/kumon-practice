@@ -1,0 +1,376 @@
+{
+ "title": "Roman food and meals",
+ "icon": "🍞",
+ "goal": "read and write Roman food words and the three Roman meals",
+ "intro": "Poppy says: owls eat mice, but Romans ate bread and honey! Let us read about their food.",
+ "teach": [
+  {
+   "heading": "Food words",
+   "text": "These foods were part of Roman meals.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**panis**",
+      "bread"
+     ],
+     [
+      "**aqua**",
+      "water"
+     ],
+     [
+      "**caseus**",
+      "cheese"
+     ],
+     [
+      "**ovum**",
+      "egg"
+     ],
+     [
+      "**pomum**",
+      "apple, or fruit"
+     ],
+     [
+      "**mel**",
+      "honey"
+     ]
+    ]
+   },
+   "tip": "Panis (bread) becomes panem when it is the object."
+  },
+  {
+   "heading": "Three meals",
+   "text": "The Romans had names for their meals. Cena was the main meal of the day.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ientaculum**",
+      "breakfast"
+     ],
+     [
+      "**prandium**",
+      "lunch"
+     ],
+     [
+      "**cena**",
+      "dinner, the main meal"
+     ]
+    ]
+   },
+   "tip": "Romans had no potatoes or tomatoes. They came from the Americas, which Romans never knew."
+  },
+  {
+   "heading": "Food in sentences",
+   "text": "Use the object form after verbs, as you learned before.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Servus panem portat.**",
+      "The slave carries bread."
+     ],
+     [
+      "**Puella pomum amat.**",
+      "The girl loves the apple."
+     ],
+     [
+      "**Marcus mel amat.**",
+      "Marcus loves honey."
+     ],
+     [
+      "**Heri ovum portavi.**",
+      "Yesterday I carried an egg."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "panis",
+   "en": "bread"
+  },
+  {
+   "t": "caseus",
+   "en": "cheese"
+  },
+  {
+   "t": "ovum",
+   "en": "egg"
+  },
+  {
+   "t": "pomum",
+   "en": "apple, fruit"
+  },
+  {
+   "t": "mel",
+   "en": "honey"
+  },
+  {
+   "t": "ientaculum",
+   "en": "breakfast"
+  },
+  {
+   "t": "prandium",
+   "en": "lunch"
+  },
+  {
+   "t": "cena",
+   "en": "dinner"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each food to its English.",
+   "pairs": [
+    [
+     "panis",
+     "bread"
+    ],
+    [
+     "caseus",
+     "cheese"
+    ],
+    [
+     "ovum",
+     "egg"
+    ],
+    [
+     "pomum",
+     "apple"
+    ],
+    [
+     "mel",
+     "honey"
+    ],
+    [
+     "aqua",
+     "water"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which meal is **ientaculum**?",
+   "opts": [
+    "breakfast",
+    "lunch",
+    "dinner",
+    "a snack at night"
+   ],
+   "a": 0,
+   "why": "Ientaculum is breakfast."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *egg*",
+   "a": [
+    "ovum"
+   ],
+   "why": "Ovum means egg."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Puella ___ amat.* (honey)",
+   "a": [
+    "mel"
+   ],
+   "why": "Mel means honey. It does not change here."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a meal or a food?",
+   "groups": [
+    "A meal",
+    "A food"
+   ],
+   "items": [
+    [
+     "ientaculum",
+     0
+    ],
+    [
+     "cena",
+     0
+    ],
+    [
+     "prandium",
+     0
+    ],
+    [
+     "panis",
+     1
+    ],
+    [
+     "caseus",
+     1
+    ],
+    [
+     "ovum",
+     1
+    ],
+    [
+     "mel",
+     1
+    ]
+   ],
+   "why": "Ientaculum, prandium and cena are meals. The others are foods."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The slave carries bread.*",
+   "words": [
+    "Servus",
+    "panem",
+    "portat"
+   ],
+   "why": "Servus panem portat.",
+   "alt": [
+    [
+     "Servus",
+     "portat",
+     "panem"
+    ],
+    [
+     "panem",
+     "Servus",
+     "portat"
+    ],
+    [
+     "panem",
+     "portat",
+     "Servus"
+    ],
+    [
+     "portat",
+     "Servus",
+     "panem"
+    ],
+    [
+     "portat",
+     "panem",
+     "Servus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I love cheese.*",
+   "words": [
+    "Caseum",
+    "amo"
+   ],
+   "why": "Caseum amo.",
+   "extra": [
+    "caseus"
+   ],
+   "alt": [
+    [
+     "amo",
+     "Caseum"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Heri panem ___.* (I carried)",
+   "a": [
+    "portavi"
+   ],
+   "why": "Portavi means I carried."
+  },
+  {
+   "type": "read",
+   "passage": "Hodie Marcus in villa est.\nIentaculum: panis et mel.\nPrandium: caseus et pomum.\nCena: ovum et panis.\n(et = and)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Marcus have for breakfast?",
+     "opts": [
+      "bread and honey",
+      "cheese and an apple",
+      "an egg and bread",
+      "water"
+     ],
+     "a": 0,
+     "why": "Ientaculum: panis et mel."
+    },
+    {
+     "type": "choice",
+     "q": "What does he have for prandium?",
+     "opts": [
+      "cheese and an apple",
+      "bread and honey",
+      "an egg and bread",
+      "honey"
+     ],
+     "a": 0,
+     "why": "Prandium: caseus et pomum."
+    },
+    {
+     "type": "type",
+     "q": "Which meal has an egg? Write the Latin word.",
+     "a": [
+      "cena"
+     ],
+     "why": "Cena: ovum et panis."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 17. Write **the bread** as an object: *Servus ___ portat.*",
+   "a": [
+    "panem"
+   ],
+   "why": "The object form of panis is panem."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 24. Which means **I carried**?",
+   "opts": [
+    "portavi",
+    "portavit",
+    "portamus",
+    "portant"
+   ],
+   "a": 0,
+   "why": "-avi means I did it in the past."
+  },
+  {
+   "type": "choice",
+   "q": "Which of these foods did the Romans NOT have?",
+   "opts": [
+    "potatoes",
+    "bread",
+    "cheese",
+    "honey"
+   ],
+   "a": 0,
+   "why": "Potatoes came from the Americas."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about food that you like.",
+   "model": "Panem amo. Caseum amo.",
+   "checks": [
+    "I used a food word",
+    "Each sentence has a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Panis, caseus, ovum, pomum, mel. Meals: ientaculum, prandium, cena",
+ "id": "latin-a2-27"
+}

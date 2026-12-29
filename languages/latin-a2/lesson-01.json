@@ -1,0 +1,397 @@
+{
+ "id": "latin-a2-01",
+ "title": "Salve again! A1 revision I",
+ "icon": "👋",
+ "goal": "remember greetings, sum, numbers I to X and family words",
+ "intro": "Poppy says: welcome back, Alannah! Your A1 Latin is still in your head. Let us wake it up before the new things.",
+ "teach": [
+  {
+   "heading": "Greetings",
+   "text": "Use **Salve** and **Vale** to one person. Use **Salvete** and **Valete** to many people.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Salve!**",
+      "Hello! (to one)"
+     ],
+     [
+      "**Salvete!**",
+      "Hello! (to many)"
+     ],
+     [
+      "**Vale!**",
+      "Goodbye! (to one)"
+     ],
+     [
+      "**Valete!**",
+      "Goodbye! (to many)"
+     ],
+     [
+      "**Quid agis?**",
+      "How are you?"
+     ],
+     [
+      "**Bene. / Optime.**",
+      "Well. / Very well."
+     ],
+     [
+      "**Gratias tibi ago.**",
+      "Thank you."
+     ],
+     [
+      "**Quaeso.**",
+      "Please."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Numbers I to X",
+   "text": "Romans wrote numbers with letters. Here are the first ten.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**I** unus",
+      "one"
+     ],
+     [
+      "**II** duo",
+      "two"
+     ],
+     [
+      "**III** tres",
+      "three"
+     ],
+     [
+      "**IV** quattuor",
+      "four"
+     ],
+     [
+      "**V** quinque",
+      "five"
+     ],
+     [
+      "**VI** sex",
+      "six"
+     ],
+     [
+      "**VII** septem",
+      "seven"
+     ],
+     [
+      "**VIII** octo",
+      "eight"
+     ],
+     [
+      "**IX** novem",
+      "nine"
+     ],
+     [
+      "**X** decem",
+      "ten"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Family and sum",
+   "text": "**Sum** means I am. **Est** means is. Poppy says: Latin can put the words in any order, but est often comes last.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**mater**",
+      "mother"
+     ],
+     [
+      "**pater**",
+      "father"
+     ],
+     [
+      "**filius**",
+      "son"
+     ],
+     [
+      "**filia**",
+      "daughter"
+     ],
+     [
+      "**frater**",
+      "brother"
+     ],
+     [
+      "**soror**",
+      "sister"
+     ],
+     [
+      "**Iulia soror est.**",
+      "Iulia is a sister."
+     ],
+     [
+      "**Ego sum Marcus.**",
+      "I am Marcus."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "salvete",
+   "en": "hello (to many)"
+  },
+  {
+   "t": "valete",
+   "en": "goodbye (to many)"
+  },
+  {
+   "t": "quid agis?",
+   "en": "how are you?"
+  },
+  {
+   "t": "optime",
+   "en": "very well"
+  },
+  {
+   "t": "mater",
+   "en": "mother"
+  },
+  {
+   "t": "pater",
+   "en": "father"
+  },
+  {
+   "t": "filius",
+   "en": "son"
+  },
+  {
+   "t": "filia",
+   "en": "daughter"
+  },
+  {
+   "t": "frater",
+   "en": "brother"
+  },
+  {
+   "t": "soror",
+   "en": "sister"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "You walk into a room full of people. Which greeting do you use?",
+   "opts": [
+    "Salvete!",
+    "Salve!",
+    "Vale!",
+    "Valete!"
+   ],
+   "a": 0,
+   "why": "Salvete is hello to many people. Salve is hello to one."
+  },
+  {
+   "type": "match",
+   "q": "Match the Roman numeral to the Latin word.",
+   "pairs": [
+    [
+     "III",
+     "tres"
+    ],
+    [
+     "V",
+     "quinque"
+    ],
+    [
+     "VII",
+     "septem"
+    ],
+    [
+     "IX",
+     "novem"
+    ],
+    [
+     "X",
+     "decem"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin word for **8**.",
+   "a": [
+    "octo"
+   ],
+   "why": "Octo means eight (VIII)."
+  },
+  {
+   "type": "type",
+   "q": "Work it out: **III + III**. Write the answer as a Latin word.",
+   "a": [
+    "sex"
+   ],
+   "why": "Three and three make six, and six is sex."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a girl or woman, or a boy or man?",
+   "groups": [
+    "Girl or woman",
+    "Boy or man"
+   ],
+   "items": [
+    [
+     "mater",
+     0
+    ],
+    [
+     "pater",
+     1
+    ],
+    [
+     "filia",
+     0
+    ],
+    [
+     "frater",
+     1
+    ],
+    [
+     "soror",
+     0
+    ],
+    [
+     "filius",
+     1
+    ]
+   ],
+   "why": "Mater, filia and soror are female. Pater, frater and filius are male."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Iulia is a sister.*",
+   "words": [
+    "Iulia",
+    "soror",
+    "est"
+   ],
+   "why": "Iulia soror est.",
+   "alt": [
+    [
+     "Iulia",
+     "est",
+     "soror"
+    ],
+    [
+     "soror",
+     "Iulia",
+     "est"
+    ],
+    [
+     "soror",
+     "est",
+     "Iulia"
+    ],
+    [
+     "est",
+     "Iulia",
+     "soror"
+    ],
+    [
+     "est",
+     "soror",
+     "Iulia"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ego ___ Marcus.* (I am)",
+   "a": [
+    "sum"
+   ],
+   "why": "Sum means I am."
+  },
+  {
+   "type": "choice",
+   "q": "Fill the gap: *Marcus et Iulia ___ amici.*",
+   "opts": [
+    "sunt",
+    "est",
+    "sum",
+    "es"
+   ],
+   "a": 0,
+   "why": "Two people, so sunt (they are)."
+  },
+  {
+   "type": "read",
+   "passage": "Salvete! Ego sum Iulia.\nMarcus est frater. Lucia est soror.\nQuid agis, Marcus?\nOptime, gratias tibi ago!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is Marcus?",
+     "opts": [
+      "Iulia's brother",
+      "Iulia's sister",
+      "Iulia's father",
+      "Iulia's mother"
+     ],
+     "a": 0,
+     "why": "Marcus est frater."
+    },
+    {
+     "type": "choice",
+     "q": "What does Iulia ask Marcus?",
+     "opts": [
+      "How are you?",
+      "Who are you?",
+      "Where are you?",
+      "What is this?"
+     ],
+     "a": 0,
+     "why": "Quid agis? means How are you?"
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *Goodbye!* to many people.",
+   "a": [
+    "valete"
+   ],
+   "why": "Valete is goodbye to many. Vale is to one."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ puella.* (you are)",
+   "a": [
+    "es"
+   ],
+   "why": "Tu es means you are."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin hello. Say hello, say who you are with **Ego sum ...**, and say goodbye.",
+   "model": "Salve! Ego sum Alannah. Vale!",
+   "checks": [
+    "I said hello with Salve",
+    "I used Ego sum and my name",
+    "I said goodbye with Vale",
+    "I used capital letters for each sentence"
+   ]
+  }
+ ],
+ "recap": "Salve and Salvete, Vale and Valete; sum, es, est; numbers I to X; mater, pater, filius, filia, frater, soror"
+}

@@ -1,0 +1,322 @@
+{
+ "id": "latin-a1-09",
+ "title": "More than one: -i",
+ "icon": "🐴",
+ "goal": "make second declension plurals ending in -i and write amici, horti, equi, servi and domini",
+ "intro": "You know that -a becomes -ae for many. Now the -us nouns have their own plural ending. It is just one letter, so look carefully.",
+ "teach": [
+  {
+   "heading": "-us becomes -i",
+   "text": "In the second declension, take off **-us** and add **-i** to make the plural (nominative plural). Be careful: the new ending is only one letter, so it is easy to miss when you read.",
+   "table": {
+    "head": [
+     "One (singular)",
+     "Many (plural)",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amicus**",
+      "**amici**",
+      "friends"
+     ],
+     [
+      "**hortus**",
+      "**horti**",
+      "gardens"
+     ],
+     [
+      "**equus**",
+      "**equi**",
+      "horses"
+     ],
+     [
+      "**servus**",
+      "**servi**",
+      "slaves"
+     ],
+     [
+      "**dominus**",
+      "**domini**",
+      "masters"
+     ]
+    ]
+   },
+   "tip": "Do not mix up the two plurals. First declension -a gives -ae. Second declension -us gives -i."
+  },
+  {
+   "heading": "Hello to many friends",
+   "text": "Calling to many friends, the word is just the plural form, **amici**. You say **Salvete, amici!** and **Valete, amici!** You can also ask **Quid agitis, amici?**",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Salvete, amici!**",
+      "Hello, friends!"
+     ],
+     [
+      "**Valete, amici!**",
+      "Goodbye, friends!"
+     ],
+     [
+      "**Quid agitis, amici?**",
+      "How are you, friends?"
+     ],
+     [
+      "**equi et horti**",
+      "horses and gardens"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amici",
+   "en": "friends"
+  },
+  {
+   "t": "horti",
+   "en": "gardens"
+  },
+  {
+   "t": "equi",
+   "en": "horses"
+  },
+  {
+   "t": "servi",
+   "en": "slaves"
+  },
+  {
+   "t": "domini",
+   "en": "masters"
+  },
+  {
+   "t": "salvete, amici",
+   "en": "hello, friends"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which ending shows more than one for -us nouns?",
+   "opts": [
+    "-i",
+    "-ae",
+    "-us",
+    "-a"
+   ],
+   "a": 0,
+   "why": "Second declension -us nouns have the plural ending -i."
+  },
+  {
+   "type": "match",
+   "q": "Match each plural to its English meaning.",
+   "pairs": [
+    [
+     "amici",
+     "friends"
+    ],
+    [
+     "horti",
+     "gardens"
+    ],
+    [
+     "equi",
+     "horses"
+    ],
+    [
+     "servi",
+     "slaves"
+    ],
+    [
+     "domini",
+     "masters"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **equus** in Latin.",
+   "a": [
+    "equi"
+   ],
+   "why": "Equus becomes equi."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **hortus** in Latin.",
+   "a": [
+    "horti"
+   ],
+   "why": "Hortus becomes horti."
+  },
+  {
+   "type": "sort",
+   "q": "Is the noun singular or plural?",
+   "groups": [
+    "One",
+    "More than one"
+   ],
+   "items": [
+    [
+     "amicus",
+     0
+    ],
+    [
+     "equus",
+     0
+    ],
+    [
+     "hortus",
+     0
+    ],
+    [
+     "amici",
+     1
+    ],
+    [
+     "equi",
+     1
+    ],
+    [
+     "horti",
+     1
+    ]
+   ],
+   "why": "-us is one thing. -i is many things."
+  },
+  {
+   "type": "order",
+   "q": "Build the greeting: *Hello, friends!*",
+   "words": [
+    "Salvete",
+    "amici"
+   ],
+   "why": "Salvete, amici! Both words are plural.",
+   "alt": [
+    [
+     "amici",
+     "Salvete"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Which plural ending does each noun use: -ae or -i?",
+   "groups": [
+    "-ae",
+    "-i"
+   ],
+   "items": [
+    [
+     "puellae",
+     0
+    ],
+    [
+     "villae",
+     0
+    ],
+    [
+     "amici",
+     1
+    ],
+    [
+     "equi",
+     1
+    ]
+   ],
+   "why": "First declension nouns end in -ae. Second declension -us nouns end in -i."
+  },
+  {
+   "type": "read",
+   "passage": "**Marcus:** Salvete, amici! Quid agitis?\n**Amici:** Optime, gratias!\n**Marcus:** Valete, amici!\n(Marcus is a boy. amici = friends)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is Marcus talking to?",
+     "opts": [
+      "Several friends",
+      "One friend",
+      "A horse",
+      "His family"
+     ],
+     "a": 0,
+     "why": "Salvete and amici are both plural."
+    },
+    {
+     "type": "choice",
+     "q": "How do the friends say they are?",
+     "opts": [
+      "Very well",
+      "Badly",
+      "Just well",
+      "They do not answer"
+     ],
+     "a": 0,
+     "why": "They answer Optime, which means very well."
+    }
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *friends and horses*",
+   "words": [
+    "amici",
+    "et",
+    "equi"
+   ],
+   "alt": [
+    [
+     "equi",
+     "et",
+     "amici"
+    ]
+   ],
+   "why": "Amici et equi."
+  },
+  {
+   "type": "choice",
+   "q": "Which is the right goodbye to several friends?",
+   "opts": [
+    "Valete, amici!",
+    "Vale, amici!",
+    "Valete, amicus!",
+    "Vale, amicus!"
+   ],
+   "a": 0,
+   "why": "Plural friends need valete and amici."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the plural of **puella**.",
+   "a": [
+    "puellae"
+   ],
+   "why": "Puella becomes puellae."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **sun**.",
+   "a": [
+    "sol"
+   ],
+   "why": "Sol is the sun, as in solar."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin greeting to several friends. Ask how they are and say goodbye.",
+   "model": "Salvete, amici! Quid agitis? Valete!",
+   "checks": [
+    "I wrote salvete and amici",
+    "I asked Quid agitis?",
+    "I wrote valete",
+    "I used -i for the plural friends"
+   ]
+  }
+ ],
+ "recap": "second declension plural: -us becomes -i, so amicus becomes amici"
+}

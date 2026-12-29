@@ -1,0 +1,377 @@
+{
+ "id": "latin-a2-08",
+ "title": "Commands to one person",
+ "icon": "📣",
+ "goal": "read and write commands for one person",
+ "intro": "Poppy says: want someone to do something? Say it in Latin. Veni! Come here!",
+ "teach": [
+  {
+   "heading": "The command",
+   "text": "A command (imperative) for **one person** is the bare verb. Each family has its own ending.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ambulas** to **ambula!**",
+      "Walk!"
+     ],
+     [
+      "**vides** to **vide!**",
+      "See! Look!"
+     ],
+     [
+      "**curris** to **curre!**",
+      "Run!"
+     ],
+     [
+      "**audis** to **audi!**",
+      "Listen!"
+     ],
+     [
+      "**venis** to **veni!**",
+      "Come!"
+     ],
+     [
+      "**legis** to **lege!**",
+      "Read!"
+     ]
+    ]
+   },
+   "tip": "First: -a. Second and third: -e. Fourth: -i."
+  },
+  {
+   "heading": "More commands",
+   "text": "Use a command with names and objects.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Specta!**",
+      "Look! Watch!"
+     ],
+     [
+      "**Porta!**",
+      "Carry!"
+     ],
+     [
+      "**Scribe!**",
+      "Write!"
+     ],
+     [
+      "**Dormi!**",
+      "Sleep!"
+     ],
+     [
+      "**Marcus, veni!**",
+      "Marcus, come!"
+     ],
+     [
+      "**Specta equum!**",
+      "Look at the horse!"
+     ],
+     [
+      "**Veni ad villam!**",
+      "Come to the villa!"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Beware of the dog",
+   "text": "**Cave** means beware. A famous Roman mosaic says **Cave canem**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Cave canem!**",
+      "Beware of the dog!"
+     ],
+     [
+      "**Lege librum!**",
+      "Read the book!"
+     ],
+     [
+      "**Audi puellam!**",
+      "Listen to the girl!"
+     ],
+     [
+      "**Curre ad portam!**",
+      "Run to the door!"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "veni",
+   "en": "come!"
+  },
+  {
+   "t": "audi",
+   "en": "listen!"
+  },
+  {
+   "t": "specta",
+   "en": "look! watch!"
+  },
+  {
+   "t": "ambula",
+   "en": "walk!"
+  },
+  {
+   "t": "curre",
+   "en": "run!"
+  },
+  {
+   "t": "lege",
+   "en": "read!"
+  },
+  {
+   "t": "vide",
+   "en": "see!"
+  },
+  {
+   "t": "scribe",
+   "en": "write!"
+  },
+  {
+   "t": "dormi",
+   "en": "sleep!"
+  },
+  {
+   "t": "porta",
+   "en": "carry!"
+  },
+  {
+   "t": "cave",
+   "en": "beware!"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each command to its meaning.",
+   "pairs": [
+    [
+     "Veni!",
+     "Come!"
+    ],
+    [
+     "Audi!",
+     "Listen!"
+    ],
+    [
+     "Specta!",
+     "Look!"
+    ],
+    [
+     "Ambula!",
+     "Walk!"
+    ],
+    [
+     "Curre!",
+     "Run!"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Read!* (to one person)",
+   "a": [
+    "lege"
+   ],
+   "why": "Lege means read."
+  },
+  {
+   "type": "type",
+   "q": "Write the command: *Write!* (to one person)",
+   "a": [
+    "scribe"
+   ],
+   "why": "Scribe means write."
+  },
+  {
+   "type": "type",
+   "q": "Turn **vides** into a command for one person.",
+   "a": [
+    "vide"
+   ],
+   "why": "Vides becomes vide."
+  },
+  {
+   "type": "type",
+   "q": "Turn **curris** into a command for one person.",
+   "a": [
+    "curre"
+   ],
+   "why": "Curris becomes curre."
+  },
+  {
+   "type": "sort",
+   "q": "What does the command end in?",
+   "groups": [
+    "-a",
+    "-e",
+    "-i"
+   ],
+   "items": [
+    [
+     "ambula",
+     0
+    ],
+    [
+     "vide",
+     1
+    ],
+    [
+     "curre",
+     1
+    ],
+    [
+     "audi",
+     2
+    ],
+    [
+     "specta",
+     0
+    ],
+    [
+     "lege",
+     1
+    ],
+    [
+     "veni",
+     2
+    ],
+    [
+     "porta",
+     0
+    ]
+   ],
+   "why": "First conjugation ends in -a, second and third in -e, fourth in -i."
+  },
+  {
+   "type": "order",
+   "q": "Build the command: *Come to the villa!*",
+   "words": [
+    "Veni",
+    "ad",
+    "villam"
+   ],
+   "why": "Veni ad villam!",
+   "alt": [
+    [
+     "ad",
+     "villam",
+     "Veni"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the command: *Look at the horse!*",
+   "words": [
+    "Specta",
+    "equum"
+   ],
+   "why": "Specta equum!",
+   "alt": [
+    [
+     "equum",
+     "Specta"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "You tell Marcus to come. Which is right?",
+   "opts": [
+    "Marcus, veni!",
+    "Marcus, venite!",
+    "Marcus, venit!",
+    "Marcus, venio!"
+   ],
+   "a": 0,
+   "why": "One person, so the command veni."
+  },
+  {
+   "type": "choice",
+   "q": "What does **Cave canem** mean?",
+   "opts": [
+    "Beware of the dog!",
+    "Look at the dog!",
+    "The dog sleeps.",
+    "Love the dog!"
+   ],
+   "a": 0,
+   "why": "Cave means beware and canem means the dog."
+  },
+  {
+   "type": "read",
+   "passage": "Pater: Marcus, veni!\nMarcus: Quid est, pater?\nPater: Specta equum!\nMarcus: Equus magnus est!\nPater: Audi! Equus currit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does the father tell Marcus to look at?",
+     "opts": [
+      "the horse",
+      "the dog",
+      "the book",
+      "the door"
+     ],
+     "a": 0,
+     "why": "Specta equum! means Look at the horse."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word is the command meaning **Come!**?",
+     "a": [
+      "veni"
+     ],
+     "why": "Veni means come."
+    },
+    {
+     "type": "choice",
+     "q": "What does Marcus say about the horse?",
+     "opts": [
+      "It is big.",
+      "It is sad.",
+      "It is small.",
+      "It is sleeping."
+     ],
+     "a": 0,
+     "why": "Equus magnus est: the horse is big."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 7. Write **they are** in Latin.",
+   "a": [
+    "sunt"
+   ],
+   "why": "Sunt means they are."
+  },
+  {
+   "type": "write",
+   "q": "Write three Latin commands for a friend. Use Specta, Ambula, Veni, Lege or Audi.",
+   "model": "Veni! Specta! Ambula!",
+   "checks": [
+    "I used a command for one person",
+    "I ended each command with an exclamation mark",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Commands to one person: veni, audi, specta, ambula, curre, lege (also vide, scribe, dormi, cave)"
+}

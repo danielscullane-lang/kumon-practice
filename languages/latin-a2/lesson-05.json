@@ -1,0 +1,402 @@
+{
+ "id": "latin-a2-05",
+ "title": "Third conjugation: curro",
+ "icon": "🏃",
+ "goal": "read and write all six forms of curro, duco, scribo and lego",
+ "intro": "Poppy says: the third family has a little i in the middle. Curro, I run like the wind!",
+ "teach": [
+  {
+   "heading": "Six forms of curro",
+   "text": "The third conjugation has **i** before most endings, but **-unt** for they. The endings: **-o, -is, -it, -imus, -itis, -unt**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**curro**",
+      "I run"
+     ],
+     [
+      "**curris**",
+      "you run"
+     ],
+     [
+      "**currit**",
+      "he or she runs"
+     ],
+     [
+      "**currimus**",
+      "we run"
+     ],
+     [
+      "**curritis**",
+      "you all run"
+     ],
+     [
+      "**currunt**",
+      "they run"
+     ]
+    ]
+   },
+   "tip": "For they, look for **-unt**: currunt."
+  },
+  {
+   "heading": "More third conjugation verbs",
+   "text": "They use the same six endings.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**duco**",
+      "I lead"
+     ],
+     [
+      "**scribo**",
+      "I write"
+     ],
+     [
+      "**lego**",
+      "I read"
+     ],
+     [
+      "**liber, librum**",
+      "book, the book (object)"
+     ],
+     [
+      "**ducit**",
+      "he or she leads"
+     ],
+     [
+      "**scribunt**",
+      "they write"
+     ],
+     [
+      "**legimus**",
+      "we read"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Third conjugation verbs can have an object or not.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Marcus librum legit.**",
+      "Marcus reads the book."
+     ],
+     [
+      "**Puella scribit.**",
+      "The girl writes."
+     ],
+     [
+      "**Servus equum ducit.**",
+      "The slave leads the horse."
+     ],
+     [
+      "**Pueri ad villam currunt.**",
+      "The boys run to the villa."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "curro",
+   "en": "I run"
+  },
+  {
+   "t": "curris",
+   "en": "you run"
+  },
+  {
+   "t": "currit",
+   "en": "he or she runs"
+  },
+  {
+   "t": "currunt",
+   "en": "they run"
+  },
+  {
+   "t": "duco",
+   "en": "I lead"
+  },
+  {
+   "t": "ducit",
+   "en": "he or she leads"
+  },
+  {
+   "t": "scribo",
+   "en": "I write"
+  },
+  {
+   "t": "scribit",
+   "en": "he or she writes"
+  },
+  {
+   "t": "lego",
+   "en": "I read"
+  },
+  {
+   "t": "legit",
+   "en": "he or she reads"
+  },
+  {
+   "t": "liber",
+   "en": "book"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each form of scribo to its meaning.",
+   "pairs": [
+    [
+     "scribo",
+     "I write"
+    ],
+    [
+     "scribis",
+     "you write"
+    ],
+    [
+     "scribit",
+     "he or she writes"
+    ],
+    [
+     "scribimus",
+     "we write"
+    ],
+    [
+     "scribunt",
+     "they write"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *she reads*.",
+   "a": [
+    "legit"
+   ],
+   "why": "Legit. The ending -t means he or she."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *they run*.",
+   "a": [
+    "currunt"
+   ],
+   "why": "Currunt. The third conjugation they-ending is -unt."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we lead*.",
+   "a": [
+    "ducimus",
+    "nos ducimus"
+   ],
+   "why": "Ducimus. The ending is -imus."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Vos librum ___.* (lego)",
+   "a": [
+    "legitis"
+   ],
+   "why": "Vos means you all, so -itis: legitis."
+  },
+  {
+   "type": "sort",
+   "q": "Which family does the verb belong to?",
+   "groups": [
+    "-ant",
+    "-ent",
+    "-unt"
+   ],
+   "items": [
+    [
+     "portant",
+     0
+    ],
+    [
+     "vident",
+     1
+    ],
+    [
+     "currunt",
+     2
+    ],
+    [
+     "laudant",
+     0
+    ],
+    [
+     "timent",
+     1
+    ],
+    [
+     "scribunt",
+     2
+    ],
+    [
+     "legunt",
+     2
+    ],
+    [
+     "habent",
+     1
+    ]
+   ],
+   "why": "-ant is first conjugation, -ent is second, -unt is third."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus reads the book.*",
+   "words": [
+    "Marcus",
+    "librum",
+    "legit"
+   ],
+   "why": "Marcus librum legit.",
+   "alt": [
+    [
+     "Marcus",
+     "legit",
+     "librum"
+    ],
+    [
+     "librum",
+     "Marcus",
+     "legit"
+    ],
+    [
+     "librum",
+     "legit",
+     "Marcus"
+    ],
+    [
+     "legit",
+     "Marcus",
+     "librum"
+    ],
+    [
+     "legit",
+     "librum",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boys run.*",
+   "words": [
+    "Pueri",
+    "currunt"
+   ],
+   "why": "Pueri currunt.",
+   "extra": [
+    "currit"
+   ],
+   "alt": [
+    [
+     "currunt",
+     "Pueri"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which form means **you (one person) run**?",
+   "opts": [
+    "curris",
+    "curritis",
+    "currit",
+    "currimus"
+   ],
+   "a": 0,
+   "why": "-is means you, one person."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus librum legit.\nIulia scribit.\nServus equum ducit.\nPueri currunt.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Marcus read?",
+     "opts": [
+      "a book",
+      "a letter",
+      "a horse",
+      "water"
+     ],
+     "a": 0,
+     "why": "Marcus librum legit."
+    },
+    {
+     "type": "choice",
+     "q": "Who leads the horse?",
+     "opts": [
+      "the slave",
+      "Iulia",
+      "Marcus",
+      "the boys"
+     ],
+     "a": 0,
+     "why": "Servus equum ducit."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin verb tells you the boys run?",
+     "a": [
+      "currunt"
+     ],
+     "why": "Pueri currunt: they run."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 4. Which means **he fears**?",
+   "opts": [
+    "timet",
+    "timent",
+    "times",
+    "timeo"
+   ],
+   "a": 0,
+   "why": "Timet means he or she fears."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 3. Write **you all love** in Latin.",
+   "a": [
+    "amatis",
+    "vos amatis"
+   ],
+   "why": "-tis means you all: amatis."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences. Use one verb ending in **-it** and one ending in **-imus**.",
+   "model": "Puella legit. Nos currimus.",
+   "checks": [
+    "One verb ends in -it",
+    "One verb ends in -imus",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Third conjugation: curro, curris, currit, currimus, curritis, currunt (also duco, scribo, lego)"
+}

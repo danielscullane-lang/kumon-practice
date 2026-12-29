@@ -1,0 +1,381 @@
+{
+ "title": "The past: I loved, you loved",
+ "icon": "⏪",
+ "goal": "read and write all six forms of the perfect tense of amo",
+ "intro": "Poppy says: yesterday I flew over the hills! To say what happened, Latin has a past tense called the perfect.",
+ "teach": [
+  {
+   "heading": "The perfect tense",
+   "text": "The present tells you what is happening now. The perfect tells you what happened. For amo, add these endings to **am-**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amavi**",
+      "I loved"
+     ],
+     [
+      "**amavisti**",
+      "you loved"
+     ],
+     [
+      "**amavit**",
+      "he or she loved"
+     ],
+     [
+      "**amavimus**",
+      "we loved"
+     ],
+     [
+      "**amavistis**",
+      "you all loved"
+     ],
+     [
+      "**amaverunt**",
+      "they loved"
+     ]
+    ]
+   },
+   "tip": "Look for -vi in the middle or end. It is the sign of the past."
+  },
+  {
+   "heading": "Other verbs",
+   "text": "The same pattern works for the other first conjugation verbs. Take off -o, then add -avi.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**ambulo, ambulavi**",
+      "I walk, I walked"
+     ],
+     [
+      "**laudo, laudavi**",
+      "I praise, I praised"
+     ],
+     [
+      "**specto, spectavi**",
+      "I watch, I watched"
+     ],
+     [
+      "**porto, portavi**",
+      "I carry, I carried"
+     ],
+     [
+      "**habito, habitavi**",
+      "I live, I lived"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Now or then?",
+   "text": "Compare the present and the perfect.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Ambulat. / Ambulavit.**",
+      "He walks. / He walked."
+     ],
+     [
+      "**Portamus. / Portavimus.**",
+      "We carry. / We carried."
+     ],
+     [
+      "**Laudant. / Laudaverunt.**",
+      "They praise. / They praised."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amavi",
+   "en": "I loved"
+  },
+  {
+   "t": "amavit",
+   "en": "he or she loved"
+  },
+  {
+   "t": "amavimus",
+   "en": "we loved"
+  },
+  {
+   "t": "amaverunt",
+   "en": "they loved"
+  },
+  {
+   "t": "ambulavi",
+   "en": "I walked"
+  },
+  {
+   "t": "laudavit",
+   "en": "he or she praised"
+  },
+  {
+   "t": "spectavi",
+   "en": "I watched"
+  },
+  {
+   "t": "portavit",
+   "en": "he or she carried"
+  },
+  {
+   "t": "habitavi",
+   "en": "I lived"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **amavit** mean?",
+   "opts": [
+    "he or she loved",
+    "he or she loves",
+    "they loved",
+    "I loved"
+   ],
+   "a": 0,
+   "why": "The ending -avit means he or she did it in the past."
+  },
+  {
+   "type": "match",
+   "q": "Match each form of amo (perfect) to its meaning.",
+   "pairs": [
+    [
+     "amavi",
+     "I loved"
+    ],
+    [
+     "amavisti",
+     "you loved"
+    ],
+    [
+     "amavit",
+     "he or she loved"
+    ],
+    [
+     "amavimus",
+     "we loved"
+    ],
+    [
+     "amaverunt",
+     "they loved"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *I walked.*",
+   "a": [
+    "ambulavi",
+    "ego ambulavi"
+   ],
+   "why": "Ambulavi: ambulo with -avi."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *We praised.*",
+   "a": [
+    "laudavimus",
+    "nos laudavimus"
+   ],
+   "why": "Laudavimus: -avimus means we in the past."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *They carried.*",
+   "a": [
+    "portaverunt"
+   ],
+   "why": "Portaverunt: -averunt means they in the past."
+  },
+  {
+   "type": "sort",
+   "q": "Is it the present or the past?",
+   "groups": [
+    "Now (present)",
+    "Then (perfect)"
+   ],
+   "items": [
+    [
+     "amo",
+     0
+    ],
+    [
+     "portavi",
+     1
+    ],
+    [
+     "spectat",
+     0
+    ],
+    [
+     "laudaverunt",
+     1
+    ],
+    [
+     "ambulamus",
+     0
+    ],
+    [
+     "habitavit",
+     1
+    ]
+   ],
+   "why": "Verbs with -vi in them are the perfect, the past."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girl walked.*",
+   "words": [
+    "Puella",
+    "ambulavit"
+   ],
+   "why": "Puella ambulavit.",
+   "extra": [
+    "ambulat"
+   ],
+   "alt": [
+    [
+     "ambulavit",
+     "Puella"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus praised the horse.*",
+   "words": [
+    "Marcus",
+    "equum",
+    "laudavit"
+   ],
+   "why": "Marcus equum laudavit.",
+   "extra": [
+    "laudat"
+   ],
+   "alt": [
+    [
+     "Marcus",
+     "laudavit",
+     "equum"
+    ],
+    [
+     "equum",
+     "Marcus",
+     "laudavit"
+    ],
+    [
+     "equum",
+     "laudavit",
+     "Marcus"
+    ],
+    [
+     "laudavit",
+     "Marcus",
+     "equum"
+    ],
+    [
+     "laudavit",
+     "equum",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus et Iulia in horto ambulaverunt.\nMarcus equum spectavit.\nIulia aquam portavit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who watched the horse?",
+     "opts": [
+      "Marcus",
+      "Iulia",
+      "the dog",
+      "the boys"
+     ],
+     "a": 0,
+     "why": "Marcus equum spectavit."
+    },
+    {
+     "type": "type",
+     "q": "Which verb in the passage means **she carried**?",
+     "a": [
+      "portavit"
+     ],
+     "why": "Iulia aquam portavit."
+    },
+    {
+     "type": "choice",
+     "q": "Where did they walk?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the gate",
+      "in Rome"
+     ],
+     "a": 0,
+     "why": "In horto ambulaverunt."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 3. Write **you all love** in Latin.",
+   "a": [
+    "amatis",
+    "vos amatis"
+   ],
+   "why": "The ending -tis means you all."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 21. Which word means **yesterday**?",
+   "opts": [
+    "heri",
+    "hodie",
+    "cras",
+    "nunc"
+   ],
+   "a": 0,
+   "why": "Heri means yesterday."
+  },
+  {
+   "type": "choice",
+   "q": "Which means **you all loved**?",
+   "opts": [
+    "amavistis",
+    "amavisti",
+    "amavimus",
+    "amatis"
+   ],
+   "a": 0,
+   "why": "The ending -vistis means you all in the past."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about things that you or a friend did. Use the perfect tense.",
+   "model": "Ambulavi. Amicus equum spectavit.",
+   "checks": [
+    "One verb ends in -avi, -avit, -avimus or -averunt",
+    "Each sentence has a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Perfect of amo: amavi, amavisti, amavit, amavimus, amavistis, amaverunt. -vi shows the past",
+ "id": "latin-a2-24"
+}

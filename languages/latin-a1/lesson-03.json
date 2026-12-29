@@ -1,0 +1,341 @@
+{
+ "id": "latin-a1-03",
+ "title": "Numeri: numbers 1 to 10",
+ "icon": "🔢",
+ "goal": "read and write the numbers 1 to 10 in Latin words and Roman numerals",
+ "intro": "The Romans counted with words and with special letters. Today you will learn both ways, from one to ten.",
+ "teach": [
+  {
+   "heading": "Numbers one to ten",
+   "text": "Here are the Latin number words with their Roman numerals. Notice that three of them look like English months: **septem**, **octo** and **decem** begin the words September, October and December.",
+   "table": {
+    "head": [
+     "Number",
+     "Latin"
+    ],
+    "rows": [
+     [
+      "1 (I)",
+      "**unus**"
+     ],
+     [
+      "2 (II)",
+      "**duo**"
+     ],
+     [
+      "3 (III)",
+      "**tres**"
+     ],
+     [
+      "4 (IV)",
+      "**quattuor**"
+     ],
+     [
+      "5 (V)",
+      "**quinque**"
+     ],
+     [
+      "6 (VI)",
+      "**sex**"
+     ],
+     [
+      "7 (VII)",
+      "**septem**"
+     ],
+     [
+      "8 (VIII)",
+      "**octo**"
+     ],
+     [
+      "9 (IX)",
+      "**novem**"
+     ],
+     [
+      "10 (X)",
+      "**decem**"
+     ]
+    ]
+   },
+   "tip": "Quattuor has two t letters. Quinque has qu twice, once at the start and once in the middle."
+  },
+  {
+   "heading": "Roman numerals",
+   "text": "The Romans wrote numbers with letters. **I** is 1, **V** is 5 and **X** is 10. A small number written before a bigger one is taken away: **IV** is 5 take away 1, which is 4. A small number after a bigger one is added: **VI** is 5 and 1, which is 6.",
+   "table": {
+    "head": [
+     "Numeral",
+     "Number"
+    ],
+    "rows": [
+     [
+      "**III**",
+      "1 + 1 + 1 = 3"
+     ],
+     [
+      "**IV**",
+      "5 - 1 = 4"
+     ],
+     [
+      "**VII**",
+      "5 + 1 + 1 = 7"
+     ],
+     [
+      "**IX**",
+      "10 - 1 = 9"
+     ]
+    ]
+   },
+   "tip": "Words from Latin numbers are all around us. A unicycle has one wheel (unus), and a decimal system counts in tens (decem)."
+  }
+ ],
+ "words": [
+  {
+   "t": "unus",
+   "en": "one"
+  },
+  {
+   "t": "duo",
+   "en": "two"
+  },
+  {
+   "t": "tres",
+   "en": "three"
+  },
+  {
+   "t": "quattuor",
+   "en": "four"
+  },
+  {
+   "t": "quinque",
+   "en": "five"
+  },
+  {
+   "t": "sex",
+   "en": "six"
+  },
+  {
+   "t": "septem",
+   "en": "seven"
+  },
+  {
+   "t": "octo",
+   "en": "eight"
+  },
+  {
+   "t": "novem",
+   "en": "nine"
+  },
+  {
+   "t": "decem",
+   "en": "ten"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which number is **septem**?",
+   "opts": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "a": 0,
+   "why": "Septem is 7, as in September."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin words to the digits.",
+   "pairs": [
+    [
+     "duo",
+     "2"
+    ],
+    [
+     "tres",
+     "3"
+    ],
+    [
+     "quinque",
+     "5"
+    ],
+    [
+     "octo",
+     "8"
+    ],
+    [
+     "decem",
+     "10"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **4** in Latin.",
+   "a": [
+    "quattuor"
+   ],
+   "why": "Quattuor, with two t letters."
+  },
+  {
+   "type": "type",
+   "q": "Write **9** in Latin.",
+   "a": [
+    "novem"
+   ],
+   "why": "Novem is 9."
+  },
+  {
+   "type": "choice",
+   "q": "What number is the Roman numeral **VII**?",
+   "opts": [
+    "7",
+    "6",
+    "4",
+    "12"
+   ],
+   "a": 0,
+   "why": "V is 5 and II is 2, so VII is 7."
+  },
+  {
+   "type": "type",
+   "q": "Write the Roman numeral for **9**.",
+   "a": [
+    "IX"
+   ],
+   "hint": "10 take away 1.",
+   "why": "IX is X (10) with I (1) taken away."
+  },
+  {
+   "type": "sort",
+   "q": "Is the number under 6, or 6 and over?",
+   "groups": [
+    "Under 6",
+    "6 or more"
+   ],
+   "items": [
+    [
+     "unus",
+     0
+    ],
+    [
+     "quattuor",
+     0
+    ],
+    [
+     "sex",
+     1
+    ],
+    [
+     "octo",
+     1
+    ],
+    [
+     "tres",
+     0
+    ],
+    [
+     "decem",
+     1
+    ]
+   ],
+   "why": "Unus, tres and quattuor are below 6. Sex, octo and decem are 6 or more."
+  },
+  {
+   "type": "order",
+   "q": "Put the numbers in order, smallest first.",
+   "words": [
+    "unus",
+    "duo",
+    "tres",
+    "quattuor"
+   ],
+   "why": "Unus 1, duo 2, tres 3, quattuor 4."
+  },
+  {
+   "type": "match",
+   "q": "Match the Roman numeral to the Latin word.",
+   "pairs": [
+    [
+     "III",
+     "tres"
+    ],
+    [
+     "V",
+     "quinque"
+    ],
+    [
+     "VI",
+     "sex"
+    ],
+    [
+     "X",
+     "decem"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English month comes from **octo**?",
+   "opts": [
+    "October",
+    "August",
+    "April",
+    "June"
+   ],
+   "a": 0,
+   "why": "October begins with octo, which means eight."
+  },
+  {
+   "type": "sort",
+   "q": "Revision: greeting or number?",
+   "groups": [
+    "Greeting",
+    "Number"
+   ],
+   "items": [
+    [
+     "salve",
+     0
+    ],
+    [
+     "vale",
+     0
+    ],
+    [
+     "duo",
+     1
+    ],
+    [
+     "novem",
+     1
+    ],
+    [
+     "salvete",
+     0
+    ]
+   ],
+   "why": "Salve, vale and salvete are greetings. Duo and novem are numbers."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **very well**.",
+   "a": [
+    "optime"
+   ],
+   "why": "Optime means very well."
+  },
+  {
+   "type": "write",
+   "q": "Write the numbers 1 to 5 in Latin, in order.",
+   "model": "unus, duo, tres, quattuor, quinque",
+   "checks": [
+    "I wrote five numbers",
+    "They are in the right order",
+    "I spelled quattuor and quinque carefully",
+    "I wrote each word in lower case"
+   ]
+  }
+ ],
+ "recap": "unus to decem, and the Roman numerals I, V and X with IV and IX"
+}

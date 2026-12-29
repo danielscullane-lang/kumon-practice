@@ -1,0 +1,483 @@
+{
+ "title": "Yesterday I walked",
+ "icon": "📅",
+ "goal": "write sentences about yesterday using the perfect tense",
+ "intro": "Poppy says: now we put heri and the past tense together. Let us tell what happened yesterday!",
+ "teach": [
+  {
+   "heading": "Heri and the perfect",
+   "text": "Use **heri** with a perfect verb to say what happened yesterday.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Heri ambulavi.**",
+      "Yesterday I walked."
+     ],
+     [
+      "**Heri puella canem laudavit.**",
+      "Yesterday the girl praised the dog."
+     ],
+     [
+      "**Heri pueri equos spectaverunt.**",
+      "Yesterday the boys watched the horses."
+     ],
+     [
+      "**Heri aquam portavimus.**",
+      "Yesterday we carried water."
+     ]
+    ]
+   },
+   "tip": "-it means one doer. -erunt means many doers."
+  },
+  {
+   "heading": "One doer or many?",
+   "text": "Check the ending to see who did it.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Marcus aquam portavit.**",
+      "Marcus carried water."
+     ],
+     [
+      "**Marcus et Iulia aquam portaverunt.**",
+      "Marcus and Iulia carried water."
+     ],
+     [
+      "**Amici ambulaverunt.**",
+      "The friends walked."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Asking about yesterday",
+   "text": "You can ask a question with quid (what) and ubi (where).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quid heri portavisti?**",
+      "What did you carry yesterday?"
+     ],
+     [
+      "**Heri aquam portavi.**",
+      "Yesterday I carried water."
+     ],
+     [
+      "**Ubi heri ambulavisti?**",
+      "Where did you walk yesterday?"
+     ],
+     [
+      "**In horto ambulavi.**",
+      "I walked in the garden."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "heri",
+   "en": "yesterday"
+  },
+  {
+   "t": "ambulavi",
+   "en": "I walked"
+  },
+  {
+   "t": "laudavit",
+   "en": "he or she praised"
+  },
+  {
+   "t": "spectaverunt",
+   "en": "they watched"
+  },
+  {
+   "t": "portavimus",
+   "en": "we carried"
+  },
+  {
+   "t": "habitavi",
+   "en": "I lived"
+  },
+  {
+   "t": "Quid heri portavisti?",
+   "en": "What did you carry yesterday?"
+  },
+  {
+   "t": "Ubi?",
+   "en": "Where?"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Heri puella canem laudavit** mean?",
+   "opts": [
+    "Yesterday the girl praised the dog.",
+    "Yesterday the girls praised the dog.",
+    "Today the girl praises the dog.",
+    "Yesterday we praised the dog."
+   ],
+   "a": 0,
+   "why": "Laudavit is one doer in the past."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin sentence to its English.",
+   "pairs": [
+    [
+     "Heri ambulavi.",
+     "Yesterday I walked."
+    ],
+    [
+     "Heri aquam portavimus.",
+     "Yesterday we carried water."
+    ],
+    [
+     "Heri equos spectaverunt.",
+     "Yesterday they watched the horses."
+    ],
+    [
+     "Heri puellam laudavit.",
+     "Yesterday he or she praised the girl."
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Heri Marcus canem ___.* (praised)",
+   "a": [
+    "laudavit"
+   ],
+   "why": "Laudavit: he praised."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Heri pueri aquam ___.* (carried)",
+   "a": [
+    "portaverunt"
+   ],
+   "why": "Many boys, so -erunt."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *Yesterday we walked.*",
+   "a": [
+    "heri ambulavimus",
+    "ambulavimus heri",
+    "heri nos ambulavimus",
+    "nos heri ambulavimus"
+   ],
+   "why": "Ambulavimus means we walked."
+  },
+  {
+   "type": "sort",
+   "q": "Is it one doer, or many doers?",
+   "groups": [
+    "One (-it)",
+    "Many (-erunt)"
+   ],
+   "items": [
+    [
+     "portavit",
+     0
+    ],
+    [
+     "spectaverunt",
+     1
+    ],
+    [
+     "laudavit",
+     0
+    ],
+    [
+     "ambulaverunt",
+     1
+    ],
+    [
+     "amavit",
+     0
+    ],
+    [
+     "habitaverunt",
+     1
+    ]
+   ],
+   "why": "-it is one doer. -erunt is many doers."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Yesterday Iulia watched the dog.*",
+   "words": [
+    "Heri",
+    "Iulia",
+    "canem",
+    "spectavit"
+   ],
+   "why": "Heri Iulia canem spectavit.",
+   "alt": [
+    [
+     "Heri",
+     "Iulia",
+     "spectavit",
+     "canem"
+    ],
+    [
+     "Heri",
+     "canem",
+     "Iulia",
+     "spectavit"
+    ],
+    [
+     "Heri",
+     "canem",
+     "spectavit",
+     "Iulia"
+    ],
+    [
+     "Heri",
+     "spectavit",
+     "Iulia",
+     "canem"
+    ],
+    [
+     "Heri",
+     "spectavit",
+     "canem",
+     "Iulia"
+    ],
+    [
+     "Iulia",
+     "Heri",
+     "canem",
+     "spectavit"
+    ],
+    [
+     "Iulia",
+     "Heri",
+     "spectavit",
+     "canem"
+    ],
+    [
+     "Iulia",
+     "canem",
+     "Heri",
+     "spectavit"
+    ],
+    [
+     "Iulia",
+     "canem",
+     "spectavit",
+     "Heri"
+    ],
+    [
+     "Iulia",
+     "spectavit",
+     "Heri",
+     "canem"
+    ],
+    [
+     "Iulia",
+     "spectavit",
+     "canem",
+     "Heri"
+    ],
+    [
+     "canem",
+     "Heri",
+     "Iulia",
+     "spectavit"
+    ],
+    [
+     "canem",
+     "Heri",
+     "spectavit",
+     "Iulia"
+    ],
+    [
+     "canem",
+     "Iulia",
+     "Heri",
+     "spectavit"
+    ],
+    [
+     "canem",
+     "Iulia",
+     "spectavit",
+     "Heri"
+    ],
+    [
+     "canem",
+     "spectavit",
+     "Heri",
+     "Iulia"
+    ],
+    [
+     "canem",
+     "spectavit",
+     "Iulia",
+     "Heri"
+    ],
+    [
+     "spectavit",
+     "Heri",
+     "Iulia",
+     "canem"
+    ],
+    [
+     "spectavit",
+     "Heri",
+     "canem",
+     "Iulia"
+    ],
+    [
+     "spectavit",
+     "Iulia",
+     "Heri",
+     "canem"
+    ],
+    [
+     "spectavit",
+     "Iulia",
+     "canem",
+     "Heri"
+    ],
+    [
+     "spectavit",
+     "canem",
+     "Heri",
+     "Iulia"
+    ],
+    [
+     "spectavit",
+     "canem",
+     "Iulia",
+     "Heri"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boys praised the slave.*",
+   "words": [
+    "Pueri",
+    "servum",
+    "laudaverunt"
+   ],
+   "why": "Pueri servum laudaverunt.",
+   "alt": [
+    [
+     "Pueri",
+     "laudaverunt",
+     "servum"
+    ],
+    [
+     "servum",
+     "Pueri",
+     "laudaverunt"
+    ],
+    [
+     "servum",
+     "laudaverunt",
+     "Pueri"
+    ],
+    [
+     "laudaverunt",
+     "Pueri",
+     "servum"
+    ],
+    [
+     "laudaverunt",
+     "servum",
+     "Pueri"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Heri Marcus et Iulia in villa ambulaverunt.\nMarcus aquam portavit.\nIulia equum spectavit.\nHodie in horto sunt.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What did Marcus carry?",
+     "opts": [
+      "water",
+      "a horse",
+      "a dog",
+      "bread"
+     ],
+     "a": 0,
+     "why": "Marcus aquam portavit."
+    },
+    {
+     "type": "choice",
+     "q": "What did Iulia watch?",
+     "opts": [
+      "the horse",
+      "the water",
+      "the dog",
+      "the boys"
+     ],
+     "a": 0,
+     "why": "Iulia equum spectavit."
+    },
+    {
+     "type": "choice",
+     "q": "Where are they today?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the gate",
+      "in Rome"
+     ],
+     "a": 0,
+     "why": "Hodie in horto sunt."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 24. Write **he or she loved** in Latin.",
+   "a": [
+    "amavit"
+   ],
+   "why": "Amavit is he or she loved."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 22. **Heri sedecim equos spectavi.** How many horses?",
+   "opts": [
+    "16",
+    "12",
+    "15",
+    "20"
+   ],
+   "a": 0,
+   "why": "Sedecim is sixteen."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about yesterday. Start each with heri.",
+   "model": "Heri ambulavi. Heri amicum laudavi.",
+   "checks": [
+    "Each sentence starts with heri",
+    "Each sentence has a perfect verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Heri plus the perfect tells what happened yesterday. -it is one doer, -erunt is many",
+ "id": "latin-a2-25"
+}

@@ -1,0 +1,391 @@
+{
+ "title": "Giving: to or for someone",
+ "icon": "🎁",
+ "goal": "say who gets something, such as I give a gift to the girl",
+ "intro": "Poppy says: gifts are lovely, and Latin has a special ending for the one who gets the gift!",
+ "teach": [
+  {
+   "heading": "The one who receives",
+   "text": "To say **to** or **for** someone, girl-type words end in **-ae** and slave-type words end in **-o**. This is called the dative.",
+   "table": {
+    "head": [
+     "Doer",
+     "To or for",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "**puellae**",
+      "to the girl"
+     ],
+     [
+      "**servus**",
+      "**servo**",
+      "to the slave"
+     ],
+     [
+      "**puer**",
+      "**puero**",
+      "to the boy"
+     ],
+     [
+      "**amicus**",
+      "**amico**",
+      "to the friend"
+     ],
+     [
+      "**equus**",
+      "**equo**",
+      "to the horse"
+     ],
+     [
+      "**dominus**",
+      "**domino**",
+      "to the master"
+     ],
+     [
+      "**Marcus**",
+      "**Marco**",
+      "to Marcus"
+     ],
+     [
+      "**Iulia**",
+      "**Iuliae**",
+      "to Iulia"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "The verb do",
+   "text": "The verb **do** means I give. It has the usual first conjugation endings: do, das, dat, damus, datis, dant. **Donum** is a gift and **librum** is a book (as an object).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puellae donum do.**",
+      "I give a gift to the girl."
+     ],
+     [
+      "**Puero librum do.**",
+      "I give a book to the boy."
+     ],
+     [
+      "**Servo aquam das.**",
+      "You give water to the slave."
+     ],
+     [
+      "**Marcus Iuliae donum dat.**",
+      "Marcus gives Iulia a gift."
+     ]
+    ]
+   },
+   "tip": "Two jobs: the one who gets the thing is the to-word. The thing given is the object."
+  },
+  {
+   "heading": "Look at the ending",
+   "text": "Dative and genitive look the same for girl-type words (puellae). Slave-type words are different: servo is to the slave, servi is of the slave.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**servo**",
+      "to the slave"
+     ],
+     [
+      "**servi**",
+      "of the slave"
+     ],
+     [
+      "**puero**",
+      "to the boy"
+     ],
+     [
+      "**pueri**",
+      "of the boy"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "do",
+   "en": "I give"
+  },
+  {
+   "t": "dat",
+   "en": "he or she gives"
+  },
+  {
+   "t": "donum",
+   "en": "gift"
+  },
+  {
+   "t": "librum",
+   "en": "book (object)"
+  },
+  {
+   "t": "puellae",
+   "en": "to the girl"
+  },
+  {
+   "t": "puero",
+   "en": "to the boy"
+  },
+  {
+   "t": "servo",
+   "en": "to the slave"
+  },
+  {
+   "t": "amico",
+   "en": "to the friend"
+  },
+  {
+   "t": "Marco",
+   "en": "to Marcus"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Puero librum do** mean?",
+   "opts": [
+    "I give a book to the boy.",
+    "The boy gives me a book.",
+    "I see the boy's book.",
+    "The boy has a book."
+   ],
+   "a": 0,
+   "why": "Puero is the receiver and do means I give."
+  },
+  {
+   "type": "match",
+   "q": "Match each word to its to-form.",
+   "pairs": [
+    [
+     "servus",
+     "servo"
+    ],
+    [
+     "puer",
+     "puero"
+    ],
+    [
+     "amicus",
+     "amico"
+    ],
+    [
+     "equus",
+     "equo"
+    ],
+    [
+     "dominus",
+     "domino"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **to the friend** in Latin.",
+   "a": [
+    "amico"
+   ],
+   "why": "Amicus becomes amico."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Servo aquam ___.* (I give)",
+   "a": [
+    "do"
+   ],
+   "why": "Do means I give."
+  },
+  {
+   "type": "sort",
+   "q": "Is it the one who receives, or the thing given?",
+   "groups": [
+    "Receiver (to)",
+    "Thing given (object)"
+   ],
+   "items": [
+    [
+     "puero",
+     0
+    ],
+    [
+     "librum",
+     1
+    ],
+    [
+     "servo",
+     0
+    ],
+    [
+     "donum",
+     1
+    ],
+    [
+     "amico",
+     0
+    ],
+    [
+     "aquam",
+     1
+    ]
+   ],
+   "why": "The to-word is the receiver. The object is the thing given."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I give a gift to the girl.*",
+   "words": [
+    "Puellae",
+    "donum",
+    "do"
+   ],
+   "why": "Puellae donum do.",
+   "alt": [
+    [
+     "Puellae",
+     "do",
+     "donum"
+    ],
+    [
+     "donum",
+     "Puellae",
+     "do"
+    ],
+    [
+     "donum",
+     "do",
+     "Puellae"
+    ],
+    [
+     "do",
+     "Puellae",
+     "donum"
+    ],
+    [
+     "do",
+     "donum",
+     "Puellae"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *You give a book to the friend.*",
+   "words": [
+    "Amico",
+    "librum",
+    "das"
+   ],
+   "why": "Amico librum das.",
+   "alt": [
+    [
+     "Amico",
+     "das",
+     "librum"
+    ],
+    [
+     "librum",
+     "Amico",
+     "das"
+    ],
+    [
+     "librum",
+     "das",
+     "Amico"
+    ],
+    [
+     "das",
+     "Amico",
+     "librum"
+    ],
+    [
+     "das",
+     "librum",
+     "Amico"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Iulia puellae donum dat.\nMarcus puero librum dat.\nServus equo aquam dat.\n(donum = gift, librum = book)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who gets a book?",
+     "opts": [
+      "the boy",
+      "the girl",
+      "the horse",
+      "the slave"
+     ],
+     "a": 0,
+     "why": "Marcus puero librum dat."
+    },
+    {
+     "type": "choice",
+     "q": "What does the horse get?",
+     "opts": [
+      "water",
+      "a gift",
+      "a book",
+      "a villa"
+     ],
+     "a": 0,
+     "why": "Servus equo aquam dat."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **slave** here (the one who gives water)?",
+     "a": [
+      "servus"
+     ],
+     "why": "Servus equo aquam dat: the slave gives the horse water."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 11. Write **of the boy** in Latin.",
+   "a": [
+    "pueri"
+   ],
+   "why": "Pueri means of the boy."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 12. Which means **of the slaves**?",
+   "opts": [
+    "servorum",
+    "servo",
+    "servi",
+    "servos"
+   ],
+   "a": 0,
+   "why": "Servorum is the many-owners form."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about giving something to a boy and to a girl.",
+   "model": "Puellae donum do. Puero librum do.",
+   "checks": [
+    "I used puellae or puero (or similar) for the receiver",
+    "I used do or dat",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "To or for: puellae, servo, puero, amico. Puellae donum do means I give a gift to the girl",
+ "id": "latin-a2-13"
+}

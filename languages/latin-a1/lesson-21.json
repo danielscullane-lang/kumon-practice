@@ -1,0 +1,316 @@
+{
+ "title": "Verbs 1: I and you",
+ "icon": "🏃",
+ "goal": "read and write six Latin verbs in the I and you forms",
+ "intro": "Hoo-hoo! Verbs are doing words. Today you will learn six Latin verbs and how to say what you do and what a friend does.",
+ "teach": [
+  {
+   "heading": "Six doing words",
+   "text": "These verbs all belong to the same family. To say **I**, the verb ends in **-o**. Latin does not need a separate word for I, because the ending tells you.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo**",
+      "I love, I like"
+     ],
+     [
+      "**ambulo**",
+      "I walk"
+     ],
+     [
+      "**laudo**",
+      "I praise"
+     ],
+     [
+      "**specto**",
+      "I watch, I look at"
+     ],
+     [
+      "**porto**",
+      "I carry"
+     ],
+     [
+      "**habito**",
+      "I live (in a place)"
+     ]
+    ]
+   },
+   "tip": "Poppy says: look at the end of the word. -o means I."
+  },
+  {
+   "heading": "You",
+   "text": "To say **you** (one person), change the **-o** to **-as**. The word **ego** means I and **tu** means you. You can add them, but you do not have to.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo**",
+      "I love"
+     ],
+     [
+      "**amas**",
+      "you love"
+     ],
+     [
+      "**ambulo**",
+      "I walk"
+     ],
+     [
+      "**ambulas**",
+      "you walk"
+     ],
+     [
+      "**Ego specto.**",
+      "I watch."
+     ],
+     [
+      "**Tu portas.**",
+      "You carry."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "Many English words grow from these Latin verbs. **Specto** gives us spectator, someone who watches. **Porto** gives portable, which means able to be carried. **Habito** gives habitat, the place where an animal lives. **Amo** gives amateur, someone who does a thing for love."
+  }
+ ],
+ "words": [
+  {
+   "t": "amo",
+   "en": "I love, I like"
+  },
+  {
+   "t": "amas",
+   "en": "you love"
+  },
+  {
+   "t": "ambulo",
+   "en": "I walk"
+  },
+  {
+   "t": "laudo",
+   "en": "I praise"
+  },
+  {
+   "t": "specto",
+   "en": "I watch"
+  },
+  {
+   "t": "porto",
+   "en": "I carry"
+  },
+  {
+   "t": "habito",
+   "en": "I live"
+  },
+  {
+   "t": "ego",
+   "en": "I"
+  },
+  {
+   "t": "tu",
+   "en": "you"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **ambulo** mean?",
+   "opts": [
+    "I walk",
+    "I carry",
+    "I praise",
+    "I live"
+   ],
+   "a": 0,
+   "why": "Ambulo means I walk."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin verb to its English meaning.",
+   "pairs": [
+    [
+     "amo",
+     "I love"
+    ],
+    [
+     "laudo",
+     "I praise"
+    ],
+    [
+     "specto",
+     "I watch"
+    ],
+    [
+     "porto",
+     "I carry"
+    ],
+    [
+     "habito",
+     "I live"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which word means **you carry**?",
+   "opts": [
+    "portas",
+    "porto",
+    "spectas",
+    "habitas"
+   ],
+   "a": 0,
+   "why": "Portas ends in -as, so it means you carry."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *I walk.*",
+   "a": [
+    "ambulo",
+    "ego ambulo"
+   ],
+   "why": "Ambulo. The ending -o means I."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *You praise.*",
+   "a": [
+    "laudas",
+    "tu laudas"
+   ],
+   "why": "Laudas. The ending -as means you."
+  },
+  {
+   "type": "sort",
+   "q": "Does the verb mean I or you?",
+   "groups": [
+    "I (ending -o)",
+    "You (ending -as)"
+   ],
+   "items": [
+    [
+     "amo",
+     0
+    ],
+    [
+     "spectas",
+     1
+    ],
+    [
+     "habito",
+     0
+    ],
+    [
+     "laudas",
+     1
+    ],
+    [
+     "ambulo",
+     0
+    ],
+    [
+     "portas",
+     1
+    ]
+   ],
+   "why": "Verbs ending in -o mean I. Verbs ending in -as mean you."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *You walk.*",
+   "words": [
+    "Tu",
+    "ambulas"
+   ],
+   "extra": [
+    "ambulo"
+   ],
+   "alt": [
+    [
+     "ambulas",
+     "Tu"
+    ]
+   ],
+   "why": "Tu ambulas."
+  },
+  {
+   "type": "read",
+   "passage": "Salve! Marcus sum. Puer sum.\nEgo ambulo. Ego specto.\nTu ambulas. Vale!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is Marcus?",
+     "opts": [
+      "a boy",
+      "a girl",
+      "a dog",
+      "a horse"
+     ],
+     "a": 0,
+     "why": "Puer sum means I am a boy."
+    },
+    {
+     "type": "choice",
+     "q": "Which verb means **I watch**?",
+     "opts": [
+      "specto",
+      "ambulo",
+      "porto",
+      "laudo"
+     ],
+     "a": 0,
+     "why": "Ego specto means I watch."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 3. Write **3** in Latin.",
+   "a": [
+    "tres"
+   ],
+   "why": "Tres is three."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___.* (you love)",
+   "a": [
+    "amas"
+   ],
+   "why": "Tu amas. The ending -as means you."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **habito**?",
+   "opts": [
+    "habitat",
+    "hobby",
+    "happy",
+    "harbour"
+   ],
+   "a": 0,
+   "why": "Habitat is the place where an animal lives."
+  },
+  {
+   "type": "write",
+   "q": "Write three short sentences in Latin about what you do. Use ego and verbs ending in -o.",
+   "model": "Ego ambulo. Ego specto. Habito.",
+   "checks": [
+    "I used at least two verbs ending in -o",
+    "I could use ego or leave it out",
+    "I used the verbs from this lesson"
+   ]
+  }
+ ],
+ "recap": "Verbs ending in -o mean I and verbs ending in -as mean you: amo, amas, ambulo, laudo, specto, porto, habito",
+ "id": "latin-a1-21"
+}

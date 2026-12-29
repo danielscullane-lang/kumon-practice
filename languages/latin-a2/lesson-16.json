@@ -1,0 +1,378 @@
+{
+ "title": "Father, mother, dog and night",
+ "icon": "🌙",
+ "goal": "read and write pater, mater, canis and nox with their owner forms",
+ "intro": "Poppy says: more third declension nouns! Father, mother, dog and night, and one of them is a little tricky.",
+ "teach": [
+  {
+   "heading": "Four more nouns",
+   "text": "They also use **-is** for the owner form (genitive).",
+   "table": {
+    "head": [
+     "Doer",
+     "Owner (of the ...)",
+     "English"
+    ],
+    "rows": [
+     [
+      "**pater**",
+      "**patris**",
+      "father"
+     ],
+     [
+      "**mater**",
+      "**matris**",
+      "mother"
+     ],
+     [
+      "**canis**",
+      "**canis**",
+      "dog"
+     ],
+     [
+      "**nox**",
+      "**noctis**",
+      "night"
+     ]
+    ]
+   },
+   "tip": "Canis is the tricky one: the owner form is also canis."
+  },
+  {
+   "heading": "Phrases",
+   "text": "The owner goes after the thing owned.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**villa patris**",
+      "the father's villa"
+     ],
+     [
+      "**donum matris**",
+      "the mother's gift"
+     ],
+     [
+      "**canis patris**",
+      "the father's dog"
+     ],
+     [
+      "**filia matris**",
+      "the mother's daughter"
+     ],
+     [
+      "**dominus canis**",
+      "the dog's master"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Notice where the meaning comes from.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Pater in villa est.**",
+      "The father is in the villa."
+     ],
+     [
+      "**Mater in horto ambulat.**",
+      "The mother walks in the garden."
+     ],
+     [
+      "**Canis patris dormit.**",
+      "The father's dog sleeps."
+     ],
+     [
+      "**Nox est.**",
+      "It is night."
+     ]
+    ]
+   },
+   "tip": "Stem of nox: **noct-**. So the owner form is noctis."
+  }
+ ],
+ "words": [
+  {
+   "t": "pater",
+   "en": "father"
+  },
+  {
+   "t": "patris",
+   "en": "of the father"
+  },
+  {
+   "t": "mater",
+   "en": "mother"
+  },
+  {
+   "t": "matris",
+   "en": "of the mother"
+  },
+  {
+   "t": "canis",
+   "en": "dog"
+  },
+  {
+   "t": "canis (owner form)",
+   "en": "of the dog"
+  },
+  {
+   "t": "nox",
+   "en": "night"
+  },
+  {
+   "t": "noctis",
+   "en": "of the night"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **matris** mean?",
+   "opts": [
+    "of the mother",
+    "the mother",
+    "mothers",
+    "the mother loves"
+   ],
+   "a": 0,
+   "why": "Matris is the owner form of mater."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its meaning.",
+   "pairs": [
+    [
+     "pater",
+     "father"
+    ],
+    [
+     "patris",
+     "of the father"
+    ],
+    [
+     "mater",
+     "mother"
+    ],
+    [
+     "nox",
+     "night"
+    ],
+    [
+     "canis",
+     "dog"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **of the father** in Latin.",
+   "a": [
+    "patris"
+   ],
+   "why": "Pater has the owner form patris."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Villa ___ magna est.* (of the mother)",
+   "a": [
+    "matris"
+   ],
+   "why": "Matris means of the mother."
+  },
+  {
+   "type": "sort",
+   "q": "Is it the word on its own, or the owner form?",
+   "groups": [
+    "On its own",
+    "Owner form (of the ...)"
+   ],
+   "items": [
+    [
+     "pater",
+     0
+    ],
+    [
+     "matris",
+     1
+    ],
+    [
+     "nox",
+     0
+    ],
+    [
+     "patris",
+     1
+    ],
+    [
+     "mater",
+     0
+    ],
+    [
+     "noctis",
+     1
+    ]
+   ],
+   "why": "The owner forms end in -is and show who or what owns."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The father's dog sleeps.*",
+   "words": [
+    "Canis",
+    "patris",
+    "dormit"
+   ],
+   "why": "Canis patris dormit.",
+   "alt": [
+    [
+     "Canis",
+     "dormit",
+     "patris"
+    ],
+    [
+     "patris",
+     "Canis",
+     "dormit"
+    ],
+    [
+     "patris",
+     "dormit",
+     "Canis"
+    ],
+    [
+     "dormit",
+     "Canis",
+     "patris"
+    ],
+    [
+     "dormit",
+     "patris",
+     "Canis"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The mother is in the villa.*",
+   "words": [
+    "Mater",
+    "in",
+    "villa",
+    "est"
+   ],
+   "why": "Mater in villa est.",
+   "alt": [
+    [
+     "Mater",
+     "est",
+     "in",
+     "villa"
+    ],
+    [
+     "in",
+     "villa",
+     "Mater",
+     "est"
+    ],
+    [
+     "in",
+     "villa",
+     "est",
+     "Mater"
+    ],
+    [
+     "est",
+     "Mater",
+     "in",
+     "villa"
+    ],
+    [
+     "est",
+     "in",
+     "villa",
+     "Mater"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Pater et mater in villa sunt.\nCanis patris in horto dormit.\nNox est.\nFilia matris dormit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Whose dog sleeps in the garden?",
+     "opts": [
+      "the father's",
+      "the mother's",
+      "the king's",
+      "the boy's"
+     ],
+     "a": 0,
+     "why": "Canis patris in horto dormit."
+    },
+    {
+     "type": "choice",
+     "q": "What time is it?",
+     "opts": [
+      "night",
+      "morning",
+      "lunchtime",
+      "evening meal"
+     ],
+     "a": 0,
+     "why": "Nox est means it is night."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **mother**?",
+     "a": [
+      "mater"
+     ],
+     "why": "Mater means mother."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 13. Write **to the boy** in Latin.",
+   "a": [
+    "puero"
+   ],
+   "why": "Puer becomes puero for to the boy."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 15. Which means **of the king**?",
+   "opts": [
+    "regis",
+    "rex",
+    "reges",
+    "militis"
+   ],
+   "a": 0,
+   "why": "Regis is the owner form of rex."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about your family: the father, the mother or the dog.",
+   "model": "Villa patris magna est. Mater in horto ambulat.",
+   "checks": [
+    "I used pater, mater, canis or an owner form",
+    "I used est or a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Pater, patris. Mater, matris. Canis, canis. Nox, noctis. All the owner forms use -is",
+ "id": "latin-a2-16"
+}

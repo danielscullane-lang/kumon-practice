@@ -1,0 +1,392 @@
+{
+ "title": "Whose is it? The genitive singular",
+ "icon": "🏡",
+ "goal": "say who owns something, such as the girl's villa or the boy's dog",
+ "intro": "Poppy says: in Latin, who-owns-it is shown by a new ending, not by an apostrophe. Let us see whose villa and whose dog we can find!",
+ "teach": [
+  {
+   "heading": "A new ending for owners",
+   "text": "To say **of the girl** or **the girl's**, change the ending. Girl-type words (puella) end in **-ae**. Slave-type words (servus) end in **-i**. This is called the genitive.",
+   "table": {
+    "head": [
+     "Doer",
+     "Owner",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "**puellae**",
+      "of the girl"
+     ],
+     [
+      "**servus**",
+      "**servi**",
+      "of the slave"
+     ],
+     [
+      "**puer**",
+      "**pueri**",
+      "of the boy"
+     ],
+     [
+      "**amicus**",
+      "**amici**",
+      "of the friend"
+     ],
+     [
+      "**equus**",
+      "**equi**",
+      "of the horse"
+     ],
+     [
+      "**Marcus**",
+      "**Marci**",
+      "of Marcus"
+     ],
+     [
+      "**Iulia**",
+      "**Iuliae**",
+      "of Iulia"
+     ]
+    ]
+   },
+   "tip": "Names work the same way: Marcus becomes Marci, and Iulia becomes Iuliae."
+  },
+  {
+   "heading": "Two nouns together",
+   "text": "Put the owner after the thing owned. Latin has no word for 's or of.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**villa puellae**",
+      "the girl's villa"
+     ],
+     [
+      "**canis pueri**",
+      "the boy's dog"
+     ],
+     [
+      "**equus Marci**",
+      "Marcus's horse"
+     ],
+     [
+      "**familia Iuliae**",
+      "Iulia's family"
+     ],
+     [
+      "**hortus amici**",
+      "the friend's garden"
+     ]
+    ]
+   },
+   "tip": "Careful: **puellae** can mean of the girl, but it can also mean the girls. The rest of the sentence tells you which."
+  },
+  {
+   "heading": "In sentences",
+   "text": "The owner phrase can sit anywhere a noun can sit.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Villa Marci magna est.**",
+      "Marcus's villa is big."
+     ],
+     [
+      "**Canis pueri currit.**",
+      "The boy's dog runs."
+     ],
+     [
+      "**Equus servi laetus est.**",
+      "The slave's horse is happy."
+     ],
+     [
+      "**Familia Iuliae ambulat.**",
+      "Iulia's family walks."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellae",
+   "en": "of the girl"
+  },
+  {
+   "t": "pueri",
+   "en": "of the boy"
+  },
+  {
+   "t": "servi",
+   "en": "of the slave"
+  },
+  {
+   "t": "amici",
+   "en": "of the friend"
+  },
+  {
+   "t": "equi",
+   "en": "of the horse"
+  },
+  {
+   "t": "domini",
+   "en": "of the master"
+  },
+  {
+   "t": "Marci",
+   "en": "of Marcus"
+  },
+  {
+   "t": "Iuliae",
+   "en": "of Iulia"
+  },
+  {
+   "t": "familiae",
+   "en": "of the family"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **villa puellae** mean?",
+   "opts": [
+    "the girl's villa",
+    "the girl sees the villa",
+    "the villa is big",
+    "the boy's villa"
+   ],
+   "a": 0,
+   "why": "Puellae is the owner, so it is the girl's villa."
+  },
+  {
+   "type": "match",
+   "q": "Match each word to its owner form.",
+   "pairs": [
+    [
+     "puella",
+     "puellae"
+    ],
+    [
+     "servus",
+     "servi"
+    ],
+    [
+     "puer",
+     "pueri"
+    ],
+    [
+     "amicus",
+     "amici"
+    ],
+    [
+     "Iulia",
+     "Iuliae"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the owner form (of the slave) of **servus**.",
+   "a": [
+    "servi"
+   ],
+   "why": "Servus becomes servi."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Canis ___ magnus est.* (of the boy)",
+   "a": [
+    "pueri"
+   ],
+   "why": "Pueri means of the boy: canis pueri, the boy's dog."
+  },
+  {
+   "type": "sort",
+   "q": "Which type of word is it? Sort by the ending.",
+   "groups": [
+    "Girl-type (-ae)",
+    "Slave-type (-i)"
+   ],
+   "items": [
+    [
+     "villae",
+     0
+    ],
+    [
+     "equi",
+     1
+    ],
+    [
+     "familiae",
+     0
+    ],
+    [
+     "amici",
+     1
+    ],
+    [
+     "Iuliae",
+     0
+    ],
+    [
+     "Marci",
+     1
+    ]
+   ],
+   "why": "Girl-type words end in -ae. Slave-type words end in -i."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus's dog runs.*",
+   "words": [
+    "Canis",
+    "Marci",
+    "currit"
+   ],
+   "why": "Canis Marci currit.",
+   "alt": [
+    [
+     "Canis",
+     "currit",
+     "Marci"
+    ],
+    [
+     "Marci",
+     "Canis",
+     "currit"
+    ],
+    [
+     "Marci",
+     "currit",
+     "Canis"
+    ],
+    [
+     "currit",
+     "Canis",
+     "Marci"
+    ],
+    [
+     "currit",
+     "Marci",
+     "Canis"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Iulia's family walks.*",
+   "words": [
+    "Familia",
+    "Iuliae",
+    "ambulat"
+   ],
+   "why": "Familia Iuliae ambulat.",
+   "alt": [
+    [
+     "Familia",
+     "ambulat",
+     "Iuliae"
+    ],
+    [
+     "Iuliae",
+     "Familia",
+     "ambulat"
+    ],
+    [
+     "Iuliae",
+     "ambulat",
+     "Familia"
+    ],
+    [
+     "ambulat",
+     "Familia",
+     "Iuliae"
+    ],
+    [
+     "ambulat",
+     "Iuliae",
+     "Familia"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus in villa est.\nVilla Marci magna est.\nCanis Marci laetus est.\nEquus Iuliae parvus est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Whose villa is big?",
+     "opts": [
+      "Marcus's",
+      "Iulia's",
+      "the dog's",
+      "the horse's"
+     ],
+     "a": 0,
+     "why": "Villa Marci magna est."
+    },
+    {
+     "type": "choice",
+     "q": "Whose horse is small?",
+     "opts": [
+      "Iulia's",
+      "Marcus's",
+      "the slave's",
+      "the boy's"
+     ],
+     "a": 0,
+     "why": "Equus Iuliae parvus est."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **of Marcus**?",
+     "a": [
+      "Marci"
+     ],
+     "why": "Marci is the owner form of Marcus."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 7. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 3. Which means **they love**?",
+   "opts": [
+    "amant",
+    "amat",
+    "amamus",
+    "amatis"
+   ],
+   "a": 0,
+   "why": "The ending -nt means they."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about things that belong to you and a friend. Use an owner form such as Marci or Iuliae.",
+   "model": "Canis Marci magnus est. Villa Iuliae parva est.",
+   "checks": [
+    "I used an owner form ending in -ae or -i",
+    "I used a verb or est",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "The owner form: puella becomes puellae, servus becomes servi. Villa puellae means the girl's villa",
+ "id": "latin-a2-11"
+}

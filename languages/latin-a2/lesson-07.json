@@ -1,0 +1,406 @@
+{
+ "id": "latin-a2-07",
+ "title": "Sum: six forms",
+ "icon": "🙋",
+ "goal": "read and write all six forms of sum with adjectives",
+ "intro": "Poppy says: sum is the most useful verb. Let us say who we are, all six ways!",
+ "teach": [
+  {
+   "heading": "Six forms of sum",
+   "text": "Sum is special. It does not follow the usual pattern, so learn it by heart.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**sum**",
+      "I am"
+     ],
+     [
+      "**es**",
+      "you are (one person)"
+     ],
+     [
+      "**est**",
+      "he, she or it is"
+     ],
+     [
+      "**sumus**",
+      "we are"
+     ],
+     [
+      "**estis**",
+      "you all are"
+     ],
+     [
+      "**sunt**",
+      "they are"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Sum and adjectives",
+   "text": "The adjective copies the noun. The verb copies one or many.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Marcus laetus est.**",
+      "Marcus is happy."
+     ],
+     [
+      "**Iulia laeta est.**",
+      "Iulia is happy."
+     ],
+     [
+      "**Pueri laeti sunt.**",
+      "The boys are happy."
+     ],
+     [
+      "**Puellae laetae sunt.**",
+      "The girls are happy."
+     ],
+     [
+      "**Iulia tristis est.**",
+      "Iulia is sad."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Where and who",
+   "text": "Use sum to say who and where you are. **Hic** means here.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quis es?**",
+      "Who are you?"
+     ],
+     [
+      "**Ego sum Marcus.**",
+      "I am Marcus."
+     ],
+     [
+      "**Ubi es?**",
+      "Where are you?"
+     ],
+     [
+      "**Hic sum.**",
+      "I am here."
+     ],
+     [
+      "**Nos amici sumus.**",
+      "We are friends."
+     ],
+     [
+      "**Ubi estis?**",
+      "Where are you all?"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "sum",
+   "en": "I am"
+  },
+  {
+   "t": "es",
+   "en": "you are"
+  },
+  {
+   "t": "est",
+   "en": "he, she or it is"
+  },
+  {
+   "t": "sumus",
+   "en": "we are"
+  },
+  {
+   "t": "estis",
+   "en": "you all are"
+  },
+  {
+   "t": "sunt",
+   "en": "they are"
+  },
+  {
+   "t": "hic",
+   "en": "here"
+  },
+  {
+   "t": "laetus",
+   "en": "happy"
+  },
+  {
+   "t": "tristis",
+   "en": "sad"
+  },
+  {
+   "t": "amici",
+   "en": "friends"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each form of sum to its meaning.",
+   "pairs": [
+    [
+     "sum",
+     "I am"
+    ],
+    [
+     "es",
+     "you are (one)"
+    ],
+    [
+     "est",
+     "he, she or it is"
+    ],
+    [
+     "sumus",
+     "we are"
+    ],
+    [
+     "sunt",
+     "they are"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ bona.* (you are)",
+   "a": [
+    "es"
+   ],
+   "why": "Tu es means you are."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Nos amici ___.* (we are)",
+   "a": [
+    "sumus"
+   ],
+   "why": "Nos means we, so sumus."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Pueri laeti ___.* (they are)",
+   "a": [
+    "sunt"
+   ],
+   "why": "Pueri is many, so sunt."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *you all are*.",
+   "a": [
+    "estis",
+    "vos estis"
+   ],
+   "why": "Estis means you all are."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means **The girls are happy**?",
+   "opts": [
+    "Puellae laetae sunt.",
+    "Puella laeta est.",
+    "Puellae laetus est.",
+    "Puellae laeta sunt."
+   ],
+   "a": 0,
+   "why": "Puellae is many girls, so sunt, and laetae copies puellae."
+  },
+  {
+   "type": "sort",
+   "q": "One person or many people?",
+   "groups": [
+    "One",
+    "Many"
+   ],
+   "items": [
+    [
+     "sum",
+     0
+    ],
+    [
+     "es",
+     0
+    ],
+    [
+     "est",
+     0
+    ],
+    [
+     "sumus",
+     1
+    ],
+    [
+     "estis",
+     1
+    ],
+    [
+     "sunt",
+     1
+    ]
+   ],
+   "why": "Sum, es and est are for one. Sumus, estis and sunt are for many."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boys are good.*",
+   "words": [
+    "Pueri",
+    "boni",
+    "sunt"
+   ],
+   "why": "Pueri boni sunt.",
+   "alt": [
+    [
+     "Pueri",
+     "sunt",
+     "boni"
+    ],
+    [
+     "boni",
+     "Pueri",
+     "sunt"
+    ],
+    [
+     "boni",
+     "sunt",
+     "Pueri"
+    ],
+    [
+     "sunt",
+     "Pueri",
+     "boni"
+    ],
+    [
+     "sunt",
+     "boni",
+     "Pueri"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *We are friends.*",
+   "words": [
+    "Nos",
+    "amici",
+    "sumus"
+   ],
+   "why": "Nos amici sumus.",
+   "alt": [
+    [
+     "Nos",
+     "sumus",
+     "amici"
+    ],
+    [
+     "amici",
+     "Nos",
+     "sumus"
+    ],
+    [
+     "amici",
+     "sumus",
+     "Nos"
+    ],
+    [
+     "sumus",
+     "Nos",
+     "amici"
+    ],
+    [
+     "sumus",
+     "amici",
+     "Nos"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Ego sum Iulia.\nMarcus est frater.\nNos hic sumus.\nMarcus laetus est.\nEgo tristis sum!\nUbi est canis?",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is Marcus?",
+     "opts": [
+      "Iulia's brother",
+      "Iulia's father",
+      "Iulia's dog",
+      "Iulia's sister"
+     ],
+     "a": 0,
+     "why": "Marcus est frater."
+    },
+    {
+     "type": "choice",
+     "q": "How is Iulia?",
+     "opts": [
+      "sad",
+      "happy",
+      "big",
+      "small"
+     ],
+     "a": 0,
+     "why": "Ego tristis sum: I am sad."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **here**?",
+     "a": [
+      "hic"
+     ],
+     "why": "Hic means here."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 2. Fill the gap: *___ est puer?* (Where)",
+   "a": [
+    "ubi"
+   ],
+   "why": "Ubi means where."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 6. Which verb means **they come**?",
+   "opts": [
+    "veniunt",
+    "venimus",
+    "venit",
+    "venitis"
+   ],
+   "a": 0,
+   "why": "-iunt is the they-ending of the fourth conjugation."
+  },
+  {
+   "type": "write",
+   "q": "Write three Latin sentences with sum: one about you, one about a friend, one about both of you.",
+   "model": "Ego laeta sum. Marcus est puer. Nos hic sumus.",
+   "checks": [
+    "I used sum, es or est",
+    "I used sumus for we",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Sum: sum, es, est, sumus, estis, sunt. The adjective copies the noun"
+}

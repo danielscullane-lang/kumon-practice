@@ -1,0 +1,395 @@
+{
+ "title": "Describing words with three forms",
+ "icon": "🏛️",
+ "goal": "use altus, pulcher, novus and antiquus with masculine, feminine and neuter nouns",
+ "intro": "Poppy says: describing words wear the same hat as the noun. A girl, a boy and a gift each need a different hat!",
+ "teach": [
+  {
+   "heading": "Four describing words",
+   "text": "Each one has three forms: masculine, feminine and neuter.",
+   "table": {
+    "head": [
+     "Masculine",
+     "Feminine",
+     "Neuter",
+     "English"
+    ],
+    "rows": [
+     [
+      "**altus**",
+      "**alta**",
+      "**altum**",
+      "tall, high"
+     ],
+     [
+      "**pulcher**",
+      "**pulchra**",
+      "**pulchrum**",
+      "beautiful"
+     ],
+     [
+      "**novus**",
+      "**nova**",
+      "**novum**",
+      "new"
+     ],
+     [
+      "**antiquus**",
+      "**antiqua**",
+      "**antiquum**",
+      "old, ancient"
+     ]
+    ]
+   },
+   "tip": "Pulcher drops its e: pulchra, pulchrum."
+  },
+  {
+   "heading": "Match the noun",
+   "text": "Girl-type nouns use the feminine form. Slave-type nouns use the masculine form. A gift (donum) is neuter.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella pulchra**",
+      "the beautiful girl"
+     ],
+     [
+      "**hortus pulcher**",
+      "the beautiful garden"
+     ],
+     [
+      "**villa antiqua**",
+      "the old villa"
+     ],
+     [
+      "**equus altus**",
+      "the tall horse"
+     ],
+     [
+      "**donum novum**",
+      "the new gift"
+     ],
+     [
+      "**liber novus**",
+      "the new book"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "The describing word agrees with the noun it describes.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Villa antiqua alta est.**",
+      "The old villa is tall."
+     ],
+     [
+      "**Donum novum est.**",
+      "The gift is new."
+     ],
+     [
+      "**Puella pulchra est.**",
+      "The girl is beautiful."
+     ],
+     [
+      "**Marcus librum novum habet.**",
+      "Marcus has a new book."
+     ]
+    ]
+   },
+   "tip": "English cousins: **altitude** (height), **novel** (new story), **antique** (old thing)."
+  }
+ ],
+ "words": [
+  {
+   "t": "altus, alta, altum",
+   "en": "tall, high"
+  },
+  {
+   "t": "pulcher, pulchra, pulchrum",
+   "en": "beautiful"
+  },
+  {
+   "t": "novus, nova, novum",
+   "en": "new"
+  },
+  {
+   "t": "antiquus, antiqua, antiquum",
+   "en": "old, ancient"
+  },
+  {
+   "t": "villa antiqua",
+   "en": "the old villa"
+  },
+  {
+   "t": "donum novum",
+   "en": "the new gift"
+  },
+  {
+   "t": "puella pulchra",
+   "en": "the beautiful girl"
+  },
+  {
+   "t": "equus altus",
+   "en": "the tall horse"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which word fits **donum** (new)?",
+   "opts": [
+    "novum",
+    "novus",
+    "nova",
+    "novi"
+   ],
+   "a": 0,
+   "why": "Donum is neuter, so novum."
+  },
+  {
+   "type": "choice",
+   "q": "Which word fits **puella** (beautiful)?",
+   "opts": [
+    "pulchra",
+    "pulcher",
+    "pulchrum",
+    "pulchri"
+   ],
+   "a": 0,
+   "why": "Puella is feminine, so pulchra."
+  },
+  {
+   "type": "match",
+   "q": "Match each phrase to its meaning.",
+   "pairs": [
+    [
+     "villa antiqua",
+     "the old villa"
+    ],
+    [
+     "equus altus",
+     "the tall horse"
+    ],
+    [
+     "donum novum",
+     "the new gift"
+    ],
+    [
+     "puella pulchra",
+     "the beautiful girl"
+    ],
+    [
+     "hortus pulcher",
+     "the beautiful garden"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Villa ___ est.* (old)",
+   "a": [
+    "antiqua"
+   ],
+   "why": "Villa is feminine, so antiqua."
+  },
+  {
+   "type": "type",
+   "q": "Write **the new book** in Latin.",
+   "a": [
+    "liber novus",
+    "novus liber"
+   ],
+   "why": "Liber is masculine, so novus."
+  },
+  {
+   "type": "sort",
+   "q": "Which gender is each form?",
+   "groups": [
+    "Masculine",
+    "Feminine",
+    "Neuter"
+   ],
+   "items": [
+    [
+     "altus",
+     0
+    ],
+    [
+     "pulcher",
+     0
+    ],
+    [
+     "alta",
+     1
+    ],
+    [
+     "antiqua",
+     1
+    ],
+    [
+     "novum",
+     2
+    ],
+    [
+     "pulchrum",
+     2
+    ]
+   ],
+   "why": "-us and -er are masculine, -a is feminine, -um is neuter."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The horse is tall.*",
+   "words": [
+    "Equus",
+    "altus",
+    "est"
+   ],
+   "why": "Equus altus est.",
+   "alt": [
+    [
+     "Equus",
+     "est",
+     "altus"
+    ],
+    [
+     "altus",
+     "Equus",
+     "est"
+    ],
+    [
+     "altus",
+     "est",
+     "Equus"
+    ],
+    [
+     "est",
+     "Equus",
+     "altus"
+    ],
+    [
+     "est",
+     "altus",
+     "Equus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The villa is old.*",
+   "words": [
+    "Villa",
+    "antiqua",
+    "est"
+   ],
+   "why": "Villa antiqua est.",
+   "alt": [
+    [
+     "Villa",
+     "est",
+     "antiqua"
+    ],
+    [
+     "antiqua",
+     "Villa",
+     "est"
+    ],
+    [
+     "antiqua",
+     "est",
+     "Villa"
+    ],
+    [
+     "est",
+     "Villa",
+     "antiqua"
+    ],
+    [
+     "est",
+     "antiqua",
+     "Villa"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus in villa antiqua habitat.\nVilla alta et pulchra est.\nMarcus librum novum habet.\nLiber novus magnus est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does Marcus live?",
+     "opts": [
+      "in an old villa",
+      "in a new villa",
+      "in a garden",
+      "with a king"
+     ],
+     "a": 0,
+     "why": "Marcus in villa antiqua habitat."
+    },
+    {
+     "type": "choice",
+     "q": "What is new?",
+     "opts": [
+      "the book",
+      "the villa",
+      "the horse",
+      "the garden"
+     ],
+     "a": 0,
+     "why": "Marcus librum novum habet."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **and**?",
+     "a": [
+      "et"
+     ],
+     "why": "Et means and."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 17. Which means **the dog** as an object?",
+   "opts": [
+    "canem",
+    "canis",
+    "canes",
+    "canum"
+   ],
+   "a": 0,
+   "why": "Canem is the object form."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 15. Write **of the soldier** in Latin.",
+   "a": [
+    "militis"
+   ],
+   "why": "Militis is the owner form of miles."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences describing a villa and a gift.",
+   "model": "Villa alta est. Donum novum est.",
+   "checks": [
+    "I used alta, antiqua, novum or a similar describing word",
+    "The describing word matched the noun",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Describing words have three forms: altus, alta, altum. Choose the form to match the noun",
+ "id": "latin-a2-18"
+}

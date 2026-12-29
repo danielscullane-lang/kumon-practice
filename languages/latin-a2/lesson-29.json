@@ -1,0 +1,359 @@
+{
+ "title": "Latin words hiding in English",
+ "icon": "🔍",
+ "goal": "spot Latin words inside English words",
+ "intro": "Poppy says: Latin is hiding in English! Today you become a word detective.",
+ "teach": [
+  {
+   "heading": "Nouns that live on",
+   "text": "Many English words grew from Latin words you know.",
+   "table": {
+    "head": [
+     "Latin",
+     "English words"
+    ],
+    "rows": [
+     [
+      "**aqua** (water)",
+      "aquarium, aquatic"
+     ],
+     [
+      "**terra** (earth, land)",
+      "terrain, territory"
+     ],
+     [
+      "**villa**",
+      "village"
+     ],
+     [
+      "**rex** (king)",
+      "regal"
+     ],
+     [
+      "**miles** (soldier)",
+      "military"
+     ],
+     [
+      "**canis** (dog)",
+      "canine"
+     ]
+    ]
+   },
+   "tip": "A canine tooth is a pointed tooth, like a dog's."
+  },
+  {
+   "heading": "Family and night",
+   "text": "More Latin words you know are hiding in English.",
+   "table": {
+    "head": [
+     "Latin",
+     "English words"
+    ],
+    "rows": [
+     [
+      "**pater** (father)",
+      "paternal"
+     ],
+     [
+      "**mater** (mother)",
+      "maternal"
+     ],
+     [
+      "**nox** (night)",
+      "nocturnal"
+     ]
+    ]
+   },
+   "tip": "Nocturnal animals, like owls, are awake at night. Poppy is nocturnal!"
+  },
+  {
+   "heading": "Adjectives that live on",
+   "text": "Adjectives give us English words too.",
+   "table": {
+    "head": [
+     "Latin",
+     "English words"
+    ],
+    "rows": [
+     [
+      "**altus** (high)",
+      "altitude"
+     ],
+     [
+      "**novus** (new)",
+      "renovate"
+     ],
+     [
+      "**antiquus** (old)",
+      "antique"
+     ]
+    ]
+   },
+   "tip": "Altitude is how high a place is. To renovate is to make something new again."
+  }
+ ],
+ "words": [
+  {
+   "t": "aqua",
+   "en": "water"
+  },
+  {
+   "t": "terra",
+   "en": "earth, land"
+  },
+  {
+   "t": "villa",
+   "en": "country house"
+  },
+  {
+   "t": "rex",
+   "en": "king"
+  },
+  {
+   "t": "pater",
+   "en": "father"
+  },
+  {
+   "t": "mater",
+   "en": "mother"
+  },
+  {
+   "t": "nox",
+   "en": "night"
+  },
+  {
+   "t": "canis",
+   "en": "dog"
+  },
+  {
+   "t": "miles",
+   "en": "soldier"
+  },
+  {
+   "t": "altus",
+   "en": "high, tall"
+  },
+  {
+   "t": "novus",
+   "en": "new"
+  },
+  {
+   "t": "antiquus",
+   "en": "old, ancient"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each English word to the Latin word it comes from.",
+   "pairs": [
+    [
+     "aquarium",
+     "aqua"
+    ],
+    [
+     "terrain",
+     "terra"
+    ],
+    [
+     "canine",
+     "canis"
+    ],
+    [
+     "military",
+     "miles"
+    ],
+    [
+     "maternal",
+     "mater"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "**Nocturnal** comes from Latin **nox**. What does nocturnal mean?",
+   "opts": [
+    "active at night",
+    "active in the morning",
+    "very high",
+    "very old"
+   ],
+   "a": 0,
+   "why": "Nox means night, so nocturnal is about the night."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **rex**?",
+   "opts": [
+    "regal",
+    "terrain",
+    "canine",
+    "aquatic"
+   ],
+   "a": 0,
+   "why": "Rex is king, and regal means like a king."
+  },
+  {
+   "type": "type",
+   "q": "The English word **paternal** comes from which Latin word?",
+   "a": [
+    "pater"
+   ],
+   "why": "Pater means father."
+  },
+  {
+   "type": "type",
+   "q": "Which Latin word gives us **altitude**?",
+   "a": [
+    "altus"
+   ],
+   "why": "Altus means high, and altitude is height."
+  },
+  {
+   "type": "type",
+   "q": "Write in English: *novus*",
+   "a": [
+    "new"
+   ],
+   "why": "Novus means new, and we renovate to make things new again."
+  },
+  {
+   "type": "sort",
+   "q": "Which Latin word does each English word come from?",
+   "groups": [
+    "aqua (water)",
+    "terra (earth)"
+   ],
+   "items": [
+    [
+     "aquarium",
+     0
+    ],
+    [
+     "aquatic",
+     0
+    ],
+    [
+     "aqueduct",
+     0
+    ],
+    [
+     "terrain",
+     1
+    ],
+    [
+     "territory",
+     1
+    ]
+   ],
+   "why": "Aquarium, aquatic and aqueduct come from aqua. Terrain and territory come from terra."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The king is tall.*",
+   "words": [
+    "Rex",
+    "altus",
+    "est"
+   ],
+   "why": "Rex altus est.",
+   "alt": [
+    [
+     "Rex",
+     "est",
+     "altus"
+    ],
+    [
+     "altus",
+     "Rex",
+     "est"
+    ],
+    [
+     "altus",
+     "est",
+     "Rex"
+    ],
+    [
+     "est",
+     "Rex",
+     "altus"
+    ],
+    [
+     "est",
+     "altus",
+     "Rex"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Rex altus in villa antiqua habitat.\nMiles regem laudat.\nNox est.\nCanis dormit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does the king live?",
+     "opts": [
+      "in an old villa",
+      "in a new villa",
+      "in a garden",
+      "at a gate"
+     ],
+     "a": 0,
+     "why": "In villa antiqua habitat."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **soldier**?",
+     "a": [
+      "miles"
+     ],
+     "why": "Miles means soldier."
+    },
+    {
+     "type": "choice",
+     "q": "What does the dog do?",
+     "opts": [
+      "sleeps",
+      "walks",
+      "carries water",
+      "praises the king"
+     ],
+     "a": 0,
+     "why": "Canis dormit."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 17. Write **the king** as an object: *Miles ___ laudat.*",
+   "a": [
+    "regem"
+   ],
+   "why": "The object form of rex is regem."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 26. Which word means **was**?",
+   "opts": [
+    "erat",
+    "est",
+    "sunt",
+    "eram"
+   ],
+   "a": 0,
+   "why": "Erat means he, she or it was."
+  },
+  {
+   "type": "write",
+   "q": "Write two English words that come from Latin. Say which Latin word each one comes from.",
+   "model": "aquarium comes from aqua. canine comes from canis.",
+   "checks": [
+    "I wrote two English words",
+    "I named a Latin word for each one",
+    "The Latin words are real ones from this course"
+   ]
+  }
+ ],
+ "recap": "Aqua gives aquarium, terra gives terrain, canis gives canine, miles gives military, nox gives nocturnal",
+ "id": "latin-a2-29"
+}

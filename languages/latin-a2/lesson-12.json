@@ -1,0 +1,388 @@
+{
+ "title": "Whose are they? The genitive plural",
+ "icon": "👭",
+ "goal": "say who owns something when there are many owners, such as the girls' villa",
+ "intro": "Poppy says: one owner or many owners? The ending tells you. Today the owners come in crowds!",
+ "teach": [
+  {
+   "heading": "Many owners",
+   "text": "For **of the girls**, girl-type words end in **-arum**. For **of the slaves**, slave-type words end in **-orum**.",
+   "table": {
+    "head": [
+     "One owner",
+     "Many owners",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puellae**",
+      "**puellarum**",
+      "of the girls"
+     ],
+     [
+      "**villae**",
+      "**villarum**",
+      "of the villas"
+     ],
+     [
+      "**familiae**",
+      "**familiarum**",
+      "of the families"
+     ],
+     [
+      "**servi**",
+      "**servorum**",
+      "of the slaves"
+     ],
+     [
+      "**pueri**",
+      "**puerorum**",
+      "of the boys"
+     ],
+     [
+      "**amici**",
+      "**amicorum**",
+      "of the friends"
+     ],
+     [
+      "**equi**",
+      "**equorum**",
+      "of the horses"
+     ],
+     [
+      "**domini**",
+      "**dominorum**",
+      "of the masters"
+     ]
+    ]
+   },
+   "tip": "The ending -um at the end means of many."
+  },
+  {
+   "heading": "In phrases",
+   "text": "Again, the owner comes after the thing owned.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**villa puellarum**",
+      "the girls' villa"
+     ],
+     [
+      "**equi puerorum**",
+      "the boys' horses"
+     ],
+     [
+      "**hortus amicorum**",
+      "the friends' garden"
+     ],
+     [
+      "**familia servorum**",
+      "the slaves' family"
+     ]
+    ]
+   },
+   "tip": "Check the pair: **canis pueri** is one boy's dog. **Canis puerorum** is the dog of several boys."
+  },
+  {
+   "heading": "In sentences",
+   "text": "Read the whole sentence and watch the verb.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Equi servorum currunt.**",
+      "The slaves' horses run."
+     ],
+     [
+      "**Amici puerorum ambulant.**",
+      "The boys' friends walk."
+     ],
+     [
+      "**Hortus amicorum magnus est.**",
+      "The friends' garden is big."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellarum",
+   "en": "of the girls"
+  },
+  {
+   "t": "puerorum",
+   "en": "of the boys"
+  },
+  {
+   "t": "servorum",
+   "en": "of the slaves"
+  },
+  {
+   "t": "amicorum",
+   "en": "of the friends"
+  },
+  {
+   "t": "equorum",
+   "en": "of the horses"
+  },
+  {
+   "t": "dominorum",
+   "en": "of the masters"
+  },
+  {
+   "t": "villarum",
+   "en": "of the villas"
+  },
+  {
+   "t": "hortorum",
+   "en": "of the gardens"
+  },
+  {
+   "t": "familiarum",
+   "en": "of the families"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **villa puellarum** mean?",
+   "opts": [
+    "the girls' villa",
+    "the girl's villa",
+    "the girls see the villa",
+    "the villas are big"
+   ],
+   "a": 0,
+   "why": "Puellarum means of the girls."
+  },
+  {
+   "type": "match",
+   "q": "Match one owner to many owners.",
+   "pairs": [
+    [
+     "puellae",
+     "puellarum"
+    ],
+    [
+     "servi",
+     "servorum"
+    ],
+    [
+     "pueri",
+     "puerorum"
+    ],
+    [
+     "amici",
+     "amicorum"
+    ],
+    [
+     "villae",
+     "villarum"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **of the slaves** in Latin (one word).",
+   "a": [
+    "servorum"
+   ],
+   "why": "Servus becomes servorum for many owners."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Equi ___ currunt.* (of the boys)",
+   "a": [
+    "puerorum"
+   ],
+   "why": "Puerorum means of the boys."
+  },
+  {
+   "type": "sort",
+   "q": "One owner or many owners?",
+   "groups": [
+    "One owner",
+    "Many owners"
+   ],
+   "items": [
+    [
+     "canis pueri",
+     0
+    ],
+    [
+     "canis puerorum",
+     1
+    ],
+    [
+     "villa puellae",
+     0
+    ],
+    [
+     "villa puellarum",
+     1
+    ],
+    [
+     "equus servi",
+     0
+    ],
+    [
+     "hortus amicorum",
+     1
+    ]
+   ],
+   "why": "-ae and -i show one owner. -arum and -orum show many owners."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The slaves' horses run.*",
+   "words": [
+    "Equi",
+    "servorum",
+    "currunt"
+   ],
+   "why": "Equi servorum currunt.",
+   "alt": [
+    [
+     "Equi",
+     "currunt",
+     "servorum"
+    ],
+    [
+     "servorum",
+     "Equi",
+     "currunt"
+    ],
+    [
+     "servorum",
+     "currunt",
+     "Equi"
+    ],
+    [
+     "currunt",
+     "Equi",
+     "servorum"
+    ],
+    [
+     "currunt",
+     "servorum",
+     "Equi"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boys' friends walk.*",
+   "words": [
+    "Amici",
+    "puerorum",
+    "ambulant"
+   ],
+   "why": "Amici puerorum ambulant.",
+   "alt": [
+    [
+     "Amici",
+     "ambulant",
+     "puerorum"
+    ],
+    [
+     "puerorum",
+     "Amici",
+     "ambulant"
+    ],
+    [
+     "puerorum",
+     "ambulant",
+     "Amici"
+    ],
+    [
+     "ambulant",
+     "Amici",
+     "puerorum"
+    ],
+    [
+     "ambulant",
+     "puerorum",
+     "Amici"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Villa puerorum magna est.\nVilla puellarum parva est.\nEqui puerorum in villa sunt.\nCanis puellarum non in villa est.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Whose villa is small?",
+     "opts": [
+      "the girls'",
+      "the boys'",
+      "the slaves'",
+      "the friends'"
+     ],
+     "a": 0,
+     "why": "Villa puellarum parva est."
+    },
+    {
+     "type": "choice",
+     "q": "Whose horses are in the villa?",
+     "opts": [
+      "the boys'",
+      "the girls'",
+      "the masters'",
+      "Marcus's"
+     ],
+     "a": 0,
+     "why": "Equi puerorum in villa sunt."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **of the boys**?",
+     "a": [
+      "puerorum"
+     ],
+     "why": "Puerorum means of the boys."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 11. Write **of the girl** in Latin.",
+   "a": [
+    "puellae"
+   ],
+   "why": "Puellae means of the girl."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 11. Which means **Marcus's dog**?",
+   "opts": [
+    "canis Marci",
+    "canis Marcus",
+    "Marci canes",
+    "Marcus canem"
+   ],
+   "a": 0,
+   "why": "Marci is the owner form."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about the horses or villa of some boys or girls.",
+   "model": "Equi puerorum currunt. Villa puellarum magna est.",
+   "checks": [
+    "I used an ending in -arum or -orum",
+    "I used a verb or est",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Many owners: puellarum and servorum. -arum for girl-type words, -orum for slave-type words",
+ "id": "latin-a2-12"
+}

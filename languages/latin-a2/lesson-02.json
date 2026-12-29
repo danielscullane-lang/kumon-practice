@@ -1,0 +1,379 @@
+{
+ "id": "latin-a2-02",
+ "title": "Endings again! A1 revision II",
+ "icon": "🔤",
+ "goal": "revise noun endings, adjectives, the accusative and question words",
+ "intro": "Poppy says: Latin words wear endings like little hats. Today you check that every hat fits.",
+ "teach": [
+  {
+   "heading": "Nouns and their endings",
+   "text": "The ending shows **one or many**, and **doer or object**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella, puellae**",
+      "girl, girls"
+     ],
+     [
+      "**servus, servi**",
+      "slave, slaves"
+     ],
+     [
+      "**puer, pueri**",
+      "boy, boys"
+     ],
+     [
+      "**ager, agri**",
+      "field, fields"
+     ],
+     [
+      "**puellam, puellas**",
+      "the girl, the girls (object)"
+     ],
+     [
+      "**servum, servos**",
+      "the slave, the slaves (object)"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Adjectives copy the noun",
+   "text": "An adjective copies the **gender, number and job** of its noun. Magnus, magna, magnum is the pattern.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella bona**",
+      "a good girl"
+     ],
+     [
+      "**puellam bonam**",
+      "a good girl (object)"
+     ],
+     [
+      "**servus magnus**",
+      "a big slave"
+     ],
+     [
+      "**servum magnum**",
+      "a big slave (object)"
+     ],
+     [
+      "**villa magna**",
+      "a big villa"
+     ],
+     [
+      "**villas magnas**",
+      "big villas (object)"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Question words",
+   "text": "**-ne** on the first word makes a yes or no question. **Ita** means yes, **minime** means no.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quis?**",
+      "Who?"
+     ],
+     [
+      "**Quid?**",
+      "What?"
+     ],
+     [
+      "**Ubi?**",
+      "Where?"
+     ],
+     [
+      "**Cur?**",
+      "Why?"
+     ],
+     [
+      "**Amasne equum?**",
+      "Do you love the horse?"
+     ],
+     [
+      "**Ita. / Minime.**",
+      "Yes. / No."
+     ]
+    ]
+   },
+   "tip": "**Non** means not: Equum non amo."
+  }
+ ],
+ "words": [
+  {
+   "t": "quis?",
+   "en": "who?"
+  },
+  {
+   "t": "quid?",
+   "en": "what?"
+  },
+  {
+   "t": "ubi?",
+   "en": "where?"
+  },
+  {
+   "t": "cur?",
+   "en": "why?"
+  },
+  {
+   "t": "ita",
+   "en": "yes"
+  },
+  {
+   "t": "minime",
+   "en": "no"
+  },
+  {
+   "t": "non",
+   "en": "not"
+  },
+  {
+   "t": "puellam",
+   "en": "the girl (object)"
+  },
+  {
+   "t": "servum",
+   "en": "the slave (object)"
+  },
+  {
+   "t": "magnus",
+   "en": "big"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the doer to the object form.",
+   "pairs": [
+    [
+     "puella",
+     "puellam"
+    ],
+    [
+     "servus",
+     "servum"
+    ],
+    [
+     "villa",
+     "villam"
+    ],
+    [
+     "hortus",
+     "hortum"
+    ],
+    [
+     "equus",
+     "equum"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the object form of **villa magna**.",
+   "a": [
+    "villam magnam"
+   ],
+   "why": "Both words take the object ending: villam magnam."
+  },
+  {
+   "type": "type",
+   "q": "Write the object form of **servus bonus**.",
+   "a": [
+    "servum bonum"
+   ],
+   "why": "Servus becomes servum, and bonus becomes bonum."
+  },
+  {
+   "type": "choice",
+   "q": "Fill the gap: *Puella ___ est.* (happy)",
+   "opts": [
+    "laeta",
+    "laetus",
+    "laetum",
+    "laeti"
+   ],
+   "a": 0,
+   "why": "Puella is a girl, so the adjective is laeta."
+  },
+  {
+   "type": "choice",
+   "q": "Which word means **where**?",
+   "opts": [
+    "Ubi",
+    "Quis",
+    "Cur",
+    "Quid"
+   ],
+   "a": 0,
+   "why": "Ubi means where."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Where is the boy?*",
+   "words": [
+    "Ubi",
+    "puer",
+    "est"
+   ],
+   "why": "Ubi puer est? or Ubi est puer?",
+   "alt": [
+    [
+     "Ubi",
+     "est",
+     "puer"
+    ],
+    [
+     "puer",
+     "Ubi",
+     "est"
+    ],
+    [
+     "puer",
+     "est",
+     "Ubi"
+    ],
+    [
+     "est",
+     "Ubi",
+     "puer"
+    ],
+    [
+     "est",
+     "puer",
+     "Ubi"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Turn it into a yes or no question by adding **-ne** to the first word: *Amas equum.*",
+   "a": [
+    "amasne equum"
+   ],
+   "why": "Amasne equum? means Do you love the horse?"
+  },
+  {
+   "type": "sort",
+   "q": "Is the noun the doer or the object?",
+   "groups": [
+    "Doer",
+    "Object"
+   ],
+   "items": [
+    [
+     "puella",
+     0
+    ],
+    [
+     "servum",
+     1
+    ],
+    [
+     "equi",
+     0
+    ],
+    [
+     "hortos",
+     1
+    ],
+    [
+     "villam",
+     1
+    ],
+    [
+     "pueri",
+     0
+    ]
+   ],
+   "why": "-um, -am, -os and -as show the object. -a, -us, -i and -ae show the doer."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus puer bonus est.\nMarcus equum magnum amat.\nIulia canem amat.\nAmatne Iulia canem? Ita!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Marcus love?",
+     "opts": [
+      "a big horse",
+      "a big dog",
+      "a good girl",
+      "a little villa"
+     ],
+     "a": 0,
+     "why": "Marcus equum magnum amat."
+    },
+    {
+     "type": "choice",
+     "q": "Does Iulia love the dog?",
+     "opts": [
+      "Yes",
+      "No",
+      "We do not know",
+      "Only on Mondays"
+     ],
+     "a": 0,
+     "why": "Amatne Iulia canem? Ita! Ita means yes."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **yes**?",
+     "a": [
+      "ita"
+     ],
+     "why": "Ita means yes."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which means **the good slaves** (as the object)?",
+   "opts": [
+    "servos bonos",
+    "servi boni",
+    "servum bonum",
+    "servos bona"
+   ],
+   "a": 0,
+   "why": "Plural objects of servus-type words end in -os, and the adjective copies them: servos bonos."
+  },
+  {
+   "type": "type",
+   "q": "Look back at Latin A1. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin question and its answer. Use **Ubi** and **est**, then answer with **in villa** or **hic**.",
+   "model": "Ubi est equus? Equus in villa est.",
+   "checks": [
+    "I used a question word",
+    "I used est",
+    "My answer has an adjective or a place word",
+    "I used capital letters"
+   ]
+  }
+ ],
+ "recap": "Endings show doer and object, adjectives copy their noun, and -ne, quis, quid, ubi, cur ask questions"
+}

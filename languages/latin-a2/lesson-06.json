@@ -1,0 +1,378 @@
+{
+ "id": "latin-a2-06",
+ "title": "Fourth conjugation: audio",
+ "icon": "👂",
+ "goal": "read and write all six forms of audio, dormio and venio",
+ "intro": "Poppy says: the fourth family keeps its i. Audio, I hear a rustle in the tree!",
+ "teach": [
+  {
+   "heading": "Six forms of audio",
+   "text": "The fourth conjugation keeps **i** before most endings, and the they-form is **-iunt**. The endings: **-o, -s, -t, -mus, -tis, -nt**, with i before them.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**audio**",
+      "I hear, I listen to"
+     ],
+     [
+      "**audis**",
+      "you hear"
+     ],
+     [
+      "**audit**",
+      "he or she hears"
+     ],
+     [
+      "**audimus**",
+      "we hear"
+     ],
+     [
+      "**auditis**",
+      "you all hear"
+     ],
+     [
+      "**audiunt**",
+      "they hear"
+     ]
+    ]
+   },
+   "tip": "For they, look for **-iunt**: audiunt."
+  },
+  {
+   "heading": "Dormio and venio",
+   "text": "These verbs use the same endings.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**dormio, dormis, dormit**",
+      "I sleep, you sleep, he or she sleeps"
+     ],
+     [
+      "**dormimus, dormitis, dormiunt**",
+      "we sleep, you all sleep, they sleep"
+     ],
+     [
+      "**venio, venis, venit**",
+      "I come, you come, he or she comes"
+     ],
+     [
+      "**venimus, venitis, veniunt**",
+      "we come, you all come, they come"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "The four families: they-forms",
+   "text": "The they-form tells you the family.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amant**",
+      "first: -ant"
+     ],
+     [
+      "**vident**",
+      "second: -ent"
+     ],
+     [
+      "**currunt**",
+      "third: -unt"
+     ],
+     [
+      "**audiunt**",
+      "fourth: -iunt"
+     ],
+     [
+      "**Puella canem audit.**",
+      "The girl hears the dog."
+     ],
+     [
+      "**Amici ad villam veniunt.**",
+      "The friends come to the villa."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "audio",
+   "en": "I hear"
+  },
+  {
+   "t": "audis",
+   "en": "you hear"
+  },
+  {
+   "t": "audit",
+   "en": "he or she hears"
+  },
+  {
+   "t": "audimus",
+   "en": "we hear"
+  },
+  {
+   "t": "audiunt",
+   "en": "they hear"
+  },
+  {
+   "t": "dormio",
+   "en": "I sleep"
+  },
+  {
+   "t": "dormit",
+   "en": "he or she sleeps"
+  },
+  {
+   "t": "dormiunt",
+   "en": "they sleep"
+  },
+  {
+   "t": "venio",
+   "en": "I come"
+  },
+  {
+   "t": "venit",
+   "en": "he or she comes"
+  },
+  {
+   "t": "veniunt",
+   "en": "they come"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each form of venio to its meaning.",
+   "pairs": [
+    [
+     "venio",
+     "I come"
+    ],
+    [
+     "venis",
+     "you come"
+    ],
+    [
+     "venit",
+     "he or she comes"
+    ],
+    [
+     "venimus",
+     "we come"
+    ],
+    [
+     "veniunt",
+     "they come"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *they sleep*.",
+   "a": [
+    "dormiunt"
+   ],
+   "why": "Dormiunt. The fourth conjugation they-ending is -iunt."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we hear*.",
+   "a": [
+    "audimus",
+    "nos audimus"
+   ],
+   "why": "Audimus. The ending is -imus."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Marcus ad villam ___.* (venio)",
+   "a": [
+    "venit"
+   ],
+   "why": "Marcus is one person, so -t: venit."
+  },
+  {
+   "type": "sort",
+   "q": "Which family does the they-form belong to?",
+   "groups": [
+    "-ant (first)",
+    "-unt (third)",
+    "-iunt (fourth)"
+   ],
+   "items": [
+    [
+     "portant",
+     0
+    ],
+    [
+     "currunt",
+     1
+    ],
+    [
+     "audiunt",
+     2
+    ],
+    [
+     "laudant",
+     0
+    ],
+    [
+     "scribunt",
+     1
+    ],
+    [
+     "veniunt",
+     2
+    ],
+    [
+     "dormiunt",
+     2
+    ],
+    [
+     "legunt",
+     1
+    ]
+   ],
+   "why": "-ant is first, -unt is third and -iunt is fourth."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The dog sleeps.*",
+   "words": [
+    "Canis",
+    "dormit"
+   ],
+   "why": "Canis dormit.",
+   "extra": [
+    "dormiunt"
+   ],
+   "alt": [
+    [
+     "dormit",
+     "Canis"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *They hear the girl.*",
+   "words": [
+    "Puellam",
+    "audiunt"
+   ],
+   "why": "Puellam audiunt.",
+   "extra": [
+    "audit"
+   ],
+   "alt": [
+    [
+     "audiunt",
+     "Puellam"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which form means **you all come**?",
+   "opts": [
+    "venitis",
+    "venimus",
+    "veniunt",
+    "venit"
+   ],
+   "a": 0,
+   "why": "-tis means you all."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means **The girl hears the dog**?",
+   "opts": [
+    "Puella canem audit.",
+    "Puellae canem audiunt.",
+    "Puella canem timet.",
+    "Puella canem videt."
+   ],
+   "a": 0,
+   "why": "Puella (one girl) with audit (hears)."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus dormit.\nIulia non dormit.\nIulia canem audit!\nCanis ad portam venit.\nIulia portam spectat.\n(porta = door, gate)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who sleeps?",
+     "opts": [
+      "Marcus",
+      "Iulia",
+      "the dog",
+      "the slave"
+     ],
+     "a": 0,
+     "why": "Marcus dormit."
+    },
+    {
+     "type": "choice",
+     "q": "What does Iulia hear?",
+     "opts": [
+      "the dog",
+      "the horse",
+      "Marcus",
+      "the slave"
+     ],
+     "a": 0,
+     "why": "Iulia canem audit."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **comes**?",
+     "a": [
+      "venit"
+     ],
+     "why": "Canis ad portam venit: the dog comes to the door."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 5. Write **she writes** in Latin.",
+   "a": [
+    "scribit"
+   ],
+   "why": "Scribit means he or she writes."
+  },
+  {
+   "type": "type",
+   "q": "Look back at Latin A1. Write **I sleep** in Latin.",
+   "a": [
+    "dormio"
+   ],
+   "why": "Dormio means I sleep."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences. Use **dormio**, **audio** or **venio**.",
+   "model": "Marcus dormit. Nos canem audimus.",
+   "checks": [
+    "I used a fourth conjugation verb",
+    "The ending matches who does it",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Fourth conjugation: audio, audis, audit, audimus, auditis, audiunt (also dormio, venio)"
+}

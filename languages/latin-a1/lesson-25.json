@@ -1,0 +1,370 @@
+{
+ "title": "The accusative plural and word order",
+ "icon": "🐴",
+ "goal": "read and write the accusative plural endings -as and -os",
+ "intro": "Today you will see many objects at once. Poppy has spotted a lot of horses!",
+ "teach": [
+  {
+   "heading": "Many objects",
+   "text": "For more than one object, puella-type words end in **-as** and servus-type words end in **-os**.",
+   "table": {
+    "head": [
+     "One object",
+     "Many objects"
+    ],
+    "rows": [
+     [
+      "**puellam**",
+      "**puellas**"
+     ],
+     [
+      "**villam**",
+      "**villas**"
+     ],
+     [
+      "**aquam**",
+      "**aquas**"
+     ],
+     [
+      "**servum**",
+      "**servos**"
+     ],
+     [
+      "**equum**",
+      "**equos**"
+     ],
+     [
+      "**amicum**",
+      "**amicos**"
+     ],
+     [
+      "**hortum**",
+      "**hortos**"
+     ],
+     [
+      "**puerum**",
+      "**pueros**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Subject, Object, Verb",
+   "text": "A Latin sentence often goes in the order Subject, Object, Verb. The verb is usually last. The endings tell you who is who.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puellae equos vident.**",
+      "The girls see the horses."
+     ],
+     [
+      "**Puer amicos spectat.**",
+      "The boy watches the friends."
+     ],
+     [
+      "**Servi aquas portant.**",
+      "The slaves carry water."
+     ],
+     [
+      "**Marcus villas laudat.**",
+      "Marcus praises the villas."
+     ]
+    ]
+   },
+   "tip": "Check the verb too: -t means one doer and -nt means many."
+  },
+  {
+   "heading": "Four forms of a noun",
+   "text": "Here is the pattern so far for two nouns.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puella, puellam, puellae, puellas**",
+      "girl: doer, object, many doers, many objects"
+     ],
+     [
+      "**servus, servum, servi, servos**",
+      "slave: doer, object, many doers, many objects"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellas",
+   "en": "the girls (object)"
+  },
+  {
+   "t": "villas",
+   "en": "the villas (object)"
+  },
+  {
+   "t": "aquas",
+   "en": "the waters (object)"
+  },
+  {
+   "t": "servos",
+   "en": "the slaves (object)"
+  },
+  {
+   "t": "equos",
+   "en": "the horses (object)"
+  },
+  {
+   "t": "amicos",
+   "en": "the friends (object)"
+  },
+  {
+   "t": "hortos",
+   "en": "the gardens (object)"
+  },
+  {
+   "t": "pueros",
+   "en": "the boys (object)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "**Pueri equos vident.** What do the boys see?",
+   "opts": [
+    "horses",
+    "a horse",
+    "friends",
+    "a girl"
+   ],
+   "a": 0,
+   "why": "Equos is the plural object, so horses."
+  },
+  {
+   "type": "match",
+   "q": "Match each object to its plural object.",
+   "pairs": [
+    [
+     "puellam",
+     "puellas"
+    ],
+    [
+     "equum",
+     "equos"
+    ],
+    [
+     "servum",
+     "servos"
+    ],
+    [
+     "aquam",
+     "aquas"
+    ],
+    [
+     "amicum",
+     "amicos"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the plural object form of **hortus**.",
+   "a": [
+    "hortos"
+   ],
+   "why": "Hortus becomes hortos."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Puer ___ videt.* (the friends)",
+   "a": [
+    "amicos"
+   ],
+   "why": "Amicus has the plural object amicos."
+  },
+  {
+   "type": "sort",
+   "q": "Is one thing or many things the object?",
+   "groups": [
+    "One (-am, -um)",
+    "Many (-as, -os)"
+   ],
+   "items": [
+    [
+     "puellam",
+     0
+    ],
+    [
+     "equos",
+     1
+    ],
+    [
+     "villas",
+     1
+    ],
+    [
+     "servum",
+     0
+    ],
+    [
+     "aquas",
+     1
+    ],
+    [
+     "hortum",
+     0
+    ]
+   ],
+   "why": "-am and -um show one object. -as and -os show many."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The slaves carry water.*",
+   "words": [
+    "Servi",
+    "aquas",
+    "portant"
+   ],
+   "alt": [
+    [
+     "Servi",
+     "portant",
+     "aquas"
+    ],
+    [
+     "aquas",
+     "Servi",
+     "portant"
+    ],
+    [
+     "aquas",
+     "portant",
+     "Servi"
+    ],
+    [
+     "portant",
+     "Servi",
+     "aquas"
+    ],
+    [
+     "portant",
+     "aquas",
+     "Servi"
+    ]
+   ],
+   "why": "Servi aquas portant."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus loves the horses.*",
+   "words": [
+    "Marcus",
+    "equos",
+    "amat"
+   ],
+   "alt": [
+    [
+     "Marcus",
+     "amat",
+     "equos"
+    ],
+    [
+     "equos",
+     "Marcus",
+     "amat"
+    ],
+    [
+     "equos",
+     "amat",
+     "Marcus"
+    ],
+    [
+     "amat",
+     "Marcus",
+     "equos"
+    ],
+    [
+     "amat",
+     "equos",
+     "Marcus"
+    ]
+   ],
+   "why": "Marcus equos amat."
+  },
+  {
+   "type": "read",
+   "passage": "Pueri equos spectant.\nPuellae aquam portant.\nServi villas laudant.\nMarcus amicos videt.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What do the boys watch?",
+     "opts": [
+      "horses",
+      "girls",
+      "villas",
+      "water"
+     ],
+     "a": 0,
+     "why": "Pueri equos spectant."
+    },
+    {
+     "type": "choice",
+     "q": "Who carries water?",
+     "opts": [
+      "the girls",
+      "the boys",
+      "the slaves",
+      "Marcus"
+     ],
+     "a": 0,
+     "why": "Puellae aquam portant."
+    },
+    {
+     "type": "type",
+     "q": "What does Marcus see? Write one Latin word.",
+     "a": [
+      "amicos"
+     ],
+     "why": "Marcus amicos videt: he sees his friends."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 16. Write **they are** in Latin.",
+   "a": [
+    "sunt"
+   ],
+   "why": "Sunt means they are."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 22. Which verb means **they love**?",
+   "opts": [
+    "amant",
+    "amat",
+    "amamus",
+    "amatis"
+   ],
+   "a": 0,
+   "why": "-nt means they."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences about what you and your friends see or watch. Use an object ending in -os or -as.",
+   "model": "Equos specto. Amicos video.",
+   "checks": [
+    "I used an object ending in -os or -as",
+    "I used a verb",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Many objects end in -as or -os (puellas, equos). Latin often goes Subject, Object, Verb",
+ "id": "latin-a1-25"
+}

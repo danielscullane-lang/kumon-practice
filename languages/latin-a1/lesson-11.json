@@ -1,0 +1,327 @@
+{
+ "id": "latin-a1-11",
+ "title": "Puer and ager: nouns ending in -er",
+ "icon": "👦",
+ "goal": "read and write second declension nouns that end in -er, such as puer and ager, and make their plurals",
+ "intro": "Salve! Poppy here. Some Latin words for boys, fields and books do not end in -us. They end in -er, and they have a little secret in the plural.",
+ "teach": [
+  {
+   "heading": "Nouns ending in -er",
+   "text": "In lesson 8 you met nouns like **servus**. Some second declension nouns end in **-er** instead. They are all masculine, and the plural still ends in **-i**. The secret is the **e**. In **puer** it stays, so you write **pueri**. In **ager**, **liber** and **magister** it drops out.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**puer, pueri**",
+      "boy, boys"
+     ],
+     [
+      "**ager, agri**",
+      "field, fields"
+     ],
+     [
+      "**liber, libri**",
+      "book, books"
+     ],
+     [
+      "**magister, magistri**",
+      "teacher, teachers"
+     ]
+    ]
+   },
+   "tip": "Puer keeps its e (pueri). Ager, liber and magister lose it (agri, libri, magistri)."
+  },
+  {
+   "heading": "The little word et",
+   "text": "The Latin word for **and** is **et**. Use it to join two nouns. Latin has no words for a or the, so **liber** can mean book, a book or the book.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**pueri et puellae**",
+      "boys and girls"
+     ],
+     [
+      "**liber et ager**",
+      "a book and a field"
+     ],
+     [
+      "**magistri et pueri**",
+      "teachers and boys"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "Many English words come from these Latin words. They help you remember the Latin.",
+   "table": {
+    "head": [
+     "Latin",
+     "English word"
+    ],
+    "rows": [
+     [
+      "**ager**",
+      "agriculture (farming the fields)"
+     ],
+     [
+      "**liber**",
+      "library (a place with books)"
+     ],
+     [
+      "**puer**",
+      "puerile (childish)"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puer",
+   "en": "boy"
+  },
+  {
+   "t": "pueri",
+   "en": "boys"
+  },
+  {
+   "t": "ager",
+   "en": "field"
+  },
+  {
+   "t": "agri",
+   "en": "fields"
+  },
+  {
+   "t": "liber",
+   "en": "book"
+  },
+  {
+   "t": "libri",
+   "en": "books"
+  },
+  {
+   "t": "magister",
+   "en": "teacher"
+  },
+  {
+   "t": "magistri",
+   "en": "teachers"
+  },
+  {
+   "t": "et",
+   "en": "and"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **ager** mean?",
+   "opts": [
+    "field",
+    "boy",
+    "book",
+    "teacher"
+   ],
+   "a": 0,
+   "why": "Ager means field. Think of agriculture."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English meaning.",
+   "pairs": [
+    [
+     "puer",
+     "boy"
+    ],
+    [
+     "ager",
+     "field"
+    ],
+    [
+     "liber",
+     "book"
+    ],
+    [
+     "magister",
+     "teacher"
+    ],
+    [
+     "hortus",
+     "garden"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **ager** (fields).",
+   "a": [
+    "agri"
+   ],
+   "hint": "The e drops out.",
+   "why": "Ager becomes agri. The e drops out."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **puer** (boys).",
+   "a": [
+    "pueri"
+   ],
+   "hint": "This one keeps its e.",
+   "why": "Puer keeps its e: pueri."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *boys and girls*",
+   "words": [
+    "pueri",
+    "et",
+    "puellae"
+   ],
+   "extra": [
+    "puer"
+   ],
+   "why": "Pueri et puellae. Et means and.",
+   "alt": [
+    [
+     "puellae",
+     "et",
+     "pueri"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is each word one or many?",
+   "groups": [
+    "One",
+    "Many"
+   ],
+   "items": [
+    [
+     "puer",
+     0
+    ],
+    [
+     "agri",
+     1
+    ],
+    [
+     "libri",
+     1
+    ],
+    [
+     "magister",
+     0
+    ],
+    [
+     "pueri",
+     1
+    ],
+    [
+     "ager",
+     0
+    ]
+   ],
+   "why": "The -i ending shows more than one: agri, libri and pueri. Puer, magister and ager are single."
+  },
+  {
+   "type": "read",
+   "passage": "**Magister:** Marcus.\n**Pueri:** Lucius et Quintus.\n**Libri:** duo.\n**Agri:** tres.\n(duo = two, tres = three)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is the teacher?",
+     "opts": [
+      "Marcus",
+      "Lucius",
+      "Quintus",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "The line says Magister: Marcus."
+    },
+    {
+     "type": "choice",
+     "q": "How many boys are there?",
+     "opts": [
+      "2",
+      "1",
+      "3",
+      "4"
+     ],
+     "a": 0,
+     "why": "Lucius et Quintus are two boys (pueri)."
+    },
+    {
+     "type": "type",
+     "q": "The line with duo says there are two of something. Write the Latin word for that something.",
+     "a": [
+      "libri"
+     ],
+     "hint": "Look at the line with duo.",
+     "why": "Libri: duo means two, so there are two books."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **teachers**.",
+   "a": [
+    "magistri"
+   ],
+   "why": "Magister loses its e: magistri."
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from the Latin **ager**?",
+   "opts": [
+    "agriculture",
+    "aquarium",
+    "library",
+    "terrace"
+   ],
+   "a": 0,
+   "why": "Agriculture comes from ager, a field. Library comes from liber and aquarium from aqua."
+  },
+  {
+   "type": "choice",
+   "q": "What is the plural of **servus**?",
+   "opts": [
+    "servi",
+    "servae",
+    "servus"
+   ],
+   "a": 0,
+   "why": "Servus has the -us pattern, so the plural is servi."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **puella** (girls).",
+   "a": [
+    "puellae"
+   ],
+   "why": "First declension plural: puella becomes puellae."
+  },
+  {
+   "type": "write",
+   "q": "Write a Latin label for a picture of a classroom. Say who is there (magister, pueri, puellae) and how many books there are, using a Latin number word.",
+   "model": "Magister et pueri. Libri quinque.",
+   "checks": [
+    "I used at least two words from today",
+    "I used et to join words",
+    "My plurals end in -i or -ae",
+    "I used a Latin number word"
+   ]
+  }
+ ],
+ "recap": "puer, pueri, ager, agri, liber, libri, magister, magistri, and et for and"
+}

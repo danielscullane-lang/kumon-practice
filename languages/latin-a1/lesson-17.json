@@ -1,0 +1,28 @@
+{
+ "id":"latin-a1-17","title":"Magnus, parvus, bonus: describing words","icon":"🔎",
+ "goal":"read and write Latin adjectives for size, feelings and quality, and use them with nouns",
+ "intro":"Salve! Poppy here. A noun tells us what something is. An adjective tells us what it is like. Is the horse big or small? Is the girl happy or sad?",
+ "teach":[
+  {"heading":"Six describing words","text":"These words describe nouns. Today we meet the boy form, which ends in **-us**, like servus. **Tristis** is different. It ends in **-is** and stays the same for a boy or a girl. Next lesson you will see how the other words change.","table":{"head":["Latin","English"],"rows":[["**magnus**","big"],["**parvus**","small"],["**bonus**","good"],["**malus**","bad"],["**laetus**","happy"],["**tristis**","sad"]]},"tip":"Tristis is for both boys and girls, so you only have to learn one form."},
+  {"heading":"Opposites and phrases","text":"Most of these come in pairs. In this course we put the adjective after its noun, just like in the table. Latin word order is free, so you may see it before the noun too. Latin has no words for a or the.","table":{"head":["Latin","English"],"rows":[["**magnus, parvus**","big, small"],["**laetus, tristis**","happy, sad"],["**bonus, malus**","good, bad"],["**equus magnus**","a big horse"],["**hortus parvus**","a small garden"],["**amicus bonus**","a good friend"],["**puer laetus**","a happy boy"]]}},
+  {"heading":"English cousins","text":"You already know English words from these. **Magnus** gives us magnify (make bigger) and magnitude (size). **Bonus** is an English word as well. In Latin it means good, and a bonus is a good extra.","table":{"head":["Latin","English word"],"rows":[["**magnus**","magnify, magnitude"],["**bonus**","bonus"]]}}
+ ],
+ "words":[{"t":"magnus","en":"big"},{"t":"parvus","en":"small"},{"t":"bonus","en":"good"},{"t":"malus","en":"bad"},{"t":"laetus","en":"happy"},{"t":"tristis","en":"sad"}],
+ "activities":[
+  {"type":"choice","q":"What does **magnus** mean?","opts":["big","small","good","sad"],"a":0,"why":"Magnus means big. Think of magnify."},
+  {"type":"match","q":"Match each Latin adjective to its English meaning.","pairs":[["magnus","big"],["parvus","small"],["bonus","good"],["laetus","happy"],["tristis","sad"],["malus","bad"]]},
+  {"type":"type","q":"Write the Latin for **sad**.","a":["tristis"],"why":"Tristis. It ends in -is."},
+  {"type":"type","q":"Write the Latin for **small**.","a":["parvus"],"why":"Parvus means small."},
+  {"type":"sort","q":"Is each word about size or about feelings and quality?","groups":["Size","Feelings or quality"],"items":[["magnus",0],["parvus",0],["laetus",1],["tristis",1],["bonus",1],["malus",1]],"why":"Magnus and parvus tell us the size. Laetus, tristis, bonus and malus tell us how someone feels or what they are like."},
+  {"type":"order","q":"Build the phrase: *a big horse*","words":["equus","magnus"],"extra":["parvus"],"alt":[["magnus","equus"]],"why":"Equus magnus. Here the adjective comes after the noun, but Latin word order is free."},
+  {"type":"choice","q":"Which word is the opposite of **magnus**?","opts":["parvus","bonus","laetus","tristis"],"a":0,"why":"Magnus is big and parvus is small."},
+  {"type":"read","passage":"**Marcus:** Ego sum puer laetus. Equus est magnus. Canis est parvus.\n**Iulia:** Ego sum tristis. Marcus est amicus bonus.","items":[
+    {"type":"choice","q":"Who is sad?","opts":["Iulia","Marcus","The horse","The dog"],"a":0,"why":"Iulia says Ego sum tristis."},
+    {"type":"choice","q":"What size is the dog (canis)?","opts":["Small","Big","Good","Happy"],"a":0,"why":"Canis est parvus: the dog is small."},
+    {"type":"type","q":"Write the Latin word for the size of the horse.","a":["magnus"],"why":"Equus est magnus: the horse is big."}]},
+  {"type":"type","q":"Revision: write the Latin for **we are**.","a":["sumus"],"why":"Sumus is we are."},
+  {"type":"choice","q":"Revision: which Latin word means window?","opts":["fenestra","porta","mensa","culina"],"a":0,"why":"Fenestra is a window."},
+  {"type":"write","q":"Write two Latin phrases that put an adjective after a noun. Choose from magnus, parvus, laetus, bonus, tristis.","model":"equus magnus, puer laetus","checks":["I put the adjective after the noun","I used adjectives from today","I spelled my words correctly","I wrote two phrases"]}
+ ],
+ "recap":"magnus, parvus, bonus, malus, laetus and tristis, and that adjectives can follow the noun"
+}

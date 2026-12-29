@@ -1,0 +1,386 @@
+{
+ "title": "Seeing the king: objects in the third declension",
+ "icon": "🐕",
+ "goal": "read and write regem, militem, patrem, matrem, canem and noctem",
+ "intro": "Poppy says: when a king or a dog is the object, the ending is -em. Say hello to regem and canem!",
+ "teach": [
+  {
+   "heading": "The object ending -em",
+   "text": "Third declension objects end in **-em**. Add it to the stem (the part before -is).",
+   "table": {
+    "head": [
+     "Doer",
+     "Object",
+     "English"
+    ],
+    "rows": [
+     [
+      "**rex**",
+      "**regem**",
+      "the king"
+     ],
+     [
+      "**miles**",
+      "**militem**",
+      "the soldier"
+     ],
+     [
+      "**pater**",
+      "**patrem**",
+      "the father"
+     ],
+     [
+      "**mater**",
+      "**matrem**",
+      "the mother"
+     ],
+     [
+      "**canis**",
+      "**canem**",
+      "the dog"
+     ],
+     [
+      "**nox**",
+      "**noctem**",
+      "the night"
+     ]
+    ]
+   },
+   "tip": "Compare: puellam and servum are the old endings. Regem is the new one."
+  },
+  {
+   "heading": "In sentences",
+   "text": "The ending, not the place in the sentence, tells you who does what.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puella patrem amat.**",
+      "The girl loves the father."
+     ],
+     [
+      "**Miles regem videt.**",
+      "The soldier sees the king."
+     ],
+     [
+      "**Rex militem laudat.**",
+      "The king praises the soldier."
+     ],
+     [
+      "**Marcus canem habet.**",
+      "Marcus has a dog."
+     ],
+     [
+      "**Puer noctem timet.**",
+      "The boy fears the night."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Who does what?",
+   "text": "Same words, different endings. These two sentences are not the same!",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Miles regem videt.**",
+      "The soldier sees the king."
+     ],
+     [
+      "**Rex militem videt.**",
+      "The king sees the soldier."
+     ]
+    ]
+   },
+   "tip": "Find the -em word first. That is the object."
+  }
+ ],
+ "words": [
+  {
+   "t": "regem",
+   "en": "the king (object)"
+  },
+  {
+   "t": "militem",
+   "en": "the soldier (object)"
+  },
+  {
+   "t": "patrem",
+   "en": "the father (object)"
+  },
+  {
+   "t": "matrem",
+   "en": "the mother (object)"
+  },
+  {
+   "t": "canem",
+   "en": "the dog (object)"
+  },
+  {
+   "t": "noctem",
+   "en": "the night (object)"
+  },
+  {
+   "t": "timet",
+   "en": "he or she fears"
+  },
+  {
+   "t": "habet",
+   "en": "he or she has"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "**Miles regem videt.** Who sees whom?",
+   "opts": [
+    "The soldier sees the king.",
+    "The king sees the soldier.",
+    "The soldiers see the kings.",
+    "The king praises the soldier."
+   ],
+   "a": 0,
+   "why": "Regem is the object, so the king is seen."
+  },
+  {
+   "type": "choice",
+   "q": "**Rex militem laudat.** Who is praised?",
+   "opts": [
+    "the soldier",
+    "the king",
+    "the father",
+    "the dog"
+   ],
+   "a": 0,
+   "why": "Militem is the object, so the soldier is praised."
+  },
+  {
+   "type": "match",
+   "q": "Match the doer to the object form.",
+   "pairs": [
+    [
+     "rex",
+     "regem"
+    ],
+    [
+     "miles",
+     "militem"
+    ],
+    [
+     "pater",
+     "patrem"
+    ],
+    [
+     "mater",
+     "matrem"
+    ],
+    [
+     "canis",
+     "canem"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the object form of **nox**.",
+   "a": [
+    "noctem"
+   ],
+   "why": "Nox has the object form noctem."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Puella ___ amat.* (the father)",
+   "a": [
+    "patrem"
+   ],
+   "why": "Patrem is the object form of pater."
+  },
+  {
+   "type": "sort",
+   "q": "Which ending is it?",
+   "groups": [
+    "-am or -um",
+    "-em"
+   ],
+   "items": [
+    [
+     "puellam",
+     0
+    ],
+    [
+     "regem",
+     1
+    ],
+    [
+     "equum",
+     0
+    ],
+    [
+     "canem",
+     1
+    ],
+    [
+     "villam",
+     0
+    ],
+    [
+     "matrem",
+     1
+    ]
+   ],
+   "why": "-am and -um are the old types. -em is the third declension."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The soldier sees the dog.*",
+   "words": [
+    "Miles",
+    "canem",
+    "videt"
+   ],
+   "why": "Miles canem videt.",
+   "alt": [
+    [
+     "Miles",
+     "videt",
+     "canem"
+    ],
+    [
+     "canem",
+     "Miles",
+     "videt"
+    ],
+    [
+     "canem",
+     "videt",
+     "Miles"
+    ],
+    [
+     "videt",
+     "Miles",
+     "canem"
+    ],
+    [
+     "videt",
+     "canem",
+     "Miles"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girl loves the mother.*",
+   "words": [
+    "Puella",
+    "matrem",
+    "amat"
+   ],
+   "why": "Puella matrem amat.",
+   "alt": [
+    [
+     "Puella",
+     "amat",
+     "matrem"
+    ],
+    [
+     "matrem",
+     "Puella",
+     "amat"
+    ],
+    [
+     "matrem",
+     "amat",
+     "Puella"
+    ],
+    [
+     "amat",
+     "Puella",
+     "matrem"
+    ],
+    [
+     "amat",
+     "matrem",
+     "Puella"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus patrem videt.\nPater canem habet.\nCanis noctem timet.\nMarcus canem laudat.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does the father have?",
+     "opts": [
+      "a dog",
+      "a horse",
+      "a villa",
+      "a book"
+     ],
+     "a": 0,
+     "why": "Pater canem habet."
+    },
+    {
+     "type": "choice",
+     "q": "What does the dog fear?",
+     "opts": [
+      "the night",
+      "the father",
+      "the king",
+      "the soldier"
+     ],
+     "a": 0,
+     "why": "Canis noctem timet."
+    },
+    {
+     "type": "type",
+     "q": "Who does Marcus see? Write one Latin word.",
+     "a": [
+      "patrem"
+     ],
+     "why": "Marcus patrem videt."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 16. Which means **of the mother**?",
+   "opts": [
+    "matris",
+    "mater",
+    "matrem",
+    "patris"
+   ],
+   "a": 0,
+   "why": "Matris is the owner form."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 14. Write **with the friend** in Latin.",
+   "a": [
+    "cum amico"
+   ],
+   "why": "Cum amico means with the friend."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences saying who you see or love. Use an -em word.",
+   "model": "Matrem amo. Patrem video.",
+   "checks": [
+    "I used an object ending in -em",
+    "I used a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Objects in the third declension end in -em: regem, militem, patrem, matrem, canem, noctem",
+ "id": "latin-a2-17"
+}

@@ -1567,6 +1567,202 @@
     "mins": 40,
     "pass": 50
    }
+  },
+  {
+   "id": "latin-a1",
+   "lang": "latin",
+   "level": "A1",
+   "title": "Latin A1: Primi Gradus",
+   "blurb": "First words, simple sentences and short stories in Classical Latin, at A1-equivalent level. 30 short lessons, then the test.",
+   "lessons": [
+    {
+     "id": "latin-a1-01",
+     "title": "Salve! Hello and goodbye",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "latin-a1-02",
+     "title": "Quid agis? How are you?",
+     "icon": "😊",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "latin-a1-03",
+     "title": "Numeri: numbers 1 to 10",
+     "icon": "🔢",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "latin-a1-04",
+     "title": "The Latin alphabet and words we still use",
+     "icon": "🔤",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "latin-a1-05",
+     "title": "Girls, boys, women and men",
+     "icon": "👧",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "latin-a1-06",
+     "title": "First declension: nouns ending in -a",
+     "icon": "🏡",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "latin-a1-07",
+     "title": "More than one: -ae",
+     "icon": "👧",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "latin-a1-08",
+     "title": "Second declension: -us nouns",
+     "icon": "🐴",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "latin-a1-09",
+     "title": "More than one: -i",
+     "icon": "🐴",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "latin-a1-10",
+     "title": "Revision 1: greetings, numbers and nouns",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "latin-a1-11",
+     "title": "Puer and ager: nouns ending in -er",
+     "icon": "👦",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "latin-a1-12",
+     "title": "Familia: mother, father and family",
+     "icon": "👪",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "latin-a1-13",
+     "title": "Animalia: animals",
+     "icon": "🐴",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "latin-a1-14",
+     "title": "Domus: the Roman house",
+     "icon": "🏠",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "latin-a1-15",
+     "title": "Sum: I am, you are, he is",
+     "icon": "🙋",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "latin-a1-16",
+     "title": "Sumus, estis, sunt: we, you all, they",
+     "icon": "👭",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "latin-a1-17",
+     "title": "Magnus, parvus, bonus: describing words",
+     "icon": "🔎",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "latin-a1-18",
+     "title": "Puella bona, servus bonus: agreement",
+     "icon": "🤝",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "latin-a1-19",
+     "title": "Puella laeta est: whole sentences",
+     "icon": "📝",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "latin-a1-20",
+     "title": "Revision 2: family, house, sum and adjectives",
+     "icon": "🏆",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "latin-a1-21",
+     "title": "Verbs 1: I and you",
+     "icon": "🏃",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "latin-a1-22",
+     "title": "Verbs 1: he, she, we, they",
+     "icon": "👭",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "latin-a1-23",
+     "title": "Verbs 2, 3 and 4: see, run, hear, sleep",
+     "icon": "👀",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "latin-a1-24",
+     "title": "The accusative: who gets the action",
+     "icon": "🎯",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "latin-a1-25",
+     "title": "The accusative plural and word order",
+     "icon": "🐴",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "latin-a1-26",
+     "title": "Questions: Quis? Quid? Ubi? Cur?",
+     "icon": "❓",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "latin-a1-27",
+     "title": "Saying no: non, Ita and Minime",
+     "icon": "🙅",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "latin-a1-28",
+     "title": "Little words: in, ad, ex, cum, sub",
+     "icon": "🚪",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "latin-a1-29",
+     "title": "Roma, Italia, Britannia, Hibernia",
+     "icon": "🏛️",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "latin-a1-30",
+     "title": "Marcus in horto: story and revision",
+     "icon": "📖",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Latin A1 Test",
+    "questions": 40,
+    "marks": 40,
+    "mins": 35,
+    "pass": 50
+   }
   }
  ]
 }

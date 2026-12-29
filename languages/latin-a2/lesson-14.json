@@ -1,0 +1,402 @@
+{
+ "title": "In, with, out of, off: little phrases",
+ "icon": "🚪",
+ "goal": "read and write phrases like in villa, cum amico, ex horto and de mensa",
+ "intro": "Poppy says: the words in, cum, ex and de like a special ending. Learn each as a little phrase, like a song line!",
+ "teach": [
+  {
+   "heading": "Four useful words",
+   "text": "These little words are followed by a word with a special ending (the ablative). Learn each whole phrase.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**in villa**",
+      "in the villa"
+     ],
+     [
+      "**in horto**",
+      "in the garden"
+     ],
+     [
+      "**cum amico**",
+      "with the friend"
+     ],
+     [
+      "**cum puella**",
+      "with the girl"
+     ],
+     [
+      "**ex horto**",
+      "out of the garden"
+     ],
+     [
+      "**ex villa**",
+      "out of the villa"
+     ],
+     [
+      "**de mensa**",
+      "down from the table"
+     ]
+    ]
+   },
+   "tip": "**Mensa** is a table. **Cum** means with. **Ex** means out of. **De** means down from or off."
+  },
+  {
+   "heading": "What happens to the ending",
+   "text": "Girl-type words keep the same spelling. Slave-type words change -us to **-o**.",
+   "table": {
+    "head": [
+     "Word",
+     "Phrase",
+     "English"
+    ],
+    "rows": [
+     [
+      "**villa**",
+      "**in villa**",
+      "in the villa"
+     ],
+     [
+      "**puella**",
+      "**cum puella**",
+      "with the girl"
+     ],
+     [
+      "**mensa**",
+      "**de mensa**",
+      "off the table"
+     ],
+     [
+      "**hortus**",
+      "**in horto**",
+      "in the garden"
+     ],
+     [
+      "**amicus**",
+      "**cum amico**",
+      "with the friend"
+     ],
+     [
+      "**ager**",
+      "**ex agro**",
+      "out of the field"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Read them as whole pieces.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puella in villa est.**",
+      "The girl is in the villa."
+     ],
+     [
+      "**Marcus cum amico ambulat.**",
+      "Marcus walks with the friend."
+     ],
+     [
+      "**Servus ex horto venit.**",
+      "The slave comes out of the garden."
+     ],
+     [
+      "**Servus librum de mensa portat.**",
+      "The slave takes the book off the table."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "in villa",
+   "en": "in the villa"
+  },
+  {
+   "t": "in horto",
+   "en": "in the garden"
+  },
+  {
+   "t": "cum amico",
+   "en": "with the friend"
+  },
+  {
+   "t": "cum puella",
+   "en": "with the girl"
+  },
+  {
+   "t": "ex horto",
+   "en": "out of the garden"
+  },
+  {
+   "t": "ex villa",
+   "en": "out of the villa"
+  },
+  {
+   "t": "de mensa",
+   "en": "off the table"
+  },
+  {
+   "t": "mensa",
+   "en": "table"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **in horto** mean?",
+   "opts": [
+    "in the garden",
+    "to the garden",
+    "of the garden",
+    "with the garden"
+   ],
+   "a": 0,
+   "why": "In means in. Horto is the garden."
+  },
+  {
+   "type": "match",
+   "q": "Match each phrase to its meaning.",
+   "pairs": [
+    [
+     "in villa",
+     "in the villa"
+    ],
+    [
+     "cum amico",
+     "with the friend"
+    ],
+    [
+     "ex horto",
+     "out of the garden"
+    ],
+    [
+     "de mensa",
+     "off the table"
+    ],
+    [
+     "cum puella",
+     "with the girl"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **with the friend** in Latin.",
+   "a": [
+    "cum amico"
+   ],
+   "why": "Cum means with, and amicus becomes amico."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Marcus ex ___ venit.* (the garden)",
+   "a": [
+    "horto"
+   ],
+   "why": "Hortus becomes horto after ex."
+  },
+  {
+   "type": "sort",
+   "q": "What does each phrase tell you?",
+   "groups": [
+    "In",
+    "With",
+    "Out of or down from"
+   ],
+   "items": [
+    [
+     "in villa",
+     0
+    ],
+    [
+     "cum amico",
+     1
+    ],
+    [
+     "ex horto",
+     2
+    ],
+    [
+     "de mensa",
+     2
+    ],
+    [
+     "in horto",
+     0
+    ],
+    [
+     "cum puella",
+     1
+    ]
+   ],
+   "why": "In means in, cum means with, ex and de mean out of or down from."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Marcus walks with the friend.*",
+   "words": [
+    "Marcus",
+    "cum",
+    "amico",
+    "ambulat"
+   ],
+   "why": "Marcus cum amico ambulat.",
+   "alt": [
+    [
+     "Marcus",
+     "ambulat",
+     "cum",
+     "amico"
+    ],
+    [
+     "cum",
+     "amico",
+     "Marcus",
+     "ambulat"
+    ],
+    [
+     "cum",
+     "amico",
+     "ambulat",
+     "Marcus"
+    ],
+    [
+     "ambulat",
+     "Marcus",
+     "cum",
+     "amico"
+    ],
+    [
+     "ambulat",
+     "cum",
+     "amico",
+     "Marcus"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girl is in the villa.*",
+   "words": [
+    "Puella",
+    "in",
+    "villa",
+    "est"
+   ],
+   "why": "Puella in villa est.",
+   "alt": [
+    [
+     "Puella",
+     "est",
+     "in",
+     "villa"
+    ],
+    [
+     "in",
+     "villa",
+     "Puella",
+     "est"
+    ],
+    [
+     "in",
+     "villa",
+     "est",
+     "Puella"
+    ],
+    [
+     "est",
+     "Puella",
+     "in",
+     "villa"
+    ],
+    [
+     "est",
+     "in",
+     "villa",
+     "Puella"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus in horto est.\nIulia ex villa venit.\nIulia cum amico ambulat.\nServus librum de mensa portat.\n(venit = comes)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where is Marcus?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the table",
+      "with a friend"
+     ],
+     "a": 0,
+     "why": "Marcus in horto est."
+    },
+    {
+     "type": "choice",
+     "q": "Where does Iulia come from?",
+     "opts": [
+      "out of the villa",
+      "out of the garden",
+      "off the table",
+      "into the villa"
+     ],
+     "a": 0,
+     "why": "Iulia ex villa venit."
+    },
+    {
+     "type": "type",
+     "q": "Who walks with a friend? Write the name.",
+     "a": [
+      "Iulia"
+     ],
+     "why": "Iulia cum amico ambulat."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 13. Write **I give** in Latin.",
+   "a": [
+    "do"
+   ],
+   "why": "Do means I give."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 12. Which means **of the friends**?",
+   "opts": [
+    "amicorum",
+    "amici",
+    "amico",
+    "amicos"
+   ],
+   "a": 0,
+   "why": "Amicorum is the many-owners form."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences: where you are, and who you are with.",
+   "model": "Sum in villa. Cum amico ambulo.",
+   "checks": [
+    "I used in, cum, ex or de with a phrase",
+    "I used a verb",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Learn phrases whole: in villa, in horto, cum amico, ex horto, de mensa. Slave-type words change -us to -o",
+ "id": "latin-a2-14"
+}

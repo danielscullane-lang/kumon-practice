@@ -1,0 +1,420 @@
+{
+ "title": "Revision 2: owners, receivers, kings and more",
+ "icon": "🏆",
+ "goal": "practise what you learned in lessons 11 to 19",
+ "intro": "Poppy says: time to put everything together, owners, gifts, phrases, kings and describing words. You are doing wonderfully!",
+ "teach": [
+  {
+   "heading": "Endings so far",
+   "text": "Remember these jobs.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**villa puellae**",
+      "the girl's villa (owner, one)"
+     ],
+     [
+      "**villa puellarum**",
+      "the girls' villa (owner, many)"
+     ],
+     [
+      "**Puero librum do.**",
+      "I give a book to the boy. (to)"
+     ],
+     [
+      "**cum amico**",
+      "with the friend"
+     ],
+     [
+      "**ex horto**",
+      "out of the garden"
+     ],
+     [
+      "**de mensa**",
+      "off the table"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Third declension",
+   "text": "Doer, owner and object.",
+   "table": {
+    "head": [
+     "Doer",
+     "Owner",
+     "Object"
+    ],
+    "rows": [
+     [
+      "**rex**",
+      "**regis**",
+      "regem"
+     ],
+     [
+      "**miles**",
+      "**militis**",
+      "militem"
+     ],
+     [
+      "**pater**",
+      "**patris**",
+      "patrem"
+     ],
+     [
+      "**mater**",
+      "**matris**",
+      "matrem"
+     ],
+     [
+      "**canis**",
+      "**canis**",
+      "canem"
+     ],
+     [
+      "**nox**",
+      "**noctis**",
+      "noctem"
+     ]
+    ]
+   },
+   "tip": "The owner ends in -is. The object ends in -em."
+  },
+  {
+   "heading": "Describing words",
+   "text": "Pick the form to match the noun.",
+   "table": {
+    "head": [
+     "Masculine",
+     "Feminine",
+     "Neuter",
+     "English"
+    ],
+    "rows": [
+     [
+      "**altus**",
+      "**alta**",
+      "**altum**",
+      "tall"
+     ],
+     [
+      "**novus**",
+      "**nova**",
+      "**novum**",
+      "new"
+     ],
+     [
+      "**multi**",
+      "**multae**",
+      "**multa**",
+      "many"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "puellarum",
+   "en": "of the girls"
+  },
+  {
+   "t": "puero",
+   "en": "to the boy"
+  },
+  {
+   "t": "cum amico",
+   "en": "with the friend"
+  },
+  {
+   "t": "ex horto",
+   "en": "out of the garden"
+  },
+  {
+   "t": "regis",
+   "en": "of the king"
+  },
+  {
+   "t": "militem",
+   "en": "the soldier (object)"
+  },
+  {
+   "t": "matris",
+   "en": "of the mother"
+  },
+  {
+   "t": "canem",
+   "en": "the dog (object)"
+  },
+  {
+   "t": "noctis",
+   "en": "of the night"
+  },
+  {
+   "t": "multae",
+   "en": "many (feminine)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each phrase to its meaning.",
+   "pairs": [
+    [
+     "villa puellae",
+     "the girl's villa"
+    ],
+    [
+     "villa puellarum",
+     "the girls' villa"
+    ],
+    [
+     "Puero librum do.",
+     "I give a book to the boy."
+    ],
+    [
+     "cum amico",
+     "with the friend"
+    ],
+    [
+     "ex horto",
+     "out of the garden"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which means **of the king**?",
+   "opts": [
+    "regis",
+    "regem",
+    "rex",
+    "reges"
+   ],
+   "a": 0,
+   "why": "Regis is the owner form."
+  },
+  {
+   "type": "choice",
+   "q": "Which means **the soldier** as an object?",
+   "opts": [
+    "militem",
+    "militis",
+    "miles",
+    "milites"
+   ],
+   "a": 0,
+   "why": "Militem is the object form."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Canis ___ currit.* (of the girls)",
+   "a": [
+    "puellarum"
+   ],
+   "why": "Puellarum means of the girls."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Marcus ___ amico ambulat.* (with)",
+   "a": [
+    "cum"
+   ],
+   "why": "Cum means with."
+  },
+  {
+   "type": "type",
+   "q": "Write the object form of **mater**.",
+   "a": [
+    "matrem"
+   ],
+   "why": "Mater has the object form matrem."
+  },
+  {
+   "type": "sort",
+   "q": "What job does each word do?",
+   "groups": [
+    "Owner (of)",
+    "Receiver (to)",
+    "Object"
+   ],
+   "items": [
+    [
+     "servorum",
+     0
+    ],
+    [
+     "amico",
+     1
+    ],
+    [
+     "canem",
+     2
+    ],
+    [
+     "noctis",
+     0
+    ],
+    [
+     "servo",
+     1
+    ],
+    [
+     "patrem",
+     2
+    ]
+   ],
+   "why": "-orum and -is show owners, -o shows the receiver, -em shows the object."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The girls' horses run.*",
+   "words": [
+    "Equi",
+    "puellarum",
+    "currunt"
+   ],
+   "why": "Equi puellarum currunt.",
+   "alt": [
+    [
+     "Equi",
+     "currunt",
+     "puellarum"
+    ],
+    [
+     "puellarum",
+     "Equi",
+     "currunt"
+    ],
+    [
+     "puellarum",
+     "currunt",
+     "Equi"
+    ],
+    [
+     "currunt",
+     "Equi",
+     "puellarum"
+    ],
+    [
+     "currunt",
+     "puellarum",
+     "Equi"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I give a book to the friend.*",
+   "words": [
+    "Amico",
+    "librum",
+    "do"
+   ],
+   "why": "Amico librum do.",
+   "alt": [
+    [
+     "Amico",
+     "do",
+     "librum"
+    ],
+    [
+     "librum",
+     "Amico",
+     "do"
+    ],
+    [
+     "librum",
+     "do",
+     "Amico"
+    ],
+    [
+     "do",
+     "Amico",
+     "librum"
+    ],
+    [
+     "do",
+     "librum",
+     "Amico"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Marcus et Iulia amici sunt.\nVilla Marci antiqua et magna est.\nMarcus in horto ambulat.\nIulia cum amico ex villa venit.\nPater Marci donum novum Iuliae dat.\nIulia patrem laudat.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Whose villa is old and big?",
+     "opts": [
+      "Marcus's",
+      "Iulia's",
+      "the king's",
+      "the soldier's"
+     ],
+     "a": 0,
+     "why": "Villa Marci antiqua et magna est."
+    },
+    {
+     "type": "choice",
+     "q": "Who gets a new gift?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "the father",
+      "the friend"
+     ],
+     "a": 0,
+     "why": "Pater Marci donum novum Iuliae dat."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **the father** as an object?",
+     "a": [
+      "patrem"
+     ],
+     "why": "Iulia patrem laudat."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 8. Which is a command to one person: **Come!**?",
+   "opts": [
+    "Veni",
+    "Venite",
+    "Venit",
+    "Venio"
+   ],
+   "a": 0,
+   "why": "Veni is the command for one person."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 6. Write **we hear** in Latin.",
+   "a": [
+    "audimus",
+    "nos audimus"
+   ],
+   "why": "Audimus means we hear."
+  },
+  {
+   "type": "write",
+   "q": "Write three short Latin sentences: whose villa it is, who gets a gift, and a king or soldier.",
+   "model": "Villa patris magna est. Amico donum do. Miles regem videt.",
+   "checks": [
+    "I used an owner form such as patris or Marci",
+    "I used a receiver form such as amico",
+    "I used a third declension word",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Owners (-ae, -i, -is), receivers (-o), objects (-em), phrases (in, cum, ex, de) and describing words that match the noun",
+ "id": "latin-a2-20"
+}

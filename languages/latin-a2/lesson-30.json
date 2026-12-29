@@ -1,0 +1,299 @@
+{
+ "title": "A story and a message",
+ "icon": "📖",
+ "goal": "read a short Latin story and write your own message about yesterday and today",
+ "intro": "Poppy says: you have made it to the last lesson! Read the story, then write a message of your own.",
+ "teach": [
+  {
+   "heading": "What you can do now",
+   "text": "You can use the **perfect tense** for yesterday: amavi, amavisti, amavit, amavimus, amavistis, amaverunt. You can use **eram, erat** for was. You can say **hodie, heri, nunc, semper** and count to **centum**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Heri ambulavi.**",
+      "Yesterday I walked."
+     ],
+     [
+      "**Hodie in villa sum.**",
+      "Today I am in the villa."
+     ],
+     [
+      "**Roma magna erat.**",
+      "Rome was big."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Tips for reading",
+   "text": "Find the verb first. Look at its ending to see who did it and when. Then look for the time word. Then find the nouns and their endings. Latin word order is free, so the endings matter more than the order.",
+   "tip": "Remember: -vi is past, erat is was, -nt is they."
+  },
+  {
+   "heading": "Your writing task",
+   "text": "At the end, you will write a short message of three or four sentences. Tell what happened yesterday with **heri** and a perfect verb. Then tell how things are today with **hodie** and **sum**."
+  }
+ ],
+ "words": [
+  {
+   "t": "heri",
+   "en": "yesterday"
+  },
+  {
+   "t": "hodie",
+   "en": "today"
+  },
+  {
+   "t": "semper",
+   "en": "always"
+  },
+  {
+   "t": "erat",
+   "en": "was"
+  },
+  {
+   "t": "amavit",
+   "en": "he or she loved"
+  },
+  {
+   "t": "portavimus",
+   "en": "we carried"
+  },
+  {
+   "t": "spectaverunt",
+   "en": "they watched"
+  },
+  {
+   "t": "viginti",
+   "en": "twenty"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each time word to its meaning.",
+   "pairs": [
+    [
+     "heri",
+     "yesterday"
+    ],
+    [
+     "hodie",
+     "today"
+    ],
+    [
+     "cras",
+     "tomorrow"
+    ],
+    [
+     "nunc",
+     "now"
+    ],
+    [
+     "semper",
+     "always"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we carried*",
+   "a": [
+    "portavimus",
+    "nos portavimus"
+   ],
+   "why": "Portavimus: -avimus means we in the past."
+  },
+  {
+   "type": "type",
+   "q": "Write **40** as a Roman numeral.",
+   "a": [
+    "XL"
+   ],
+   "why": "XL is fifty take away ten."
+  },
+  {
+   "type": "sort",
+   "q": "Is it now, or in the past?",
+   "groups": [
+    "Now",
+    "In the past"
+   ],
+   "items": [
+    [
+     "est",
+     0
+    ],
+    [
+     "erat",
+     1
+    ],
+    [
+     "portat",
+     0
+    ],
+    [
+     "portavit",
+     1
+    ],
+    [
+     "ambulamus",
+     0
+    ],
+    [
+     "ambulavimus",
+     1
+    ]
+   ],
+   "why": "Verbs with -vi or erat are in the past."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Yesterday I watched the dog.*",
+   "words": [
+    "Heri",
+    "canem",
+    "spectavi"
+   ],
+   "why": "Heri canem spectavi.",
+   "alt": [
+    [
+     "Heri",
+     "spectavi",
+     "canem"
+    ],
+    [
+     "canem",
+     "Heri",
+     "spectavi"
+    ],
+    [
+     "canem",
+     "spectavi",
+     "Heri"
+    ],
+    [
+     "spectavi",
+     "Heri",
+     "canem"
+    ],
+    [
+     "spectavi",
+     "canem",
+     "Heri"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "Heri Marcus et Iulia in horto erant.\nHortus magnus erat.\nMarcus equum spectavit. Iulia aquam portavit.\nCanis panem amavit.\nHodie Marcus et Iulia in villa sunt.\nSemper laeti sunt!\n(erant = they were)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where were Marcus and Iulia yesterday?",
+     "opts": [
+      "in the garden",
+      "in the villa",
+      "at the gate",
+      "in Rome"
+     ],
+     "a": 0,
+     "why": "Heri ... in horto erant."
+    },
+    {
+     "type": "choice",
+     "q": "What did Marcus watch?",
+     "opts": [
+      "a horse",
+      "a dog",
+      "water",
+      "bread"
+     ],
+     "a": 0,
+     "why": "Marcus equum spectavit."
+    },
+    {
+     "type": "type",
+     "q": "What did Iulia carry? Write one Latin word.",
+     "a": [
+      "aquam"
+     ],
+     "why": "Iulia aquam portavit."
+    },
+    {
+     "type": "choice",
+     "q": "What did the dog love?",
+     "opts": [
+      "bread",
+      "water",
+      "a horse",
+      "the garden"
+     ],
+     "a": 0,
+     "why": "Canis panem amavit."
+    },
+    {
+     "type": "choice",
+     "q": "Where are Marcus and Iulia today?",
+     "opts": [
+      "in the villa",
+      "in the garden",
+      "at the gate",
+      "at school"
+     ],
+     "a": 0,
+     "why": "Hodie ... in villa sunt."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 28. What does **Carpe diem** mean?",
+   "opts": [
+    "Seize the day",
+    "Hurry slowly",
+    "Always faithful",
+    "Out of many, one"
+   ],
+   "a": 0,
+   "why": "Carpe diem means seize the day."
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 27. Write **cheese** in Latin.",
+   "a": [
+    "caseus"
+   ],
+   "why": "Caseus means cheese."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 29. **Aquarium** comes from the Latin word for what?",
+   "opts": [
+    "water",
+    "earth",
+    "night",
+    "king"
+   ],
+   "a": 0,
+   "why": "Aqua means water."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin message of three or four sentences. Tell what you did yesterday and how things are today.",
+   "model": "Heri in horto ambulavi. Equum spectavi. Hodie in villa sum. Laeta sum.",
+   "checks": [
+    "I used heri with a perfect verb",
+    "I used hodie with sum or another present verb",
+    "I wrote three or four sentences",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "You can read and write about yesterday and today in Latin. Well done! Now you are ready for the test",
+ "id": "latin-a2-30"
+}

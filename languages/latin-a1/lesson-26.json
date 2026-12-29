@@ -1,0 +1,342 @@
+{
+ "title": "Questions: Quis? Quid? Ubi? Cur?",
+ "icon": "❓",
+ "goal": "read and write Latin questions",
+ "intro": "Hoo-hoo! Owls love asking questions. Today you can ask them in Latin too.",
+ "teach": [
+  {
+   "heading": "Question words",
+   "text": "Four little words begin many Latin questions.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quis?**",
+      "Who?"
+     ],
+     [
+      "**Quid?**",
+      "What?"
+     ],
+     [
+      "**Ubi?**",
+      "Where?"
+     ],
+     [
+      "**Cur?**",
+      "Why?"
+     ],
+     [
+      "**Quis ambulat?**",
+      "Who walks?"
+     ],
+     [
+      "**Quid portas?**",
+      "What do you carry?"
+     ],
+     [
+      "**Ubi est canis?**",
+      "Where is the dog?"
+     ],
+     [
+      "**Cur curris?**",
+      "Why do you run?"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Yes or no questions",
+   "text": "To ask a question with the answer yes or no, add **-ne** to the first word. It sounds like a small tail on the word.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Amasne equos?**",
+      "Do you love horses?"
+     ],
+     [
+      "**Dormitne puer?**",
+      "Does the boy sleep?"
+     ],
+     [
+      "**Videtne puella canem?**",
+      "Does the girl see the dog?"
+     ],
+     [
+      "**Estne canis magnus?**",
+      "Is the dog big?"
+     ]
+    ]
+   },
+   "tip": "Poppy says: the -ne goes on the verb or on the first word."
+  },
+  {
+   "heading": "Who are you?",
+   "text": "You already know **Quid agis?** from lesson 2. Now you can also ask **Quis es?** (Who are you?). A friend may reply with sum: **Marcus sum.**",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quis es?**",
+      "Who are you?"
+     ],
+     [
+      "**Marcus sum.**",
+      "I am Marcus."
+     ],
+     [
+      "**Quid agis?**",
+      "How are you?"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "quis",
+   "en": "who"
+  },
+  {
+   "t": "quid",
+   "en": "what"
+  },
+  {
+   "t": "ubi",
+   "en": "where"
+  },
+  {
+   "t": "cur",
+   "en": "why"
+  },
+  {
+   "t": "-ne",
+   "en": "asks a yes or no question"
+  },
+  {
+   "t": "quis es?",
+   "en": "who are you?"
+  },
+  {
+   "t": "ubi est?",
+   "en": "where is?"
+  },
+  {
+   "t": "quid agis?",
+   "en": "how are you?"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the question word to its meaning.",
+   "pairs": [
+    [
+     "quis",
+     "who"
+    ],
+    [
+     "quid",
+     "what"
+    ],
+    [
+     "ubi",
+     "where"
+    ],
+    [
+     "cur",
+     "why"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "What does **Quis ambulat?** mean?",
+   "opts": [
+    "Who walks?",
+    "What walks?",
+    "Where walks?",
+    "Why walks?"
+   ],
+   "a": 0,
+   "why": "Quis means who."
+  },
+  {
+   "type": "type",
+   "q": "Write **Where?** in Latin.",
+   "a": [
+    "ubi"
+   ],
+   "why": "Ubi means where."
+  },
+  {
+   "type": "type",
+   "q": "Write **Why?** in Latin.",
+   "a": [
+    "cur"
+   ],
+   "why": "Cur means why."
+  },
+  {
+   "type": "choice",
+   "q": "Which question means **What do you carry?**",
+   "opts": [
+    "Quid portas?",
+    "Quis portas?",
+    "Ubi portas?",
+    "Cur portas?"
+   ],
+   "a": 0,
+   "why": "Quid means what."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Where is the dog?*",
+   "words": [
+    "Ubi",
+    "est",
+    "canis"
+   ],
+   "alt": [
+    [
+     "Ubi",
+     "canis",
+     "est"
+    ],
+    [
+     "Canis",
+     "ubi",
+     "est"
+    ]
+   ],
+   "why": "Ubi est canis?"
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Do you love the horse?*",
+   "words": [
+    "Amasne",
+    "equum"
+   ],
+   "alt": [
+    [
+     "equum",
+     "Amasne"
+    ]
+   ],
+   "why": "Amasne equum?"
+  },
+  {
+   "type": "type",
+   "q": "Add **-ne** to the verb to ask a yes or no question: *ambulat*",
+   "a": [
+    "ambulatne"
+   ],
+   "why": "Ambulatne? Does he or she walk?"
+  },
+  {
+   "type": "sort",
+   "q": "How does the question begin or end?",
+   "groups": [
+    "Question word",
+    "Ends in -ne"
+   ],
+   "items": [
+    [
+     "Quis ambulat?",
+     0
+    ],
+    [
+     "Amasne canem?",
+     1
+    ],
+    [
+     "Ubi est puer?",
+     0
+    ],
+    [
+     "Dormitne puella?",
+     1
+    ],
+    [
+     "Cur curris?",
+     0
+    ],
+    [
+     "Videtne servus equum?",
+     1
+    ]
+   ],
+   "why": "Some questions start with Quis, Quid, Ubi or Cur. Yes or no questions have -ne."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus: Salve! Quis es?\nIulia: Salve! Iulia sum. Quid agis?\nMarcus: Bene, gratias! Amasne equos?",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is the girl's name?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "Poppy",
+      "Alannah"
+     ],
+     "a": 0,
+     "why": "Iulia sum means I am Iulia."
+    },
+    {
+     "type": "choice",
+     "q": "Which question is a yes or no question?",
+     "opts": [
+      "Amasne equos?",
+      "Quis es?",
+      "Quid agis?",
+      "Ubi es?"
+     ],
+     "a": 0,
+     "why": "Amasne ends in -ne."
+    },
+    {
+     "type": "type",
+     "q": "Which question word means **who**?",
+     "a": [
+      "quis"
+     ],
+     "why": "Quis means who."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 2. Write **thank you** (to you) in Latin.",
+   "a": [
+    "gratias tibi ago",
+    "gratias"
+   ],
+   "why": "Gratias tibi ago means I thank you. Gratias alone is also fine."
+  },
+  {
+   "type": "write",
+   "q": "Write two questions to ask a Roman friend. Use a question word and -ne.",
+   "model": "Quis es? Amasne equos?",
+   "checks": [
+    "I used a question word",
+    "I used -ne in one question",
+    "I used a capital letter and a question mark"
+   ]
+  }
+ ],
+ "recap": "Quis? Quid? Ubi? Cur? start questions. Add -ne for yes or no questions",
+ "id": "latin-a1-26"
+}

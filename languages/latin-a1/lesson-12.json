@@ -1,0 +1,334 @@
+{
+ "id": "latin-a1-12",
+ "title": "Familia: mother, father and family",
+ "icon": "👪",
+ "goal": "read and write the Latin words for family members and tell boy words from girl words",
+ "intro": "Salve! Today we meet the Roman family, the familia. Poppy has a family of owls too, so this one is close to my heart.",
+ "teach": [
+  {
+   "heading": "Family words",
+   "text": "Here are six family words. **Mater** and **pater** follow a new pattern, so for now learn them as whole words. **Filius** ends in **-us** like servus. **Filia** ends in **-a** like puella. The plurals are **filii** (sons) and **filiae** (daughters).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**mater**",
+      "mother"
+     ],
+     [
+      "**pater**",
+      "father"
+     ],
+     [
+      "**filius**",
+      "son"
+     ],
+     [
+      "**filia**",
+      "daughter"
+     ],
+     [
+      "**frater**",
+      "brother"
+     ],
+     [
+      "**soror**",
+      "sister"
+     ],
+     [
+      "**familia**",
+      "family"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Boy words and girl words",
+   "text": "Every Latin noun has a gender. Words for men and boys are masculine. Words for women and girls are feminine. Each family pair below has one of each.",
+   "table": {
+    "head": [
+     "Boy or man",
+     "Girl or woman"
+    ],
+    "rows": [
+     [
+      "**pater**",
+      "**mater**"
+     ],
+     [
+      "**filius**",
+      "**filia**"
+     ],
+     [
+      "**frater**",
+      "**soror**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "English cousins",
+   "text": "Look how many English words hide these Latin words.",
+   "table": {
+    "head": [
+     "Latin",
+     "English word"
+    ],
+    "rows": [
+     [
+      "**mater**",
+      "maternal (like a mother)"
+     ],
+     [
+      "**pater**",
+      "paternal (like a father)"
+     ],
+     [
+      "**frater**",
+      "fraternal (like a brother)"
+     ],
+     [
+      "**soror**",
+      "sorority (a sisterhood)"
+     ],
+     [
+      "**filius, filia**",
+      "filial (of a son or daughter)"
+     ]
+    ]
+   },
+   "tip": "Cover the English and see if you can guess which Latin word each one comes from."
+  }
+ ],
+ "words": [
+  {
+   "t": "mater",
+   "en": "mother"
+  },
+  {
+   "t": "pater",
+   "en": "father"
+  },
+  {
+   "t": "filius",
+   "en": "son"
+  },
+  {
+   "t": "filia",
+   "en": "daughter"
+  },
+  {
+   "t": "frater",
+   "en": "brother"
+  },
+  {
+   "t": "soror",
+   "en": "sister"
+  },
+  {
+   "t": "familia",
+   "en": "family"
+  },
+  {
+   "t": "filii",
+   "en": "sons"
+  },
+  {
+   "t": "filiae",
+   "en": "daughters"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **pater** mean?",
+   "opts": [
+    "father",
+    "mother",
+    "brother",
+    "son"
+   ],
+   "a": 0,
+   "why": "Pater is father. Think of paternal."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English meaning.",
+   "pairs": [
+    [
+     "mater",
+     "mother"
+    ],
+    [
+     "pater",
+     "father"
+    ],
+    [
+     "frater",
+     "brother"
+    ],
+    [
+     "soror",
+     "sister"
+    ],
+    [
+     "filia",
+     "daughter"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is each word a boy or man, or a girl or woman?",
+   "groups": [
+    "Boy or man",
+    "Girl or woman"
+   ],
+   "items": [
+    [
+     "pater",
+     0
+    ],
+    [
+     "mater",
+     1
+    ],
+    [
+     "filius",
+     0
+    ],
+    [
+     "filia",
+     1
+    ],
+    [
+     "frater",
+     0
+    ],
+    [
+     "soror",
+     1
+    ]
+   ],
+   "why": "Pater, filius and frater are male. Mater, filia and soror are female."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **mother**.",
+   "a": [
+    "mater"
+   ],
+   "why": "Mater, as in maternal."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **sister**.",
+   "a": [
+    "soror"
+   ],
+   "why": "Soror, as in sorority."
+  },
+  {
+   "type": "order",
+   "q": "Build the phrase: *the father and the mother*",
+   "words": [
+    "pater",
+    "et",
+    "mater"
+   ],
+   "extra": [
+    "filia"
+   ],
+   "why": "Pater et mater. Latin has no word for the.",
+   "alt": [
+    [
+     "mater",
+     "et",
+     "pater"
+    ]
+   ]
+  },
+  {
+   "type": "read",
+   "passage": "**Familia Romana**\n**Pater:** Marcus.\n**Mater:** Iulia.\n**Filius:** Lucius.\n**Filia:** Cornelia.\n(Romana = Roman)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is the mother?",
+     "opts": [
+      "Iulia",
+      "Cornelia",
+      "Marcus",
+      "Lucius"
+     ],
+     "a": 0,
+     "why": "The line says Mater: Iulia."
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin word for the person called Lucius.",
+     "a": [
+      "filius"
+     ],
+     "hint": "Look at the line with Lucius.",
+     "why": "Lucius is the filius, the son."
+    },
+    {
+     "type": "choice",
+     "q": "Who is the daughter (filia)?",
+     "opts": [
+      "Cornelia",
+      "Iulia",
+      "Lucius",
+      "Marcus"
+     ],
+     "a": 0,
+     "why": "Filia: Cornelia."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from the Latin **frater**?",
+   "opts": [
+    "fraternal",
+    "maternal",
+    "paternal",
+    "filial"
+   ],
+   "a": 0,
+   "why": "Fraternal means like a brother."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin plural of **filia** (daughters).",
+   "a": [
+    "filiae"
+   ],
+   "why": "Filia follows puella, so the plural is filiae."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin plural of **ager** (fields).",
+   "a": [
+    "agri"
+   ],
+   "why": "Ager loses its e: agri."
+  },
+  {
+   "type": "write",
+   "q": "Write labels for a picture of your own family. Use at least three Latin family words and add a name for each.",
+   "model": "Mater: Aoife. Pater: Sean. Soror: Niamh.",
+   "checks": [
+    "I used at least three Latin family words",
+    "I spelled mater, pater, frater, soror and filia correctly",
+    "I put a name after each word",
+    "I started each name with a capital letter"
+   ]
+  }
+ ],
+ "recap": "mater, pater, filius, filia, frater, soror, familia, and the English cousins maternal, paternal, fraternal"
+}

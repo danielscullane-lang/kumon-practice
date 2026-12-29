@@ -1,0 +1,389 @@
+{
+ "id": "latin-a2-04",
+ "title": "Second conjugation: video",
+ "icon": "👀",
+ "goal": "read and write all six forms of video, habeo and timeo",
+ "intro": "Poppy says: today the little hat has an e on it. Video, I see!",
+ "teach": [
+  {
+   "heading": "Six forms of video",
+   "text": "The second conjugation has **e** before most endings. The endings are the same as before: **-o, -s, -t, -mus, -tis, -nt**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**video**",
+      "I see"
+     ],
+     [
+      "**vides**",
+      "you see"
+     ],
+     [
+      "**videt**",
+      "he or she sees"
+     ],
+     [
+      "**videmus**",
+      "we see"
+     ],
+     [
+      "**videtis**",
+      "you all see"
+     ],
+     [
+      "**vident**",
+      "they see"
+     ]
+    ]
+   },
+   "tip": "The e disappears before -o: video, not videeo."
+  },
+  {
+   "heading": "Habeo and timeo",
+   "text": "These two use the same endings.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**habeo, habes, habet**",
+      "I have, you have, he or she has"
+     ],
+     [
+      "**habemus, habetis, habent**",
+      "we have, you all have, they have"
+     ],
+     [
+      "**timeo, times, timet**",
+      "I fear, you fear, he or she fears"
+     ],
+     [
+      "**timemus, timetis, timent**",
+      "we fear, you all fear, they fear"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "In sentences",
+   "text": "Compare **-ant** and **-ent**: the letter before -nt shows the family.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Puella canem videt.**",
+      "The girl sees the dog."
+     ],
+     [
+      "**Pueri equos habent.**",
+      "The boys have horses."
+     ],
+     [
+      "**Servus dominum timet.**",
+      "The slave fears the master."
+     ],
+     [
+      "**Nos canem non timemus.**",
+      "We do not fear the dog."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "video",
+   "en": "I see"
+  },
+  {
+   "t": "vides",
+   "en": "you see"
+  },
+  {
+   "t": "videt",
+   "en": "he or she sees"
+  },
+  {
+   "t": "videmus",
+   "en": "we see"
+  },
+  {
+   "t": "vident",
+   "en": "they see"
+  },
+  {
+   "t": "habeo",
+   "en": "I have"
+  },
+  {
+   "t": "habet",
+   "en": "he or she has"
+  },
+  {
+   "t": "habent",
+   "en": "they have"
+  },
+  {
+   "t": "timeo",
+   "en": "I fear"
+  },
+  {
+   "t": "times",
+   "en": "you fear"
+  },
+  {
+   "t": "timet",
+   "en": "he or she fears"
+  },
+  {
+   "t": "timent",
+   "en": "they fear"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each form of habeo to its meaning.",
+   "pairs": [
+    [
+     "habeo",
+     "I have"
+    ],
+    [
+     "habes",
+     "you have"
+    ],
+    [
+     "habet",
+     "he or she has"
+    ],
+    [
+     "habemus",
+     "we have"
+    ],
+    [
+     "habent",
+     "they have"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *they fear*.",
+   "a": [
+    "timent"
+   ],
+   "why": "Timent. The ending -nt means they."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *we see*.",
+   "a": [
+    "videmus",
+    "nos videmus"
+   ],
+   "why": "Videmus. The ending -mus means we."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu equum ___.* (video)",
+   "a": [
+    "vides"
+   ],
+   "why": "Tu means you, so vides."
+  },
+  {
+   "type": "sort",
+   "q": "Which family does it belong to?",
+   "groups": [
+    "like amo (-ant)",
+    "like video (-ent)"
+   ],
+   "items": [
+    [
+     "portant",
+     0
+    ],
+    [
+     "vident",
+     1
+    ],
+    [
+     "habent",
+     1
+    ],
+    [
+     "laudant",
+     0
+    ],
+    [
+     "timent",
+     1
+    ],
+    [
+     "ambulant",
+     0
+    ]
+   ],
+   "why": "First conjugation verbs end in -ant. Second conjugation verbs end in -ent."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boy fears the dog.*",
+   "words": [
+    "Puer",
+    "canem",
+    "timet"
+   ],
+   "why": "Puer canem timet.",
+   "alt": [
+    [
+     "Puer",
+     "timet",
+     "canem"
+    ],
+    [
+     "canem",
+     "Puer",
+     "timet"
+    ],
+    [
+     "canem",
+     "timet",
+     "Puer"
+    ],
+    [
+     "timet",
+     "Puer",
+     "canem"
+    ],
+    [
+     "timet",
+     "canem",
+     "Puer"
+    ]
+   ]
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *They have a horse.*",
+   "words": [
+    "Equum",
+    "habent"
+   ],
+   "why": "Equum habent.",
+   "extra": [
+    "habet"
+   ],
+   "alt": [
+    [
+     "habent",
+     "Equum"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which form means **you all see**?",
+   "opts": [
+    "videtis",
+    "videmus",
+    "vident",
+    "videt"
+   ],
+   "a": 0,
+   "why": "-tis means you all."
+  },
+  {
+   "type": "choice",
+   "q": "Which form means **I fear**?",
+   "opts": [
+    "timeo",
+    "times",
+    "timet",
+    "timent"
+   ],
+   "a": 0,
+   "why": "-o means I."
+  },
+  {
+   "type": "read",
+   "passage": "Iulia canem magnum videt.\nIulia canem timet.\nMarcus canem non timet.\nMarcus canem amat!",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who fears the dog?",
+     "opts": [
+      "Iulia",
+      "Marcus",
+      "the horse",
+      "the mother"
+     ],
+     "a": 0,
+     "why": "Iulia canem timet."
+    },
+    {
+     "type": "choice",
+     "q": "Does Marcus fear the dog?",
+     "opts": [
+      "No",
+      "Yes",
+      "Only a little",
+      "We do not know"
+     ],
+     "a": 0,
+     "why": "Marcus canem non timet. Non means not."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word in the passage means **dog**? (the form in the text)",
+     "a": [
+      "canem",
+      "canis"
+     ],
+     "why": "Canem is the object form of canis, dog."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 3. Fill the gap: *Nos aquam ___.* (porto)",
+   "a": [
+    "portamus"
+   ],
+   "why": "Nos means we, so -mus: portamus."
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 2. Which word means **why**?",
+   "opts": [
+    "Cur",
+    "Ubi",
+    "Quis",
+    "Quid"
+   ],
+   "a": 0,
+   "why": "Cur means why."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences. One says what you see, one says what you do not fear. Use **video** or **timeo**.",
+   "model": "Canem video. Equum non timeo.",
+   "checks": [
+    "I used video or timeo",
+    "I used non in one sentence",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "Second conjugation: video, vides, videt, videmus, videtis, vident (also habeo, timeo)"
+}

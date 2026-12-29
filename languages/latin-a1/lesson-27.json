@@ -1,0 +1,301 @@
+{
+ "title": "Saying no: non, Ita and Minime",
+ "icon": "🙅",
+ "goal": "say no and yes in Latin and answer questions",
+ "intro": "Sometimes you need to say yes and sometimes you need to say no. Poppy will show you how Romans did it.",
+ "teach": [
+  {
+   "heading": "Non means not",
+   "text": "Put **non** before the verb to say something does not happen.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Non ambulo.**",
+      "I do not walk."
+     ],
+     [
+      "**Puella non currit.**",
+      "The girl does not run."
+     ],
+     [
+      "**Non sum tristis.**",
+      "I am not sad."
+     ],
+     [
+      "**Pueri non dormiunt.**",
+      "The boys do not sleep."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Yes and no",
+   "text": "To say yes to a question, say **Ita**. To say no, say **Minime**. Then you can say the whole sentence if you wish.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Dormitne puer?**",
+      "Does the boy sleep?"
+     ],
+     [
+      "**Ita, dormit.**",
+      "Yes, he sleeps."
+     ],
+     [
+      "**Minime, non dormit.**",
+      "No, he does not sleep."
+     ],
+     [
+      "**Estne canis magnus?**",
+      "Is the dog big?"
+     ],
+     [
+      "**Ita, magnus est.**",
+      "Yes, he is big."
+     ],
+     [
+      "**Minime, parvus est.**",
+      "No, he is small."
+     ]
+    ]
+   },
+   "tip": "Ita means yes. Minime means no. Non belongs before a verb."
+  }
+ ],
+ "words": [
+  {
+   "t": "non",
+   "en": "not"
+  },
+  {
+   "t": "ita",
+   "en": "yes"
+  },
+  {
+   "t": "minime",
+   "en": "no"
+  },
+  {
+   "t": "non ambulo",
+   "en": "I do not walk"
+  },
+  {
+   "t": "non sum",
+   "en": "I am not"
+  },
+  {
+   "t": "magnus",
+   "en": "big"
+  },
+  {
+   "t": "parvus",
+   "en": "small"
+  },
+  {
+   "t": "tristis",
+   "en": "sad"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Non dormio** mean?",
+   "opts": [
+    "I do not sleep.",
+    "I sleep.",
+    "You sleep.",
+    "I do not run."
+   ],
+   "a": 0,
+   "why": "Non means not."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin to the English.",
+   "pairs": [
+    [
+     "ita",
+     "yes"
+    ],
+    [
+     "minime",
+     "no"
+    ],
+    [
+     "non",
+     "not"
+    ],
+    [
+     "quis",
+     "who"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *I do not walk.*",
+   "a": [
+    "non ambulo",
+    "ego non ambulo"
+   ],
+   "why": "Non goes before the verb."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Amasne equum? ___, non amo.* (No)",
+   "a": [
+    "minime"
+   ],
+   "why": "Minime means no."
+  },
+  {
+   "type": "choice",
+   "q": "*Dormitne puer?* Pick the answer that means **Yes, he sleeps.**",
+   "opts": [
+    "Ita, dormit.",
+    "Minime, dormit.",
+    "Ita, non dormit.",
+    "Non, dormit."
+   ],
+   "a": 0,
+   "why": "Ita means yes."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boy does not sleep.*",
+   "words": [
+    "Puer",
+    "non",
+    "dormit"
+   ],
+   "extra": [
+    "dormiunt"
+   ],
+   "alt": [
+    [
+     "Non",
+     "dormit",
+     "Puer"
+    ]
+   ],
+   "why": "Puer non dormit."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I do not run.*",
+   "words": [
+    "Non",
+    "curro"
+   ],
+   "extra": [
+    "currit"
+   ],
+   "why": "Non curro."
+  },
+  {
+   "type": "sort",
+   "q": "Is the sentence positive or negative?",
+   "groups": [
+    "Positive",
+    "Negative"
+   ],
+   "items": [
+    [
+     "Puella ambulat",
+     0
+    ],
+    [
+     "Puer non dormit",
+     1
+    ],
+    [
+     "Canis non currit",
+     1
+    ],
+    [
+     "Servus portat",
+     0
+    ],
+    [
+     "Non audio",
+     1
+    ],
+    [
+     "Specto",
+     0
+    ]
+   ],
+   "why": "Sentences with non say that something does not happen."
+  },
+  {
+   "type": "read",
+   "passage": "Mater: Dormitne canis?\nMarcus: Minime! Canis non dormit. Canis currit.\nMater: Curritne canis?\nMarcus: Ita, canis currit.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Does the dog sleep?",
+     "opts": [
+      "No",
+      "Yes",
+      "Nobody knows",
+      "Only at night"
+     ],
+     "a": 0,
+     "why": "Marcus says Minime."
+    },
+    {
+     "type": "type",
+     "q": "Which word does Marcus use for yes?",
+     "a": [
+      "ita"
+     ],
+     "why": "Ita means yes."
+    },
+    {
+     "type": "choice",
+     "q": "What does the dog do?",
+     "opts": [
+      "runs",
+      "sleeps",
+      "carries",
+      "watches"
+     ],
+     "a": 0,
+     "why": "Canis currit."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Look back at lesson 19. Which means **The girl is happy**?",
+   "opts": [
+    "Puella laeta est.",
+    "Puella tristis est.",
+    "Canis magnus est.",
+    "Puer laetus est."
+   ],
+   "a": 0,
+   "why": "Laeta means happy and puella is a girl."
+  },
+  {
+   "type": "write",
+   "q": "Answer in Latin: Amasne equos? Ambulasne? Dormisne? Say Ita or Minime to each.",
+   "model": "Ita, amo. Minime, non ambulo. Ita, dormio.",
+   "checks": [
+    "I answered each question with Ita or Minime",
+    "I put non before a verb to say no",
+    "I used the verb forms ending in -o"
+   ]
+  }
+ ],
+ "recap": "non goes before the verb. Ita means yes and Minime means no",
+ "id": "latin-a1-27"
+}

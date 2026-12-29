@@ -1,0 +1,320 @@
+{
+ "id": "latin-a1-10",
+ "title": "Revision 1: greetings, numbers and nouns",
+ "icon": "⭐",
+ "goal": "revise lessons 1 to 9: greetings, numbers, the alphabet, gender and noun endings",
+ "intro": "Time for a big owl check-up! You have learned greetings, numbers and two families of nouns. Let us see how much you remember.",
+ "teach": [
+  {
+   "heading": "Greetings and numbers",
+   "text": "One person: **salve** and **vale**. Many people: **salvete** and **valete**. Ask **Quid agis?** to one and **Quid agitis?** to many. Be polite with **gratias** and **quaeso**. Numbers: **unus, duo, tres, quattuor, quinque, sex, septem, octo, novem, decem**.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**salve / salvete**",
+      "hello (one / many)"
+     ],
+     [
+      "**quid agis?**",
+      "how are you?"
+     ],
+     [
+      "**bene / optime**",
+      "well / very well"
+     ],
+     [
+      "**gratias / quaeso**",
+      "thanks / please"
+     ],
+     [
+      "**septem, octo, decem**",
+      "7, 8, 10"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Nouns and endings",
+   "text": "Nouns have a gender. **First declension** nouns end in **-a** and make the plural with **-ae**. **Second declension** nouns end in **-us** and make the plural with **-i**. There is no J and no W, and there is no word for a or the.",
+   "table": {
+    "head": [
+     "One",
+     "Many"
+    ],
+    "rows": [
+     [
+      "**puella**",
+      "**puellae**"
+     ],
+     [
+      "**villa**",
+      "**villae**"
+     ],
+     [
+      "**amicus**",
+      "**amici**"
+     ],
+     [
+      "**equus**",
+      "**equi**"
+     ]
+    ]
+   },
+   "tip": "If you are stuck, look at the last letters of the word."
+  }
+ ],
+ "words": [
+  {
+   "t": "salvete",
+   "en": "hello (to many)"
+  },
+  {
+   "t": "quid agis?",
+   "en": "how are you?"
+  },
+  {
+   "t": "gratias",
+   "en": "thanks"
+  },
+  {
+   "t": "puella",
+   "en": "girl"
+  },
+  {
+   "t": "puer",
+   "en": "boy"
+  },
+  {
+   "t": "villa",
+   "en": "country house"
+  },
+  {
+   "t": "hortus",
+   "en": "garden"
+  },
+  {
+   "t": "amici",
+   "en": "friends"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "You say goodbye to your teacher, one person. Which word?",
+   "opts": [
+    "vale",
+    "valete",
+    "salvete",
+    "gratias"
+   ],
+   "a": 0,
+   "why": "Vale is goodbye to one person."
+  },
+  {
+   "type": "match",
+   "q": "Match the Latin number to the digit.",
+   "pairs": [
+    [
+     "tres",
+     "3"
+    ],
+    [
+     "sex",
+     "6"
+    ],
+    [
+     "septem",
+     "7"
+    ],
+    [
+     "novem",
+     "9"
+    ],
+    [
+     "decem",
+     "10"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Roman numeral for **4**.",
+   "a": [
+    "IV",
+    "IIII"
+   ],
+   "why": "IV is 5 take away 1. Romans sometimes wrote IIII too."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **water**.",
+   "a": [
+    "aqua"
+   ],
+   "why": "Aqua, as in aquarium."
+  },
+  {
+   "type": "sort",
+   "q": "Masculine or feminine?",
+   "groups": [
+    "Masculine",
+    "Feminine"
+   ],
+   "items": [
+    [
+     "puer",
+     0
+    ],
+    [
+     "vir",
+     0
+    ],
+    [
+     "puella",
+     1
+    ],
+    [
+     "femina",
+     1
+    ],
+    [
+     "stella",
+     1
+    ],
+    [
+     "equus",
+     0
+    ]
+   ],
+   "why": "Puer, vir and equus are masculine. Puella, femina and stella are feminine."
+  },
+  {
+   "type": "sort",
+   "q": "Which ending does each plural have?",
+   "groups": [
+    "-ae",
+    "-i"
+   ],
+   "items": [
+    [
+     "villae",
+     0
+    ],
+    [
+     "terrae",
+     0
+    ],
+    [
+     "familiae",
+     0
+    ],
+    [
+     "horti",
+     1
+    ],
+    [
+     "servi",
+     1
+    ],
+    [
+     "domini",
+     1
+    ]
+   ],
+   "why": "First declension plural ends in -ae. Second declension plural ends in -i."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **amicus**.",
+   "a": [
+    "amici"
+   ],
+   "why": "Amicus becomes amici."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **familia**.",
+   "a": [
+    "familiae"
+   ],
+   "why": "Familia becomes familiae."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Hello, friends! How are you?*",
+   "words": [
+    "Salvete",
+    "amici",
+    "Quid",
+    "agitis"
+   ],
+   "why": "Salvete, amici! Quid agitis?"
+  },
+  {
+   "type": "read",
+   "passage": "**Livia:** Salve, amice! Quid agis?\n**Marcus:** Bene, gratias. Salve, Livia!\n**Livia:** Aqua et terra. Hortus et villa.\n**Marcus:** Optime! Vale, Livia!\n(Marcus is a boy, Livia is a girl)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How is Marcus?",
+     "opts": [
+      "Well",
+      "Badly",
+      "Very well",
+      "Sleepy"
+     ],
+     "a": 0,
+     "why": "Marcus says Bene, gratias."
+    },
+    {
+     "type": "choice",
+     "q": "Which of these does Livia NOT name?",
+     "opts": [
+      "a horse",
+      "a garden",
+      "land",
+      "a country house"
+     ],
+     "a": 0,
+     "why": "She names aqua, terra, hortus and villa. There is no equus."
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Which English word comes from **luna**?",
+   "opts": [
+    "lunar",
+    "solar",
+    "aquarium",
+    "marine"
+   ],
+   "a": 0,
+   "why": "Lunar comes from luna, the moon."
+  },
+  {
+   "type": "type",
+   "q": "Which letter did the Romans use instead of **J**? Write it.",
+   "a": [
+    "i"
+   ],
+   "why": "Julia was written Iulia."
+  },
+  {
+   "type": "write",
+   "q": "Write a short Latin chat. Say hello to your friends, say you are very well, and say goodbye.",
+   "model": "Salvete, amici! Optime. Valete!",
+   "checks": [
+    "I wrote salvete",
+    "I wrote optime or bene",
+    "I wrote valete",
+    "I wrote amici with the -i plural"
+   ]
+  }
+ ],
+ "recap": "greetings, numbers 1 to 10, gender, -a to -ae and -us to -i"
+}

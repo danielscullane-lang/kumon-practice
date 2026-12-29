@@ -1,0 +1,330 @@
+{
+ "title": "Verbs 1: he, she, we, they",
+ "icon": "👭",
+ "goal": "read and write all six forms of a Latin verb",
+ "intro": "Poppy says: one verb has six endings, like six little hats. Let us try all of them on amo.",
+ "teach": [
+  {
+   "heading": "He, she and they",
+   "text": "For **he or she**, the verb ends in **-t**. For **they**, it ends in **-nt**. A name or a noun can do the job of he or she: **Marcus ambulat** means Marcus walks.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amat**",
+      "he or she loves"
+     ],
+     [
+      "**amant**",
+      "they love"
+     ],
+     [
+      "**ambulat**",
+      "he or she walks"
+     ],
+     [
+      "**ambulant**",
+      "they walk"
+     ],
+     [
+      "**Puella portat.**",
+      "The girl carries."
+     ],
+     [
+      "**Pueri portant.**",
+      "The boys carry."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "We and you all",
+   "text": "For **we**, the ending is **-mus**. For **you** (more than one person), the ending is **-tis**. The words are **nos** (we) and **vos** (you all).",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**amo**",
+      "I love"
+     ],
+     [
+      "**amas**",
+      "you love"
+     ],
+     [
+      "**amat**",
+      "he or she loves"
+     ],
+     [
+      "**amamus**",
+      "we love"
+     ],
+     [
+      "**amatis**",
+      "you all love"
+     ],
+     [
+      "**amant**",
+      "they love"
+     ]
+    ]
+   },
+   "tip": "The same six endings work for ambulo, laudo, specto, porto and habito."
+  },
+  {
+   "heading": "One or many?",
+   "text": "Look at the noun and the verb together. One doer has a verb ending in -t. Many doers have a verb ending in -nt. Two people joined by **et** (and) mean they.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Servus habitat.**",
+      "The slave lives."
+     ],
+     [
+      "**Servi habitant.**",
+      "The slaves live."
+     ],
+     [
+      "**Marcus et Iulia ambulant.**",
+      "Marcus and Iulia walk."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "amat",
+   "en": "he or she loves"
+  },
+  {
+   "t": "amamus",
+   "en": "we love"
+  },
+  {
+   "t": "amatis",
+   "en": "you all love"
+  },
+  {
+   "t": "amant",
+   "en": "they love"
+  },
+  {
+   "t": "ambulat",
+   "en": "he or she walks"
+  },
+  {
+   "t": "ambulant",
+   "en": "they walk"
+  },
+  {
+   "t": "nos",
+   "en": "we"
+  },
+  {
+   "t": "vos",
+   "en": "you all"
+  },
+  {
+   "t": "et",
+   "en": "and"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **Puella ambulat** mean?",
+   "opts": [
+    "The girl walks.",
+    "The girls walk.",
+    "I walk.",
+    "We walk."
+   ],
+   "a": 0,
+   "why": "Ambulat ends in -t, so one person walks."
+  },
+  {
+   "type": "match",
+   "q": "Match each form of amo to its meaning.",
+   "pairs": [
+    [
+     "amo",
+     "I love"
+    ],
+    [
+     "amas",
+     "you love"
+    ],
+    [
+     "amat",
+     "he or she loves"
+    ],
+    [
+     "amamus",
+     "we love"
+    ],
+    [
+     "amant",
+     "they love"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *We walk.*",
+   "a": [
+    "ambulamus",
+    "nos ambulamus"
+   ],
+   "why": "Ambulamus. The ending -mus means we."
+  },
+  {
+   "type": "type",
+   "q": "Write in Latin: *They carry.*",
+   "a": [
+    "portant"
+   ],
+   "why": "Portant. The ending -nt means they."
+  },
+  {
+   "type": "sort",
+   "q": "Is one person doing it, or many?",
+   "groups": [
+    "One (-t)",
+    "Many (-nt)"
+   ],
+   "items": [
+    [
+     "ambulat",
+     0
+    ],
+    [
+     "portant",
+     1
+    ],
+    [
+     "amat",
+     0
+    ],
+    [
+     "laudant",
+     1
+    ],
+    [
+     "habitat",
+     0
+    ],
+    [
+     "spectant",
+     1
+    ]
+   ],
+   "why": "A verb ending in -t has one doer. A verb ending in -nt has many."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The boys walk.*",
+   "words": [
+    "Pueri",
+    "ambulant"
+   ],
+   "extra": [
+    "ambulat"
+   ],
+   "alt": [
+    [
+     "ambulant",
+     "Pueri"
+    ]
+   ],
+   "why": "Pueri ambulant."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The slave carries.*",
+   "words": [
+    "Servus",
+    "portat"
+   ],
+   "extra": [
+    "portant"
+   ],
+   "alt": [
+    [
+     "portat",
+     "Servus"
+    ]
+   ],
+   "why": "Servus portat."
+  },
+  {
+   "type": "read",
+   "passage": "Marcus et Iulia amici sunt.\nMarcus ambulat et Iulia spectat.\nNos amici sumus!\n(amici = friends)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who walks?",
+     "opts": [
+      "Marcus",
+      "Iulia",
+      "the dog",
+      "the mother"
+     ],
+     "a": 0,
+     "why": "Marcus ambulat."
+    },
+    {
+     "type": "type",
+     "q": "Which Latin word means **and**?",
+     "a": [
+      "et"
+     ],
+     "why": "Et means and."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Look back at lesson 16. Write **we are** in Latin.",
+   "a": [
+    "sumus",
+    "nos sumus"
+   ],
+   "why": "Sumus means we are."
+  },
+  {
+   "type": "choice",
+   "q": "Which means **you all watch**?",
+   "opts": [
+    "spectatis",
+    "spectamus",
+    "spectat",
+    "spectant"
+   ],
+   "a": 0,
+   "why": "The ending -tis means you all."
+  },
+  {
+   "type": "write",
+   "q": "Write two Latin sentences: one about a friend and one about you and a friend.",
+   "model": "Marcus ambulat. Nos ambulamus.",
+   "checks": [
+    "The verb for one friend ends in -t",
+    "The verb for we ends in -mus",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "The six endings: -o, -as, -at, -amus, -atis, -ant. Singular doers use -t, many doers use -nt",
+ "id": "latin-a1-22"
+}

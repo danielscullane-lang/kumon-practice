@@ -1,0 +1,292 @@
+{
+ "id": "latin-a1-15",
+ "title": "Sum: I am, you are, he is",
+ "icon": "🙋",
+ "goal": "read and write sum, es and est and build short sentences saying who or what someone is",
+ "intro": "Salve! Poppy here. Sum noctua! That means I am an owl. Today you learn the most useful Latin verb of all.",
+ "teach": [
+  {
+   "heading": "The verb sum",
+   "text": "A verb is a doing or being word. **Sum** means I am. **Es** means you are, to one person. **Est** means he is, she is or it is. Latin does not need a little word for I or you, because the ending already tells us. But you can add **ego** (I) or **tu** (you) for extra clarity.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**sum**",
+      "I am"
+     ],
+     [
+      "**es**",
+      "you are (one person)"
+     ],
+     [
+      "**est**",
+      "he is, she is, it is"
+     ],
+     [
+      "**ego**",
+      "I"
+     ],
+     [
+      "**tu**",
+      "you"
+     ]
+    ]
+   },
+   "tip": "Notice that sum, es and est are all different, so the ending of the verb tells you who is being talked about."
+  },
+  {
+   "heading": "Short sentences",
+   "text": "Latin has no words for a or the, so **puella** can be a girl or the girl. The verb often comes last, but Latin word order is free.",
+   "table": {
+    "head": [
+     "Latin",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Sum noctua.**",
+      "I am an owl."
+     ],
+     [
+      "**Ego sum puer.**",
+      "I am a boy."
+     ],
+     [
+      "**Es puella.**",
+      "You are a girl."
+     ],
+     [
+      "**Tu es amicus.**",
+      "You are a friend."
+     ],
+     [
+      "**Marcus est puer.**",
+      "Marcus is a boy."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "sum",
+   "en": "I am"
+  },
+  {
+   "t": "es",
+   "en": "you are (one person)"
+  },
+  {
+   "t": "est",
+   "en": "he, she or it is"
+  },
+  {
+   "t": "ego",
+   "en": "I"
+  },
+  {
+   "t": "tu",
+   "en": "you"
+  },
+  {
+   "t": "et",
+   "en": "and"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **sum** mean?",
+   "opts": [
+    "I am",
+    "you are",
+    "he is",
+    "we are"
+   ],
+   "a": 0,
+   "why": "Sum means I am."
+  },
+  {
+   "type": "match",
+   "q": "Match each Latin word to its English meaning.",
+   "pairs": [
+    [
+     "sum",
+     "I am"
+    ],
+    [
+     "es",
+     "you are"
+    ],
+    [
+     "est",
+     "he, she or it is"
+    ],
+    [
+     "ego",
+     "I"
+    ],
+    [
+     "tu",
+     "you"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **I am**.",
+   "a": [
+    "sum",
+    "ego sum"
+   ],
+   "why": "Sum is I am."
+  },
+  {
+   "type": "type",
+   "q": "Write the Latin for **you are** (to one person).",
+   "a": [
+    "es",
+    "tu es"
+   ],
+   "why": "Es is you are, to one person."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am a girl.*",
+   "words": [
+    "Sum",
+    "puella"
+   ],
+   "extra": [
+    "est"
+   ],
+   "alt": [
+    [
+     "puella",
+     "sum"
+    ]
+   ],
+   "why": "Sum puella. The ending -m on sum tells us it is I."
+  },
+  {
+   "type": "choice",
+   "q": "Fill the gap: *Tu ___ amicus.* (You are a friend.)",
+   "opts": [
+    "es",
+    "sum",
+    "est"
+   ],
+   "a": 0,
+   "why": "Tu goes with es, you are."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ego ___ puer.* (I am a boy.)",
+   "a": [
+    "sum"
+   ],
+   "why": "Ego goes with sum, I am."
+  },
+  {
+   "type": "read",
+   "passage": "**Marcus:** Salve! Ego sum Marcus. Sum puer.\n**Iulia:** Salve! Ego sum Iulia. Tu es amicus.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Marcus say he is?",
+     "opts": [
+      "A boy",
+      "A girl",
+      "An owl",
+      "A teacher"
+     ],
+     "a": 0,
+     "why": "Marcus says Sum puer, I am a boy."
+    },
+    {
+     "type": "choice",
+     "q": "What does Iulia say to Marcus?",
+     "opts": [
+      "You are a friend",
+      "I am a friend",
+      "He is a friend",
+      "You are a boy"
+     ],
+     "a": 0,
+     "why": "Tu es amicus means You are a friend."
+    },
+    {
+     "type": "type",
+     "q": "Write the Latin word Iulia uses for **you are**.",
+     "a": [
+      "es"
+     ],
+     "why": "Iulia says Tu es amicus, so the word is es."
+    }
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is the speaker talking about themselves (I) or to someone (you)?",
+   "groups": [
+    "I am...",
+    "You are..."
+   ],
+   "items": [
+    [
+     "Sum puer",
+     0
+    ],
+    [
+     "Es puer",
+     1
+    ],
+    [
+     "Sum amicus",
+     0
+    ],
+    [
+     "Es amicus",
+     1
+    ]
+   ],
+   "why": "Sum means I am. Es means you are."
+  },
+  {
+   "type": "choice",
+   "q": "Revision: which Latin word means mother?",
+   "opts": [
+    "mater",
+    "pater",
+    "soror",
+    "filia"
+   ],
+   "a": 0,
+   "why": "Mater is mother."
+  },
+  {
+   "type": "type",
+   "q": "Revision: write the Latin for **bird**.",
+   "a": [
+    "avis"
+   ],
+   "why": "Avis is a bird, as in aviary."
+  },
+  {
+   "type": "write",
+   "q": "Write two short Latin sentences about yourself using sum. For example, you could say you are a girl or a friend.",
+   "model": "Ego sum Alannah. Sum puella.",
+   "checks": [
+    "I used sum in at least one sentence",
+    "I used words I know like puella or amicus",
+    "I did not use English words",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "sum (I am), es (you are), est (he, she or it is), and the words ego and tu"
+}

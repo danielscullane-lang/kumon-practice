@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-09","title":"Avoir: to have and my age","icon":"🎂",
+ "goal":"write the forms of avoir (to have) and say how old you are",
+ "intro":"Avoir is the second most important French verb. It also helps you say your age in a very surprising way.",
+ "teach":[
+  {"heading":"To have","text":"The French for to have is **avoir**. With je, the e is dropped and an apostrophe joins the words: **j'ai**.","table":{"head":["French","English"],"rows":[["**j'ai**","I have"],["**tu as**","you have"],["**il a**","he has"],["**elle a**","she has"],["**nous avons**","we have"],["**vous avez**","you have (plural or polite)"],["**ils ont**","they have (boys)"],["**elles ont**","they have (girls)"]]},"tip":"Je becomes j' before ai. Do not write je ai."},
+  {"heading":"Saying your age","text":"In French you do not say I am eight. You say I have eight years. Write **J'ai huit ans.** To ask someone's age write **Quel âge as-tu?** The word **an** means year and **ans** means years.","table":{"head":["French","English"],"rows":[["**Quel âge as-tu?**","How old are you?"],["**J'ai huit ans.**","I am eight years old."],["**Il a neuf ans.**","He is nine."],["**Elle a douze ans.**","She is twelve."],["**J'ai un an.**","I am one year old."],["**J'ai un chat.**","I have a cat."]]},"tip":"Never write je suis huit ans. It must be j'ai huit ans."}
+ ],
+ "words":[{"t":"avoir","en":"to have"},{"t":"j'ai","en":"I have"},{"t":"tu as","en":"you have"},{"t":"il a","en":"he has"},{"t":"elle a","en":"she has"},{"t":"nous avons","en":"we have"},{"t":"vous avez","en":"you have (plural or polite)"},{"t":"ils ont","en":"they have"},{"t":"un an","en":"a year"},{"t":"huit ans","en":"eight years"},{"t":"Quel âge as-tu?","en":"How old are you?"},{"t":"J'ai huit ans.","en":"I am eight."}],
+ "activities":[
+  {"type":"choice","q":"Choose the right form: *J'___ huit ans.*","opts":["ai","suis","as","ont"],"a":0,"why":"J' goes with ai: j'ai."},
+  {"type":"match","q":"Match each French form to its English meaning.","pairs":[["j'ai","I have"],["tu as","you have"],["il a","he has"],["nous avons","we have"],["ils ont","they have"]]},
+  {"type":"type","q":"Write the missing word: *Tu ___ un chat.*","a":["as"],"why":"Tu goes with as."},
+  {"type":"type","q":"Write in French: *I am eight years old.*","a":["j'ai huit ans"],"why":"French says I have eight years: j'ai huit ans."},
+  {"type":"choice","q":"Which sentence correctly says *I am nine*?","opts":["J'ai neuf ans.","Je suis neuf ans.","Je ai neuf ans.","J'ai neuf an."],"a":0,"why":"Age uses avoir, and neuf years needs ans."},
+  {"type":"order","q":"Build the question: *How old are you?*","words":["Quel","âge","as-tu"],"extra":["es-tu"],"why":"Quel âge as-tu? uses the verb avoir."},
+  {"type":"sort","q":"Is each form from avoir (to have) or être (to be)?","groups":["avoir (to have)","être (to be)"],"items":[["ai",0],["suis",1],["as",0],["es",1],["ont",0],["sont",1]],"why":"Ai, as and ont are from avoir. Suis, es and sont are from être."},
+  {"type":"read","passage":"**Léa:** Quel âge as-tu, Max?\n**Max:** J'ai neuf ans. Et toi?\n**Léa:** J'ai huit ans. J'ai un chat.","items":[
+    {"type":"choice","q":"How old is Max?","opts":["Nine","Eight","Ten","Seven"],"a":0,"why":"Max says: J'ai neuf ans."},
+    {"type":"type","q":"How old is Léa? Write the number word in French.","a":["huit","huit ans"],"why":"Léa says: J'ai huit ans."},
+    {"type":"choice","q":"What does Léa have?","opts":["A cat","A dog","A bag","A brother"],"a":0,"why":"J'ai un chat."}]},
+  {"type":"type","q":"Write in French: *He is seven.* (He has seven years.)","a":["il a sept ans"],"why":"Il a sept ans."},
+  {"type":"type","q":"Revisit: write the missing word: *Elle ___ contente.* (lesson 8)","a":["est"],"why":"Elle est contente uses être."},
+  {"type":"type","q":"Revisit: write **a bag** in French (lesson 6).","a":["un sac"],"why":"Sac is masculine, so un sac."},
+  {"type":"write","q":"Write two sentences. Say how old you are, and say one thing you have.","model":"J'ai huit ans. J'ai un chat.","checks":["I wrote j'ai with an apostrophe","I wrote my age as a number word and ans","I wrote one thing I have with un or une","I started each sentence with a capital letter"]}
+ ],
+ "recap":"avoir (j'ai, tu as, il a...), J'ai huit ans and Quel âge as-tu?"
+}

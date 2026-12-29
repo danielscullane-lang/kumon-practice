@@ -1,0 +1,347 @@
+{
+ "title": "Asking questions",
+ "icon": "❓",
+ "goal": "ask yes/no questions with est-ce que and use qui, où, quand, comment and pourquoi",
+ "intro": "Hoo-hoo! Good questions help you find out everything. Today you will learn the question words that French friends use all the time.",
+ "teach": [
+  {
+   "heading": "Yes or no questions",
+   "text": "The easiest way to ask a yes/no question is to put **Est-ce que** in front of a normal sentence. Before a vowel it squashes to **Est-ce qu'**. You can also just add a question mark to a sentence: **Tu aimes la pizza?**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Est-ce que tu aimes la pizza?**",
+      "Do you like pizza?"
+     ],
+     [
+      "**Est-ce que tu as un chien?**",
+      "Do you have a dog?"
+     ],
+     [
+      "**Est-ce qu'il aime le chocolat?**",
+      "Does he like chocolate?"
+     ]
+    ]
+   },
+   "tip": "Est-ce que is just a little 'question starter'. The rest of the sentence stays the same."
+  },
+  {
+   "heading": "Question words",
+   "text": "Put a question word first, then **est-ce que**, then the rest of the sentence. For example: **Où est-ce que tu habites?** means 'Where do you live?'",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**qui**",
+      "who"
+     ],
+     [
+      "**où**",
+      "where"
+     ],
+     [
+      "**quand**",
+      "when"
+     ],
+     [
+      "**comment**",
+      "how"
+     ],
+     [
+      "**pourquoi**",
+      "why"
+     ],
+     [
+      "**Qu'est-ce que c'est?**",
+      "What is it?"
+     ]
+    ]
+   },
+   "tip": "Où (where) has an accent. Ou without an accent means 'or'."
+  },
+  {
+   "heading": "Answering why",
+   "text": "To answer **Pourquoi?** (why), start with **Parce que** (because). Before a vowel it becomes **parce qu'**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Pourquoi est-ce que tu aimes l'été?**",
+      "Why do you like summer?"
+     ],
+     [
+      "**Parce que j'aime la piscine.**",
+      "Because I like the swimming pool."
+     ],
+     [
+      "**Qui est-ce?**",
+      "Who is it?"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "est-ce que",
+   "en": "question starter (do...?)"
+  },
+  {
+   "t": "qui",
+   "en": "who"
+  },
+  {
+   "t": "où",
+   "en": "where"
+  },
+  {
+   "t": "quand",
+   "en": "when"
+  },
+  {
+   "t": "comment",
+   "en": "how"
+  },
+  {
+   "t": "pourquoi",
+   "en": "why"
+  },
+  {
+   "t": "parce que",
+   "en": "because"
+  },
+  {
+   "t": "qu'est-ce que c'est?",
+   "en": "what is it?"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Which word means **where**?",
+   "opts": [
+    "où",
+    "qui",
+    "quand",
+    "comment"
+   ],
+   "a": 0,
+   "why": "Où means where."
+  },
+  {
+   "type": "match",
+   "q": "Match each question word to its English meaning.",
+   "pairs": [
+    [
+     "qui",
+     "who"
+    ],
+    [
+     "où",
+     "where"
+    ],
+    [
+     "quand",
+     "when"
+    ],
+    [
+     "comment",
+     "how"
+    ],
+    [
+     "pourquoi",
+     "why"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Do you like pizza?* Use **est-ce que**.",
+   "a": [
+    "est-ce que tu aimes la pizza",
+    "est-ce que tu aimes la pizza?"
+   ],
+   "why": "Est-ce que tu aimes la pizza? The question starter goes first."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Where do you live?*",
+   "words": [
+    "Où",
+    "est-ce que",
+    "tu",
+    "habites"
+   ],
+   "extra": [
+    "quand"
+   ],
+   "why": "Où est-ce que tu habites? Question word, est-ce que, then the sentence."
+  },
+  {
+   "type": "choice",
+   "q": "What does **parce que** mean?",
+   "opts": [
+    "because",
+    "why",
+    "when",
+    "who"
+   ],
+   "a": 0,
+   "why": "Parce que means because. It answers pourquoi."
+  },
+  {
+   "type": "sort",
+   "q": "Which question word fits? Sort each question by what it asks about.",
+   "groups": [
+    "Who?",
+    "Where?",
+    "When?"
+   ],
+   "items": [
+    [
+     "Qui est Léa?",
+     0
+    ],
+    [
+     "Où est le chat?",
+     1
+    ],
+    [
+     "Quand est-ce que tu joues?",
+     2
+    ],
+    [
+     "Où est-ce que tu habites?",
+     1
+    ],
+    [
+     "Qui est-ce?",
+     0
+    ],
+    [
+     "Quand est-ce que tu manges?",
+     2
+    ]
+   ],
+   "why": "Qui asks about a person, où about a place and quand about a time."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *___ est-ce que tu habites? J'habite à Lyon.* (where)",
+   "a": [
+    "où"
+   ],
+   "hint": "Do not forget the accent.",
+   "why": "Où means where. J'habite à Lyon answers a place question."
+  },
+  {
+   "type": "read",
+   "passage": "**Max:** Salut, Léa! Où est-ce que tu habites?\n**Léa:** J'habite à Paris.\n**Max:** Est-ce que tu aimes Paris?\n**Léa:** Oui! J'aime Paris.\n**Max:** Pourquoi?\n**Léa:** Parce que j'aime les croissants!\n(à Paris = in Paris, les croissants = croissants)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does Léa live?",
+     "opts": [
+      "In Paris",
+      "In Lyon",
+      "In a café",
+      "In a school"
+     ],
+     "a": 0,
+     "why": "Léa says: J'habite à Paris."
+    },
+    {
+     "type": "choice",
+     "q": "What does Max ask when he says **Pourquoi?**",
+     "opts": [
+      "Why?",
+      "Who?",
+      "When?",
+      "Where?"
+     ],
+     "a": 0,
+     "why": "Pourquoi means why."
+    },
+    {
+     "type": "choice",
+     "q": "Why does Léa like Paris?",
+     "opts": [
+      "She likes croissants",
+      "She likes the park",
+      "She likes school",
+      "She likes summer"
+     ],
+     "a": 0,
+     "why": "Parce que j'aime les croissants."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write the French for **because**.",
+   "a": [
+    "parce que"
+   ],
+   "why": "Parce que is two words."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Do you have a dog?* Use **est-ce que**.",
+   "a": [
+    "est-ce que tu as un chien",
+    "est-ce que tu as un chien?"
+   ],
+   "hint": "Chien means dog.",
+   "why": "Est-ce que tu as un chien? Tu as is from avoir."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence is a yes/no question?",
+   "opts": [
+    "Est-ce que tu as un chat?",
+    "Où est le chat?",
+    "Qui est Max?",
+    "Quand est-ce que tu joues?"
+   ],
+   "a": 0,
+   "why": "Only the first can be answered with oui or non."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *What is your name?* (Use est-ce que.)",
+   "words": [
+    "Comment",
+    "est-ce que",
+    "tu",
+    "t'appelles"
+   ],
+   "extra": [
+    "où"
+   ],
+   "why": "Comment est-ce que tu t'appelles? You met Comment tu t'appelles? in lesson 2."
+  },
+  {
+   "type": "write",
+   "q": "Write two questions for a new French friend. Use two different question words, such as où, comment or est-ce que.",
+   "model": "Comment est-ce que tu t'appelles? Où est-ce que tu habites?",
+   "checks": [
+    "I used a question word or est-ce que in each question",
+    "I ended each question with a question mark",
+    "I wrote où with its accent",
+    "I started each sentence with a capital letter"
+   ]
+  }
+ ],
+ "recap": "est-ce que, qui, où, quand, comment, pourquoi and parce que",
+ "id": "french-a1-22"
+}

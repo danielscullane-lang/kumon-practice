@@ -1,0 +1,30 @@
+{
+ "id":"french-a1-19","title":"Quelle heure est-il? Telling the time","icon":"⏰",
+ "goal":"read and write the time in French, on the hour, half past, quarter past and quarter to",
+ "intro":"What time is it? Time to find out! Today you will learn to read and write the time, and to say when things happen.",
+ "teach":[
+  {"heading":"On the hour","text":"To ask the time, write **Quelle heure est-il?** To answer, write **Il est** and the hour. **Heure** is feminine and means hour or o'clock. It is **une heure** for one o'clock but **deux heures** for more than one, with an s. Noon is **midi** and midnight is **minuit**.","table":{"head":["Time","French"],"rows":[["1:00","**Il est une heure.**"],["2:00","**Il est deux heures.**"],["8:00","**Il est huit heures.**"],["12:00 (noon)","**Il est midi.**"],["12:00 (night)","**Il est minuit.**"]]}},
+  {"heading":"Minutes past and to","text":"Add **et quart** for quarter past, and **et demie** for half past. For quarter to, use **moins le quart**, and note that it names the next hour. For five or ten to the hour, use **moins cinq** or **moins dix**. For minutes past, just add the number.","table":{"head":["Time","French"],"rows":[["3:15","**Il est trois heures et quart.**"],["3:30","**Il est trois heures et demie.**"],["3:45","**Il est quatre heures moins le quart.**"],["2:55","**Il est trois heures moins cinq.**"],["2:50","**Il est trois heures moins dix.**"],["3:10","**Il est trois heures dix.**"]]},"tip":"Moins means minus. Quatre heures moins le quart is four o'clock minus a quarter."},
+  {"heading":"At what time?","text":"To say when something happens, use **à** before the time: **à huit heures** (at eight o'clock), **à midi** (at noon). Use **demain** (tomorrow) too: **Demain à dix heures.**"}
+ ],
+ "words":[{"t":"Quelle heure est-il?","en":"What time is it?"},{"t":"il est ... heures","en":"it is ... o'clock"},{"t":"une heure","en":"one o'clock, an hour"},{"t":"midi","en":"noon"},{"t":"minuit","en":"midnight"},{"t":"et quart","en":"quarter past"},{"t":"et demie","en":"half past"},{"t":"moins le quart","en":"quarter to"},{"t":"moins cinq","en":"five to"},{"t":"à huit heures","en":"at eight o'clock"}],
+ "activities":[
+  {"type":"match","q":"Match each time to its French sentence.","pairs":[["1:00","Il est une heure."],["2:00","Il est deux heures."],["6:30","Il est six heures et demie."],["9:15","Il est neuf heures et quart."],["11:45","Il est midi moins le quart."]]},
+  {"type":"choice","q":"What does **Il est midi** mean?","opts":["It is noon","It is midnight","It is one o'clock","It is half past twelve"],"a":0,"why":"Midi is noon, and minuit is midnight."},
+  {"type":"type","q":"Write in French: *It is one o'clock.*","a":["il est une heure"],"why":"Il est une heure. Heure is singular and feminine, so une."},
+  {"type":"order","q":"Build the sentence: *It is half past eight.*","words":["Il","est","huit","heures","et","demie"],"extra":["quart"],"why":"Il est huit heures et demie."},
+  {"type":"type","q":"Write 4:15 in French. Start with Il est.","a":["il est quatre heures et quart","il est quatre heures et un quart"],"why":"Il est quatre heures et quart. Quarter past is et quart."},
+  {"type":"sort","q":"Does each phrase give minutes past the hour, or minutes to the next hour?","groups":["Past the hour","To the hour"],"items":[["et quart",0],["et demie",0],["trois heures dix",0],["moins le quart",1],["moins cinq",1],["moins dix",1]],"why":"Et and a number go past the hour. Moins goes to the next hour."},
+  {"type":"read","passage":"**Mon samedi**\nÀ neuf heures, je joue avec mon chien.\nÀ midi, je parle avec Léa.\nÀ quatre heures et demie, je joue avec ma sœur.\n(avec = with, ma sœur = my sister)","items":[
+    {"type":"choice","q":"What does the writer do at nine o'clock?","opts":["plays with the dog","talks to Léa","plays with their sister","goes to school"],"a":0,"why":"À neuf heures, je joue avec mon chien."},
+    {"type":"type","q":"At what time does the writer play with their sister? Write the time in French (no need for il est).","a":["quatre heures et demie","à quatre heures et demie"],"why":"À quatre heures et demie."},
+    {"type":"choice","q":"When does the writer talk to Léa?","opts":["at noon","at midnight","at 9:00","at 4:30"],"a":0,"why":"À midi, je parle avec Léa."}]},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Il est une heure.","Il est un heure.","Il est une heures.","Il est un heures."],"a":0,"why":"Heure is feminine (une), and one hour has no s."},
+  {"type":"type","q":"Write in French: *at nine o'clock*.","a":["à neuf heures"],"why":"À neuf heures. Use à for at."},
+  {"type":"choice","q":"Which time is **Il est sept heures moins le quart**?","opts":["6:45","7:15","7:45","6:15"],"a":0,"why":"Moins le quart means a quarter before seven, so 6:45."},
+  {"type":"type","q":"Write in French: *Tomorrow at ten o'clock.*","a":["demain à dix heures","à dix heures demain"],"why":"Demain à dix heures."},
+  {"type":"type","q":"Write in French: *It is not noon.*","a":["il n'est pas midi"],"why":"Il n'est pas midi. Ne becomes n' before est."},
+  {"type":"write","q":"Write three sentences about your day. Say what you do at three different times.","model":"À sept heures et demie, je parle avec ma mère. À quatre heures, je joue avec mon chat. À huit heures, je ne joue pas.","checks":["I used à before each time","I wrote heure or heures correctly","I used et quart, et demie or moins le quart at least once","I used je with the right verb ending"]}
+ ],
+ "recap":"Quelle heure est-il?, il est ... heures, midi, minuit, et quart, et demie, moins le quart and à plus the time"
+}

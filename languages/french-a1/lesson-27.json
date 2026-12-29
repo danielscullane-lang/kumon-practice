@@ -1,0 +1,365 @@
+{
+ "title": "Aller: going places",
+ "icon": "🚶",
+ "goal": "use the verb aller (to go) and say you go to a place with au, à la, à l' and aux",
+ "intro": "Hoo! Today we learn one of the most useful French verbs: aller, to go. It helps you say where you go every day.",
+ "teach": [
+  {
+   "heading": "Aller: to go",
+   "text": "**Aller** is an irregular verb, so you need to learn its forms. You already use it every time you write **Comment ça va?** (how is it going?).",
+   "table": {
+    "head": [
+     "Who",
+     "French"
+    ],
+    "rows": [
+     [
+      "I",
+      "**je vais**"
+     ],
+     [
+      "you (one friend)",
+      "**tu vas**"
+     ],
+     [
+      "he / she",
+      "**il va / elle va**"
+     ],
+     [
+      "we",
+      "**nous allons**"
+     ],
+     [
+      "you (more than one, or polite)",
+      "**vous allez**"
+     ],
+     [
+      "they",
+      "**ils vont / elles vont**"
+     ]
+    ]
+   },
+   "tip": "Je vais, tu vas, il va. They sound alike but are spelled differently. Look for the s on vais and vas."
+  },
+  {
+   "heading": "Going to a place: à + the little word",
+   "text": "After **aller**, use **à** (to). But à joins with **le** and **les**: **à + le = au** and **à + les = aux**. With **la** and **l'** nothing changes: **à la**, **à l'**.",
+   "table": {
+    "head": [
+     "Place",
+     "French"
+    ],
+    "rows": [
+     [
+      "le parc",
+      "**Je vais au parc.**"
+     ],
+     [
+      "la piscine",
+      "**Je vais à la piscine.**"
+     ],
+     [
+      "l'école",
+      "**Je vais à l'école.**"
+     ],
+     [
+      "les magasins (shops)",
+      "**Nous allons aux magasins.**"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Cities need no little word",
+   "text": "For towns and cities, use **à** and the name only: **Je vais à Paris.** No le, la or au.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Il va au cinéma.**",
+      "He goes to the cinema."
+     ],
+     [
+      "**Elle va à la bibliothèque.**",
+      "She goes to the library."
+     ],
+     [
+      "**Ils vont à Paris.**",
+      "They go to Paris."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "aller",
+   "en": "to go"
+  },
+  {
+   "t": "je vais",
+   "en": "I go"
+  },
+  {
+   "t": "tu vas",
+   "en": "you go"
+  },
+  {
+   "t": "il / elle va",
+   "en": "he / she goes"
+  },
+  {
+   "t": "nous allons",
+   "en": "we go"
+  },
+  {
+   "t": "vous allez",
+   "en": "you go (more than one)"
+  },
+  {
+   "t": "ils / elles vont",
+   "en": "they go"
+  },
+  {
+   "t": "au",
+   "en": "to the (le)"
+  },
+  {
+   "t": "à la",
+   "en": "to the (la)"
+  },
+  {
+   "t": "à l'",
+   "en": "to the (before a vowel)"
+  },
+  {
+   "t": "aux",
+   "en": "to the (les)"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je ___ à l'école.*",
+   "opts": [
+    "vais",
+    "vas",
+    "va",
+    "vont"
+   ],
+   "a": 0,
+   "why": "Je goes with vais."
+  },
+  {
+   "type": "match",
+   "q": "Match the person to the form of aller.",
+   "pairs": [
+    [
+     "je",
+     "vais"
+    ],
+    [
+     "tu",
+     "vas"
+    ],
+    [
+     "il",
+     "va"
+    ],
+    [
+     "nous",
+     "allons"
+    ],
+    [
+     "ils",
+     "vont"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle ___ au parc.*",
+   "a": [
+    "va"
+   ],
+   "why": "Elle goes with va."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tu ___ à la piscine.*",
+   "a": [
+    "vas"
+   ],
+   "why": "Tu goes with vas."
+  },
+  {
+   "type": "sort",
+   "q": "Which little word do you need? Sort the places.",
+   "groups": [
+    "au",
+    "à la",
+    "à l'"
+   ],
+   "items": [
+    [
+     "le parc",
+     0
+    ],
+    [
+     "la piscine",
+     1
+    ],
+    [
+     "l'école",
+     2
+    ],
+    [
+     "le cinéma",
+     0
+    ],
+    [
+     "la gare",
+     1
+    ],
+    [
+     "l'hôpital",
+     2
+    ]
+   ],
+   "why": "Le becomes au, la stays à la, and l' stays à l'."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je vais ___ cinéma.*",
+   "a": [
+    "au"
+   ],
+   "why": "À + le makes au."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I go to the library.*",
+   "words": [
+    "Je",
+    "vais",
+    "à",
+    "la",
+    "bibliothèque"
+   ],
+   "extra": [
+    "au"
+   ],
+   "why": "Je vais à la bibliothèque."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *They go to the park.*",
+   "words": [
+    "Ils",
+    "vont",
+    "au",
+    "parc"
+   ],
+   "extra": [
+    "va"
+   ],
+   "why": "Ils vont au parc. Ils goes with vont."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Nous allons ___ magasins.*",
+   "opts": [
+    "aux",
+    "au",
+    "à la",
+    "à l'"
+   ],
+   "a": 0,
+   "why": "Magasins is plural, so à + les makes aux."
+  },
+  {
+   "type": "read",
+   "passage": "Ma semaine. Le lundi, je vais à l'école. Le samedi, je vais au parc avec mon frère. Le dimanche, ma mère va au supermarché. Mon père va à la boulangerie.\n(ma semaine = my week, avec = with, mon père = my father)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where does the writer go on Saturday?",
+     "opts": [
+      "to the park",
+      "to school",
+      "to the supermarket",
+      "to the bakery"
+     ],
+     "a": 0,
+     "why": "Le samedi, je vais au parc."
+    },
+    {
+     "type": "choice",
+     "q": "Who goes to the supermarket?",
+     "opts": [
+      "the mother",
+      "the father",
+      "the brother",
+      "the writer"
+     ],
+     "a": 0,
+     "why": "Ma mère va au supermarché."
+    },
+    {
+     "type": "choice",
+     "q": "Where does the father go?",
+     "opts": [
+      "to the bakery",
+      "to the park",
+      "to the school",
+      "to the cinema"
+     ],
+     "a": 0,
+     "why": "Mon père va à la boulangerie."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I go to the park on Saturday.*",
+   "a": [
+    "je vais au parc le samedi",
+    "je vais au parc samedi",
+    "le samedi je vais au parc",
+    "samedi je vais au parc",
+    "le samedi, je vais au parc"
+   ],
+   "why": "Je vais au parc le samedi. Days of the week begin with a small letter (lesson 17)."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Where are you going?*",
+   "words": [
+    "Où",
+    "est-ce que",
+    "tu",
+    "vas"
+   ],
+   "extra": [
+    "va"
+   ],
+   "why": "Où est-ce que tu vas? Où means where (lesson 22)."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences about where you go in your week. Use je vais and a day.",
+   "model": "Le lundi, je vais à l'école. Le samedi, je vais au parc.",
+   "checks": [
+    "I used je vais",
+    "I used au, à la, à l' or aux correctly",
+    "I wrote a day of the week with a small letter",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "aller (je vais, tu vas, il va, nous allons, ils vont) and au, à la, à l', aux",
+ "id": "french-a1-27"
+}

@@ -1,0 +1,380 @@
+{
+ "title": "La météo: weather and seasons",
+ "icon": "🌦️",
+ "goal": "describe the weather and name the four seasons",
+ "intro": "Hoo-hoo! Is it sunny, rainy or snowy today? Let us write about the weather and the seasons in French.",
+ "teach": [
+  {
+   "heading": "What is the weather like?",
+   "text": "To ask, write **Quel temps fait-il?** (What is the weather like?) Most answers begin with **Il fait** (it is). For rain and snow, there is one verb: **il pleut**, **il neige**. For sun, wind and clouds, use **Il y a**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Il fait beau.**",
+      "The weather is nice."
+     ],
+     [
+      "**Il fait chaud.**",
+      "It is hot."
+     ],
+     [
+      "**Il fait froid.**",
+      "It is cold."
+     ],
+     [
+      "**Il pleut.**",
+      "It is raining."
+     ],
+     [
+      "**Il neige.**",
+      "It is snowing."
+     ],
+     [
+      "**Il y a du soleil.**",
+      "It is sunny."
+     ],
+     [
+      "**Il y a du vent.**",
+      "It is windy."
+     ]
+    ]
+   },
+   "tip": "The French do not say 'it is raining' with a separate word for is. Il pleut is just two words."
+  },
+  {
+   "heading": "The four seasons",
+   "text": "Learn each season with its little word. To say 'in', use **en** with summer, autumn and winter, but **au** with spring: **en été**, **en automne**, **en hiver**, **au printemps**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**le printemps**",
+      "spring"
+     ],
+     [
+      "**l'été**",
+      "summer"
+     ],
+     [
+      "**l'automne**",
+      "autumn"
+     ],
+     [
+      "**l'hiver**",
+      "winter"
+     ],
+     [
+      "**au printemps**",
+      "in spring"
+     ],
+     [
+      "**en hiver**",
+      "in winter"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Saying why you like a season",
+   "text": "Combine seasons and weather with **parce que** (because). Before il, it becomes **parce qu'il**: **J'aime l'été parce qu'il fait chaud.**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**J'aime l'été parce qu'il fait chaud.**",
+      "I like summer because it is hot."
+     ],
+     [
+      "**En hiver, il neige.**",
+      "In winter, it snows."
+     ],
+     [
+      "**Je n'aime pas l'automne.**",
+      "I do not like autumn."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "il fait beau",
+   "en": "the weather is nice"
+  },
+  {
+   "t": "il fait chaud",
+   "en": "it is hot"
+  },
+  {
+   "t": "il fait froid",
+   "en": "it is cold"
+  },
+  {
+   "t": "il pleut",
+   "en": "it is raining"
+  },
+  {
+   "t": "il neige",
+   "en": "it is snowing"
+  },
+  {
+   "t": "il y a du soleil",
+   "en": "it is sunny"
+  },
+  {
+   "t": "le printemps",
+   "en": "spring"
+  },
+  {
+   "t": "l'été",
+   "en": "summer"
+  },
+  {
+   "t": "l'automne",
+   "en": "autumn"
+  },
+  {
+   "t": "l'hiver",
+   "en": "winter"
+  },
+  {
+   "t": "quel temps fait-il?",
+   "en": "what is the weather like?"
+  },
+  {
+   "t": "aujourd'hui",
+   "en": "today"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **il pleut** mean?",
+   "opts": [
+    "it is raining",
+    "it is snowing",
+    "it is hot",
+    "it is cold"
+   ],
+   "a": 0,
+   "why": "Il pleut means it is raining."
+  },
+  {
+   "type": "match",
+   "q": "Match the weather to the English.",
+   "pairs": [
+    [
+     "il neige",
+     "it is snowing"
+    ],
+    [
+     "il pleut",
+     "it is raining"
+    ],
+    [
+     "il fait chaud",
+     "it is hot"
+    ],
+    [
+     "il fait froid",
+     "it is cold"
+    ],
+    [
+     "il fait beau",
+     "the weather is nice"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Which is usually warm and which is usually cold?",
+   "groups": [
+    "Warm",
+    "Cold"
+   ],
+   "items": [
+    [
+     "l'été",
+     0
+    ],
+    [
+     "il fait chaud",
+     0
+    ],
+    [
+     "l'hiver",
+     1
+    ],
+    [
+     "il neige",
+     1
+    ],
+    [
+     "il fait froid",
+     1
+    ]
+   ],
+   "why": "Summer and il fait chaud are warm. Winter, snow and il fait froid are cold."
+  },
+  {
+   "type": "type",
+   "q": "Write **summer** in French, with the little word.",
+   "a": [
+    "l'été"
+   ],
+   "why": "L'été. Été has an accent on both e letters."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *It is raining.*",
+   "a": [
+    "il pleut"
+   ],
+   "why": "Il pleut. Two words."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *It is cold in winter.*",
+   "words": [
+    "Il",
+    "fait",
+    "froid",
+    "en",
+    "hiver"
+   ],
+   "extra": [
+    "au"
+   ],
+   "alt": [
+    [
+     "en",
+     "hiver",
+     "Il",
+     "fait",
+     "froid"
+    ]
+   ],
+   "why": "Il fait froid en hiver."
+  },
+  {
+   "type": "choice",
+   "q": "What does **Quel temps fait-il?** mean?",
+   "opts": [
+    "What is the weather like?",
+    "What time is it?",
+    "How old are you?",
+    "Where is it?"
+   ],
+   "a": 0,
+   "why": "Quel temps fait-il? asks about the weather."
+  },
+  {
+   "type": "choice",
+   "q": "How do you say *in spring*?",
+   "opts": [
+    "au printemps",
+    "en printemps",
+    "à printemps",
+    "dans printemps"
+   ],
+   "a": 0,
+   "why": "Spring is the one season that uses au."
+  },
+  {
+   "type": "read",
+   "passage": "Les saisons. En été, il fait chaud et il y a du soleil. J'aime l'été parce que je vais à la piscine. En hiver, il fait froid et il neige. Je n'aime pas l'hiver.\n(les saisons = the seasons, la piscine = the swimming pool)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is the weather like in summer?",
+     "opts": [
+      "hot and sunny",
+      "cold and snowy",
+      "rainy",
+      "windy"
+     ],
+     "a": 0,
+     "why": "En été, il fait chaud et il y a du soleil."
+    },
+    {
+     "type": "choice",
+     "q": "Why does the writer like summer?",
+     "opts": [
+      "The writer goes to the swimming pool",
+      "It snows",
+      "School is closed",
+      "It is cold"
+     ],
+     "a": 0,
+     "why": "Parce que je vais à la piscine."
+    },
+    {
+     "type": "type",
+     "q": "Which season does the writer not like? Write it in French.",
+     "a": [
+      "l'hiver",
+      "hiver"
+     ],
+     "why": "Je n'aime pas l'hiver."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *In summer I go to the park.*",
+   "a": [
+    "en été je vais au parc",
+    "en été, je vais au parc",
+    "je vais au parc en été"
+   ],
+   "why": "En été, je vais au parc. Aller and au come from lesson 27."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Why do you like summer?*",
+   "words": [
+    "Pourquoi",
+    "est-ce que",
+    "tu",
+    "aimes",
+    "l'été"
+   ],
+   "extra": [
+    "quand"
+   ],
+   "why": "Pourquoi est-ce que tu aimes l'été? Pourquoi means why (lesson 22)."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *J'aime l'été ___ que je vais au parc.* (because)",
+   "a": [
+    "parce"
+   ],
+   "hint": "One word.",
+   "why": "Parce que means because. Here you write the first word, parce."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences. Say which season you like and why.",
+   "model": "J'aime l'été parce qu'il fait chaud. Je n'aime pas l'hiver.",
+   "checks": [
+    "I wrote j'aime and a season with its little word",
+    "I used parce que or parce qu'il to say why",
+    "I wrote the weather correctly (il fait, il pleut, il neige)",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "weather phrases, the four seasons, au printemps and en été, and parce que",
+ "id": "french-a1-28"
+}

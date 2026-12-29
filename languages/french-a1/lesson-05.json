@@ -1,0 +1,27 @@
+{
+ "id":"french-a1-05","title":"Le, la, l', les: the","icon":"📚",
+ "goal":"choose the right word for the in French: le, la, l' or les",
+ "intro":"In French every thing is masculine or feminine, even a book or a door! Today you will learn the four little words for the.",
+ "teach":[
+  {"heading":"Le and la","text":"French has two kinds of nouns. Masculine nouns use **le**. Feminine nouns use **la**. There is no trick that always works, so learn each noun with its word: say le livre, not just livre.","table":{"head":["French","English"],"rows":[["**le livre**","the book"],["**le chat**","the cat"],["**le stylo**","the pen"],["**la table**","the table"],["**la maison**","the house"],["**la porte**","the door"]]},"tip":"Learn the word together with its le or la. Cover the English and test yourself."},
+  {"heading":"L' and les","text":"If a noun begins with a vowel (a, e, i, o, u) the little word becomes **l'** with an apostrophe. This works for both masculine and feminine. For more than one thing use **les**, and add an s to the noun.","table":{"head":["French","English"],"rows":[["**l'école** (feminine)","the school"],["**l'ami** (masculine)","the friend (boy)"],["**l'amie** (feminine)","the friend (girl)"],["**les livres**","the books"],["**les filles**","the girls"],["**la fille**","the girl"]]},"tip":"Notice amie has an extra e for a girl, just like enchantée."}
+ ],
+ "words":[{"t":"le livre","en":"the book"},{"t":"le chat","en":"the cat"},{"t":"le stylo","en":"the pen"},{"t":"la table","en":"the table"},{"t":"la maison","en":"the house"},{"t":"la porte","en":"the door"},{"t":"l'école","en":"the school"},{"t":"l'ami","en":"the friend (boy)"},{"t":"l'amie","en":"the friend (girl)"},{"t":"la fille","en":"the girl"},{"t":"le garçon","en":"the boy"},{"t":"les livres","en":"the books"}],
+ "activities":[
+  {"type":"choice","q":"Which word means **the** before **livre**?","opts":["le","la","les","l'"],"a":0,"why":"Livre is masculine, so it is le livre."},
+  {"type":"match","q":"Match each French phrase to its English meaning.","pairs":[["le livre","the book"],["la maison","the house"],["le chat","the cat"],["la porte","the door"],["le stylo","the pen"]]},
+  {"type":"type","q":"Write the missing word: ___ table (the table).","a":["la"],"why":"Table is feminine, so la table."},
+  {"type":"sort","q":"Is the noun masculine (le) or feminine (la)?","groups":["le (masculine)","la (feminine)"],"items":[["livre",0],["table",1],["chat",0],["maison",1],["stylo",0],["porte",1]],"why":"Livre, chat and stylo take le. Table, maison and porte take la."},
+  {"type":"order","q":"Build the sentence: *Here is the cat.*","words":["Voici","le","chat"],"extra":["la"],"why":"Voici le chat. Chat is masculine."},
+  {"type":"type","q":"Write **the school** in French. It begins with a vowel.","a":["l'école"],"why":"Before a vowel, le or la becomes l'. Do not forget the accent: l'école."},
+  {"type":"choice","q":"Which is correct for **the friend (a girl)**?","opts":["l'amie","la amie","le amie","les amie"],"a":0,"why":"Amie starts with a vowel, so le or la becomes l'."},
+  {"type":"type","q":"Write **the books** in French.","a":["les livres"],"why":"For more than one, use les and add an s."},
+  {"type":"read","passage":"**Dans la classe**\nVoici la porte. Voici le livre. Voici le stylo.\nVoici les amis: Léa et Max.\n(dans la classe = in the classroom, et = and)","items":[
+    {"type":"choice","q":"Who are Léa and Max?","opts":["The friends","The teachers","The books","The pens"],"a":0,"why":"Voici les amis: Léa et Max."},
+    {"type":"choice","q":"Which of these things does the text call feminine (la)?","opts":["la porte","le livre","le stylo","les amis"],"a":0,"why":"La porte uses la, so it is feminine."}]},
+  {"type":"type","q":"Revisit: write **Here is the girl** (lesson 2 and today).","a":["voici la fille"],"why":"Voici la fille. Fille is feminine."},
+  {"type":"type","q":"Revisit: write **5** in French (lesson 3).","a":["cinq"],"why":"Cinq is 5."},
+  {"type":"write","q":"Write three short sentences starting with Voici. Name three things you can see. Use le, la or l'.","model":"Voici la porte. Voici le livre. Voici l'école.","checks":["I wrote Voici three times","I used le, la or l' before each noun","I chose le or la to match each noun","I started each sentence with a capital letter"]}
+ ],
+ "recap":"le (masculine), la (feminine), l' (before a vowel) and les (plural)"
+}

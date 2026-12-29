@@ -1,0 +1,200 @@
+{
+ "courses": [
+  {
+   "id": "french-a1",
+   "lang": "french",
+   "level": "A1",
+   "title": "French A1: First Steps",
+   "blurb": "Greetings, numbers, family, food, school, town and everyday sentences. 30 short lessons, then the A1 test.",
+   "lessons": [
+    {
+     "id": "french-a1-01",
+     "title": "Bonjour! Hello and goodbye",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "french-a1-02",
+     "title": "Je m'appelle: saying who you are",
+     "icon": "🙋",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "french-a1-03",
+     "title": "Les nombres: numbers 0 to 20",
+     "icon": "🔢",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "french-a1-04",
+     "title": "Les lettres et les accents",
+     "icon": "🔤",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "french-a1-05",
+     "title": "Le, la, l', les: the",
+     "icon": "📚",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "french-a1-06",
+     "title": "Un, une, des: a and some",
+     "icon": "🎒",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "french-a1-07",
+     "title": "Les pluriels: more than one",
+     "icon": "📦",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "french-a1-08",
+     "title": "Être: to be",
+     "icon": "🌟",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "french-a1-09",
+     "title": "Avoir: to have and my age",
+     "icon": "🎂",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "french-a1-10",
+     "title": "Les couleurs",
+     "icon": "🎨",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "french-a1-11",
+     "title": "La famille: mon, ma, mes",
+     "icon": "👨‍👩‍👧‍👦",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "french-a1-12",
+     "title": "Les animaux",
+     "icon": "🐶",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "french-a1-13",
+     "title": "En classe: school objects",
+     "icon": "🎒",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "french-a1-14",
+     "title": "Verbs that end in -er",
+     "icon": "🗣️",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "french-a1-15",
+     "title": "J'aime, j'adore, je n'aime pas",
+     "icon": "❤️",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "french-a1-16",
+     "title": "Saying no: ne ... pas",
+     "icon": "🙅",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "french-a1-17",
+     "title": "Les jours et les mois: days, months and dates",
+     "icon": "📅",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "french-a1-18",
+     "title": "Les nombres: 21 to 100",
+     "icon": "💯",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "french-a1-19",
+     "title": "Quelle heure est-il? Telling the time",
+     "icon": "⏰",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "french-a1-20",
+     "title": "À manger et à boire: food and drink",
+     "icon": "🥐",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "french-a1-21",
+     "title": "Au café: ordering politely",
+     "icon": "☕",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "french-a1-22",
+     "title": "Asking questions",
+     "icon": "❓",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "french-a1-23",
+     "title": "Le corps: body and face",
+     "icon": "🧍",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "french-a1-24",
+     "title": "Describing people",
+     "icon": "🧑",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "french-a1-25",
+     "title": "La maison: home and rooms",
+     "icon": "🏠",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "french-a1-26",
+     "title": "En ville: town places",
+     "icon": "🏙️",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "french-a1-27",
+     "title": "Aller: going places",
+     "icon": "🚶",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "french-a1-28",
+     "title": "La météo: weather and seasons",
+     "icon": "🌦️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "french-a1-29",
+     "title": "Les vêtements: clothes",
+     "icon": "👕",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "french-a1-30",
+     "title": "Les loisirs: hobbies and about me",
+     "icon": "⚽",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "French A1 Test",
+    "questions": 40,
+    "marks": 40,
+    "mins": 35,
+    "pass": 50
+   }
+  }
+ ]
+}

@@ -32,7 +32,7 @@ function pct(a, b) { return b ? Math.round(a / b * 100) : 0; }
 
 /* ---------- text marking ---------- */
 function fold(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').replace(/œ/g, 'oe').replace(/æ/g, 'ae'); }
-function clean(s) { return String(s).normalize('NFC').replace(/[’‘`´]/g, "'").replace(/[.!?¿¡,;:"“”()]/g, '').replace(/\s+/g, ' ').trim(); }
+function clean(s) { return String(s).normalize('NFC').replace(/[’‘`´]/g, "'").replace(/[.!?¿¡,;:"“”()]/g, '').replace(/-/g, ' ').replace(/\s+/g, ' ').trim(); }
 function markText(a, list, L) {
   var c = clean(a); if (!c) return { m: 0 };
   var near = false;
@@ -510,7 +510,7 @@ function drawReport(c, exam, rec) {
   var sc = el('div', 'lg-card', '<h3>Reading and writing</h3>');
   Object.keys(sk).forEach(function (k) { var s = sk[k], pp = pct(s.g, s.t); sc.appendChild(el('div', '', '<b>' + (k === 'Writing' ? '✍️ ' : '👀 ') + k + '</b>: ' + s.g + ' / ' + s.t + ' (' + pp + '%)<div class="lg-bar"><i style="width:' + pp + '%"></i></div>')); });
   var rw = sk.Reading ? pct(sk.Reading.g, sk.Reading.t) : null, ww = sk.Writing ? pct(sk.Writing.g, sk.Writing.t) : null;
-  if (rw !== null && ww !== null) sc.appendChild(el('p', '', rw - ww >= 15 ? 'Your reading is stronger than your writing. Typing answers from memory is the skill to work on: say the word, write it, then cover it and write it again.' : ww - rw >= 15 ? 'Your writing is stronger than your reading. Read the short passages again slowly and look for words you already know.' : 'Your reading and writing are in step with each other. Keep both going.'));
+  if (rw !== null && ww !== null) sc.appendChild(el('p', '', rw - ww >= 15 ? 'Your reading is stronger than your writing. Typing answers from memory is the skill to work on: read the word, write it, then cover it and write it again.' : ww - rw >= 15 ? 'Your writing is stronger than your reading. Read the short passages again slowly and look for words you already know.' : 'Your reading and writing are in step with each other. Keep both going.'));
   R.appendChild(sc);
   // by topic
   var tc = el('div', 'lg-card', '<h3>Topic by topic</h3><table class="lg-tw"></table>'), tb = tc.querySelector('table'), weak = [];

@@ -1,0 +1,30 @@
+{
+ "id":"french-a1-18","title":"Les nombres: 21 to 100","icon":"💯",
+ "goal":"read and write the numbers from 21 to 100 in French",
+ "intro":"You can count to twenty. Now let us go all the way to one hundred. A few French numbers are puzzles, so Poppy will help you crack them.",
+ "teach":[
+  {"heading":"Twenty to sixty","text":"After 20, add the small number: **vingt-deux** (22), **vingt-trois** (23). For 21, 31, 41, 51 and 61, use **et un** with no hyphens: **vingt et un**. The tens are **trente**, **quarante**, **cinquante** and **soixante**.","table":{"head":["Number","French"],"rows":[["20","**vingt**"],["21","**vingt et un**"],["22","**vingt-deux**"],["25","**vingt-cinq**"],["30","**trente**"],["31","**trente et un**"],["40","**quarante**"],["50","**cinquante**"],["60","**soixante**"],["61","**soixante et un**"]]}},
+  {"heading":"Seventy to one hundred","text":"Here French counts in a funny way. 70 is sixty-ten, 80 is four-twenties and 90 is four-twenties-ten. 80 takes an s when it stands alone: **quatre-vingts**, but **quatre-vingt-deux**. For 100, write **cent**.","table":{"head":["Number","French"],"rows":[["70","**soixante-dix**"],["71","**soixante et onze**"],["72","**soixante-douze**"],["80","**quatre-vingts**"],["81","**quatre-vingt-un**"],["90","**quatre-vingt-dix**"],["91","**quatre-vingt-onze**"],["99","**quatre-vingt-dix-neuf**"],["100","**cent**"]]},"tip":"Do the sum in your head: quatre-vingt-dix is 4 x 20 + 10 = 90."},
+  {"heading":"Using big numbers","text":"You can use these numbers for ages and prices. **Ma mère a quarante ans.** means My mum is forty. **Le cahier: deux euros.** gives a price. Remember **ans** (years) and **euros**.","table":{"head":["French","English"],"rows":[["**Ma mère a trente-huit ans.**","My mum is 38."],["**Mon père a quarante et un ans.**","My dad is 41."],["**Ça fait cinquante euros.**","That is 50 euros."]]}}
+ ],
+ "words":[{"t":"vingt et un","en":"21"},{"t":"vingt-cinq","en":"25"},{"t":"trente","en":"30"},{"t":"quarante","en":"40"},{"t":"cinquante","en":"50"},{"t":"soixante","en":"60"},{"t":"soixante-dix","en":"70"},{"t":"soixante et onze","en":"71"},{"t":"quatre-vingts","en":"80"},{"t":"quatre-vingt-dix","en":"90"},{"t":"cent","en":"100"}],
+ "activities":[
+  {"type":"match","q":"Match the number words to the digits.","pairs":[["trente","30"],["quarante","40"],["cinquante","50"],["soixante","60"],["cent","100"]]},
+  {"type":"type","q":"Write **25** in French.","a":["vingt-cinq","vingt cinq"],"why":"Vingt-cinq. Twenty and five joined by a hyphen."},
+  {"type":"type","q":"Write **21** in French.","a":["vingt et un"],"why":"Vingt et un. The word et means and."},
+  {"type":"choice","q":"Which number is **soixante-dix**?","opts":["70","60","17","90"],"a":0,"why":"Soixante-dix is sixty and ten, so 70."},
+  {"type":"choice","q":"What is **quatre-vingts** as a digit?","opts":["80","24","40","90"],"a":0,"why":"Quatre-vingts is four twenties: 4 x 20 = 80."},
+  {"type":"order","q":"Build the sentence: *My mum is forty.*","words":["Ma","mère","a","quarante","ans"],"extra":["ai"],"why":"Ma mère a quarante ans. Mère is feminine, so ma."},
+  {"type":"sort","q":"Is each number below 50, or 50 and over?","groups":["Below 50","50 or more"],"items":[["vingt-deux",0],["trente",0],["quarante-cinq",0],["soixante",1],["quatre-vingts",1],["cent",1]],"why":"Vingt-deux, trente and quarante-cinq are below fifty. Soixante, quatre-vingts and cent are fifty or more."},
+  {"type":"type","q":"Do the sum and write the answer in French: *vingt plus trente font ...*","a":["cinquante"],"why":"20 + 30 = 50, so cinquante."},
+  {"type":"read","passage":"**La papeterie** (the stationery shop)\nLe cahier: deux euros.\nLa trousse: quinze euros.\nLe cartable: trente-cinq euros.\nLe stylo: un euro.","items":[
+    {"type":"choice","q":"How much is the school bag (le cartable)?","opts":["35 euros","15 euros","25 euros","53 euros"],"a":0,"why":"Le cartable: trente-cinq euros."},
+    {"type":"type","q":"How much is the pencil case (la trousse)? Write the number in French.","a":["quinze euros","quinze"],"why":"La trousse: quinze euros."},
+    {"type":"choice","q":"Which thing is the cheapest?","opts":["le stylo","le cahier","la trousse","le cartable"],"a":0,"why":"Un euro is less than deux euros."}]},
+  {"type":"type","q":"Write **33** in French.","a":["trente-trois","trente trois"],"why":"Trente-trois. After the tens, add a hyphen and the small number."},
+  {"type":"type","q":"Write **71** in French.","a":["soixante et onze"],"why":"71 is soixante et onze: sixty and eleven."},
+  {"type":"type","q":"Write **81** in French.","a":["quatre-vingt-un","quatre vingt un"],"why":"81 is quatre-vingt-un. There is no et here, and no s."},
+  {"type":"write","q":"Write three sentences saying how old three people are. They can be real or pretend.","model":"J'ai huit ans. Ma mère a trente-neuf ans. Mon père a quarante et un ans.","checks":["I used a (has) for other people and ai for me","I wrote the numbers with hyphens or et where needed","I wrote ans after the number","I used ma for mère and mon for père"]}
+ ],
+ "recap":"the numbers 21 to 100, with et un for 21, 31 and so on, and the odd ones 70, 80 and 90"
+}

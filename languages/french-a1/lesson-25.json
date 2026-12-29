@@ -1,0 +1,373 @@
+{
+ "title": "La maison: home and rooms",
+ "icon": "🏠",
+ "goal": "name rooms and things at home and say what there is with il y a",
+ "intro": "Hoo! My home is a cosy tree. Where do you live? Let us learn the French words for rooms and furniture.",
+ "teach": [
+  {
+   "heading": "Rooms in the home",
+   "text": "Remember to learn the little word with each noun. **Salle de bains** is three words with no hyphens. You live **dans une maison** (in a house) or **dans un appartement** (in a flat).",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**la maison**",
+      "the house"
+     ],
+     [
+      "**l'appartement**",
+      "the flat"
+     ],
+     [
+      "**la chambre**",
+      "the bedroom"
+     ],
+     [
+      "**la cuisine**",
+      "the kitchen"
+     ],
+     [
+      "**le salon**",
+      "the living room"
+     ],
+     [
+      "**la salle de bains**",
+      "the bathroom"
+     ],
+     [
+      "**le jardin**",
+      "the garden"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Il y a: there is, there are",
+   "text": "**Il y a** means 'there is' and 'there are'. It never changes. Use **dans** (in) to say where: **Il y a un lit dans la chambre.** To ask, write **Est-ce qu'il y a un jardin?**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**un lit**",
+      "a bed"
+     ],
+     [
+      "**une table**",
+      "a table"
+     ],
+     [
+      "**une chaise**",
+      "a chair"
+     ],
+     [
+      "**une fenêtre**",
+      "a window"
+     ],
+     [
+      "**Il y a une table dans la cuisine.**",
+      "There is a table in the kitchen."
+     ],
+     [
+      "**Il y a deux chaises.**",
+      "There are two chairs."
+     ]
+    ]
+   },
+   "tip": "Il y a is always the same, for one thing or for many things."
+  },
+  {
+   "heading": "There is no...",
+   "text": "To say 'there is not', put **n'** and **pas** around **y a**. After pas, **un**, **une** and **des** become **de** (or **d'** before a vowel). So **Il n'y a pas de jardin.** means 'There is no garden.'",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Il n'y a pas de jardin.**",
+      "There is no garden."
+     ],
+     [
+      "**Il n'y a pas de table.**",
+      "There is no table."
+     ],
+     [
+      "**Il n'y a pas d'appartement.**",
+      "There is no flat."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "la maison",
+   "en": "house"
+  },
+  {
+   "t": "l'appartement",
+   "en": "flat"
+  },
+  {
+   "t": "la chambre",
+   "en": "bedroom"
+  },
+  {
+   "t": "la cuisine",
+   "en": "kitchen"
+  },
+  {
+   "t": "le salon",
+   "en": "living room"
+  },
+  {
+   "t": "la salle de bains",
+   "en": "bathroom"
+  },
+  {
+   "t": "le jardin",
+   "en": "garden"
+  },
+  {
+   "t": "le lit",
+   "en": "bed"
+  },
+  {
+   "t": "la chaise",
+   "en": "chair"
+  },
+  {
+   "t": "la fenêtre",
+   "en": "window"
+  },
+  {
+   "t": "il y a",
+   "en": "there is, there are"
+  },
+  {
+   "t": "dans",
+   "en": "in"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **la cuisine** mean?",
+   "opts": [
+    "the kitchen",
+    "the bedroom",
+    "the garden",
+    "the bathroom"
+   ],
+   "a": 0,
+   "why": "La cuisine is the kitchen."
+  },
+  {
+   "type": "match",
+   "q": "Match the French to the English.",
+   "pairs": [
+    [
+     "la chambre",
+     "bedroom"
+    ],
+    [
+     "le salon",
+     "living room"
+    ],
+    [
+     "la salle de bains",
+     "bathroom"
+    ],
+    [
+     "le jardin",
+     "garden"
+    ],
+    [
+     "la cuisine",
+     "kitchen"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Is the word masculine (le) or feminine (la)?",
+   "groups": [
+    "le",
+    "la"
+   ],
+   "items": [
+    [
+     "salon",
+     0
+    ],
+    [
+     "maison",
+     1
+    ],
+    [
+     "jardin",
+     0
+    ],
+    [
+     "chambre",
+     1
+    ],
+    [
+     "fenêtre",
+     1
+    ],
+    [
+     "lit",
+     0
+    ]
+   ],
+   "why": "Le salon, le jardin and le lit are masculine. La maison, la chambre and la fenêtre are feminine."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *There is a bed.*",
+   "a": [
+    "il y a un lit"
+   ],
+   "why": "Il y a un lit. Lit is masculine, so un."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *There is a table in the kitchen.*",
+   "words": [
+    "Il",
+    "y",
+    "a",
+    "une",
+    "table",
+    "dans",
+    "la",
+    "cuisine"
+   ],
+   "extra": [
+    "un"
+   ],
+   "alt": [
+    [
+     "dans",
+     "la",
+     "cuisine",
+     "Il",
+     "y",
+     "a",
+     "une",
+     "table"
+    ]
+   ],
+   "why": "Il y a une table dans la cuisine."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *J'habite dans une ___.* (house)",
+   "a": [
+    "maison"
+   ],
+   "why": "Une maison. Maison is feminine."
+  },
+  {
+   "type": "read",
+   "passage": "Voici ma maison. Dans la cuisine, il y a une table et quatre chaises. Dans le salon, il y a un canapé. Dans ma chambre, il y a un lit et une fenêtre. Il y a aussi un jardin.\n(un canapé = a sofa, aussi = also)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How many chairs are in the kitchen?",
+     "opts": [
+      "four",
+      "two",
+      "three",
+      "five"
+     ],
+     "a": 0,
+     "why": "Une table et quatre chaises."
+    },
+    {
+     "type": "choice",
+     "q": "Where is the sofa?",
+     "opts": [
+      "in the living room",
+      "in the kitchen",
+      "in the bedroom",
+      "in the garden"
+     ],
+     "a": 0,
+     "why": "Dans le salon, il y a un canapé."
+    },
+    {
+     "type": "choice",
+     "q": "What is in the bedroom?",
+     "opts": [
+      "a bed and a window",
+      "a table and chairs",
+      "a sofa",
+      "a garden"
+     ],
+     "a": 0,
+     "why": "Dans ma chambre, il y a un lit et une fenêtre."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Il n'y a pas ___ table.*",
+   "a": [
+    "de"
+   ],
+   "why": "After pas, une becomes de."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Is there a garden?* Use **est-ce qu'**.",
+   "a": [
+    "est-ce qu'il y a un jardin",
+    "est-ce qu'il y a un jardin?",
+    "y a-t-il un jardin"
+   ],
+   "why": "Est-ce qu'il y a un jardin? Est-ce que squashes to est-ce qu' before il (lesson 22)."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Il y a ___ fenêtres dans le salon.* (two)",
+   "a": [
+    "deux"
+   ],
+   "why": "Deux fenêtres. Deux is 2 from lesson 3."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence means *There is no kitchen*?",
+   "opts": [
+    "Il n'y a pas de cuisine.",
+    "Il y a une cuisine.",
+    "Il n'y a pas la cuisine.",
+    "Il y a pas cuisine."
+   ],
+   "a": 0,
+   "why": "Ne ... pas goes around y a, and une becomes de."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences about your home. Say where you live and what is in one room.",
+   "model": "J'habite dans une maison. Dans ma chambre, il y a un lit et une fenêtre.",
+   "checks": [
+    "I wrote J'habite or Il y a correctly",
+    "I used dans with a room",
+    "I used un or une correctly",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "rooms and furniture, il y a, dans, and il n'y a pas de...",
+ "id": "french-a1-25"
+}

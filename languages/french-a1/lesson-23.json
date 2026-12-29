@@ -1,0 +1,369 @@
+{
+ "title": "Le corps: body and face",
+ "icon": "🧍",
+ "goal": "name parts of the body and the face and say how many you have",
+ "intro": "Hoo! I have two big eyes and two feathery wings. Let us learn the French words for the body.",
+ "teach": [
+  {
+   "heading": "Head and face",
+   "text": "Learn each word with its little word **le**, **la** or **l'**. Remember that **les yeux** (eyes) is a special plural. You write it with **x** and not **s**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**la tête**",
+      "the head"
+     ],
+     [
+      "**les yeux**",
+      "the eyes"
+     ],
+     [
+      "**le nez**",
+      "the nose"
+     ],
+     [
+      "**la bouche**",
+      "the mouth"
+     ],
+     [
+      "**l'oreille**",
+      "the ear"
+     ],
+     [
+      "**les oreilles**",
+      "the ears"
+     ]
+    ]
+   },
+   "tip": "Oreille is feminine, so it is l'oreille (la + oreille squashed together)."
+  },
+  {
+   "heading": "The rest of the body",
+   "text": "These are the other body words you need today. Plurals usually add **s**: **les mains**, **les pieds**, **les doigts**. **Le bras** (arm) stays **les bras**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**la main**",
+      "the hand"
+     ],
+     [
+      "**le bras**",
+      "the arm"
+     ],
+     [
+      "**la jambe**",
+      "the leg"
+     ],
+     [
+      "**le pied**",
+      "the foot"
+     ],
+     [
+      "**le doigt**",
+      "the finger"
+     ],
+     [
+      "**le dos**",
+      "the back"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "What I have, and what hurts",
+   "text": "Use **J'ai** (I have) and a number: **J'ai deux mains.** To say something hurts, write **J'ai mal à la** and a feminine word: **J'ai mal à la tête.** (I have a headache.) **J'ai mal à la main.** (My hand hurts.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**J'ai deux yeux.**",
+      "I have two eyes."
+     ],
+     [
+      "**J'ai dix doigts.**",
+      "I have ten fingers."
+     ],
+     [
+      "**J'ai mal à la tête.**",
+      "I have a headache."
+     ],
+     [
+      "**Il a deux oreilles.**",
+      "He has two ears."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "la tête",
+   "en": "head"
+  },
+  {
+   "t": "les yeux",
+   "en": "eyes"
+  },
+  {
+   "t": "le nez",
+   "en": "nose"
+  },
+  {
+   "t": "la bouche",
+   "en": "mouth"
+  },
+  {
+   "t": "l'oreille",
+   "en": "ear"
+  },
+  {
+   "t": "la main",
+   "en": "hand"
+  },
+  {
+   "t": "le bras",
+   "en": "arm"
+  },
+  {
+   "t": "la jambe",
+   "en": "leg"
+  },
+  {
+   "t": "le pied",
+   "en": "foot"
+  },
+  {
+   "t": "le doigt",
+   "en": "finger"
+  },
+  {
+   "t": "le dos",
+   "en": "back"
+  },
+  {
+   "t": "j'ai mal à",
+   "en": "my ... hurts"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **la bouche** mean?",
+   "opts": [
+    "the mouth",
+    "the nose",
+    "the ear",
+    "the hand"
+   ],
+   "a": 0,
+   "why": "La bouche is the mouth."
+  },
+  {
+   "type": "match",
+   "q": "Match the French to the English.",
+   "pairs": [
+    [
+     "le nez",
+     "nose"
+    ],
+    [
+     "la main",
+     "hand"
+    ],
+    [
+     "le pied",
+     "foot"
+    ],
+    [
+     "la tête",
+     "head"
+    ],
+    [
+     "la jambe",
+     "leg"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write **the nose** in French. Include the little word.",
+   "a": [
+    "le nez"
+   ],
+   "why": "Le nez is masculine."
+  },
+  {
+   "type": "sort",
+   "q": "Is the word masculine (le) or feminine (la)?",
+   "groups": [
+    "le",
+    "la"
+   ],
+   "items": [
+    [
+     "nez",
+     0
+    ],
+    [
+     "bouche",
+     1
+    ],
+    [
+     "pied",
+     0
+    ],
+    [
+     "main",
+     1
+    ],
+    [
+     "jambe",
+     1
+    ],
+    [
+     "bras",
+     0
+    ]
+   ],
+   "why": "Le nez, le pied and le bras are masculine. La bouche, la main and la jambe are feminine."
+  },
+  {
+   "type": "type",
+   "q": "Write **the ear** in French. Remember it starts with a vowel.",
+   "a": [
+    "l'oreille"
+   ],
+   "why": "L'oreille: la squashes to l' before a vowel."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I have two hands.*",
+   "words": [
+    "J'ai",
+    "deux",
+    "mains"
+   ],
+   "extra": [
+    "main"
+   ],
+   "why": "J'ai deux mains. Mains is plural, with an s."
+  },
+  {
+   "type": "choice",
+   "q": "How do you write **eyes**?",
+   "opts": [
+    "les yeux",
+    "les yeuxs",
+    "les œils",
+    "les yeus"
+   ],
+   "a": 0,
+   "why": "Les yeux is an irregular plural, written with x."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I have ten fingers.*",
+   "a": [
+    "j'ai dix doigts"
+   ],
+   "why": "J'ai dix doigts. Dix is 10 from lesson 3."
+  },
+  {
+   "type": "read",
+   "passage": "Voici Robo, mon robot. Robo a une tête, deux yeux, un nez et une bouche. Il a deux bras et deux mains. Il a dix doigts. Robo n'a pas de jambes!\n(Voici = here is, mon robot = my robot, il = he)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How many fingers does Robo have?",
+     "opts": [
+      "10",
+      "2",
+      "8",
+      "12"
+     ],
+     "a": 0,
+     "why": "Il a dix doigts."
+    },
+    {
+     "type": "choice",
+     "q": "Which body part does Robo not have?",
+     "opts": [
+      "legs",
+      "arms",
+      "hands",
+      "a mouth"
+     ],
+     "a": 0,
+     "why": "Robo n'a pas de jambes. Jambes means legs."
+    },
+    {
+     "type": "type",
+     "q": "Write the French for **arms**.",
+     "a": [
+      "bras",
+      "les bras"
+     ],
+     "why": "Bras stays the same in the plural."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *J'ai ___ yeux.* (two)",
+   "a": [
+    "deux"
+   ],
+   "why": "Deux yeux, two eyes. Deux is 2 from lesson 3."
+  },
+  {
+   "type": "choice",
+   "q": "What does **J'ai mal à la tête** mean?",
+   "opts": [
+    "I have a headache",
+    "I have a big head",
+    "I like my head",
+    "I have two heads"
+   ],
+   "a": 0,
+   "why": "J'ai mal à means my ... hurts."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *Do you have a headache?*",
+   "words": [
+    "Est-ce que",
+    "tu",
+    "as",
+    "mal",
+    "à",
+    "la",
+    "tête"
+   ],
+   "why": "Est-ce que tu as mal à la tête? Est-ce que starts a yes/no question (lesson 22)."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences about your body. Say how many of something you have, using J'ai.",
+   "model": "J'ai deux yeux et deux oreilles. J'ai dix doigts.",
+   "checks": [
+    "I used J'ai",
+    "I wrote a number word correctly",
+    "I used the plural (les or an s) where needed",
+    "I started with a capital letter and wrote j'ai with an apostrophe"
+   ]
+  }
+ ],
+ "recap": "body words (la tête, le nez, la bouche, les yeux...), J'ai deux... and J'ai mal à la...",
+ "id": "french-a1-23"
+}

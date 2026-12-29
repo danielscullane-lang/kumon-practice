@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-12","title":"Les animaux","icon":"🐶",
+ "goal":"name pets and animals in French and say what pets you have",
+ "intro":"Do you have a pet? Today you will learn the French words for pets and farm animals, and write about your own animal friend.",
+ "teach":[
+  {"heading":"Pets and farm animals","text":"Learn each animal with its **un** or **une**. To say a pet's name, write **Il s'appelle** for a male animal or **Elle s'appelle** for a female one.","table":{"head":["French","English"],"rows":[["**un chien**","a dog"],["**un chat**","a cat"],["**un lapin**","a rabbit"],["**un poisson**","a fish"],["**un oiseau**","a bird"],["**un cheval**","a horse"],["**une souris**","a mouse"],["**une tortue**","a tortoise or turtle"],["**une vache**","a cow"],["**un cochon**","a pig"],["**un mouton**","a sheep"]]},"tip":"Il s'appelle Max means He is called Max. It uses the same verb as Je m'appelle."},
+  {"heading":"Talking about your pet","text":"Use what you know! **J'ai un chien.** (I have a dog.) **Mon chat est noir.** (My cat is black.) To ask, write **Tu as un animal de compagnie?** (Do you have a pet?) Two plurals are special: **oiseau** becomes **oiseaux** and **cheval** becomes **chevaux**.","table":{"head":["French","English"],"rows":[["**un animal de compagnie**","a pet"],["**Tu as un animal?**","Do you have an animal?"],["**J'ai un chien.**","I have a dog."],["**Il s'appelle Rex.**","He is called Rex."],["**des oiseaux**","some birds"],["**des chevaux**","some horses"]]}}
+ ],
+ "words":[{"t":"un chien","en":"a dog"},{"t":"un chat","en":"a cat"},{"t":"un lapin","en":"a rabbit"},{"t":"un poisson","en":"a fish"},{"t":"un oiseau","en":"a bird"},{"t":"un cheval","en":"a horse"},{"t":"une souris","en":"a mouse"},{"t":"une tortue","en":"a tortoise or turtle"},{"t":"une vache","en":"a cow"},{"t":"un cochon","en":"a pig"},{"t":"un mouton","en":"a sheep"},{"t":"un animal de compagnie","en":"a pet"}],
+ "activities":[
+  {"type":"choice","q":"What does **chien** mean?","opts":["dog","cat","horse","rabbit"],"a":0,"why":"Un chien is a dog. Do not mix it up with chat, a cat."},
+  {"type":"match","q":"Match each animal to its English meaning.","pairs":[["chien","dog"],["lapin","rabbit"],["poisson","fish"],["oiseau","bird"],["cheval","horse"]]},
+  {"type":"type","q":"Write **a rabbit** in French.","a":["un lapin"],"why":"Lapin is masculine, so un lapin."},
+  {"type":"type","q":"Write **the horses** in French.","a":["les chevaux"],"why":"Cheval becomes chevaux in the plural."},
+  {"type":"sort","q":"Does the animal take un or une?","groups":["un","une"],"items":[["chien",0],["souris",1],["tortue",1],["cheval",0],["vache",1],["cochon",0]],"why":"Chien, cheval and cochon take un. Souris, tortue and vache take une."},
+  {"type":"order","q":"Build the sentence: *I have a black cat.*","words":["J'ai","un","chat","noir"],"extra":["une"],"why":"J'ai un chat noir. The colour goes after the noun."},
+  {"type":"choice","q":"What does **Il s'appelle Rex** mean?","opts":["He is called Rex","I am called Rex","Here is Rex","Rex is a dog"],"a":0,"why":"Il s'appelle means he is called."},
+  {"type":"read","passage":"**Les animaux de Tom**\nTom a un chien. Il s'appelle Max. Max est noir.\nTom a aussi des poissons rouges et une tortue verte.\n(aussi = also)","items":[
+    {"type":"choice","q":"What is the dog called?","opts":["Max","Tom","Rex","Léa"],"a":0,"why":"Il s'appelle Max."},
+    {"type":"choice","q":"What colour is the dog?","opts":["Black","Red","Green","White"],"a":0,"why":"Max est noir."},
+    {"type":"choice","q":"What else does Tom have?","opts":["Fish and a tortoise","Birds and a rabbit","Horses and a cow","Mice and a cat"],"a":0,"why":"Des poissons rouges et une tortue verte."}]},
+  {"type":"type","q":"Write in French: *I have a cat.*","a":["j'ai un chat"],"why":"J'ai un chat."},
+  {"type":"type","q":"Revisit: write **some birds** in French (lesson 7).","a":["des oiseaux"],"why":"Oiseau ends in eau, so the plural takes x: des oiseaux."},
+  {"type":"type","q":"Revisit: write **my dog** in French (lesson 11).","a":["mon chien"],"why":"Chien is masculine, so mon chien."},
+  {"type":"write","q":"Write about a pet you have, or would like. Say what it is, its name and its colour.","model":"J'ai un chat. Il s'appelle Pépito. Il est gris.","checks":["I wrote J'ai and used un or une correctly","I wrote Il s'appelle or Elle s'appelle and a name","I wrote a colour and matched it to the animal","I started each sentence with a capital letter"]}
+ ],
+ "recap":"animal words, J'ai un..., Il s'appelle... and the plurals oiseaux and chevaux"
+}

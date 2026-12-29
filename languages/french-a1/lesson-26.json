@@ -1,0 +1,400 @@
+{
+ "title": "En ville: town places",
+ "icon": "🏙️",
+ "goal": "name places in town and say where they are with devant, derrière and à côté de",
+ "intro": "Hoo-hoo! I fly over the town every night. Let us learn the names of places and say where they are.",
+ "teach": [
+  {
+   "heading": "Places in town",
+   "text": "Learn each place with its little word. Notice that **école** starts with a vowel, so it is **l'école**. **Hôpital** starts with a silent h and also uses **l'**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**la ville**",
+      "the town"
+     ],
+     [
+      "**l'école**",
+      "the school"
+     ],
+     [
+      "**la boulangerie**",
+      "the bakery"
+     ],
+     [
+      "**la poste**",
+      "the post office"
+     ],
+     [
+      "**le parc**",
+      "the park"
+     ],
+     [
+      "**la bibliothèque**",
+      "the library"
+     ],
+     [
+      "**le supermarché**",
+      "the supermarket"
+     ],
+     [
+      "**la gare**",
+      "the train station"
+     ],
+     [
+      "**le cinéma**",
+      "the cinema"
+     ],
+     [
+      "**la piscine**",
+      "the swimming pool"
+     ],
+     [
+      "**l'hôpital**",
+      "the hospital"
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Where is it?",
+   "text": "These little words tell you where something is. Put them before the place: **Le parc est derrière l'école.**",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**devant**",
+      "in front of"
+     ],
+     [
+      "**derrière**",
+      "behind"
+     ],
+     [
+      "**à côté de**",
+      "next to"
+     ],
+     [
+      "**en face de**",
+      "opposite"
+     ],
+     [
+      "**entre ... et ...**",
+      "between ... and ..."
+     ]
+    ]
+   },
+   "tip": "Devant and derrière need no little extra word after them. À côté de and en face de end in de."
+  },
+  {
+   "heading": "de + le = du",
+   "text": "After **à côté de** and **en face de**, watch the little word. **de + le** squashes into **du**. **de la** and **de l'** stay as they are. So: **à côté du parc**, **à côté de la gare**, **à côté de l'école**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**La poste est à côté du parc.**",
+      "The post office is next to the park."
+     ],
+     [
+      "**La poste est à côté de la gare.**",
+      "The post office is next to the station."
+     ],
+     [
+      "**Le café est en face de l'école.**",
+      "The café is opposite the school."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "la ville",
+   "en": "town"
+  },
+  {
+   "t": "l'école",
+   "en": "school"
+  },
+  {
+   "t": "la boulangerie",
+   "en": "bakery"
+  },
+  {
+   "t": "la poste",
+   "en": "post office"
+  },
+  {
+   "t": "le parc",
+   "en": "park"
+  },
+  {
+   "t": "la bibliothèque",
+   "en": "library"
+  },
+  {
+   "t": "le supermarché",
+   "en": "supermarket"
+  },
+  {
+   "t": "la gare",
+   "en": "train station"
+  },
+  {
+   "t": "devant",
+   "en": "in front of"
+  },
+  {
+   "t": "derrière",
+   "en": "behind"
+  },
+  {
+   "t": "à côté de",
+   "en": "next to"
+  },
+  {
+   "t": "en face de",
+   "en": "opposite"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What is **la boulangerie**?",
+   "opts": [
+    "the bakery",
+    "the library",
+    "the park",
+    "the school"
+   ],
+   "a": 0,
+   "why": "La boulangerie is where you buy bread."
+  },
+  {
+   "type": "match",
+   "q": "Match each place to its English meaning.",
+   "pairs": [
+    [
+     "la gare",
+     "train station"
+    ],
+    [
+     "la poste",
+     "post office"
+    ],
+    [
+     "la bibliothèque",
+     "library"
+    ],
+    [
+     "le parc",
+     "park"
+    ],
+    [
+     "l'école",
+     "school"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "q": "Match each little word to its English meaning.",
+   "pairs": [
+    [
+     "devant",
+     "in front of"
+    ],
+    [
+     "derrière",
+     "behind"
+    ],
+    [
+     "à côté de",
+     "next to"
+    ],
+    [
+     "en face de",
+     "opposite"
+    ],
+    [
+     "entre",
+     "between"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "*Le parc est derrière l'école.* Where is the park?",
+   "opts": [
+    "behind the school",
+    "in front of the school",
+    "next to the school",
+    "opposite the school"
+   ],
+   "a": 0,
+   "why": "Derrière means behind."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a place or a little word that says where something is?",
+   "groups": [
+    "A place",
+    "Where it is"
+   ],
+   "items": [
+    [
+     "la gare",
+     0
+    ],
+    [
+     "devant",
+     1
+    ],
+    [
+     "le parc",
+     0
+    ],
+    [
+     "derrière",
+     1
+    ],
+    [
+     "la poste",
+     0
+    ],
+    [
+     "en face de",
+     1
+    ]
+   ],
+   "why": "La gare, le parc and la poste are places. Devant, derrière and en face de say where."
+  },
+  {
+   "type": "type",
+   "q": "Write **behind** in French.",
+   "a": [
+    "derrière"
+   ],
+   "why": "Derrière has an accent and a double r."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *The library is next to the school.*",
+   "words": [
+    "La",
+    "bibliothèque",
+    "est",
+    "à",
+    "côté",
+    "de",
+    "l'école"
+   ],
+   "extra": [
+    "du"
+   ],
+   "why": "La bibliothèque est à côté de l'école."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Le café est à côté ___ parc.*",
+   "a": [
+    "du"
+   ],
+   "why": "De + le makes du: à côté du parc."
+  },
+  {
+   "type": "read",
+   "passage": "Voici ma ville. La poste est à côté de la gare. Le parc est derrière l'école. Le supermarché est en face de la boulangerie. La bibliothèque est entre l'école et la poste.\n(voici = here is)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Where is the park?",
+     "opts": [
+      "behind the school",
+      "next to the station",
+      "opposite the bakery",
+      "between two places"
+     ],
+     "a": 0,
+     "why": "Le parc est derrière l'école."
+    },
+    {
+     "type": "choice",
+     "q": "What is opposite the bakery?",
+     "opts": [
+      "the supermarket",
+      "the library",
+      "the post office",
+      "the school"
+     ],
+     "a": 0,
+     "why": "Le supermarché est en face de la boulangerie."
+    },
+    {
+     "type": "type",
+     "q": "What is next to the station? Write it in French.",
+     "a": [
+      "la poste",
+      "poste"
+     ],
+     "why": "La poste est à côté de la gare."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *Where is the park?*",
+   "a": [
+    "où est le parc",
+    "où est le parc?",
+    "le parc est où"
+   ],
+   "why": "Où est le parc? Où means where (lesson 22)."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *There is a park in the town.*",
+   "a": [
+    "il y a un parc dans la ville",
+    "il y a un parc en ville"
+   ],
+   "why": "Il y a un parc dans la ville. Il y a means there is (lesson 25)."
+  },
+  {
+   "type": "choice",
+   "q": "Which is correct?",
+   "opts": [
+    "à côté de la gare",
+    "à côté du gare",
+    "à côté de le gare",
+    "à côté la gare"
+   ],
+   "a": 0,
+   "why": "Gare is feminine, so de la gare."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences about your town or an imaginary town. Say what there is and where one place is.",
+   "model": "Dans ma ville, il y a un parc et une école. Le parc est à côté de l'école.",
+   "checks": [
+    "I used il y a or est",
+    "I used a place word with the correct le, la or l'",
+    "I used devant, derrière or à côté de",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "town places, devant, derrière, à côté de, en face de, and du",
+ "id": "french-a1-26"
+}

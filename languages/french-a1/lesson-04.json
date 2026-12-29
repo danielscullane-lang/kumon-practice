@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-04","title":"Les lettres et les accents","icon":"🔤",
+ "goal":"spell your name in French and write the accents é, è, ê and ç correctly",
+ "intro":"French uses the same 26 letters as English, plus some little marks called accents. Today you will learn to spot them and write them, so your spelling is spot on.",
+ "teach":[
+  {"heading":"Spelling your name","text":"The French alphabet has the same 26 letters as English. To ask how a word is spelled, write **Comment ça s'écrit?** To answer, write **Ça s'écrit** and then the letters with hyphens between them.","table":{"head":["French","English"],"rows":[["**Comment ça s'écrit?**","How do you spell it?"],["**Ça s'écrit M-A-X.**","It is spelled M-A-X."],["**une lettre**","a letter"],["**un accent**","an accent"]]},"tip":"A capital letter starts every name: Léa, Max, Alannah."},
+  {"heading":"Four accents","text":"An accent is a small mark on a letter. It is part of the spelling, so a word with a missing accent is spelled wrongly. Learn the four marks below. The cedilla **ç** only appears before a, o or u.","table":{"head":["Mark","Name","Examples"],"rows":[["**é**","accent aigu","**école** (school), **élève** (pupil)"],["**è**","accent grave","**père** (father), **mère** (mother), **frère** (brother)"],["**ê**","accent circonflexe","**fête** (party), **forêt** (forest), **être** (to be)"],["**ç**","cédille","**garçon** (boy), **français** (French), **ça**"]]},"tip":"Accents are not decoration. Copy each word carefully, one letter at a time."}
+ ],
+ "words":[{"t":"une lettre","en":"a letter"},{"t":"un accent","en":"an accent"},{"t":"une école","en":"a school"},{"t":"un élève","en":"a pupil"},{"t":"le père","en":"the father"},{"t":"la mère","en":"the mother"},{"t":"le frère","en":"the brother"},{"t":"la fête","en":"the party"},{"t":"la forêt","en":"the forest"},{"t":"le garçon","en":"the boy"},{"t":"français","en":"French"},{"t":"Comment ça s'écrit?","en":"How do you spell it?"}],
+ "activities":[
+  {"type":"choice","q":"Which word has a cedilla (ç)?","opts":["garçon","école","père","forêt"],"a":0,"why":"Garçon has the cedilla under the c. It is there because the c comes before o."},
+  {"type":"match","q":"Match each French word to its English meaning.","pairs":[["école","school"],["mère","mother"],["frère","brother"],["garçon","boy"],["fête","party"]]},
+  {"type":"type","q":"Write **school** in French. Remember the accent.","a":["école"],"hint":"It starts with é.","why":"École has an accent aigu on the first letter."},
+  {"type":"type","q":"Write **brother** in French.","a":["frère"],"hint":"The accent leans backwards: è.","why":"Frère has an accent grave."},
+  {"type":"choice","q":"Which spelling of **mother** is correct?","opts":["mère","mere","mêre","méré"],"a":0,"why":"Mère has one accent grave, on the second e."},
+  {"type":"sort","q":"Which accent does each word have?","groups":["é (aigu)","è (grave)","ê (circonflexe)"],"items":[["école",0],["élève",0],["père",1],["mère",1],["fête",2],["forêt",2]],"why":"École and élève have é. Père and mère have è. Fête and forêt have ê."},
+  {"type":"order","q":"Build the question: *How do you spell it?*","words":["Comment","ça","s'écrit"],"extra":["suis"],"alt":[["ça","s'écrit","Comment"]],"why":"Comment ça s'écrit? is how you ask for the spelling."},
+  {"type":"read","passage":"**Léa:** Comment tu t'appelles?\n**Max:** Je m'appelle Max.\n**Léa:** Comment ça s'écrit?\n**Max:** Ça s'écrit M-A-X.\n(ça s'écrit = it is written)","items":[
+    {"type":"choice","q":"What does Léa ask Max in her second question?","opts":["How his name is spelled","How old he is","Where he lives","How he is"],"a":0,"why":"Comment ça s'écrit? asks how to spell it."},
+    {"type":"type","q":"What is Max's name? Write it.","a":["max"],"why":"Je m'appelle Max."}]},
+  {"type":"type","q":"Write **boy** in French. Use the cedilla.","a":["garçon"],"why":"Garçon needs ç before the o."},
+  {"type":"type","q":"Revisit: write **see you soon** in French (lesson 1).","a":["à bientôt"],"why":"À bientôt has an accent grave on the first a."},
+  {"type":"type","q":"Revisit: a girl says she is pleased to meet someone. Write the word (lesson 2).","a":["enchantée"],"why":"A girl adds an extra e: enchantée."},
+  {"type":"choice","q":"What is the small hook under a c called in English?","opts":["a cedilla","a circumflex","an acute accent","a grave accent"],"a":0,"why":"The cédille (cedilla) is the little hook under c, as in ça."},
+  {"type":"write","q":"Write a short introduction. Say your name and spell it in French, with hyphens between the letters.","model":"Je m'appelle Alannah. Ça s'écrit A-L-A-N-N-A-H.","checks":["I wrote Je m'appelle and my name","I wrote Ça s'écrit with the cedilla","I put hyphens between the letters","I used capital letters for the letters of my name"]}
+ ],
+ "recap":"the four accents é è ê ç, and Comment ça s'écrit? Ça s'écrit..."
+}

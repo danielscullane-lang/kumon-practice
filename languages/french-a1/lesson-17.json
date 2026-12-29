@@ -1,0 +1,30 @@
+{
+ "id":"french-a1-17","title":"Les jours et les mois: days, months and dates","icon":"📅",
+ "goal":"read and write the days of the week, the months and simple dates",
+ "intro":"What day is it today? When is your birthday? Today you will learn the days and months, and how to write a date in French.",
+ "teach":[
+  {"heading":"The days of the week","text":"The French week starts on **lundi** (Monday). Days and months do not need a capital letter in French. **Aujourd'hui** means today and **demain** means tomorrow. Ask **Quel jour sommes-nous?** and answer **Nous sommes lundi.** or **Aujourd'hui, c'est lundi.**","table":{"head":["French","English"],"rows":[["**lundi**","Monday"],["**mardi**","Tuesday"],["**mercredi**","Wednesday"],["**jeudi**","Thursday"],["**vendredi**","Friday"],["**samedi**","Saturday"],["**dimanche**","Sunday"]]},"tip":"Put le before a day to mean every week: le samedi means on Saturdays."},
+  {"heading":"The months","text":"There are twelve months. Look closely at the accents in **février**, **août** and **décembre**. To say in a month, use **en**: **en mai** means in May.","table":{"head":["French","English"],"rows":[["**janvier**, **février**, **mars**","January, February, March"],["**avril**, **mai**, **juin**","April, May, June"],["**juillet**, **août**, **septembre**","July, August, September"],["**octobre**, **novembre**, **décembre**","October, November, December"]]}},
+  {"heading":"Writing a date","text":"Use **le**, then the number, then the month: **le douze mars** is 12 March. For the first of the month, say **le premier**: **le premier mai**. Your birthday is **ton anniversaire**, and mine is **mon anniversaire**: **Mon anniversaire est le quinze juin.**","table":{"head":["French","English"],"rows":[["**le cinq avril**","5 April"],["**le premier mai**","1 May"],["**le quatorze juillet**","14 July"],["**Mon anniversaire est en mai.**","My birthday is in May."]]}}
+ ],
+ "words":[{"t":"lundi","en":"Monday"},{"t":"mardi","en":"Tuesday"},{"t":"mercredi","en":"Wednesday"},{"t":"jeudi","en":"Thursday"},{"t":"vendredi","en":"Friday"},{"t":"samedi","en":"Saturday"},{"t":"dimanche","en":"Sunday"},{"t":"aujourd'hui","en":"today"},{"t":"demain","en":"tomorrow"},{"t":"un mois","en":"a month"},{"t":"un anniversaire","en":"a birthday"}],
+ "activities":[
+  {"type":"match","q":"Match each French day to the English day.","pairs":[["lundi","Monday"],["mardi","Tuesday"],["mercredi","Wednesday"],["jeudi","Thursday"],["vendredi","Friday"]]},
+  {"type":"choice","q":"Which day is **samedi**?","opts":["Saturday","Sunday","Monday","Thursday"],"a":0,"why":"Samedi is Saturday and dimanche is Sunday."},
+  {"type":"order","q":"Build the sentence: *Today is Monday.*","words":["Aujourd'hui","c'est","lundi"],"extra":["mardi"],"alt":[["c'est","lundi","Aujourd'hui"]],"why":"Aujourd'hui, c'est lundi."},
+  {"type":"type","q":"Which day comes after **lundi**? Write it in French.","a":["mardi"],"why":"The week goes lundi, mardi, mercredi."},
+  {"type":"sort","q":"Is each day in the school week (Monday to Friday) or at the weekend?","groups":["Monday to Friday","Weekend"],"items":[["lundi",0],["mercredi",0],["vendredi",0],["jeudi",0],["samedi",1],["dimanche",1]],"why":"Samedi and dimanche are the weekend."},
+  {"type":"type","q":"Write **June** in French.","a":["juin"],"why":"Juin is June. Juillet is July."},
+  {"type":"choice","q":"Which month is **août**?","opts":["August","April","July","March"],"a":0,"why":"Août is August. It has an accent on the u."},
+  {"type":"match","q":"Match each French month to the English month.","pairs":[["janvier","January"],["mars","March"],["mai","May"],["juillet","July"],["décembre","December"]]},
+  {"type":"type","q":"Write the date 14 July in French. Start with le.","a":["le quatorze juillet"],"why":"Le quatorze juillet. Quatorze is 14."},
+  {"type":"read","passage":"**Ma semaine**\nLundi: l'école.\nMercredi: je joue avec Léa.\nSamedi: c'est mon anniversaire!\nDimanche: je ne joue pas.\n(avec = with)","items":[
+    {"type":"choice","q":"Which day is the writer's birthday?","opts":["Saturday","Monday","Wednesday","Sunday"],"a":0,"why":"Samedi: c'est mon anniversaire!"},
+    {"type":"type","q":"On which day does the writer play with Léa? Write it in French.","a":["mercredi"],"why":"Mercredi: je joue avec Léa."},
+    {"type":"choice","q":"What does the writer do on Sunday?","opts":["does not play","goes to school","plays with Léa","has a birthday"],"a":0,"why":"Dimanche: je ne joue pas."}]},
+  {"type":"order","q":"Build the sentence: *My birthday is in May.*","words":["Mon","anniversaire","est","en","mai"],"extra":["le"],"why":"Mon anniversaire est en mai. Use en with a month."},
+  {"type":"type","q":"Write in French: *See you Monday.*","a":["à lundi"],"why":"À lundi, like à demain."},
+  {"type":"write","q":"Write two sentences. Say what day it is today, and when your birthday is.","model":"Aujourd'hui, c'est mardi. Mon anniversaire est le douze mars.","checks":["I wrote the day and the month without capital letters","I wrote the date as le, a number and the month","I used the number words I know","I started each sentence with a capital letter"]}
+ ],
+ "recap":"the days of the week, the twelve months, le plus the number plus the month, and en with months"
+}

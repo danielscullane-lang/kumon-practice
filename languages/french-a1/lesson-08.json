@@ -1,0 +1,27 @@
+{
+ "id":"french-a1-08","title":"Être: to be","icon":"🌟",
+ "goal":"write all the forms of être (to be) and use them to say how people feel",
+ "intro":"Être is the most important verb in French. You have already met two forms: je suis and tu es. Today you will learn them all.",
+ "teach":[
+  {"heading":"I am, you are, he is, she is","text":"A verb changes its spelling depending on who does it. The French for to be is **être**. These four forms are for one person.","table":{"head":["French","English"],"rows":[["**je suis**","I am"],["**tu es**","you are (one friend)"],["**il est**","he is"],["**elle est**","she is"]]},"tip":"Feelings agree with the person, like enchanté and enchantée. A girl writes contente, a boy writes content."},
+  {"heading":"We, you and they","text":"For more than one person use these forms. **Vous** means you (more than one person, or one person you must be polite to).","table":{"head":["French","English"],"rows":[["**nous sommes**","we are"],["**vous êtes**","you are (more than one, or polite)"],["**ils sont**","they are (boys, or boys and girls)"],["**elles sont**","they are (all girls)"],["**Je suis content.** / **Je suis contente.**","I am happy (boy / girl)"],["**Il est triste.**","He is sad."],["**Elle est fatiguée.**","She is tired."]]}}
+ ],
+ "words":[{"t":"je suis","en":"I am"},{"t":"tu es","en":"you are"},{"t":"il est","en":"he is"},{"t":"elle est","en":"she is"},{"t":"nous sommes","en":"we are"},{"t":"vous êtes","en":"you are (plural or polite)"},{"t":"ils sont","en":"they are (boys)"},{"t":"elles sont","en":"they are (girls)"},{"t":"content","en":"happy (boy)"},{"t":"contente","en":"happy (girl)"},{"t":"triste","en":"sad"},{"t":"fatigué","en":"tired (boy)"}],
+ "activities":[
+  {"type":"choice","q":"Choose the right form: *Je ___ content.*","opts":["suis","es","est","sommes"],"a":0,"why":"Je goes with suis: je suis."},
+  {"type":"match","q":"Match each person to the right form of être.","pairs":[["je","suis"],["tu","es"],["il","est"],["nous","sommes"],["ils","sont"]]},
+  {"type":"type","q":"Write the missing word: *Tu ___ fatigué.*","a":["es"],"why":"Tu goes with es."},
+  {"type":"type","q":"Write the missing word: *Elle ___ triste.*","a":["est"],"why":"Il and elle both use est."},
+  {"type":"order","q":"Build the sentence: *We are friends.*","words":["Nous","sommes","amis"],"extra":["suis"],"why":"Nous sommes amis."},
+  {"type":"sort","q":"Does the form of être talk about one person or more than one?","groups":["One person","More than one"],"items":[["suis",0],["es",0],["est",0],["sommes",1],["sont",1]],"why":"Suis, es and est are for one person. Sommes and sont are for more than one."},
+  {"type":"choice","q":"Which sentence means *She is happy*?","opts":["Elle est contente.","Il est contente.","Elle suis contente.","Elle est content."],"a":0,"why":"Elle goes with est, and a girl adds e to content."},
+  {"type":"read","passage":"**Léa:** Salut, Max! Tu es fatigué?\n**Max:** Oui, je suis fatigué. Et toi?\n**Léa:** Je suis contente! Nous sommes amis.\n(fatigué = tired)","items":[
+    {"type":"choice","q":"How is Max?","opts":["Tired","Happy","Sad","Hungry"],"a":0,"why":"Je suis fatigué."},
+    {"type":"choice","q":"How does Léa feel?","opts":["Happy","Tired","Sad","Cold"],"a":0,"why":"Léa says: Je suis contente."}]},
+  {"type":"type","q":"Write in French, for two boys: *They are friends.*","a":["ils sont amis"],"why":"Ils sont amis. Ils is for boys, or a mix of boys and girls."},
+  {"type":"type","q":"Revisit: write **I am Max** in French (lesson 2).","a":["je suis max"],"why":"Je suis Max."},
+  {"type":"type","q":"Revisit: write the missing word: *Nous ___ six.* (lesson 3 number, today's verb)","a":["sommes"],"why":"Nous goes with sommes."},
+  {"type":"write","q":"Write two sentences about how you feel and how a friend feels. Use je suis and il est or elle est.","model":"Je suis contente. Max est fatigué.","checks":["I used je suis for myself","I used est for my friend","I matched content or contente to a boy or girl","I started each sentence with a capital letter"]}
+ ],
+ "recap":"je suis, tu es, il est, elle est, nous sommes, vous êtes, ils sont, elles sont"
+}

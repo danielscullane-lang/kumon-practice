@@ -1,0 +1,368 @@
+{
+ "title": "Les loisirs: hobbies and about me",
+ "icon": "⚽",
+ "goal": "talk about hobbies with jouer à and faire du, then write a short message about yourself",
+ "intro": "Hoo-hoo! You have nearly finished the course. Today you will learn about hobbies, then write a message about yourself in French.",
+ "teach": [
+  {
+   "heading": "Jouer à: playing games and sports",
+   "text": "For sports and games, use **jouer à**. It joins with the little words you met in lesson 27: **à + le = au**, **à + les = aux**. After **aimer**, you can add a second verb in its basic form: **J'aime lire.** (I like reading.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je joue au football.**",
+      "I play football."
+     ],
+     [
+      "**Il joue au tennis.**",
+      "He plays tennis."
+     ],
+     [
+      "**Elle joue aux cartes.**",
+      "She plays cards."
+     ],
+     [
+      "**J'aime lire.**",
+      "I like reading."
+     ],
+     [
+      "**J'aime dessiner.**",
+      "I like drawing."
+     ],
+     [
+      "**J'aime danser.**",
+      "I like dancing."
+     ],
+     [
+      "**Je n'aime pas nager.**",
+      "I do not like swimming."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Faire du, de la",
+   "text": "**Faire** (to do) is irregular: **je fais**, **tu fais**, **il fait**, **elle fait**. We use it with **du** (masculine) or **de la** (feminine) for activities: **Je fais du sport.** **Elle fait de la natation.** (Natation means swimming.)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je fais du sport.**",
+      "I do sport."
+     ],
+     [
+      "**Tu fais du vélo.**",
+      "You ride a bike."
+     ],
+     [
+      "**Il fait de la natation.**",
+      "He goes swimming."
+     ],
+     [
+      "**Elle fait de la danse.**",
+      "She does dance."
+     ]
+    ]
+   },
+   "tip": "Il fait also means 'it is' in the weather phrases, like il fait chaud. It is the same verb."
+  },
+  {
+   "heading": "Writing about yourself",
+   "text": "Now you can write a little message about yourself. Use the sentences you know: **Salut!** **Je m'appelle...** **J'ai ... ans.** **J'habite à...** **J'aime...** **Je n'aime pas...** Keep the sentences short and check each one.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je m'appelle Léa.**",
+      "My name is Léa."
+     ],
+     [
+      "**J'ai huit ans.**",
+      "I am eight years old."
+     ],
+     [
+      "**J'habite à Lyon.**",
+      "I live in Lyon."
+     ],
+     [
+      "**J'aime jouer au football.**",
+      "I like playing football."
+     ],
+     [
+      "**Je n'aime pas l'hiver.**",
+      "I do not like winter."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "jouer à",
+   "en": "to play (a game or sport)"
+  },
+  {
+   "t": "le football",
+   "en": "football"
+  },
+  {
+   "t": "le tennis",
+   "en": "tennis"
+  },
+  {
+   "t": "faire du sport",
+   "en": "to do sport"
+  },
+  {
+   "t": "faire du vélo",
+   "en": "to ride a bike"
+  },
+  {
+   "t": "faire de la natation",
+   "en": "to go swimming"
+  },
+  {
+   "t": "lire",
+   "en": "to read"
+  },
+  {
+   "t": "dessiner",
+   "en": "to draw"
+  },
+  {
+   "t": "danser",
+   "en": "to dance"
+  },
+  {
+   "t": "nager",
+   "en": "to swim"
+  },
+  {
+   "t": "les loisirs",
+   "en": "hobbies"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "Complete: *Je joue ___ tennis.*",
+   "opts": [
+    "au",
+    "du",
+    "à la",
+    "aux"
+   ],
+   "a": 0,
+   "why": "Jouer à + le makes jouer au."
+  },
+  {
+   "type": "match",
+   "q": "Match each verb to its English meaning.",
+   "pairs": [
+    [
+     "lire",
+     "to read"
+    ],
+    [
+     "nager",
+     "to swim"
+    ],
+    [
+     "dessiner",
+     "to draw"
+    ],
+    [
+     "danser",
+     "to dance"
+    ],
+    [
+     "jouer",
+     "to play"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je ___ au tennis.* (play)",
+   "a": [
+    "joue"
+   ],
+   "why": "Je joue. Jouer is a regular -er verb (lesson 14)."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Il fait ___ vélo.*",
+   "opts": [
+    "du",
+    "au",
+    "de la",
+    "aux"
+   ],
+   "a": 0,
+   "why": "Faire goes with du for a masculine word: du vélo."
+  },
+  {
+   "type": "sort",
+   "q": "Do you play it (jouer) or do it (faire)?",
+   "groups": [
+    "jouer à...",
+    "faire du / de la..."
+   ],
+   "items": [
+    [
+     "au football",
+     0
+    ],
+    [
+     "du sport",
+     1
+    ],
+    [
+     "au tennis",
+     0
+    ],
+    [
+     "de la natation",
+     1
+    ],
+    [
+     "du vélo",
+     1
+    ],
+    [
+     "aux cartes",
+     0
+    ]
+   ],
+   "why": "Games and sports with a ball or cards use jouer à. Activities use faire du or faire de la."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I play football.*",
+   "words": [
+    "Je",
+    "joue",
+    "au",
+    "football"
+   ],
+   "extra": [
+    "du"
+   ],
+   "why": "Je joue au football."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *She goes swimming.*",
+   "words": [
+    "Elle",
+    "fait",
+    "de",
+    "la",
+    "natation"
+   ],
+   "extra": [
+    "du"
+   ],
+   "why": "Elle fait de la natation."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I like to dance.*",
+   "a": [
+    "j'aime danser"
+   ],
+   "why": "J'aime danser. After aimer, the second verb stays in its basic form."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I do not like swimming.*",
+   "a": [
+    "je n'aime pas nager"
+   ],
+   "why": "Je n'aime pas nager. Ne ... pas goes around aime (lesson 16)."
+  },
+  {
+   "type": "read",
+   "passage": "Salut! Je m'appelle Tom. J'ai neuf ans et j'habite à Lyon. J'aime le sport: je joue au football le samedi et je fais de la natation le mercredi. Je n'aime pas dessiner. Et toi?\n(le sport = sport)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How old is Tom?",
+     "opts": [
+      "nine",
+      "eight",
+      "ten",
+      "seven"
+     ],
+     "a": 0,
+     "why": "J'ai neuf ans."
+    },
+    {
+     "type": "choice",
+     "q": "What does Tom do on Saturday?",
+     "opts": [
+      "He plays football",
+      "He swims",
+      "He draws",
+      "He goes to school"
+     ],
+     "a": 0,
+     "why": "Je joue au football le samedi."
+    },
+    {
+     "type": "type",
+     "q": "On which day does Tom go swimming? Write it in French.",
+     "a": [
+      "mercredi",
+      "le mercredi"
+     ],
+     "why": "Je fais de la natation le mercredi."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *I am eight years old.*",
+   "a": [
+    "j'ai huit ans"
+   ],
+   "why": "J'ai huit ans. In French you have an age, with avoir (lesson 9)."
+  },
+  {
+   "type": "choice",
+   "q": "What does **Est-ce que tu aimes nager?** mean?",
+   "opts": [
+    "Do you like swimming?",
+    "Where do you swim?",
+    "Why do you swim?",
+    "Can you swim?"
+   ],
+   "a": 0,
+   "why": "Est-ce que starts a yes/no question (lesson 22)."
+  },
+  {
+   "type": "write",
+   "q": "Final task! Write a short message about yourself in French. Say hello, say your name, your age and where you live. Then say one thing you like and one thing you do not like.",
+   "model": "Salut! Je m'appelle Alannah. J'ai huit ans. J'habite à Paris. J'aime jouer au football. Je n'aime pas l'hiver.",
+   "checks": [
+    "I said hello and wrote my name with Je m'appelle",
+    "I wrote my age with J'ai ... ans",
+    "I wrote where I live with J'habite à",
+    "I wrote one thing I like (j'aime) and one thing I do not like (je n'aime pas)",
+    "I started each sentence with a capital letter and ended it with a full stop"
+   ]
+  }
+ ],
+ "recap": "jouer à, faire du / de la, J'aime + a verb, and a message about yourself. Well done, you have finished the A1 lessons!",
+ "id": "french-a1-30"
+}

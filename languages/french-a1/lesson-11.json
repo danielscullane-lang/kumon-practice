@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-11","title":"La famille: mon, ma, mes","icon":"👨‍👩‍👧‍👦",
+ "goal":"name family members and say my in French with mon, ma and mes",
+ "intro":"Who is in your family? Today you will learn the words for your relatives and the little words for my.",
+ "teach":[
+  {"heading":"Mon, ma, mes","text":"The French for my changes with the noun. Use **mon** for masculine nouns, **ma** for feminine nouns and **mes** for more than one. Careful: it follows the noun, not the owner.","table":{"head":["French","English"],"rows":[["**mon père**","my father"],["**ma mère**","my mother"],["**mon frère**","my brother"],["**ma sœur**","my sister"],["**mes parents**","my parents"],["**ma famille**","my family"]]},"tip":"Before a vowel use mon even for a feminine word: mon amie (my girl friend)."},
+  {"heading":"More relatives","text":"To make a girl or woman version, add an **e**: **cousin** becomes **cousine**. Notice that **sœur** has the joined letters œ. If you cannot type it, oe is a fair second best.","table":{"head":["French","English"],"rows":[["**mon grand-père**","my grandfather"],["**ma grand-mère**","my grandmother"],["**mes grands-parents**","my grandparents"],["**mon oncle**","my uncle"],["**ma tante**","my aunt"],["**mon cousin / ma cousine**","my cousin (boy / girl)"]]}}
+ ],
+ "words":[{"t":"la famille","en":"the family"},{"t":"le père","en":"the father"},{"t":"la mère","en":"the mother"},{"t":"le frère","en":"the brother"},{"t":"la sœur","en":"the sister"},{"t":"les parents","en":"the parents"},{"t":"le grand-père","en":"the grandfather"},{"t":"la grand-mère","en":"the grandmother"},{"t":"l'oncle","en":"the uncle"},{"t":"la tante","en":"the aunt"},{"t":"le cousin","en":"the cousin (boy)"},{"t":"la cousine","en":"the cousin (girl)"}],
+ "activities":[
+  {"type":"choice","q":"Choose the right word: *___ mère* (my mother)","opts":["ma","mon","mes","le"],"a":0,"why":"Mère is feminine, so ma mère."},
+  {"type":"match","q":"Match each family word to its English meaning.","pairs":[["père","father"],["mère","mother"],["frère","brother"],["sœur","sister"],["tante","aunt"]]},
+  {"type":"type","q":"Write **my brother** in French.","a":["mon frère"],"why":"Frère is masculine, so mon frère."},
+  {"type":"type","q":"Write **my sister** in French.","a":["ma sœur","ma soeur"],"why":"Sœur is feminine, so ma sœur."},
+  {"type":"sort","q":"Which word for my goes with each noun?","groups":["mon","ma","mes"],"items":[["père",0],["mère",1],["parents",2],["frère",0],["sœur",1],["grands-parents",2]],"why":"Père and frère are masculine, mère and sœur are feminine, and parents and grands-parents are plural."},
+  {"type":"choice","q":"Which is correct for **my friend (a girl)**?","opts":["mon amie","ma amie","mes amie","ma amies"],"a":0,"why":"Before a vowel we use mon, even though amie is feminine."},
+  {"type":"order","q":"Build the sentence: *Here is my family.*","words":["Voici","ma","famille"],"extra":["mon"],"why":"Voici ma famille. Famille is feminine."},
+  {"type":"read","passage":"**Voici ma famille!**\nJe m'appelle Léa. J'ai huit ans.\nVoici ma mère et mon père.\nJ'ai un frère et une sœur. Mon frère a douze ans. Ma sœur a cinq ans.\n(et = and)","items":[
+    {"type":"choice","q":"How old is Léa's brother?","opts":["Twelve","Eight","Five","Ten"],"a":0,"why":"Mon frère a douze ans."},
+    {"type":"type","q":"How old is Léa's sister? Write the number word in French.","a":["cinq","cinq ans"],"why":"Ma sœur a cinq ans."},
+    {"type":"choice","q":"Who does Léa have?","opts":["A brother and a sister","Two brothers","Two sisters","No brothers or sisters"],"a":0,"why":"J'ai un frère et une sœur."}]},
+  {"type":"type","q":"Complete: *___ parents* (my parents)","a":["mes"],"why":"Parents is plural, so mes parents."},
+  {"type":"type","q":"Revisit: write **my white cat** in French (lesson 10).","a":["mon chat blanc"],"why":"Chat is masculine, and the colour comes after: mon chat blanc."},
+  {"type":"type","q":"Revisit: write in French: *My cousin is ten.* (lesson 9)","a":["mon cousin a dix ans","ma cousine a dix ans"],"why":"Age uses avoir: il a dix ans."},
+  {"type":"write","q":"Write three short sentences about your family. Use mon, ma or mes.","model":"Voici ma famille. Voici ma mère. J'ai un frère.","checks":["I used mon, ma or mes","I matched mon, ma or mes to each noun","I spelled each family word correctly","I started each sentence with a capital letter"]}
+ ],
+ "recap":"family words and mon (masculine), ma (feminine), mes (plural)"
+}

@@ -1,0 +1,400 @@
+{
+ "title": "Les vêtements: clothes",
+ "icon": "👕",
+ "goal": "name clothes, say what you wear with porter, and use colours with the right agreement",
+ "intro": "Hoo! Owls only wear feathers, but you have lots of choices. Let us learn the French words for clothes.",
+ "teach": [
+  {
+   "heading": "Clothes words",
+   "text": "Learn the little word with each noun. **Les chaussures** (shoes) and **les chaussettes** (socks) are plural words, so they always use **les**.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**le pantalon**",
+      "the trousers"
+     ],
+     [
+      "**la robe**",
+      "the dress"
+     ],
+     [
+      "**la jupe**",
+      "the skirt"
+     ],
+     [
+      "**le pull**",
+      "the jumper"
+     ],
+     [
+      "**le T-shirt**",
+      "the T-shirt"
+     ],
+     [
+      "**la chemise**",
+      "the shirt"
+     ],
+     [
+      "**les chaussures**",
+      "the shoes"
+     ],
+     [
+      "**les chaussettes**",
+      "the socks"
+     ],
+     [
+      "**le manteau**",
+      "the coat"
+     ],
+     [
+      "**le chapeau**",
+      "the hat"
+     ]
+    ]
+   },
+   "tip": "Manteau and chapeau end in -eau, so the plural takes an x: les manteaux, les chapeaux."
+  },
+  {
+   "heading": "Wearing: porter",
+   "text": "**Porter** (to wear) is a regular -er verb, like parler. **Je porte**, **tu portes**, **il porte**, **elle porte**. To ask, write **Qu'est-ce que tu portes?** (What are you wearing?)",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Je porte un pull.**",
+      "I am wearing a jumper."
+     ],
+     [
+      "**Elle porte une robe.**",
+      "She is wearing a dress."
+     ],
+     [
+      "**Il porte un chapeau.**",
+      "He is wearing a hat."
+     ],
+     [
+      "**Je ne porte pas de jupe.**",
+      "I am not wearing a skirt."
+     ]
+    ]
+   }
+  },
+  {
+   "heading": "Colours come after the clothes",
+   "text": "The colour goes after the noun, and it agrees. A feminine noun takes a feminine colour (**une robe verte**). A plural noun takes an **s** (**des chaussures noires**). **Rouge** and **jaune** have no extra e for girls. They only add s in the plural.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**un pull bleu**",
+      "a blue jumper"
+     ],
+     [
+      "**une robe verte**",
+      "a green dress"
+     ],
+     [
+      "**des chaussettes blanches**",
+      "white socks"
+     ],
+     [
+      "**un manteau rouge**",
+      "a red coat"
+     ],
+     [
+      "**des chaussures noires**",
+      "black shoes"
+     ],
+     [
+      "**une jupe jaune**",
+      "a yellow skirt"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "le pantalon",
+   "en": "trousers"
+  },
+  {
+   "t": "la robe",
+   "en": "dress"
+  },
+  {
+   "t": "la jupe",
+   "en": "skirt"
+  },
+  {
+   "t": "le pull",
+   "en": "jumper"
+  },
+  {
+   "t": "le T-shirt",
+   "en": "T-shirt"
+  },
+  {
+   "t": "la chemise",
+   "en": "shirt"
+  },
+  {
+   "t": "les chaussures",
+   "en": "shoes"
+  },
+  {
+   "t": "les chaussettes",
+   "en": "socks"
+  },
+  {
+   "t": "le manteau",
+   "en": "coat"
+  },
+  {
+   "t": "le chapeau",
+   "en": "hat"
+  },
+  {
+   "t": "porter",
+   "en": "to wear"
+  },
+  {
+   "t": "je porte",
+   "en": "I wear"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "What does **la robe** mean?",
+   "opts": [
+    "the dress",
+    "the skirt",
+    "the coat",
+    "the shirt"
+   ],
+   "a": 0,
+   "why": "La robe is the dress."
+  },
+  {
+   "type": "match",
+   "q": "Match the clothes to the English.",
+   "pairs": [
+    [
+     "le pantalon",
+     "trousers"
+    ],
+    [
+     "la jupe",
+     "skirt"
+    ],
+    [
+     "le pull",
+     "jumper"
+    ],
+    [
+     "les chaussures",
+     "shoes"
+    ],
+    [
+     "le chapeau",
+     "hat"
+    ]
+   ]
+  },
+  {
+   "type": "sort",
+   "q": "Which little word goes with each item?",
+   "groups": [
+    "le",
+    "la",
+    "les"
+   ],
+   "items": [
+    [
+     "pantalon",
+     0
+    ],
+    [
+     "robe",
+     1
+    ],
+    [
+     "chaussures",
+     2
+    ],
+    [
+     "manteau",
+     0
+    ],
+    [
+     "jupe",
+     1
+    ],
+    [
+     "chaussettes",
+     2
+    ]
+   ],
+   "why": "Le is for masculine words, la for feminine words, and les for plurals."
+  },
+  {
+   "type": "type",
+   "q": "Write **the shoes** in French.",
+   "a": [
+    "les chaussures"
+   ],
+   "why": "Les chaussures is plural."
+  },
+  {
+   "type": "type",
+   "q": "Write the plural of **le manteau** in French.",
+   "a": [
+    "les manteaux"
+   ],
+   "why": "Words ending in -eau add x (lesson 7)."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *She is wearing a red dress.*",
+   "words": [
+    "Elle",
+    "porte",
+    "une",
+    "robe",
+    "rouge"
+   ],
+   "extra": [
+    "un"
+   ],
+   "why": "Elle porte une robe rouge. The colour goes after the noun."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I am wearing a blue jumper.*",
+   "words": [
+    "Je",
+    "porte",
+    "un",
+    "pull",
+    "bleu"
+   ],
+   "extra": [
+    "bleue"
+   ],
+   "why": "Je porte un pull bleu. Pull is masculine, so bleu has no e."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *une jupe ___* (green)",
+   "opts": [
+    "verte",
+    "vert",
+    "verts",
+    "vertes"
+   ],
+   "a": 0,
+   "why": "Jupe is feminine singular, so verte."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Il porte un pantalon ___.* (black)",
+   "a": [
+    "noir"
+   ],
+   "why": "Pantalon is masculine singular, so noir."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Elle porte des chaussettes ___.* (white)",
+   "a": [
+    "blanches"
+   ],
+   "why": "Chaussettes is feminine plural, so blanches."
+  },
+  {
+   "type": "read",
+   "passage": "Aujourd'hui, il pleut et il fait froid. Léa porte un manteau jaune et des chaussures noires. Max porte un pull vert et un pantalon bleu. Moi, je porte un chapeau!\n(moi = me)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does Léa wear?",
+     "opts": [
+      "a yellow coat and black shoes",
+      "a green jumper and blue trousers",
+      "a hat",
+      "a red dress"
+     ],
+     "a": 0,
+     "why": "Léa porte un manteau jaune et des chaussures noires."
+    },
+    {
+     "type": "choice",
+     "q": "Who wears a green jumper?",
+     "opts": [
+      "Max",
+      "Léa",
+      "The writer",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Max porte un pull vert."
+    },
+    {
+     "type": "choice",
+     "q": "What is the weather like?",
+     "opts": [
+      "rainy and cold",
+      "hot and sunny",
+      "snowy",
+      "windy"
+     ],
+     "a": 0,
+     "why": "Il pleut et il fait froid."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Je ne porte pas ___ jupe.*",
+   "a": [
+    "de"
+   ],
+   "why": "After pas, une becomes de."
+  },
+  {
+   "type": "choice",
+   "q": "Which sentence is correct?",
+   "opts": [
+    "Il porte un chapeau jaune.",
+    "Il porte un jaune chapeau.",
+    "Il porte une chapeau jaune.",
+    "Il porte un chapeau jaunes."
+   ],
+   "a": 0,
+   "why": "The colour goes after the noun, and chapeau is masculine."
+  },
+  {
+   "type": "write",
+   "q": "Write two sentences. Say what you are wearing today, with colours.",
+   "model": "Aujourd'hui, je porte un pull bleu et un pantalon noir.",
+   "checks": [
+    "I used je porte",
+    "I used un, une or des correctly",
+    "I put the colour after the clothes word and checked the agreement",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "clothes words, porter, and colours that come after the noun and agree",
+ "id": "french-a1-29"
+}

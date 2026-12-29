@@ -1,0 +1,30 @@
+{
+ "id":"french-a1-21","title":"Au café: ordering politely","icon":"☕",
+ "goal":"order food and drink in a café, ask the price and ask for the bill",
+ "intro":"Imagine you are in a café in France. Today you will learn how to order politely and pay, using words you already know.",
+ "teach":[
+  {"heading":"Ordering with je voudrais","text":"In a café, use **vous** (the polite you) with adults you do not know, and say **madame** or **monsieur**. The waiter may ask **Vous désirez?** (What would you like?). Answer with **Je voudrais** (I would like) and **s'il vous plaît**.","table":{"head":["French","English"],"rows":[["**Vous désirez?**","What would you like?"],["**Je voudrais un thé, s'il vous plaît.**","I would like a tea, please."],["**Voilà!**","Here you are!"],["**Merci, madame.**","Thank you."]]},"tip":"Je voudrais is more polite than je veux, so always use it when you order."},
+  {"heading":"What is on the menu?","text":"Here are some things you might order. Remember, **un** is masculine and **une** is feminine.","table":{"head":["French","English"],"rows":[["**un café**","a coffee"],["**un thé**","a tea"],["**un chocolat chaud**","a hot chocolate"],["**une limonade**","a lemonade"],["**un croissant**","a croissant"],["**une crêpe**","a crêpe"],["**un sandwich**","a sandwich"],["**une glace**","an ice cream"]]}},
+  {"heading":"Paying","text":"Ask the price with **C'est combien?** The waiter answers with **Ça fait** and a price: **Ça fait cinq euros.** To ask for the bill, say **L'addition, s'il vous plaît.**","table":{"head":["French","English"],"rows":[["**C'est combien?**","How much is it?"],["**Ça fait six euros.**","That is six euros."],["**L'addition, s'il vous plaît.**","The bill, please."]]}}
+ ],
+ "words":[{"t":"je voudrais","en":"I would like"},{"t":"vous désirez?","en":"what would you like?"},{"t":"un café","en":"a coffee"},{"t":"un thé","en":"a tea"},{"t":"un chocolat chaud","en":"a hot chocolate"},{"t":"une limonade","en":"a lemonade"},{"t":"une crêpe","en":"a crêpe"},{"t":"un croissant","en":"a croissant"},{"t":"l'addition","en":"the bill"},{"t":"voilà","en":"here you are"},{"t":"c'est combien?","en":"how much is it?"},{"t":"ça fait","en":"that makes"}],
+ "activities":[
+  {"type":"match","q":"Match the French to the English.","pairs":[["un thé","a tea"],["un café","a coffee"],["une limonade","a lemonade"],["un chocolat chaud","a hot chocolate"],["une glace","an ice cream"]]},
+  {"type":"choice","q":"What does **je voudrais** mean?","opts":["I would like","I have","I am","I eat"],"a":0,"why":"Je voudrais is the polite way to ask for something."},
+  {"type":"order","q":"Build the sentence: *I would like a tea, please.*","words":["Je","voudrais","un","thé","s'il","vous","plaît"],"extra":["merci"],"alt":[["s'il","vous","plaît","Je","voudrais","un","thé"]],"why":"Je voudrais un thé, s'il vous plaît."},
+  {"type":"type","q":"Write in French: *I would like a croissant, please.*","a":["je voudrais un croissant, s'il vous plaît","je voudrais un croissant s'il vous plaît","je voudrais un croissant"],"why":"Je voudrais un croissant, s'il vous plaît."},
+  {"type":"choice","q":"Which phrase asks for the bill?","opts":["L'addition, s'il vous plaît.","Vous désirez?","Ça fait cinq euros.","Je voudrais un thé."],"a":0,"why":"L'addition is the bill."},
+  {"type":"type","q":"Write the French for **the bill**, with l'.","a":["l'addition"],"why":"L'addition. It starts with a vowel, so l'."},
+  {"type":"read","passage":"**Le serveur:** Bonjour, madame. Vous désirez?\n**La cliente:** Bonjour. Je voudrais un chocolat chaud et un croissant, s'il vous plaît.\n**Le serveur:** Voilà.\n**La cliente:** Merci. C'est combien?\n**Le serveur:** Ça fait cinq euros.\n(le serveur = the waiter, la cliente = the customer)","items":[
+    {"type":"choice","q":"What does the customer order to drink?","opts":["a hot chocolate","a tea","a coffee","a lemonade"],"a":0,"why":"Je voudrais un chocolat chaud et un croissant."},
+    {"type":"choice","q":"Who says **Vous désirez?**","opts":["the waiter","the customer","both of them","nobody"],"a":0,"why":"The waiter asks what the customer would like."},
+    {"type":"type","q":"How much does it cost? Write the price in French words.","a":["cinq euros","cinq"],"why":"Ça fait cinq euros."},
+    {"type":"choice","q":"What does the customer ask when she wants the price?","opts":["C'est combien?","Vous désirez?","Voilà","Bonjour"],"a":0,"why":"C'est combien? asks how much it is."}]},
+  {"type":"sort","q":"Who would say it: the waiter or the customer?","groups":["Waiter","Customer"],"items":[["Vous désirez?",0],["Voilà",0],["Ça fait six euros",0],["Je voudrais un thé",1],["L'addition, s'il vous plaît",1],["C'est combien?",1]],"why":"The waiter asks what you want and says the price. The customer orders and asks for the bill."},
+  {"type":"type","q":"A crêpe costs 3 euros and a tea costs 2 euros. Write the total in French: *Ça fait ___ euros.*","a":["cinq","cinq euros","ça fait cinq euros"],"why":"3 + 2 = 5, so cinq."},
+  {"type":"choice","q":"Which word means *you* when you speak politely to a waiter?","opts":["vous","tu","toi","moi"],"a":0,"why":"Use vous with adults you do not know."},
+  {"type":"type","q":"Write in French: *I would like some water, please.*","a":["je voudrais de l'eau, s'il vous plaît","je voudrais de l'eau s'il vous plaît","je voudrais de l'eau"],"why":"Je voudrais de l'eau. Some water is de l'eau."},
+  {"type":"write","q":"Write a short chat in a café. Say hello, order two things, and ask the price.","model":"Bonjour, monsieur. Je voudrais un jus d'orange et un croissant, s'il vous plaît. C'est combien?","checks":["I greeted the waiter politely","I used je voudrais and s'il vous plaît","I used un or une with each thing I ordered","I asked C'est combien?"]}
+ ],
+ "recap":"je voudrais, vous désirez?, café words, C'est combien?, ça fait and l'addition"
+}

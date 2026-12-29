@@ -3,6 +3,7 @@
 
   python3 languages_tool.py validate [course-id ...]   check courses, print problems
   python3 languages_tool.py build                      validate all, then write manifest.json
+  python3 languages_tool.py lint <file.json ...>        check single lesson or exam files
   python3 languages_tool.py status                     lessons written per course
 """
 import json, os, re, sys
@@ -181,6 +182,20 @@ def main():
             n = len([f for f in os.listdir(os.path.join(LDIR, cid)) if re.match(r'lesson-\d\d\.json$', f)])
             print(cid, n, 'lessons', 'exam' if os.path.exists(os.path.join(LDIR, cid, 'exam.json')) else 'no exam')
         return 0
+    if cmd == 'lint':
+        bad = 0
+        for f in only:
+            cid, name = os.path.basename(os.path.dirname(os.path.abspath(f))), os.path.basename(f)
+            p = []
+            if name == 'exam.json':
+                n = len([x for x in os.listdir(os.path.dirname(os.path.abspath(f))) if re.match(r'lesson-\d\d\.json$', x)])
+                check_exam(f, cid, n or 30, '', p)
+            else:
+                check_lesson(f, cid, int(re.search(r'(\d\d)', name).group(1)), p)
+            for x in p: print(x)
+            bad += len(p)
+        print(f'{len(only)} files linted, {bad} problems')
+        return 1 if bad else 0
     probs, built = [], []
     for cid in course_dirs():
         if only and cid not in only: continue

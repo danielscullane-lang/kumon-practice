@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-13","title":"En classe: school objects","icon":"🎒",
+ "goal":"name things in your classroom and school bag, and say what they are and what colour they are",
+ "intro":"Look inside your school bag! Today you will learn the French names for the things you use every day in class.",
+ "teach":[
+  {"heading":"Things in your school bag","text":"Each school object is masculine (**un**) or feminine (**une**). Learn the little word with each noun, just as you did with animals and family. Notice that **une règle** has a grave accent on the e.","table":{"head":["French","English"],"rows":[["**un livre**","a book"],["**un cahier**","an exercise book"],["**un stylo**","a pen"],["**un crayon**","a pencil"],["**une règle**","a ruler"],["**une gomme**","a rubber"],["**une trousse**","a pencil case"],["**un cartable**","a school bag"]]},"tip":"Cover the English and test yourself. Can you remember un or une for each one?"},
+  {"heading":"In the classroom","text":"Here are some bigger things in a classroom. Your teacher is **un maître** (a man) or **une maîtresse** (a woman).","table":{"head":["French","English"],"rows":[["**une table**","a table"],["**une chaise**","a chair"],["**un tableau**","a board"],["**un maître**","a teacher (man)"],["**une maîtresse**","a teacher (woman)"]]}},
+  {"heading":"What is it? It is...","text":"To ask what something is, write **Qu'est-ce que c'est?** To answer, write **C'est** and the noun: **C'est un stylo.** For more than one thing, use **Ce sont des**: **Ce sont des livres.** Colours come after the noun and agree with it: **un stylo bleu**, **une règle verte**, **des crayons verts**.","table":{"head":["French","English"],"rows":[["**Qu'est-ce que c'est?**","What is it?"],["**C'est un cahier.**","It is an exercise book."],["**Ce sont des crayons.**","They are pencils."],["**C'est une trousse noire.**","It is a black pencil case."]]},"tip":"Remember: mon cahier, ma trousse, mes livres. Use them to say whose things they are."}
+ ],
+ "words":[{"t":"un livre","en":"a book"},{"t":"un cahier","en":"an exercise book"},{"t":"un stylo","en":"a pen"},{"t":"un crayon","en":"a pencil"},{"t":"une règle","en":"a ruler"},{"t":"une gomme","en":"a rubber"},{"t":"une trousse","en":"a pencil case"},{"t":"un cartable","en":"a school bag"},{"t":"une chaise","en":"a chair"},{"t":"une table","en":"a table"},{"t":"un tableau","en":"a board"},{"t":"Qu'est-ce que c'est?","en":"What is it?"}],
+ "activities":[
+  {"type":"choice","q":"What is **un cahier**?","opts":["an exercise book","a pencil","a ruler","a chair"],"a":0,"why":"Un cahier is an exercise book."},
+  {"type":"match","q":"Match each French word to its English meaning.","pairs":[["un stylo","a pen"],["une gomme","a rubber"],["une règle","a ruler"],["un cartable","a school bag"],["une chaise","a chair"]]},
+  {"type":"type","q":"Write in French: *a pen* (with un or une).","a":["un stylo"],"why":"Un stylo. Stylo is masculine."},
+  {"type":"sort","q":"Is it un (masculine) or une (feminine)?","groups":["un","une"],"items":[["livre",0],["crayon",0],["cahier",0],["gomme",1],["trousse",1],["table",1]],"why":"Livre, crayon and cahier are masculine. Gomme, trousse and table are feminine."},
+  {"type":"order","q":"Build the question: *What is it?*","words":["Qu'est-ce","que","c'est"],"extra":["tu"],"why":"Qu'est-ce que c'est? is how you ask what something is."},
+  {"type":"order","q":"Build the sentence: *It is a red pencil.*","words":["C'est","un","crayon","rouge"],"extra":["une"],"why":"C'est un crayon rouge. Crayon is masculine, so un, and the colour comes after the noun."},
+  {"type":"read","passage":"**Léa:** Qu'est-ce que c'est?\n**Max:** C'est ma trousse. Voici mon stylo bleu, ma gomme blanche et mes crayons verts.\n(ma trousse = my pencil case)","items":[
+    {"type":"choice","q":"What colour is Max's pen?","opts":["blue","green","white","red"],"a":0,"why":"Mon stylo bleu: his pen is blue."},
+    {"type":"type","q":"Write the French word for the colour of Max's rubber.","a":["blanche"],"hint":"Gomme is feminine, so the colour is too.","why":"Ma gomme blanche. Blanc becomes blanche with a feminine noun."}]},
+  {"type":"type","q":"Write in French: *some books*.","a":["des livres"],"why":"Des livres. Add -s to make a noun plural."},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Ce sont des cahiers.","Ce sont un cahier.","C'est une cahiers.","Ce sont des cahier."],"a":0,"why":"Ce sont des goes with plural nouns, and the noun ends in -s."},
+  {"type":"type","q":"Write in French: *a blue pen*.","a":["un stylo bleu"],"why":"Un stylo bleu. The colour comes after the noun."},
+  {"type":"type","q":"Write in French: *my rubber*.","a":["ma gomme"],"why":"Gomme is feminine, so you say ma, not mon."},
+  {"type":"write","q":"Write two sentences about things in your school bag. Use C'est or Voici, and a colour if you can.","model":"Voici mon cahier. C'est un stylo vert.","checks":["I used un or une with each noun","I put the colour after the noun","I used mon, ma or mes correctly if I wrote them","I started each sentence with a capital letter and ended with a full stop"]}
+ ],
+ "recap":"school objects with un or une, Qu'est-ce que c'est?, C'est and Ce sont des"
+}

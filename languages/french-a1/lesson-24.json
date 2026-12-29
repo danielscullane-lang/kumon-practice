@@ -1,0 +1,336 @@
+{
+ "title": "Describing people",
+ "icon": "🧑",
+ "goal": "describe how someone looks with grand, petit, cheveux and yeux",
+ "intro": "Hoo-hoo! Is your friend tall or small? Do they have long hair or short hair? Let us describe people in French.",
+ "teach": [
+  {
+   "heading": "Big, small and kind",
+   "text": "Adjectives agree with the person. For a boy write **grand**, **petit**, **gentil**. For a girl add an **e**: **grande**, **petite**. Gentil becomes **gentille** (double l, then e). Do not add e to **drôle** (funny). It is the same for boys and girls.",
+   "table": {
+    "head": [
+     "Boy",
+     "Girl"
+    ],
+    "rows": [
+     [
+      "**Il est grand.**",
+      "**Elle est grande.**"
+     ],
+     [
+      "**Il est petit.**",
+      "**Elle est petite.**"
+     ],
+     [
+      "**Il est gentil.**",
+      "**Elle est gentille.**"
+     ],
+     [
+      "**Il est drôle.**",
+      "**Elle est drôle.**"
+     ]
+    ]
+   },
+   "tip": "Grand means tall (for a person) and big. Petit means small or short."
+  },
+  {
+   "heading": "Hair and eyes",
+   "text": "Say **J'ai les cheveux** and add a describing word, then **J'ai les yeux** and a describing word. Cheveux and yeux are plural, so the describing word usually takes an **s**: **noirs**, **blonds**, **bruns**, **longs**, **courts**, **bleus**, **verts**. It is the same for a boy or a girl. **Marron** (brown eyes) never changes.",
+   "table": {
+    "head": [
+     "French",
+     "English"
+    ],
+    "rows": [
+     [
+      "**J'ai les cheveux longs.**",
+      "I have long hair."
+     ],
+     [
+      "**Il a les cheveux courts.**",
+      "He has short hair."
+     ],
+     [
+      "**Elle a les cheveux blonds.**",
+      "She has blonde hair."
+     ],
+     [
+      "**J'ai les yeux bleus.**",
+      "I have blue eyes."
+     ],
+     [
+      "**Il a les yeux verts.**",
+      "He has green eyes."
+     ],
+     [
+      "**Elle a les yeux marron.**",
+      "She has brown eyes."
+     ]
+    ]
+   },
+   "tip": "Cheveux (hair) is plural in French. It stays plural even for a girl."
+  }
+ ],
+ "words": [
+  {
+   "t": "grand / grande",
+   "en": "tall, big"
+  },
+  {
+   "t": "petit / petite",
+   "en": "small, short"
+  },
+  {
+   "t": "gentil / gentille",
+   "en": "kind"
+  },
+  {
+   "t": "drôle",
+   "en": "funny"
+  },
+  {
+   "t": "les cheveux",
+   "en": "hair"
+  },
+  {
+   "t": "les yeux",
+   "en": "eyes"
+  },
+  {
+   "t": "longs",
+   "en": "long"
+  },
+  {
+   "t": "courts",
+   "en": "short"
+  },
+  {
+   "t": "blonds",
+   "en": "blonde"
+  },
+  {
+   "t": "bleus",
+   "en": "blue"
+  },
+  {
+   "t": "verts",
+   "en": "green"
+  },
+  {
+   "t": "marron",
+   "en": "brown"
+  }
+ ],
+ "activities": [
+  {
+   "type": "choice",
+   "q": "How do you write **She is tall**?",
+   "opts": [
+    "Elle est grande",
+    "Elle est grand",
+    "Il est grande",
+    "Elle est grands"
+   ],
+   "a": 0,
+   "why": "For a girl add an e: grande."
+  },
+  {
+   "type": "match",
+   "q": "Match the French to the English.",
+   "pairs": [
+    [
+     "grand",
+     "tall"
+    ],
+    [
+     "petit",
+     "small"
+    ],
+    [
+     "gentil",
+     "kind"
+    ],
+    [
+     "les cheveux",
+     "hair"
+    ],
+    [
+     "les yeux",
+     "eyes"
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Léa est ___.* (small, she is a girl)",
+   "a": [
+    "petite"
+   ],
+   "why": "Petite has an extra e for a girl."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Max est ___.* (tall, he is a boy)",
+   "a": [
+    "grand"
+   ],
+   "why": "Grand has no e for a boy."
+  },
+  {
+   "type": "sort",
+   "q": "Is the describing word for a boy or for a girl?",
+   "groups": [
+    "Boy",
+    "Girl"
+   ],
+   "items": [
+    [
+     "grand",
+     0
+    ],
+    [
+     "petite",
+     1
+    ],
+    [
+     "gentille",
+     1
+    ],
+    [
+     "petit",
+     0
+    ],
+    [
+     "grande",
+     1
+    ],
+    [
+     "gentil",
+     0
+    ]
+   ],
+   "why": "The extra e shows the word is for a girl."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *She has long hair.*",
+   "words": [
+    "Elle",
+    "a",
+    "les",
+    "cheveux",
+    "longs"
+   ],
+   "extra": [
+    "long"
+   ],
+   "why": "Elle a les cheveux longs. Longs has an s because cheveux is plural."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *He has green eyes.*",
+   "words": [
+    "Il",
+    "a",
+    "les",
+    "yeux",
+    "verts"
+   ],
+   "extra": [
+    "vert"
+   ],
+   "why": "Il a les yeux verts. Verts takes an s because yeux is plural."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Elle a les cheveux ___.* (black)",
+   "opts": [
+    "noirs",
+    "noir",
+    "noire",
+    "noires"
+   ],
+   "a": 0,
+   "why": "Cheveux is masculine plural, so noirs, even for a girl."
+  },
+  {
+   "type": "read",
+   "passage": "Voici mon frère, Tom. Il est grand. Il a les cheveux noirs et les yeux verts. Voici ma mère, Sophie. Elle est petite. Elle a les cheveux longs et blonds. Elle est gentille.\n(mon frère = my brother, ma mère = my mother)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Who is tall?",
+     "opts": [
+      "Tom",
+      "Sophie",
+      "Both of them",
+      "Nobody"
+     ],
+     "a": 0,
+     "why": "Tom: Il est grand."
+    },
+    {
+     "type": "choice",
+     "q": "What colour are Tom's eyes?",
+     "opts": [
+      "green",
+      "blue",
+      "brown",
+      "black"
+     ],
+     "a": 0,
+     "why": "Il a les yeux verts."
+    },
+    {
+     "type": "choice",
+     "q": "What is Sophie's hair like?",
+     "opts": [
+      "long and blonde",
+      "short and black",
+      "long and black",
+      "short and blonde"
+     ],
+     "a": 0,
+     "why": "Elle a les cheveux longs et blonds."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *He is small.*",
+   "a": [
+    "il est petit"
+   ],
+   "why": "Il est petit. No e for a boy."
+  },
+  {
+   "type": "type",
+   "q": "Write in French: *She is not tall.* (use ne ... pas)",
+   "a": [
+    "elle n'est pas grande"
+   ],
+   "why": "Elle n'est pas grande. Ne ... pas goes around the verb (lesson 16)."
+  },
+  {
+   "type": "type",
+   "q": "Write **the eyes** in French.",
+   "a": [
+    "les yeux"
+   ],
+   "why": "Les yeux. You met it in lesson 23."
+  },
+  {
+   "type": "write",
+   "q": "Describe yourself or a friend in two sentences. Say if you are tall or small, and describe the hair or eyes.",
+   "model": "Je suis petite. J'ai les cheveux bruns et les yeux bleus.",
+   "checks": [
+    "I used je suis, il est or elle est",
+    "I checked the e for a girl",
+    "I used the s on hair or eye words, except marron",
+    "I started with a capital letter"
+   ]
+  }
+ ],
+ "recap": "grand/grande, petit/petite, gentil/gentille, and J'ai les cheveux... / les yeux...",
+ "id": "french-a1-24"
+}

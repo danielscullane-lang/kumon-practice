@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-16","title":"Saying no: ne ... pas","icon":"🙅",
+ "goal":"make sentences negative with ne ... pas, and say you do not have something",
+ "intro":"Sometimes the answer is no! French wraps two little words around the verb to say it. Today you will learn how.",
+ "teach":[
+  {"heading":"Wrap the verb: ne ... pas","text":"To say no, put **ne** before the verb and **pas** after it. The verb sits in the middle like the filling in a sandwich. Before a vowel or h, **ne** becomes **n'**.","table":{"head":["Positive","Negative"],"rows":[["**Je parle français.**","**Je ne parle pas français.**"],["**J'habite à Paris.**","**Je n'habite pas à Paris.**"],["**Elle aime le chocolat.**","**Elle n'aime pas le chocolat.**"],["**Je suis Max.**","**Je ne suis pas Max.**"],["**C'est un livre.**","**Ce n'est pas un livre.**"]]},"tip":"Ne, the verb, then pas. Say it in your head: ne, verb, pas."},
+  {"heading":"Not any: pas de","text":"After **ne ... pas**, the words **un**, **une**, **du**, **de la** and **des** change to **de** (or **d'** before a vowel). So **J'ai un chat** becomes **Je n'ai pas de chat**. The exception is **être**: **Ce n'est pas un livre** keeps **un**.","table":{"head":["French","English"],"rows":[["**J'ai un stylo.**","I have a pen."],["**Je n'ai pas de stylo.**","I do not have a pen."],["**Je n'ai pas d'animal.**","I do not have a pet."],["**Non, je n'aime pas les chats.**","No, I do not like cats."]]}}
+ ],
+ "words":[{"t":"ne ... pas","en":"not (wraps the verb)"},{"t":"n'","en":"ne before a vowel"},{"t":"je ne parle pas","en":"I do not speak"},{"t":"je n'habite pas","en":"I do not live"},{"t":"je ne suis pas","en":"I am not"},{"t":"ce n'est pas","en":"it is not"},{"t":"je n'ai pas de","en":"I do not have any"},{"t":"non","en":"no"},{"t":"mais","en":"but"}],
+ "activities":[
+  {"type":"choice","q":"Which sentence means *I do not speak English*?","opts":["Je ne parle pas anglais.","Je parle ne pas anglais.","Je ne pas parle anglais.","Ne je parle anglais pas."],"a":0,"why":"Ne goes before the verb and pas after it."},
+  {"type":"type","q":"Fill the gap: *Je ne suis ___ Max.*","a":["pas"],"why":"Pas goes straight after the verb."},
+  {"type":"type","q":"Make it negative: *Il habite à Lyon.*","a":["il n'habite pas à lyon"],"hint":"Habite starts with h, so ne becomes n'.","why":"Il n'habite pas à Lyon."},
+  {"type":"sort","q":"Is each sentence positive or negative?","groups":["Positive","Negative"],"items":[["Je suis Max",0],["Je ne suis pas Max",1],["Elle n'aime pas le chocolat",1],["Nous parlons français",0],["Ils ne jouent pas",1]],"why":"Sentences with ne ... pas are negative."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["Je ne parle pas","I do not speak"],["Tu n'aimes pas","You do not like"],["Il n'habite pas","He does not live"],["Nous ne jouons pas","We do not play"],["Ils ne parlent pas","They do not speak"]]},
+  {"type":"read","passage":"**Nina:** Tu habites à Paris?\n**Hugo:** Non, je n'habite pas à Paris. J'habite à Lyon. Et toi?\n**Nina:** Moi, j'habite à Marseille. Je ne parle pas anglais, mais je parle français.\n(mais = but)","items":[
+    {"type":"type","q":"Does Hugo live in Paris? Answer oui or non.","a":["non"],"why":"Hugo says: je n'habite pas à Paris."},
+    {"type":"choice","q":"Where does Hugo live?","opts":["Lyon","Paris","Marseille","Nice"],"a":0,"why":"Hugo says: j'habite à Lyon."},
+    {"type":"choice","q":"What does Nina not speak?","opts":["English","French","Both languages","Neither language"],"a":0,"why":"Nina says: je ne parle pas anglais."}]},
+  {"type":"choice","q":"Fill the gap: *Je n'ai pas ___ chat.* (I do not have a cat.)","opts":["de","un","des","le"],"a":0,"why":"After ne ... pas, un becomes de."},
+  {"type":"type","q":"Write in French: *I do not have a pen.*","a":["je n'ai pas de stylo"],"why":"Je n'ai pas de stylo. Un stylo becomes de stylo."},
+  {"type":"type","q":"Write in French: *It is not a book.*","a":["ce n'est pas un livre"],"why":"With être, un stays: ce n'est pas un livre."},
+  {"type":"order","q":"Build the sentence: *We do not play with the dog.*","words":["Nous","ne","jouons","pas","avec","le","chien"],"extra":["des"],"why":"Nous ne jouons pas avec le chien."},
+  {"type":"type","q":"Answer in French: *Tu aimes le football? No, I do not like football.*","a":["non, je n'aime pas le football","non je n'aime pas le football","non, je n'aime pas le foot","non je n'aime pas le foot"],"why":"Non, je n'aime pas le football."},
+  {"type":"write","q":"Write three sentences with ne ... pas. Say one thing you do not speak, one thing you do not like and one thing you do not have.","model":"Je ne parle pas allemand. Je n'aime pas les maths. Je n'ai pas de chien.","checks":["I put ne or n' before the verb","I put pas after the verb","I used n' before a vowel or h","I used de after pas when I wrote have"]}
+ ],
+ "recap":"ne ... pas around the verb, n' before a vowel, and pas de after not having something"
+}

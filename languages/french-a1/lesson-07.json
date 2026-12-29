@@ -1,0 +1,27 @@
+{
+ "id":"french-a1-07","title":"Les pluriels: more than one","icon":"📦",
+ "goal":"write the plural of French nouns with -s and -x, and use les and des",
+ "intro":"One cat, two cats! Plurals in French look easy, but there are a few surprises. Let us find them.",
+ "teach":[
+  {"heading":"Add an s","text":"Most French nouns just add **-s** in the plural. The article changes too: **le, la, l'** become **les**, and **un, une** become **des**. The final s is a spelling signal that you see when you read and write.","table":{"head":["One","More than one"],"rows":[["**le livre**","**les livres**"],["**la maison**","**les maisons**"],["**un chat**","**des chats**"],["**une table**","**des tables**"]]},"tip":"Always change the little word too: les livres, not le livres."},
+  {"heading":"Surprises","text":"Nouns ending in **-eau** add **-x**. Nouns ending in **-al** change to **-aux**. Nouns that already end in s or x or z stay the same.","table":{"head":["One","More than one"],"rows":[["**un gâteau** (cake)","**des gâteaux**"],["**un bateau** (boat)","**des bateaux**"],["**un château** (castle)","**des châteaux**"],["**un animal**","**des animaux**"],["**une souris** (mouse)","**des souris**"],["**un nez** (nose)","**des nez**"]]},"tip":"Look at gâteau and château: the accent stays in the plural."}
+ ],
+ "words":[{"t":"un gâteau","en":"a cake"},{"t":"des gâteaux","en":"some cakes"},{"t":"un bateau","en":"a boat"},{"t":"des bateaux","en":"some boats"},{"t":"un château","en":"a castle"},{"t":"des châteaux","en":"some castles"},{"t":"un animal","en":"an animal"},{"t":"des animaux","en":"some animals"},{"t":"une souris","en":"a mouse"},{"t":"des souris","en":"some mice"},{"t":"un nez","en":"a nose"},{"t":"les","en":"the (plural)"}],
+ "activities":[
+  {"type":"choice","q":"What is the plural of **le livre**?","opts":["les livres","le livres","les livre","la livres"],"a":0,"why":"Both the article and the noun change: les livres."},
+  {"type":"match","q":"Match each singular phrase to its plural.","pairs":[["un chat","des chats"],["un gâteau","des gâteaux"],["un animal","des animaux"],["une souris","des souris"],["un bateau","des bateaux"]]},
+  {"type":"type","q":"Write **the houses** in French.","a":["les maisons"],"why":"La maison becomes les maisons."},
+  {"type":"type","q":"Write **some cakes** in French.","a":["des gâteaux"],"why":"Words ending in -eau add x: des gâteaux."},
+  {"type":"sort","q":"Does the plural end in -s or -x or -aux?","groups":["-s","-x or -aux"],"items":[["des livres",0],["des châteaux",1],["des chats",0],["des bateaux",1],["des animaux",1],["des maisons",0]],"why":"Livre, chat and maison add s. Château, bateau and animal take x or aux."},
+  {"type":"choice","q":"What is the plural of **une souris**?","opts":["des souris","des souriss","des sourix","des sourie"],"a":0,"why":"Souris already ends in s, so it does not change."},
+  {"type":"order","q":"Build the sentence: *Here are some cakes.*","words":["Voici","des","gâteaux"],"extra":["gâteau"],"why":"Voici des gâteaux."},
+  {"type":"read","passage":"**Dans le jardin**\nVoici un château. Voici des bateaux.\nVoici des animaux: des chats et des souris.\n(dans le jardin = in the garden, et = and)","items":[
+    {"type":"choice","q":"What is there only one of?","opts":["A castle","Boats","Cats","Mice"],"a":0,"why":"Un château is one castle. Des bateaux, des chats and des souris are plural."},
+    {"type":"choice","q":"Which animals does the text name?","opts":["Cats and mice","Dogs and horses","Birds and fish","Cows and pigs"],"a":0,"why":"Des chats et des souris."}]},
+  {"type":"choice","q":"Which spelling is correct?","opts":["les châteaux","les chateaux","les châteaus","les chateaus"],"a":0,"why":"Château keeps its accent and takes x."},
+  {"type":"type","q":"Revisit: write **a cake** in French (lesson 6).","a":["un gâteau"],"why":"Gâteau is masculine, so un gâteau."},
+  {"type":"type","q":"Revisit: write **the animal** in French (lesson 5). It begins with a vowel.","a":["l'animal"],"why":"Before a vowel, le becomes l'."},
+  {"type":"write","q":"Write two sentences with plural nouns. Start each with Voici des.","model":"Voici des gâteaux. Voici des bateaux.","checks":["I started each sentence with Voici des","I added s, x or aux correctly","I kept the accents on gâteaux and château","I started each sentence with a capital letter"]}
+ ],
+ "recap":"plurals: add s, -eau becomes -eaux, -al becomes -aux, and les or des instead of le, la, un, une"
+}

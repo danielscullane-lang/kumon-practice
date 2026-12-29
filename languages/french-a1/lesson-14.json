@@ -1,0 +1,29 @@
+{
+ "id":"french-a1-14","title":"Verbs that end in -er","icon":"🗣️",
+ "goal":"use parler, aimer, habiter and jouer to write about what people do",
+ "intro":"Verbs are action words. Most French verbs follow one easy pattern, so once you know it, you can use hundreds of them.",
+ "teach":[
+  {"heading":"The -er pattern","text":"Many French verbs end in **-er**, such as **parler** (to speak). To use one, take off **-er** and add an ending that matches who is doing the action. The ending changes the spelling, so watch it carefully.","table":{"head":["Who","parler (to speak)"],"rows":[["je","**je parle**"],["tu","**tu parles**"],["il / elle","**il parle**, **elle parle**"],["nous (we)","**nous parlons**"],["vous (you, polite or many)","**vous parlez**"],["ils / elles (they)","**ils parlent**, **elles parlent**"]]},"tip":"Je, il and elle all end in -e. Ils and elles end in -ent."},
+  {"heading":"Three more verbs","text":"**aimer** (to like), **habiter** (to live) and **jouer** (to play) work exactly the same way. When the verb starts with a vowel or h, **je** becomes **j'**: **j'aime**, **j'habite**. Say where you live with **à**: **J'habite à Lyon.** Say what you speak: **Je parle français.** Languages do not have capital letters in French.","table":{"head":["French","English"],"rows":[["**j'aime**, **nous aimons**","I like, we like"],["**j'habite**, **ils habitent**","I live, they live"],["**je joue**, **tu joues**","I play, you play"],["**Elle parle anglais.**","She speaks English."],["**Nous jouons avec le chien.**","We play with the dog."]]}}
+ ],
+ "words":[{"t":"parler","en":"to speak"},{"t":"aimer","en":"to like, to love"},{"t":"habiter","en":"to live"},{"t":"jouer","en":"to play"},{"t":"je parle","en":"I speak"},{"t":"j'habite","en":"I live"},{"t":"nous parlons","en":"we speak"},{"t":"ils jouent","en":"they play"},{"t":"le français","en":"French"},{"t":"l'anglais","en":"English"},{"t":"avec","en":"with"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? *I speak French.*","opts":["Je parle français.","Je parles français.","Je parlons français.","Je parlent français."],"a":0,"why":"With je, the ending is -e: je parle."},
+  {"type":"match","q":"Match each person to the correct form of parler.","pairs":[["je","parle"],["tu","parles"],["nous","parlons"],["vous","parlez"],["ils","parlent"]]},
+  {"type":"type","q":"Fill the gap with the right form of parler: *Tu ___ anglais.*","a":["parles"],"why":"Tu goes with -es: tu parles."},
+  {"type":"order","q":"Build the sentence: *We live in Paris.*","words":["Nous","habitons","à","Paris"],"extra":["habite"],"why":"Nous goes with -ons: nous habitons."},
+  {"type":"type","q":"Fill the gap: *J'___ à Lyon.* (habiter)","a":["habite"],"why":"J'habite. Je becomes j' before a vowel sound."},
+  {"type":"sort","q":"Is each verb form about one person or more than one?","groups":["One person","More than one"],"items":[["parle",0],["jouent",1],["habitons",1],["aimes",0],["habitent",1],["joue",0]],"why":"Parle, aimes and joue are for one person. Jouent, habitons and habitent are for more than one."},
+  {"type":"read","passage":"**Léa:** Salut! Je m'appelle Léa. J'habite à Lyon. Je parle français et anglais. J'aime mon chien. Il joue avec moi!\n(et = and, anglais = English, avec moi = with me)","items":[
+    {"type":"choice","q":"Where does Léa live?","opts":["Lyon","Paris","Marseille","Nice"],"a":0,"why":"J'habite à Lyon."},
+    {"type":"type","q":"Which language besides French does Léa speak? Write it in French.","a":["anglais","l'anglais"],"why":"Je parle français et anglais."},
+    {"type":"choice","q":"Who plays with Léa?","opts":["her dog","her cat","her sister","her teacher"],"a":0,"why":"J'aime mon chien. Il joue avec moi!"}]},
+  {"type":"choice","q":"Fill the gap: *Ils ___ avec le chien.*","opts":["jouent","joue","jouons","jouez"],"a":0,"why":"Ils goes with -ent: ils jouent."},
+  {"type":"type","q":"Write in French: *We speak French.*","a":["nous parlons français"],"why":"Nous parlons français."},
+  {"type":"type","q":"Write in French: *She lives in Paris.*","a":["elle habite à paris"],"why":"Elle habite à Paris. Elle goes with -e."},
+  {"type":"choice","q":"Why do we write **j'aime** and not **je aime**?","opts":["Je shortens to j' before a vowel sound","Aimer is a question","Aimer is a colour","It is always written that way for fun"],"a":0,"why":"Je becomes j' before a vowel or h, just like je m'appelle."},
+  {"type":"type","q":"Write in French: *I like my pencil case.*","a":["j'aime ma trousse"],"why":"J'aime ma trousse. Trousse is feminine, so ma."},
+  {"type":"write","q":"Write three short sentences about yourself. Use parler, habiter and aimer.","model":"Je parle anglais. J'habite à Londres. J'aime mon chat.","checks":["I used je or j' with each verb","I used the -e ending after je","I wrote j' before habite and aime","I did not use a capital letter for a language"]}
+ ],
+ "recap":"the -er verb pattern: parler, aimer, habiter and jouer with je, tu, il, nous, vous and ils"
+}

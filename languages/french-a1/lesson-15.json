@@ -1,0 +1,29 @@
+{
+ "id":"french-a1-15","title":"J'aime, j'adore, je n'aime pas","icon":"❤️",
+ "goal":"say and write what you love, like and do not like",
+ "intro":"What do you love? What do you not like? Today you will learn to share your opinions in French, which is the start of real conversations.",
+ "teach":[
+  {"heading":"How much do you like it?","text":"You already know **j'aime**. French has stronger and weaker words too. Use **le**, **la**, **l'** or **les** after these verbs, even when English uses no word at all: **J'aime la musique** means I like music.","table":{"head":["French","English"],"rows":[["**j'adore**","I love"],["**j'aime beaucoup**","I like a lot"],["**j'aime**","I like"],["**je n'aime pas**","I do not like"],["**je déteste**","I hate"]]},"tip":"Je n'aime pas is a chunk for now. Next lesson explains how it works."},
+  {"heading":"Things you can like","text":"Here are some things to like. Look at the article each time: **le** for masculine, **la** for feminine, **l'** before a vowel, **les** for plurals. Use **mais** (but) and **aussi** (also) to join ideas.","table":{"head":["French","English"],"rows":[["**la musique**","music"],["**le chocolat**","chocolate"],["**le football**","football"],["**l'école**","school"],["**les chats**","cats"],["**les chiens**","dogs"],["**les maths**","maths"]]}},
+  {"heading":"Asking a friend","text":"Ask **Tu aimes...?** and answer **Oui, j'aime...** or **Non, je n'aime pas...** Here is an example: **Tu aimes les chiens? Oui, j'adore les chiens! Mais je n'aime pas les chats.**"}
+ ],
+ "words":[{"t":"j'adore","en":"I love"},{"t":"j'aime beaucoup","en":"I like a lot"},{"t":"j'aime","en":"I like"},{"t":"je n'aime pas","en":"I do not like"},{"t":"je déteste","en":"I hate"},{"t":"aussi","en":"also, too"},{"t":"mais","en":"but"},{"t":"la musique","en":"music"},{"t":"le chocolat","en":"chocolate"},{"t":"l'école","en":"school"}],
+ "activities":[
+  {"type":"choice","q":"What does **j'adore** mean?","opts":["I love","I hate","I do not like","I have"],"a":0,"why":"J'adore is a strong way to say you love something."},
+  {"type":"sort","q":"Does the person like it or not like it?","groups":["Likes it","Does not like it"],"items":[["J'adore",0],["J'aime",0],["Je déteste",1],["Je n'aime pas",1],["J'aime beaucoup",0]],"why":"J'adore, j'aime and j'aime beaucoup are positive. Je déteste and je n'aime pas are negative."},
+  {"type":"match","q":"Match the French to the English.","pairs":[["le chocolat","chocolate"],["la musique","music"],["le football","football"],["l'école","school"],["les chats","cats"]]},
+  {"type":"choice","q":"Fill the gap: *J'aime ___ musique.*","opts":["la","le","les","l'"],"a":0,"why":"Musique is feminine, so la."},
+  {"type":"type","q":"Fill the gap: *J'aime ___ chiens.*","a":["les"],"why":"Chiens is plural, so les."},
+  {"type":"order","q":"Build the sentence: *I do not like dogs.*","words":["Je","n'aime","pas","les","chiens"],"extra":["des"],"why":"Je n'aime pas les chiens. Use les for dogs in general."},
+  {"type":"read","passage":"**Tom:** Tu aimes les chats?\n**Lina:** Oui, j'adore les chats! Et toi?\n**Tom:** Je n'aime pas les chats, mais j'aime les chiens.\n**Lina:** J'aime les chiens aussi!\n(mais = but, aussi = also)","items":[
+    {"type":"choice","q":"Who loves cats?","opts":["Lina","Tom","Both of them","Nobody"],"a":0,"why":"Lina says: j'adore les chats."},
+    {"type":"choice","q":"What does Tom think about cats?","opts":["He does not like them","He loves them","He hates dogs","He has a cat"],"a":0,"why":"Tom says: je n'aime pas les chats."},
+    {"type":"type","q":"Which animal do both children like? Write it in French with les.","a":["les chiens"],"why":"Tom likes les chiens, and Lina likes les chiens aussi."}]},
+  {"type":"type","q":"Write in French: *I love music.*","a":["j'adore la musique"],"why":"J'adore la musique."},
+  {"type":"type","q":"Write in French: *I do not like maths.*","a":["je n'aime pas les maths","je n'aime pas les mathématiques"],"why":"Je n'aime pas les maths. Maths takes les."},
+  {"type":"type","q":"Write in French how you ask a friend: *Do you like football?*","a":["tu aimes le football","tu aimes le foot","est-ce que tu aimes le football","est-ce que tu aimes le foot","aimes-tu le football","aimes-tu le foot"],"why":"Tu aimes le football? You can ask by raising the tone of the sentence."},
+  {"type":"type","q":"Fill the gap with the right form of aimer: *Tu ___ la musique?*","a":["aimes"],"why":"Tu goes with -es, as in tu parles."},
+  {"type":"write","q":"Write three sentences: one thing you love, one thing you like and one thing you do not like.","model":"J'adore la musique. J'aime le chocolat. Je n'aime pas les maths.","checks":["I used j'adore, j'aime and je n'aime pas","I used le, la, l' or les after each verb","I started each sentence with a capital letter","I used the right article for each noun"]}
+ ],
+ "recap":"j'adore, j'aime, je n'aime pas, je déteste, and le, la, l' or les after them"
+}

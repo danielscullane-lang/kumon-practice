@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-06","title":"Un, une, des: a and some","icon":"🎒",
+ "goal":"say a and some in French, and ask and answer What is it?",
+ "intro":"Last time you learned the. Now let us say a or some. We will use things from your school bag.",
+ "teach":[
+  {"heading":"Un and une","text":"The French for a (or an) is **un** for masculine nouns and **une** for feminine nouns. It follows the same gender as le and la: le crayon becomes un crayon, and la gomme becomes une gomme.","table":{"head":["French","English"],"rows":[["**un crayon**","a pencil"],["**un cahier**","an exercise book"],["**un sac**","a bag"],["**une gomme**","a rubber"],["**une trousse**","a pencil case"],["**une porte**","a door"]]},"tip":"Un goes with le words and une goes with la words."},
+  {"heading":"Des and C'est","text":"For more than one thing, both genders use **des**, which means some. To say what something is, write **C'est** (it is) or **Ce sont** (they are). To ask, write **Qu'est-ce que c'est?**","table":{"head":["French","English"],"rows":[["**Qu'est-ce que c'est?**","What is it?"],["**C'est un crayon.**","It is a pencil."],["**C'est une gomme.**","It is a rubber."],["**Ce sont des stylos.**","They are pens."],["**des livres**","some books"]]}}
+ ],
+ "words":[{"t":"un","en":"a (masculine)"},{"t":"une","en":"a (feminine)"},{"t":"des","en":"some (more than one)"},{"t":"c'est","en":"it is"},{"t":"ce sont","en":"they are"},{"t":"Qu'est-ce que c'est?","en":"What is it?"},{"t":"un crayon","en":"a pencil"},{"t":"une gomme","en":"a rubber"},{"t":"un cahier","en":"an exercise book"},{"t":"un sac","en":"a bag"},{"t":"une trousse","en":"a pencil case"},{"t":"un stylo","en":"a pen"}],
+ "activities":[
+  {"type":"choice","q":"Which word means **a** before **chat** (a cat)?","opts":["un","une","des","la"],"a":0,"why":"Chat is masculine, so un chat."},
+  {"type":"match","q":"Match each French phrase to its English meaning.","pairs":[["un crayon","a pencil"],["une gomme","a rubber"],["un cahier","an exercise book"],["un sac","a bag"],["une trousse","a pencil case"]]},
+  {"type":"type","q":"Write the missing word: ___ maison (a house).","a":["une"],"why":"Maison is feminine, so une maison."},
+  {"type":"sort","q":"Does each noun take un or une?","groups":["un","une"],"items":[["crayon",0],["gomme",1],["sac",0],["trousse",1],["cahier",0],["porte",1]],"why":"Crayon, sac and cahier take un. Gomme, trousse and porte take une."},
+  {"type":"order","q":"Build the sentence: *It is a rubber.*","words":["C'est","une","gomme"],"extra":["un"],"why":"C'est une gomme. Gomme is feminine."},
+  {"type":"choice","q":"What does **Qu'est-ce que c'est?** mean?","opts":["What is it?","Who are you?","How are you?","Where is it?"],"a":0,"why":"Qu'est-ce que c'est? asks what something is."},
+  {"type":"type","q":"Write **a bag** in French.","a":["un sac"],"why":"Sac is masculine, so un sac."},
+  {"type":"read","passage":"**Dans ma trousse**\nC'est un crayon. C'est une gomme.\nCe sont des stylos.\n(dans ma trousse = in my pencil case)","items":[
+    {"type":"choice","q":"Which thing is there more than one of?","opts":["The pens","The pencil","The rubber","The bag"],"a":0,"why":"Ce sont des stylos means they are pens."},
+    {"type":"type","q":"Write the French word for rubber from the text.","a":["gomme","une gomme"],"why":"C'est une gomme."}]},
+  {"type":"choice","q":"Which is correct?","opts":["un cahier","une cahier","des cahier","un cahiers"],"a":0,"why":"Cahier is masculine, so un cahier."},
+  {"type":"type","q":"Write in French: *Here is a door.*","a":["voici une porte"],"why":"Voici une porte. Porte is feminine."},
+  {"type":"type","q":"Revisit: write **the pen** in French (lesson 5).","a":["le stylo"],"why":"Stylo is masculine, so le stylo."},
+  {"type":"type","q":"Revisit: write **Here is** in French (lesson 2).","a":["voici"],"why":"Voici means here is."},
+  {"type":"write","q":"Write three sentences about things in your school bag. Start each one with C'est un or C'est une.","model":"C'est un crayon. C'est une gomme. C'est un cahier.","checks":["I started each sentence with C'est","I used un or une to match each noun","I spelled each noun correctly","I started each sentence with a capital letter"]}
+ ],
+ "recap":"un (masculine), une (feminine), des (some), C'est... and Qu'est-ce que c'est?"
+}

@@ -1,0 +1,625 @@
+{
+ "title": "French A1 Test",
+ "version": 1,
+ "mins": 35,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does *à demain* mean?",
+     "opts": [
+      "See you tomorrow",
+      "See you soon",
+      "Good evening",
+      "Thank you"
+     ],
+     "a": 0,
+     "why": "À demain means see you tomorrow. À bientôt is see you soon.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *My name is Zoé*?",
+     "opts": [
+      "Je m'appelle Zoé.",
+      "Tu t'appelles Zoé.",
+      "Comment tu t'appelles?",
+      "Voici Zoé."
+     ],
+     "a": 0,
+     "why": "Je m'appelle means my name is. Tu t'appelles means your name is.",
+     "topic": "Greetings and names",
+     "lesson": 2
+    },
+    {
+     "type": "choice",
+     "q": "Which number is *quinze*?",
+     "opts": [
+      "15",
+      "5",
+      "12",
+      "50"
+     ],
+     "a": 0,
+     "why": "Quinze is 15. Cinq is 5 and cinquante is 50.",
+     "topic": "Numbers",
+     "lesson": 3
+    },
+    {
+     "type": "match",
+     "q": "Match the food and drink to its meaning.",
+     "pairs": [
+      [
+       "le lait",
+       "milk"
+      ],
+      [
+       "la pomme",
+       "apple"
+      ],
+      [
+       "le fromage",
+       "cheese"
+      ],
+      [
+       "l'eau",
+       "water"
+      ],
+      [
+       "les frites",
+       "chips"
+      ]
+     ],
+     "why": "Learn each food with le, la, l' or les: le lait, la pomme, le fromage, l'eau, les frites.",
+     "topic": "Food and café",
+     "lesson": 20
+    },
+    {
+     "type": "choice",
+     "q": "What is the plural of *un cheval* (a horse)?",
+     "opts": [
+      "des chevaux",
+      "des chevals",
+      "des chevaus",
+      "des cheveaux"
+     ],
+     "a": 0,
+     "why": "Nouns ending in -al change to -aux, so cheval becomes chevaux.",
+     "topic": "Family and pets",
+     "lesson": 12
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct? *Une porte ___.*",
+     "opts": [
+      "verte",
+      "vert",
+      "verts",
+      "vertes"
+     ],
+     "a": 0,
+     "why": "Porte is feminine and singular, so the colour adds e: verte.",
+     "topic": "Colours and descriptions",
+     "lesson": 10
+    },
+    {
+     "type": "sort",
+     "q": "Which little word goes with each noun: un (masculine) or une (feminine)?",
+     "groups": [
+      "un",
+      "une"
+     ],
+     "items": [
+      [
+       "crayon",
+       0
+      ],
+      [
+       "règle",
+       1
+      ],
+      [
+       "cartable",
+       0
+      ],
+      [
+       "chaise",
+       1
+      ],
+      [
+       "tableau",
+       0
+      ],
+      [
+       "gomme",
+       1
+      ]
+     ],
+     "why": "Learn each noun with its word: un crayon, un cartable, un tableau, but une règle, une chaise, une gomme.",
+     "topic": "Articles and plurals",
+     "lesson": 13
+    },
+    {
+     "type": "read",
+     "passage": "Salut! Je m'appelle Hugo. J'ai neuf ans. J'habite à Lyon avec ma mère, mon père et ma sœur. J'ai un chien. Il s'appelle Pablo. Il est noir et blanc. J'aime jouer au football, mais je n'aime pas les maths.",
+     "topic": "Family and pets",
+     "lesson": 11,
+     "items": [
+      {
+       "type": "choice",
+       "q": "How old is Hugo?",
+       "opts": [
+        "Nine",
+        "Eight",
+        "Ten",
+        "Nineteen"
+       ],
+       "a": 0,
+       "why": "J'ai neuf ans means I am nine.",
+       "topic": "Être and avoir",
+       "lesson": 9
+      },
+      {
+       "type": "choice",
+       "q": "Who lives with Hugo?",
+       "opts": [
+        "His mother, father and sister",
+        "His mother and brother",
+        "His grandparents",
+        "His aunt and uncle"
+       ],
+       "a": 0,
+       "why": "Ma mère, mon père et ma sœur means my mother, my father and my sister.",
+       "topic": "Family and pets",
+       "lesson": 11
+      },
+      {
+       "type": "choice",
+       "q": "What colour is Hugo's dog?",
+       "opts": [
+        "Black and white",
+        "Brown",
+        "Grey and white",
+        "Black"
+       ],
+       "a": 0,
+       "why": "Il est noir et blanc means he is black and white.",
+       "topic": "Colours and descriptions",
+       "lesson": 10
+      },
+      {
+       "type": "choice",
+       "q": "What does Hugo not like?",
+       "opts": [
+        "Maths",
+        "Football",
+        "Dogs",
+        "Lyon"
+       ],
+       "a": 0,
+       "why": "Je n'aime pas les maths means I do not like maths.",
+       "topic": "Verbs and likes",
+       "lesson": 15
+      }
+     ]
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *I do not have a cat*?",
+     "opts": [
+      "Je n'ai pas de chat.",
+      "Je n'ai pas un chat.",
+      "Je pas n'ai chat.",
+      "Je ne ai pas chat."
+     ],
+     "a": 0,
+     "why": "After ne ... pas, un changes to de: je n'ai pas de chat.",
+     "topic": "Questions and negatives",
+     "lesson": 16
+    },
+    {
+     "type": "choice",
+     "q": "What does *Où est-ce que tu habites?* ask?",
+     "opts": [
+      "Where do you live?",
+      "Who are you?",
+      "When do you live?",
+      "Why do you live there?"
+     ],
+     "a": 0,
+     "why": "Où means where, so this asks where you live.",
+     "topic": "Questions and negatives",
+     "lesson": 22
+    },
+    {
+     "type": "choice",
+     "q": "Which is *Il est trois heures et demie*?",
+     "opts": [
+      "3:30",
+      "3:15",
+      "2:30",
+      "3:45"
+     ],
+     "a": 0,
+     "why": "Et demie means half past, so trois heures et demie is 3:30.",
+     "topic": "Time and dates",
+     "lesson": 19
+    },
+    {
+     "type": "match",
+     "q": "Match each place in town to its meaning.",
+     "pairs": [
+      [
+       "la gare",
+       "train station"
+      ],
+      [
+       "la boulangerie",
+       "bakery"
+      ],
+      [
+       "la bibliothèque",
+       "library"
+      ],
+      [
+       "la piscine",
+       "swimming pool"
+      ],
+      [
+       "le parc",
+       "park"
+      ]
+     ],
+     "why": "These are the town words from lesson 26, each with le or la.",
+     "topic": "Town and home",
+     "lesson": 26
+    },
+    {
+     "type": "choice",
+     "q": "What does *Il n'y a pas de jardin* mean?",
+     "opts": [
+      "There is no garden.",
+      "There is a garden.",
+      "There are two gardens.",
+      "The garden is big."
+     ],
+     "a": 0,
+     "why": "Il y a means there is. With n'... pas, un becomes de: there is no garden.",
+     "topic": "Town and home",
+     "lesson": 25
+    },
+    {
+     "type": "read",
+     "passage": "Salut Léa! Aujourd'hui, il pleut et il fait froid. Je porte un manteau rouge et des chaussures noires. Je vais au cinéma avec ma tante. Je voudrais aussi un chocolat chaud. À demain! Alix",
+     "topic": "Weather clothes and hobbies",
+     "lesson": 28,
+     "items": [
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "Rainy and cold",
+        "Sunny and hot",
+        "Snowy and windy",
+        "Rainy and hot"
+       ],
+       "a": 0,
+       "why": "Il pleut is it is raining and il fait froid is it is cold.",
+       "topic": "Weather clothes and hobbies",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What colour is Alix's coat?",
+       "opts": [
+        "Red",
+        "Black",
+        "White",
+        "Green"
+       ],
+       "a": 0,
+       "why": "Un manteau rouge is a red coat. The colour comes after the noun.",
+       "topic": "Colours and descriptions",
+       "lesson": 10
+      },
+      {
+       "type": "choice",
+       "q": "Where does Alix go?",
+       "opts": [
+        "To the cinema",
+        "To the swimming pool",
+        "To the park",
+        "To the library"
+       ],
+       "a": 0,
+       "why": "Je vais au cinéma means I go to the cinema.",
+       "topic": "Town and home",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "Who does Alix go with?",
+       "opts": [
+        "Her or his aunt",
+        "Her or his mother",
+        "Her or his cousin",
+        "A friend"
+       ],
+       "a": 0,
+       "why": "Ma tante means my aunt.",
+       "topic": "Family and pets",
+       "lesson": 11
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Le serveur: Bonjour! Vous désirez?\nMarie: Je voudrais un thé et une crêpe, s'il vous plaît.\nLe serveur: Voilà!\nMarie: C'est combien?\nLe serveur: Ça fait sept euros.\nMarie: Voilà. Merci, monsieur. (le serveur = the waiter)",
+     "topic": "Food and café",
+     "lesson": 21,
+     "items": [
+      {
+       "type": "choice",
+       "q": "What does Marie order?",
+       "opts": [
+        "A tea and a crêpe",
+        "A coffee and a croissant",
+        "A lemonade and a crêpe",
+        "A tea and an ice cream"
+       ],
+       "a": 0,
+       "why": "Un thé et une crêpe is a tea and a crêpe.",
+       "topic": "Food and café",
+       "lesson": 21
+      },
+      {
+       "type": "choice",
+       "q": "How much does it cost?",
+       "opts": [
+        "Seven euros",
+        "Six euros",
+        "Seventeen euros",
+        "Five euros"
+       ],
+       "a": 0,
+       "why": "Sept is seven, so ça fait sept euros means that is seven euros.",
+       "topic": "Numbers",
+       "lesson": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type the answer or tap the words in order. Remember your accents.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write the missing word with its accent: *la ___* (the forest)",
+     "a": [
+      "forêt"
+     ],
+     "why": "Forêt has a circumflex accent on the e: la forêt.",
+     "topic": "Greetings and names",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *___ table est bleue.* (The table is blue.)",
+     "a": [
+      "la"
+     ],
+     "why": "Table is feminine, so it takes la.",
+     "topic": "Articles and plurals",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Il est gentil. Elle est ___.* (kind)",
+     "a": [
+      "gentille"
+     ],
+     "why": "For a girl, gentil becomes gentille with double l and e.",
+     "topic": "Colours and descriptions",
+     "lesson": 24
+    },
+    {
+     "type": "type",
+     "q": "Write the plural: *un gâteau* becomes *des ___*",
+     "a": [
+      "gâteaux"
+     ],
+     "why": "Nouns ending in -eau add x in the plural: des gâteaux.",
+     "topic": "Articles and plurals",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Nous ___ contents.* (We are happy.)",
+     "a": [
+      "sommes"
+     ],
+     "why": "Nous goes with sommes from être.",
+     "topic": "Être and avoir",
+     "lesson": 8
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Mon frère ___ dix ans.* (My brother is ten.)",
+     "a": [
+      "a"
+     ],
+     "why": "French says has ten years, so avoir is used: il a dix ans.",
+     "topic": "Être and avoir",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Ma ___.* (my aunt)",
+     "a": [
+      "tante"
+     ],
+     "why": "Tante is feminine, so it goes with ma: ma tante.",
+     "topic": "Family and pets",
+     "lesson": 11
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *They live in Paris.* (boys)",
+     "words": [
+      "Ils",
+      "habitent",
+      "à",
+      "Paris"
+     ],
+     "why": "Ils goes with habitent, the -ent ending.",
+     "topic": "Verbs and likes",
+     "lesson": 14,
+     "extra": [
+      "habite"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *I like chocolate a lot.*",
+     "words": [
+      "J'aime",
+      "beaucoup",
+      "le",
+      "chocolat"
+     ],
+     "why": "J'aime beaucoup means I like a lot, followed by le chocolat.",
+     "topic": "Verbs and likes",
+     "lesson": 15,
+     "extra": [
+      "la"
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Make the sentence negative: *J'ai un chien.* Write: *Je n'ai pas ___ chien.*",
+     "a": [
+      "de"
+     ],
+     "why": "After ne ... pas, un becomes de: je n'ai pas de chien.",
+     "topic": "Questions and negatives",
+     "lesson": 16
+    },
+    {
+     "type": "type",
+     "q": "Complete the days: *jeudi, vendredi, ___*",
+     "a": [
+      "samedi"
+     ],
+     "why": "The order is jeudi, vendredi, samedi (Thursday, Friday, Saturday).",
+     "topic": "Time and dates",
+     "lesson": 17
+    },
+    {
+     "type": "type",
+     "q": "Write 75 in French words.",
+     "a": [
+      "soixante-quinze",
+      "soixante quinze"
+     ],
+     "why": "75 is sixty-fifteen: soixante-quinze.",
+     "topic": "Numbers",
+     "lesson": 18
+    },
+    {
+     "type": "type",
+     "q": "Write the missing words: *Il est huit heures ___.* (half past eight)",
+     "a": [
+      "et demie"
+     ],
+     "why": "Et demie means and a half, so huit heures et demie is 8:30.",
+     "topic": "Time and dates",
+     "lesson": 19
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Je ___ du lait.* (I drink milk.)",
+     "a": [
+      "bois"
+     ],
+     "why": "Je bois means I drink.",
+     "topic": "Food and café",
+     "lesson": 20
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *I would like a tea, please.*",
+     "words": [
+      "Je",
+      "voudrais",
+      "un",
+      "thé",
+      "s'il",
+      "vous",
+      "plaît"
+     ],
+     "why": "Je voudrais means I would like. Un thé is masculine.",
+     "topic": "Food and café",
+     "lesson": 21,
+     "extra": [
+      "une"
+     ],
+     "alt": [
+      [
+       "s'il",
+       "vous",
+       "plaît",
+       "Je",
+       "voudrais",
+       "un",
+       "thé"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *___ est-ce que tu aimes l'hiver?* (Why)",
+     "a": [
+      "pourquoi"
+     ],
+     "why": "Pourquoi means why.",
+     "topic": "Questions and negatives",
+     "lesson": 22
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Je fais ___ vélo.* (I ride a bike.)",
+     "a": [
+      "du"
+     ],
+     "why": "Vélo is masculine, so faire uses du: je fais du vélo.",
+     "topic": "Weather clothes and hobbies",
+     "lesson": 30
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: *She goes to the library.*",
+     "words": [
+      "Elle",
+      "va",
+      "à",
+      "la",
+      "bibliothèque"
+     ],
+     "why": "Aller with la gives à la: elle va à la bibliothèque.",
+     "topic": "Town and home",
+     "lesson": 27,
+     "extra": [
+      "au"
+     ]
+    }
+   ]
+  }
+ ]
+}

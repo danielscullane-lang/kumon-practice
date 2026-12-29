@@ -19,7 +19,7 @@
   {"type":"read","passage":"**Léa:** Bonjour, Max!\n**Max:** Salut, Léa! Comment ça va?\n**Léa:** Ça va bien, merci. Et toi?\n**Max:** Ça va bien. Au revoir!","items":[
     {"type":"choice","q":"Who asks **Comment ça va?**","opts":["Max","Léa","Both of them","Nobody"],"a":0,"why":"Max says: Salut, Léa! Comment ça va?"},
     {"type":"choice","q":"How is Léa?","opts":["She is well","She is tired","She is sad","She is hungry"],"a":0,"why":"Léa says: Ça va bien, merci."}]},
-  {"type":"type","q":"Reply in French to **Comment ça va?** Say you are well and thank them.","a":["ça va bien, merci","ça va bien merci","je vais bien, merci"],"hint":"Start with Ça va...","why":"Ça va bien, merci."},
+  {"type":"type","q":"Reply in French to **Comment ça va?** Say you are well and thank them.","a":["ça va bien, merci","ça va bien merci","ça va, merci","ça va merci","je vais bien, merci"],"hint":"Start with Ça va...","why":"Ça va bien, merci."},
   {"type":"write","q":"Write a short message to a French friend. Say hello and ask how they are.","model":"Salut! Comment ça va?","checks":["I said hello (salut or bonjour)","I asked how they are (Comment ça va?)","I started with a capital letter","I wrote ça with the cedilla"]},
   {"type":"choice","q":"Which word is the friendly, informal **hi**?","opts":["Salut","Au revoir","Merci","Bonsoir"],"a":0,"why":"Salut is for friends and family."}
  ],

@@ -1,0 +1,29 @@
+{
+ "id":"french-a1-20","title":"À manger et à boire: food and drink","icon":"🥐",
+ "goal":"name common foods and drinks, and say what you eat, drink and like",
+ "intro":"Are you hungry? Today you will learn the French words for food and drink, and how to say what you eat for breakfast.",
+ "teach":[
+  {"heading":"Food and drink words","text":"Learn each noun with its little word. Note the apostrophe in **l'eau**, because eau starts with a vowel. **Un jus d'orange** is an orange juice.","table":{"head":["French","English"],"rows":[["**le pain**","bread"],["**le fromage**","cheese"],["**le gâteau**","cake"],["**la pomme**","apple"],["**la banane**","banana"],["**les frites**","chips"],["**la glace**","ice cream"],["**le lait**","milk"],["**l'eau**","water"],["**le jus d'orange**","orange juice"]]},"tip":"Look at the accent on gâteau. It is a circumflex, a little hat on the a."},
+  {"heading":"Eating, drinking and being hungry","text":"**Je mange** means I eat and **je bois** means I drink. **J'ai faim** means I am hungry and **j'ai soif** means I am thirsty. Meals: **le petit déjeuner** (breakfast), **le déjeuner** (lunch), **le dîner** (dinner). **Le matin** means in the morning.","table":{"head":["French","English"],"rows":[["**Je mange une pomme.**","I eat an apple."],["**Je bois du lait.**","I drink milk."],["**J'ai faim.**","I am hungry."],["**J'ai soif.**","I am thirsty."]]}},
+  {"heading":"Some: du, de la, de l', des","text":"To say some food or drink, use **du** (masculine), **de la** (feminine), **de l'** (before a vowel) or **des** (plural): **du pain**, **de la glace**, **de l'eau**, **des frites**. After ne ... pas, they all become **de** or **d'**: **Je ne mange pas de pain.**"}
+ ],
+ "words":[{"t":"le pain","en":"bread"},{"t":"le fromage","en":"cheese"},{"t":"le lait","en":"milk"},{"t":"l'eau","en":"water"},{"t":"le jus d'orange","en":"orange juice"},{"t":"la pomme","en":"apple"},{"t":"la banane","en":"banana"},{"t":"le gâteau","en":"cake"},{"t":"les frites","en":"chips"},{"t":"j'ai faim","en":"I am hungry"},{"t":"j'ai soif","en":"I am thirsty"},{"t":"je mange","en":"I eat"}],
+ "activities":[
+  {"type":"match","q":"Match the French food to the English.","pairs":[["le pain","bread"],["le fromage","cheese"],["le lait","milk"],["la pomme","apple"],["la banane","banana"]]},
+  {"type":"sort","q":"Is it something to eat or something to drink?","groups":["Eat","Drink"],"items":[["le pain",0],["le lait",1],["le jus d'orange",1],["la banane",0],["l'eau",1],["le fromage",0]],"why":"Bread, bananas and cheese are food. Milk, orange juice and water are drinks."},
+  {"type":"type","q":"Write in French: *the apple* (with la).","a":["la pomme"],"why":"La pomme. Pomme is feminine."},
+  {"type":"choice","q":"What does **j'ai faim** mean?","opts":["I am hungry","I am thirsty","I am tired","I am happy"],"a":0,"why":"J'ai faim is I am hungry. J'ai soif is I am thirsty."},
+  {"type":"order","q":"Build the sentence: *I eat an apple.*","words":["Je","mange","une","pomme"],"extra":["bois"],"why":"Je mange une pomme."},
+  {"type":"choice","q":"Fill the gap: *Je mange ___ pain.*","opts":["du","de la","de l'","des"],"a":0,"why":"Pain is masculine, so du pain."},
+  {"type":"type","q":"Fill the gap: *Je mange ___ glace.* (la glace is feminine)","a":["de la"],"why":"Glace is feminine, so de la glace."},
+  {"type":"read","passage":"**Mon petit déjeuner**\nLe matin, je mange du pain et une banane. Je bois du lait. Mon frère mange du fromage! Je ne mange pas de fromage.\n(le matin = in the morning, mon frère = my brother)","items":[
+    {"type":"choice","q":"What does the writer drink?","opts":["milk","water","orange juice","nothing"],"a":0,"why":"Je bois du lait."},
+    {"type":"choice","q":"What does the writer not eat?","opts":["cheese","bread","a banana","an apple"],"a":0,"why":"Je ne mange pas de fromage."},
+    {"type":"type","q":"Which fruit does the writer eat? Write it in French with une.","a":["une banane"],"why":"Je mange du pain et une banane."}]},
+  {"type":"type","q":"Write in French: *I like cheese.*","a":["j'aime le fromage"],"why":"J'aime le fromage. After aimer, use le, la, l' or les."},
+  {"type":"type","q":"Make it negative: *Je mange du pain.*","a":["je ne mange pas de pain"],"why":"After ne ... pas, du becomes de."},
+  {"type":"type","q":"Write in French: *I am thirsty.*","a":["j'ai soif"],"why":"J'ai soif uses avoir, like j'ai huit ans."},
+  {"type":"write","q":"Write three sentences about what you eat and drink in the morning, and one thing you like.","model":"Le matin, je mange du pain et une banane. Je bois du lait. J'adore le chocolat.","checks":["I used je mange or je bois","I used du, de la, de l' or des for some","I used le, la or les after j'aime or j'adore","I started each sentence with a capital letter"]}
+ ],
+ "recap":"food and drink words, je mange, je bois, j'ai faim, j'ai soif and du, de la, de l' or des"
+}

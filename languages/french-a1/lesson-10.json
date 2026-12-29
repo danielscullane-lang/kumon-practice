@@ -1,0 +1,28 @@
+{
+ "id":"french-a1-10","title":"Les couleurs","icon":"🎨",
+ "goal":"name colours in French and make them agree with masculine and feminine nouns",
+ "intro":"Let us paint with words! Colours in French have two surprises: they come after the noun, and they change for feminine nouns.",
+ "teach":[
+  {"heading":"Colours after the noun","text":"In French a colour word goes **after** the noun: **un chat noir** (a black cat). In English we say it the other way round.","table":{"head":["French","English"],"rows":[["**rouge**","red"],["**bleu**","blue"],["**vert**","green"],["**jaune**","yellow"],["**noir**","black"],["**blanc**","white"],["**gris**","grey"],["**rose**","pink"],["**orange**","orange"]]},"tip":"Say it in your head: a cat black. Then write un chat noir."},
+  {"heading":"Masculine and feminine","text":"With a feminine noun most colours add **-e**. **Blanc** changes to **blanche**. Rouge, jaune, rose and orange already end in e (or never change), so they stay the same.","table":{"head":["Masculine","Feminine"],"rows":[["**un sac noir**","**une trousse noire**"],["**un crayon vert**","**une porte verte**"],["**un stylo bleu**","**une table bleue**"],["**un chat blanc**","**une souris blanche**"],["**un chat gris**","**une souris grise**"],["**un sac rouge**","**une trousse rouge**"]]},"tip":"Some colours do not change at all: rouge, jaune, rose, orange."}
+ ],
+ "words":[{"t":"rouge","en":"red"},{"t":"bleu","en":"blue"},{"t":"vert","en":"green"},{"t":"jaune","en":"yellow"},{"t":"noir","en":"black"},{"t":"blanc","en":"white"},{"t":"gris","en":"grey"},{"t":"rose","en":"pink"},{"t":"orange","en":"orange"},{"t":"une couleur","en":"a colour"},{"t":"noire","en":"black (feminine)"},{"t":"blanche","en":"white (feminine)"}],
+ "activities":[
+  {"type":"choice","q":"What does **rouge** mean?","opts":["red","green","pink","orange"],"a":0,"why":"Rouge is red."},
+  {"type":"match","q":"Match each colour to its English meaning.","pairs":[["bleu","blue"],["vert","green"],["jaune","yellow"],["noir","black"],["blanc","white"]]},
+  {"type":"type","q":"Write the missing word: *une trousse ___* (black)","a":["noire"],"why":"Trousse is feminine, so noir becomes noire."},
+  {"type":"type","q":"Write the missing word: *un chat ___* (white)","a":["blanc"],"why":"Chat is masculine, so it stays blanc."},
+  {"type":"type","q":"Write the missing word: *une porte ___* (white)","a":["blanche"],"why":"For a feminine noun, blanc becomes blanche."},
+  {"type":"sort","q":"Does the colour change in the feminine, or stay the same?","groups":["Changes","Stays the same"],"items":[["noir",0],["vert",0],["blanc",0],["rouge",1],["jaune",1],["rose",1]],"why":"Noir, vert and blanc change. Rouge, jaune and rose stay the same."},
+  {"type":"order","q":"Build the sentence: *Here is a green door.*","words":["Voici","une","porte","verte"],"extra":["vert"],"why":"Voici une porte verte. Porte is feminine, so verte."},
+  {"type":"choice","q":"Which is correct?","opts":["une table rouge","une table rougue","une rouge table","un table rouge"],"a":0,"why":"The colour goes after the noun, and rouge is the same for both genders."},
+  {"type":"read","passage":"**Le chat de Léa**\nLéa a un chat. Il est noir et blanc.\nLe sac de Léa est rouge. La trousse de Léa est verte.\n(de Léa = Léa's, et = and)","items":[
+    {"type":"choice","q":"What colour is the cat?","opts":["Black and white","Grey and red","Green and white","Yellow and black"],"a":0,"why":"Il est noir et blanc."},
+    {"type":"type","q":"Write the colour of Léa's bag in French.","a":["rouge"],"why":"Le sac de Léa est rouge."},
+    {"type":"choice","q":"Why is it **verte** with an e?","opts":["Trousse is feminine","Léa is a girl","Verte means green in the plural","It is a question"],"a":0,"why":"La trousse is feminine, so vert adds e."}]},
+  {"type":"type","q":"Revisit: write **a green pencil** in French (lesson 6).","a":["un crayon vert"],"why":"Crayon is masculine, so un crayon vert."},
+  {"type":"type","q":"Revisit: write the missing word: *J'___ un chat gris.* (I have, lesson 9)","a":["ai"],"why":"J'ai means I have."},
+  {"type":"write","q":"Write two sentences about the colour of things you have. Start each with J'ai un or J'ai une.","model":"J'ai un sac bleu. J'ai une gomme blanche.","checks":["I started each sentence with J'ai","I used un or une to match the noun","I put each colour after the noun","I made the colour agree if the noun is feminine"]}
+ ],
+ "recap":"colours go after the noun, add -e for feminine (blanc becomes blanche), rouge and jaune stay the same"
+}

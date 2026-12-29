@@ -12,7 +12,7 @@ Pipeline per course: OUTLINE.md, lessons in 3 batches, exam, independent accurac
 - [x] irish-a1 (reviewed)  - [x] irish-a2 (reviewed)
 - [x] german-a1 (reviewed) - [x] german-a2 (reviewed)
 - [x] spanish-a1 (reviewed) - [x] spanish-a2 (reviewed)
-- [x] latin-a1 (reviewed)  - [ ] latin-a2
+- [x] latin-a1 (reviewed)  - [x] latin-a2 (reviewed)
 
 Saved results: lesson completion and test reports are kept on the device and also posted to the existing Google Sheet
 (modes "Language Lesson" and "Language Exam", details in the rating column), then merged back on any device.

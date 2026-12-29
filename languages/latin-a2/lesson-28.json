@@ -162,6 +162,12 @@
    "why": "Semper fidelis.",
    "extra": [
     "heri"
+   ],
+   "alt": [
+    [
+     "fidelis",
+     "Semper"
+    ]
    ]
   },
   {
@@ -173,7 +179,15 @@
     "ad",
     "astra"
    ],
-   "why": "Per ardua ad astra."
+   "why": "Per ardua ad astra.",
+   "alt": [
+    [
+     "ad",
+     "astra",
+     "per",
+     "ardua"
+    ]
+   ]
   },
   {
    "type": "sort",

@@ -1,0 +1,817 @@
+{
+ "title": "Latin A2 Test",
+ "version": 1,
+ "mins": 40,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "You say goodbye to many people. Which word do you use?",
+     "opts": [
+      "Valete",
+      "Vale",
+      "Salvete",
+      "Salve"
+     ],
+     "a": 0,
+     "why": "Valete is goodbye to many people. Vale is for one person, and Salve and Salvete mean hello.",
+     "topic": "Greetings and basics",
+     "lesson": 1
+    },
+    {
+     "type": "choice",
+     "q": "What does the motto *Festina lente* mean?",
+     "opts": [
+      "Hurry slowly",
+      "Always faithful",
+      "Out of many, one",
+      "Seize the day"
+     ],
+     "a": 0,
+     "why": "Festina lente means hurry slowly. Semper fidelis is always faithful, E pluribus unum is out of many, one, and Carpe diem is seize the day.",
+     "topic": "Food, mottoes and derivatives",
+     "lesson": 28
+    },
+    {
+     "type": "choice",
+     "q": "Which command tells one person to look at the horse?",
+     "opts": [
+      "Specta equum!",
+      "Spectate equum!",
+      "Spectat equum.",
+      "Spectamus equum."
+     ],
+     "a": 0,
+     "why": "For one person the command is the bare verb, specta. Spectate is for many people, and spectat and spectamus are ordinary statements.",
+     "topic": "Commands",
+     "lesson": 8
+    },
+    {
+     "type": "choice",
+     "q": "Which command tells many girls to listen?",
+     "opts": [
+      "Puellae, audite!",
+      "Puella, audi!",
+      "Puellae, audi!",
+      "Puellae audiunt."
+     ],
+     "a": 0,
+     "why": "Many people need the -te ending: audite. Audi is for one person, and audiunt only says that they hear.",
+     "topic": "Commands",
+     "lesson": 9
+    },
+    {
+     "type": "choice",
+     "q": "The English word *canine* comes from which Latin word?",
+     "opts": [
+      "canis",
+      "nox",
+      "rex",
+      "mater"
+     ],
+     "a": 0,
+     "why": "Canis means dog, and canine means to do with dogs. Nox gives nocturnal, rex gives regal and mater gives maternal.",
+     "topic": "Food, mottoes and derivatives",
+     "lesson": 29
+    },
+    {
+     "type": "sort",
+     "q": "Sort these they-forms by their family.",
+     "groups": [
+      "-ant or -ent (first or second family)",
+      "-unt or -iunt (third or fourth family)"
+     ],
+     "items": [
+      [
+       "amant",
+       0
+      ],
+      [
+       "vident",
+       0
+      ],
+      [
+       "timent",
+       0
+      ],
+      [
+       "currunt",
+       1
+      ],
+      [
+       "audiunt",
+       1
+      ],
+      [
+       "scribunt",
+       1
+      ]
+     ],
+     "why": "Amant is first (-ant) and vident and timent are second (-ent). Currunt and scribunt are third (-unt) and audiunt is fourth (-iunt).",
+     "topic": "Present tense verbs",
+     "lesson": 6
+    },
+    {
+     "type": "choice",
+     "q": "*Puella cum amico in villa est.* Who is with the girl?",
+     "opts": [
+      "The friend",
+      "The horse",
+      "The father",
+      "The soldier"
+     ],
+     "a": 0,
+     "why": "Cum amico means with the friend. Cum is followed by the special ending, and slave-type words change -us to -o.",
+     "topic": "Ablative phrases",
+     "lesson": 14
+    },
+    {
+     "type": "choice",
+     "q": "*Servo aquam das.* Who gets the water?",
+     "opts": [
+      "The slave",
+      "The girl",
+      "The horse",
+      "The boy"
+     ],
+     "a": 0,
+     "why": "Servo ends in -o, so it means to the slave. Das means you give, so you give water to the slave.",
+     "topic": "Dative",
+     "lesson": 13
+    },
+    {
+     "type": "choice",
+     "q": "Which word means *of the soldier*?",
+     "opts": [
+      "militis",
+      "milites",
+      "militem",
+      "miles"
+     ],
+     "a": 0,
+     "why": "The owner form (genitive) of miles is militis. Milites means soldiers, militem is the object, and miles is the doer.",
+     "topic": "Third declension",
+     "lesson": 15
+    },
+    {
+     "type": "choice",
+     "q": "*Pater matrem amat.* What does it mean?",
+     "opts": [
+      "The father loves the mother.",
+      "The mother loves the father.",
+      "The father and mother love the dog.",
+      "The soldier loves the mother."
+     ],
+     "a": 0,
+     "why": "Pater (no -em) is the doer and matrem (-em) is the object, so the father loves the mother.",
+     "topic": "Third declension",
+     "lesson": 17
+    },
+    {
+     "type": "choice",
+     "q": "*___ equi in horto currunt.* (Many horses run in the garden.) Which word fits?",
+     "opts": [
+      "Multi",
+      "Multae",
+      "Multa",
+      "Multos"
+     ],
+     "a": 0,
+     "why": "Equi is a boys-type word in the plural doer form, so it needs multi. Multae is for girls-type words, and multa is for gifts-type words.",
+     "topic": "Adjectives",
+     "lesson": 19
+    },
+    {
+     "type": "choice",
+     "q": "What does the little word *cras* mean?",
+     "opts": [
+      "tomorrow",
+      "yesterday",
+      "today",
+      "always"
+     ],
+     "a": 0,
+     "why": "Cras means tomorrow. Heri is yesterday, hodie is today and semper is always.",
+     "topic": "Time words and perfect",
+     "lesson": 21
+    },
+    {
+     "type": "match",
+     "q": "Match each noun to the right form of *novus* (new).",
+     "pairs": [
+      [
+       "liber",
+       "novus"
+      ],
+      [
+       "villa",
+       "nova"
+      ],
+      [
+       "donum",
+       "novum"
+      ],
+      [
+       "puellae",
+       "novae"
+      ],
+      [
+       "pueri",
+       "novi"
+      ]
+     ],
+     "why": "Liber is masculine (novus), villa is feminine (nova), donum is neuter (novum), puellae is feminine plural (novae) and pueri is masculine plural (novi).",
+     "topic": "Adjectives",
+     "lesson": 18
+    },
+    {
+     "type": "match",
+     "q": "Match each owner phrase to its meaning.",
+     "pairs": [
+      [
+       "villa puellae",
+       "the girl's villa"
+      ],
+      [
+       "villa puellarum",
+       "the girls' villa"
+      ],
+      [
+       "canis pueri",
+       "the boy's dog"
+      ],
+      [
+       "equi servorum",
+       "the slaves' horses"
+      ],
+      [
+       "hortus amici",
+       "the friend's garden"
+      ]
+     ],
+     "why": "The owner comes after the thing owned. Puellae and pueri mean of the girl and of the boy. Puellarum and servorum (-arum, -orum) mean of the girls and of the slaves.",
+     "topic": "Genitive",
+     "lesson": 12
+    },
+    {
+     "type": "match",
+     "q": "Match each Roman numeral to its Latin number word.",
+     "pairs": [
+      [
+       "XIII",
+       "tredecim"
+      ],
+      [
+       "XV",
+       "quindecim"
+      ],
+      [
+       "XVII",
+       "septendecim"
+      ],
+      [
+       "XIX",
+       "undeviginti"
+      ],
+      [
+       "XX",
+       "viginti"
+      ]
+     ],
+     "why": "XIII is tredecim (13), XV is quindecim (15), XVII is septendecim (17), XIX is undeviginti (one from twenty) and XX is viginti (20).",
+     "topic": "Numbers and numerals",
+     "lesson": 22
+    },
+    {
+     "type": "choice",
+     "q": "What is the sum *XX + XXX*?",
+     "opts": [
+      "L",
+      "XL",
+      "LX",
+      "C"
+     ],
+     "a": 0,
+     "why": "XX is 20 and XXX is 30, so the answer is 50, which is L. XL is 40, LX is 60 and C is 100.",
+     "topic": "Numbers and numerals",
+     "lesson": 23
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Reading passages",
+   "note": "Read each Latin passage, then answer the questions about it.",
+   "items": [
+    {
+     "type": "read",
+     "topic": "Time words and perfect",
+     "lesson": 25,
+     "passage": "Heri Marcus et Iulia in horto ambulaverunt. Hortus pulcher erat. Multi equi in horto erant. Marcus equos spectavit. Iulia aquam portavit.\nHodie Marcus et Iulia in villa sunt. Laeti sunt.\n(et = and)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "When did Marcus and Iulia walk in the garden?",
+       "opts": [
+        "Yesterday",
+        "Today",
+        "Tomorrow",
+        "Always"
+       ],
+       "a": 0,
+       "why": "The passage begins with Heri, which means yesterday, and ambulaverunt is a past (perfect) verb.",
+       "topic": "Time words and perfect",
+       "lesson": 25
+      },
+      {
+       "type": "choice",
+       "q": "What did Iulia carry?",
+       "opts": [
+        "Water",
+        "Bread",
+        "A gift",
+        "A horse"
+       ],
+       "a": 0,
+       "why": "Iulia aquam portavit means Iulia carried water. Aquam is the object form of aqua.",
+       "topic": "Time words and perfect",
+       "lesson": 25
+      },
+      {
+       "type": "type",
+       "q": "Write the word from the story that means *they were*.",
+       "a": [
+        "erant"
+       ],
+       "why": "Erant means they were. Erat means he, she or it was, as in Hortus pulcher erat.",
+       "topic": "Sum and eram",
+       "lesson": 26
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "topic": "Third declension",
+     "lesson": 15,
+     "passage": "Rex in villa magna habitat. Villa regis antiqua et pulchra est.\nMilites regem laudant. Canis militis in horto dormit.\n(et = and)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Who lives in the big villa?",
+       "opts": [
+        "The king",
+        "The soldier",
+        "The dog",
+        "The father"
+       ],
+       "a": 0,
+       "why": "Rex in villa magna habitat. Rex means king, and regis in the next sentence means of the king.",
+       "topic": "Third declension",
+       "lesson": 15
+      },
+      {
+       "type": "choice",
+       "q": "Who praises the king?",
+       "opts": [
+        "The soldiers",
+        "The slaves",
+        "The dog",
+        "The mother"
+       ],
+       "a": 0,
+       "why": "Milites is the plural doer and regem (-em) is the object, so the soldiers praise the king.",
+       "topic": "Third declension",
+       "lesson": 17
+      },
+      {
+       "type": "choice",
+       "q": "Whose dog sleeps in the garden?",
+       "opts": [
+        "The soldier's",
+        "The king's",
+        "The boy's",
+        "The father's"
+       ],
+       "a": 0,
+       "why": "Canis militis means the soldier's dog. Militis is the owner form of miles, and it comes after the thing owned.",
+       "topic": "Third declension",
+       "lesson": 15
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "topic": "Food, mottoes and derivatives",
+     "lesson": 27,
+     "passage": "Hodie Marcus ientaculum habet. Marcus panem et mel amat.\nIulia pomum et ovum portat. Servus aquam portat.\nCena magna est.\n(et = and)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Which meal does Marcus have?",
+       "opts": [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "No meal"
+       ],
+       "a": 0,
+       "why": "Ientaculum means breakfast. Prandium is lunch and cena is dinner.",
+       "topic": "Food, mottoes and derivatives",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "What does Marcus love?",
+       "opts": [
+        "Bread and honey",
+        "An apple and an egg",
+        "Water and bread",
+        "Honey and an egg"
+       ],
+       "a": 0,
+       "why": "Panem et mel amat means he loves bread and honey. Panis is bread and mel is honey.",
+       "topic": "Food, mottoes and derivatives",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "What does Iulia carry?",
+       "opts": [
+        "An apple and an egg",
+        "Bread and honey",
+        "Water",
+        "A book"
+       ],
+       "a": 0,
+       "why": "Pomum et ovum portat means she carries an apple and an egg. The slave carries the water.",
+       "topic": "Food, mottoes and derivatives",
+       "lesson": 27
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "topic": "Commands",
+     "lesson": 8,
+     "passage": "Pater in horto est.\nPater: Marcus, veni! Iulia, audi! Pueri, currite ad portam! Puellae, ambulate!\nMarcus laetus ad patrem currit. Iulia patrem audit.\n(ad = to. After Pater: the father speaks.)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "What does Pater tell Marcus to do?",
+       "opts": [
+        "Come",
+        "Listen",
+        "Run",
+        "Walk"
+       ],
+       "a": 0,
+       "why": "Veni is the command to one person, and it means come.",
+       "topic": "Commands",
+       "lesson": 8
+      },
+      {
+       "type": "choice",
+       "q": "What does Pater tell the boys to do?",
+       "opts": [
+        "Run to the door",
+        "Walk in the garden",
+        "Come to the villa",
+        "Listen to the girls"
+       ],
+       "a": 0,
+       "why": "Pueri, currite ad portam means boys, run to the door. Currite is the command to many people.",
+       "topic": "Commands",
+       "lesson": 9
+      },
+      {
+       "type": "choice",
+       "q": "What does Iulia do?",
+       "opts": [
+        "She listens to the father.",
+        "She runs to the father.",
+        "She walks in the garden.",
+        "She sleeps."
+       ],
+       "a": 0,
+       "why": "Iulia patrem audit means Iulia listens to the father. Patrem is the object form of pater.",
+       "topic": "Present tense verbs",
+       "lesson": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Writing",
+   "note": "Type the answer or tap the words in order. Latin has no accents to worry about, and word order is free.",
+   "items": [
+    {
+     "type": "order",
+     "q": "Put the words in order: *The boys run.*",
+     "words": [
+      "Pueri",
+      "currunt"
+     ],
+     "extra": [
+      "currit",
+      "puer"
+     ],
+     "alt": [
+      [
+       "currunt",
+       "Pueri"
+      ]
+     ],
+     "why": "Pueri is many doers, and currunt is the they-form of curro. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Present tense verbs",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Nos aquam ___.* (We carry the water.)",
+     "a": [
+      "portamus"
+     ],
+     "why": "We uses the -mus ending, so porto becomes portamus.",
+     "topic": "Present tense verbs",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Servi dominum ___.* (The slaves fear the master.)",
+     "a": [
+      "timent"
+     ],
+     "why": "Many doers use the -nt ending. Timeo is second family, so it is timent.",
+     "topic": "Present tense verbs",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Pueri librum ___.* (The boys read the book.)",
+     "a": [
+      "legunt"
+     ],
+     "why": "Lego is third family, and its they-form ends in -unt: legunt.",
+     "topic": "Present tense verbs",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Nos in villa ___.* (We sleep in the villa.)",
+     "a": [
+      "dormimus"
+     ],
+     "why": "Dormio is fourth family. For we, the ending is -imus: dormimus.",
+     "topic": "Present tense verbs",
+     "lesson": 6
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Vos laeti ___.* (You all are happy.)",
+     "a": [
+      "estis"
+     ],
+     "why": "Estis is the you-all form of sum. Es is for one person.",
+     "topic": "Sum and eram",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Write in Latin, one word: *Listen!* (said to one person)",
+     "a": [
+      "audi"
+     ],
+     "why": "A command to one person is the bare verb. Audi is for one person, and audite is for many.",
+     "topic": "Commands",
+     "lesson": 8
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *Marcus was happy.*",
+     "words": [
+      "Marcus",
+      "laetus",
+      "erat"
+     ],
+     "extra": [
+      "est",
+      "laeta"
+     ],
+     "alt": [
+      [
+       "Marcus",
+       "erat",
+       "laetus"
+      ],
+      [
+       "laetus",
+       "Marcus",
+       "erat"
+      ],
+      [
+       "laetus",
+       "erat",
+       "Marcus"
+      ],
+      [
+       "erat",
+       "Marcus",
+       "laetus"
+      ],
+      [
+       "erat",
+       "laetus",
+       "Marcus"
+      ]
+     ],
+     "why": "Marcus is masculine, so the adjective is laetus. Erat means was. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Sum and eram",
+     "lesson": 26
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *Yesterday the girl walked.*",
+     "words": [
+      "Heri",
+      "puella",
+      "ambulavit"
+     ],
+     "extra": [
+      "ambulat",
+      "puellam"
+     ],
+     "alt": [
+      [
+       "Heri",
+       "ambulavit",
+       "puella"
+      ],
+      [
+       "puella",
+       "Heri",
+       "ambulavit"
+      ],
+      [
+       "puella",
+       "ambulavit",
+       "Heri"
+      ],
+      [
+       "ambulavit",
+       "Heri",
+       "puella"
+      ],
+      [
+       "ambulavit",
+       "puella",
+       "Heri"
+      ]
+     ],
+     "why": "Heri means yesterday, and ambulavit is the past (perfect) form of ambulat. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Time words and perfect",
+     "lesson": 25
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Equi ___ currunt.* (The slaves' horses run.)",
+     "a": [
+      "servorum"
+     ],
+     "why": "Of the slaves is servorum. Slave-type words use -orum for many owners.",
+     "topic": "Genitive",
+     "lesson": 12
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *I give a gift to the girl.*",
+     "words": [
+      "Puellae",
+      "donum",
+      "do"
+     ],
+     "extra": [
+      "puella",
+      "das"
+     ],
+     "alt": [
+      [
+       "Puellae",
+       "do",
+       "donum"
+      ],
+      [
+       "donum",
+       "Puellae",
+       "do"
+      ],
+      [
+       "donum",
+       "do",
+       "Puellae"
+      ],
+      [
+       "do",
+       "Puellae",
+       "donum"
+      ],
+      [
+       "do",
+       "donum",
+       "Puellae"
+      ]
+     ],
+     "why": "Puellae means to the girl, donum is the gift, and do means I give. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Dative",
+     "lesson": 13
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Marcus cum ___ ambulat.* (Marcus walks with the friend.)",
+     "a": [
+      "amico"
+     ],
+     "why": "After cum, slave-type words change -us to -o: amicus becomes amico.",
+     "topic": "Ablative phrases",
+     "lesson": 14
+    },
+    {
+     "type": "type",
+     "q": "Write the missing word: *Villa ___ magna est.* (The mother's villa is big.)",
+     "a": [
+      "matris"
+     ],
+     "why": "The owner form (genitive) of mater is matris.",
+     "topic": "Third declension",
+     "lesson": 16
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *The father loves the dog.*",
+     "words": [
+      "Pater",
+      "canem",
+      "amat"
+     ],
+     "extra": [
+      "canis",
+      "patrem"
+     ],
+     "alt": [
+      [
+       "Pater",
+       "amat",
+       "canem"
+      ],
+      [
+       "canem",
+       "Pater",
+       "amat"
+      ],
+      [
+       "canem",
+       "amat",
+       "Pater"
+      ],
+      [
+       "amat",
+       "Pater",
+       "canem"
+      ],
+      [
+       "amat",
+       "canem",
+       "Pater"
+      ]
+     ],
+     "why": "Pater is the doer and canem (-em) is the object, so the father loves the dog. Latin word order is free, so the endings tell you who does what.",
+     "topic": "Third declension",
+     "lesson": 17
+    },
+    {
+     "type": "type",
+     "q": "Write **90** as a Roman numeral.",
+     "a": [
+      "XC"
+     ],
+     "why": "XC is ninety, which is one hundred (C) take away ten (X).",
+     "topic": "Numbers and numerals",
+     "lesson": 23
+    },
+    {
+     "type": "type",
+     "q": "Write in Latin, one word: *they walked*",
+     "a": [
+      "ambulaverunt"
+     ],
+     "why": "For they in the past, take ambul- and add -averunt: ambulaverunt.",
+     "topic": "Time words and perfect",
+     "lesson": 24
+    }
+   ]
+  }
+ ]
+}

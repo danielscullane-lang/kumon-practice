@@ -1763,6 +1763,202 @@
     "mins": 35,
     "pass": 50
    }
+  },
+  {
+   "id": "latin-a2",
+   "lang": "latin",
+   "level": "A2",
+   "title": "Latin A2: Gradus Secundi",
+   "blurb": "More verbs, endings, numbers and short stories in Classical Latin, at A2-equivalent level. 30 short lessons, then the test.",
+   "lessons": [
+    {
+     "id": "latin-a2-01",
+     "title": "Salve again! A1 revision I",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "latin-a2-02",
+     "title": "Endings again! A1 revision II",
+     "icon": "🔤",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "latin-a2-03",
+     "title": "First conjugation: six forms",
+     "icon": "🅰️",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "latin-a2-04",
+     "title": "Second conjugation: video",
+     "icon": "👀",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "latin-a2-05",
+     "title": "Third conjugation: curro",
+     "icon": "🏃",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "latin-a2-06",
+     "title": "Fourth conjugation: audio",
+     "icon": "👂",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "latin-a2-07",
+     "title": "Sum: six forms",
+     "icon": "🙋",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "latin-a2-08",
+     "title": "Commands to one person",
+     "icon": "📣",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "latin-a2-09",
+     "title": "Commands to many people",
+     "icon": "📢",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "latin-a2-10",
+     "title": "Revision 1: verbs and commands",
+     "icon": "🏅",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "latin-a2-11",
+     "title": "Whose is it? The genitive singular",
+     "icon": "🏡",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "latin-a2-12",
+     "title": "Whose are they? The genitive plural",
+     "icon": "👭",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "latin-a2-13",
+     "title": "Giving: to or for someone",
+     "icon": "🎁",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "latin-a2-14",
+     "title": "In, with, out of, off: little phrases",
+     "icon": "🚪",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "latin-a2-15",
+     "title": "Kings and soldiers: a new kind of noun",
+     "icon": "👑",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "latin-a2-16",
+     "title": "Father, mother, dog and night",
+     "icon": "🌙",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "latin-a2-17",
+     "title": "Seeing the king: objects in the third declension",
+     "icon": "🐕",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "latin-a2-18",
+     "title": "Describing words with three forms",
+     "icon": "🏛️",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "latin-a2-19",
+     "title": "Many! Describing words in the plural",
+     "icon": "🔢",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "latin-a2-20",
+     "title": "Revision 2: owners, receivers, kings and more",
+     "icon": "🏆",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "latin-a2-21",
+     "title": "Time words: today, yesterday, always",
+     "icon": "⏰",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "latin-a2-22",
+     "title": "Numbers eleven to twenty",
+     "icon": "🔢",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "latin-a2-23",
+     "title": "Roman numerals to one hundred",
+     "icon": "💯",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "latin-a2-24",
+     "title": "The past: I loved, you loved",
+     "icon": "⏪",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "latin-a2-25",
+     "title": "Yesterday I walked",
+     "icon": "📅",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "latin-a2-26",
+     "title": "Was and were: eram, erat",
+     "icon": "📜",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "latin-a2-27",
+     "title": "Roman food and meals",
+     "icon": "🍞",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "latin-a2-28",
+     "title": "Latin mottoes",
+     "icon": "🏅",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "latin-a2-29",
+     "title": "Latin words hiding in English",
+     "icon": "🔍",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "latin-a2-30",
+     "title": "A story and a message",
+     "icon": "📖",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Latin A2 Test",
+    "questions": 44,
+    "marks": 44,
+    "mins": 40,
+    "pass": 50
+   }
   }
  ]
 }

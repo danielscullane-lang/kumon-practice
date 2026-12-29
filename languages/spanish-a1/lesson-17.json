@@ -13,7 +13,7 @@
   {"type":"choice","q":"Complete: *Me ___ los perros.*","opts":["gustan","gusta","gustas","gusto"],"a":0,"why":"Los perros is plural, so me gustan."},
   {"type":"type","q":"Complete: *Me ___ bailar.* (like)","a":["gusta"],"why":"With a verb (bailar) use the singular: me gusta."},
   {"type":"type","q":"Write in Spanish: *I do not like milk.*","a":["no me gusta la leche"],"why":"No me gusta la leche. No goes before me, and leche takes la."},
-  {"type":"order","q":"Build the sentence: *I love horses.*","words":["Me","encantan","los","caballos"],"extra":["encanta"],"why":"Caballos is plural, so me encantan."},
+  {"type":"order","q":"Build the sentence: *I love horses.*","words":["Me","encantan","los","caballos"],"extra":["encanta"],"alt":[["Los","caballos","me","encantan"]],"why":"Caballos is plural, so me encantan."},
   {"type":"sort","q":"Does it go with me gusta or me gustan?","groups":["Me gusta","Me gustan"],"items":[["el chocolate",0],["los gatos",1],["la música",0],["las manzanas",1],["bailar",0],["los perros",1]],"why":"One thing or a verb uses gusta. More than one thing uses gustan."},
   {"type":"read","passage":"**Ana:** ¿Te gusta el chocolate?\n**Luis:** Sí, me encanta. ¿Te gustan los gatos?\n**Ana:** No, no me gustan los gatos. Me gustan los perros.","items":[
     {"type":"choice","q":"What does Luis think of chocolate?","opts":["He loves it","He does not like it","He has never tried it","He likes it a little"],"a":0,"why":"Luis says: Sí, me encanta."},

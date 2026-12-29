@@ -1,0 +1,701 @@
+{
+ "title": "Spanish A1 Test",
+ "version": 1,
+ "mins": 35,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Choose, match or sort. Look carefully at the accents.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "It is nine o'clock in the morning. What do you say to your teacher?",
+     "opts": [
+      "Buenos días",
+      "Buenas noches",
+      "Adiós",
+      "Buenas tardes"
+     ],
+     "a": 0,
+     "why": "Buenos días means good morning. Buenas tardes is for the afternoon and buenas noches is for the night.",
+     "topic": "Greetings and names",
+     "lesson": 1
+    },
+    {
+     "type": "match",
+     "q": "Match each number word to its digits.",
+     "pairs": [
+      [
+       "siete",
+       "7"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "veinte",
+       "20"
+      ]
+     ],
+     "why": "siete is 7, doce is 12, dieciséis is 16 (dieci plus seis, with an accent) and veinte is 20.",
+     "topic": "Numbers",
+     "lesson": 3
+    },
+    {
+     "type": "choice",
+     "q": "Which question is written correctly?",
+     "opts": [
+      "¿Cómo estás?",
+      "Cómo estás?",
+      "¡Cómo estás?",
+      "¿Cómo estás!"
+     ],
+     "a": 0,
+     "why": "A Spanish question starts with an upside-down ¿ and ends with ?, so ¿Cómo estás? is correct.",
+     "topic": "Greetings and names",
+     "lesson": 4
+    },
+    {
+     "type": "choice",
+     "q": "Choose the right word: ___ casas (some houses).",
+     "opts": [
+      "unas",
+      "unos",
+      "una",
+      "un"
+     ],
+     "a": 0,
+     "why": "Casas is feminine and plural, so some is unas.",
+     "topic": "Articles and plurals",
+     "lesson": 6
+    },
+    {
+     "type": "sort",
+     "q": "Is each word masculine (el) or feminine (la)?",
+     "groups": [
+      "el (masculine)",
+      "la (feminine)"
+     ],
+     "items": [
+      [
+       "libro",
+       0
+      ],
+      [
+       "casa",
+       1
+      ],
+      [
+       "amigo",
+       0
+      ],
+      [
+       "silla",
+       1
+      ],
+      [
+       "mano",
+       1
+      ],
+      [
+       "día",
+       0
+      ]
+     ],
+     "why": "Most words in -o are masculine and most in -a are feminine, but la mano is feminine and el día is masculine.",
+     "topic": "Articles and plurals",
+     "lesson": 5
+    },
+    {
+     "type": "choice",
+     "q": "What does 'Somos de España' mean?",
+     "opts": [
+      "We are from Spain",
+      "They are from Spain",
+      "I am from Spain",
+      "You are from Spain"
+     ],
+     "a": 0,
+     "why": "Somos is the we form of ser, so Somos de España means We are from Spain.",
+     "topic": "Ser and tener",
+     "lesson": 8
+    },
+    {
+     "type": "choice",
+     "q": "How do you write 'the red house'?",
+     "opts": [
+      "la casa roja",
+      "la casa rojo",
+      "el casa roja",
+      "la casa rojas"
+     ],
+     "a": 0,
+     "why": "Casa is feminine, so la and roja (with -a). The colour goes after the noun.",
+     "topic": "Colours family and animals",
+     "lesson": 11
+    },
+    {
+     "type": "choice",
+     "q": "You want to say 'I like horses'. Which is correct?",
+     "opts": [
+      "Me gustan los caballos",
+      "Me gusta los caballos",
+      "Me gustan el caballo",
+      "Me gusto los caballos"
+     ],
+     "a": 0,
+     "why": "Caballos is plural, so use me gustan with los caballos.",
+     "topic": "Verbs and likes",
+     "lesson": 17
+    },
+    {
+     "type": "sort",
+     "q": "Is each word a day or a month?",
+     "groups": [
+      "Day",
+      "Month"
+     ],
+     "items": [
+      [
+       "lunes",
+       0
+      ],
+      [
+       "mayo",
+       1
+      ],
+      [
+       "sábado",
+       0
+      ],
+      [
+       "agosto",
+       1
+      ],
+      [
+       "domingo",
+       0
+      ],
+      [
+       "marzo",
+       1
+      ]
+     ],
+     "why": "Lunes, sábado and domingo are days of the week. Mayo, agosto and marzo are months.",
+     "topic": "Days months and time",
+     "lesson": 18
+    },
+    {
+     "type": "match",
+     "q": "Match the body part to its English meaning.",
+     "pairs": [
+      [
+       "los ojos",
+       "eyes"
+      ],
+      [
+       "la boca",
+       "mouth"
+      ],
+      [
+       "la nariz",
+       "nose"
+      ],
+      [
+       "la cabeza",
+       "head"
+      ],
+      [
+       "el pelo",
+       "hair"
+      ]
+     ],
+     "why": "los ojos is eyes, la boca is mouth, la nariz is nose, la cabeza is head and el pelo is hair.",
+     "topic": "Body and people",
+     "lesson": 25
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Reading texts",
+   "note": "Read each short text, then answer the questions.",
+   "items": [
+    {
+     "type": "read",
+     "passage": "¡Hola! Me llamo Lucía. Tengo nueve años y soy de España. Mi hermano se llama Pablo. Tiene doce años. Tenemos un perro grande. Se llama Max.",
+     "items": [
+      {
+       "type": "choice",
+       "q": "How old is Lucía?",
+       "opts": [
+        "Nine",
+        "Twelve",
+        "Eight",
+        "Ten"
+       ],
+       "a": 0,
+       "why": "The text says Tengo nueve años, so she is nine.",
+       "topic": "Ser and tener",
+       "lesson": 9
+      },
+      {
+       "type": "choice",
+       "q": "Who is Pablo?",
+       "opts": [
+        "Lucía's brother",
+        "Lucía's father",
+        "Lucía's dog",
+        "Lucía's friend"
+       ],
+       "a": 0,
+       "why": "The text says Mi hermano se llama Pablo, so he is her brother.",
+       "topic": "Colours family and animals",
+       "lesson": 12
+      },
+      {
+       "type": "choice",
+       "q": "What is Max?",
+       "opts": [
+        "A big dog",
+        "A small dog",
+        "A big cat",
+        "A big horse"
+       ],
+       "a": 0,
+       "why": "The text says Tenemos un perro grande, so Max is a big dog.",
+       "topic": "Colours family and animals",
+       "lesson": 13
+      }
+     ],
+     "topic": "Colours family and animals",
+     "lesson": 12
+    },
+    {
+     "type": "read",
+     "passage": "Mi casa es grande. Está cerca del parque. En mi casa hay una cocina, un salón, un baño y tres dormitorios. Hay un jardín. En el jardín hay flores. La mesa está en la cocina.",
+     "items": [
+      {
+       "type": "choice",
+       "q": "How many bedrooms are there?",
+       "opts": [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+       ],
+       "a": 0,
+       "why": "The text says tres dormitorios, which means three bedrooms.",
+       "topic": "House town weather and clothes",
+       "lesson": 26
+      },
+      {
+       "type": "choice",
+       "q": "What is the house near?",
+       "opts": [
+        "The park",
+        "The school",
+        "The library",
+        "The shop"
+       ],
+       "a": 0,
+       "why": "Cerca del parque means near the park.",
+       "topic": "House town weather and clothes",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "Where is the table?",
+       "opts": [
+        "In the kitchen",
+        "In the living room",
+        "In the garden",
+        "In the bathroom"
+       ],
+       "a": 0,
+       "why": "La mesa está en la cocina means the table is in the kitchen.",
+       "topic": "House town weather and clothes",
+       "lesson": 26
+      }
+     ],
+     "topic": "House town weather and clothes",
+     "lesson": 26
+    },
+    {
+     "type": "read",
+     "passage": "Hoy es sábado. Hace sol y hace calor. Son las diez y media. Me encanta jugar al fútbol en el parque. Mi cumpleaños es el cinco de junio.",
+     "items": [
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "It is sunny and hot",
+        "It is cold and raining",
+        "It is snowing",
+        "It is windy and cold"
+       ],
+       "a": 0,
+       "why": "Hace sol means it is sunny and hace calor means it is hot.",
+       "topic": "House town weather and clothes",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What time is it?",
+       "opts": [
+        "10:30",
+        "10:15",
+        "9:30",
+        "10:45"
+       ],
+       "a": 0,
+       "why": "Son las diez y media means half past ten, which is 10:30.",
+       "topic": "Days months and time",
+       "lesson": 21
+      },
+      {
+       "type": "choice",
+       "q": "What does the writer love doing?",
+       "opts": [
+        "Playing football",
+        "Swimming",
+        "Drawing",
+        "Reading"
+       ],
+       "a": 0,
+       "why": "Me encanta jugar al fútbol means I love playing football.",
+       "topic": "Hobbies",
+       "lesson": 29
+      },
+      {
+       "type": "choice",
+       "q": "When is the birthday?",
+       "opts": [
+        "5 June",
+        "5 May",
+        "15 June",
+        "6 June"
+       ],
+       "a": 0,
+       "why": "El cinco de junio means the fifth of June.",
+       "topic": "Days months and time",
+       "lesson": 18
+      }
+     ],
+     "topic": "Hobbies",
+     "lesson": 29
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Writing words",
+   "note": "Type your answer in Spanish. Check your accents and ñ.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Fill the gap: ¿Cómo te ___? (What is your name?)",
+     "a": [
+      "llamas"
+     ],
+     "why": "The question is ¿Cómo te llamas? and llamas is the tú form of llamarse.",
+     "topic": "Greetings and names",
+     "lesson": 2
+    },
+    {
+     "type": "type",
+     "q": "Write the number 17 in Spanish.",
+     "a": [
+      "diecisiete"
+     ],
+     "why": "17 is dieci plus siete, written as one word: diecisiete.",
+     "topic": "Numbers",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with el or la: ___ mano (the hand)",
+     "a": [
+      "la"
+     ],
+     "why": "Mano ends in -o but it is feminine, so it is la mano.",
+     "topic": "Articles and plurals",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Write the plural of la ciudad: las ___",
+     "a": [
+      "ciudades"
+     ],
+     "why": "Ciudad ends in a consonant, so add -es: ciudades.",
+     "topic": "Articles and plurals",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of ser: Nosotros ___ de Irlanda.",
+     "a": [
+      "somos"
+     ],
+     "why": "Somos is the we form of ser.",
+     "topic": "Ser and tener",
+     "lesson": 8
+    },
+    {
+     "type": "type",
+     "q": "Write in Spanish: I am ten years old.",
+     "a": [
+      "tengo diez años",
+      "yo tengo diez años"
+     ],
+     "why": "Spanish uses tener for age: Tengo diez años (remember the ñ).",
+     "topic": "Ser and tener",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of hablar: Mis padres ___ español.",
+     "a": [
+      "hablan"
+     ],
+     "why": "Mis padres is they, and -ar verbs end in -an for they: hablan.",
+     "topic": "Verbs and likes",
+     "lesson": 15
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of comer: Nosotros ___ pan.",
+     "a": [
+      "comemos"
+     ],
+     "why": "For we, -er verbs end in -emos: comemos.",
+     "topic": "Verbs and likes",
+     "lesson": 16
+    },
+    {
+     "type": "type",
+     "q": "Write in Spanish: I love dancing.",
+     "a": [
+      "me encanta bailar"
+     ],
+     "why": "Me encanta is followed by the infinitive: Me encanta bailar.",
+     "topic": "Verbs and likes",
+     "lesson": 17
+    },
+    {
+     "type": "type",
+     "q": "Write 52 in Spanish words.",
+     "a": [
+      "cincuenta y dos"
+     ],
+     "why": "After 30 write the tens, y and the unit as three words: cincuenta y dos.",
+     "topic": "Numbers",
+     "lesson": 19
+    },
+    {
+     "type": "type",
+     "q": "Write the Spanish for 'why?' (two words).",
+     "a": [
+      "por qué"
+     ],
+     "why": "Why is ¿Por qué? in two words, with an accent on qué.",
+     "topic": "Food and questions",
+     "lesson": 23
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: Hoy ___ cansada. (I am tired, said by a girl)",
+     "a": [
+      "estoy"
+     ],
+     "why": "Use estar for how you feel: estoy cansada.",
+     "topic": "Ser and tener",
+     "lesson": 24
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: Tengo el pelo ___ (long).",
+     "a": [
+      "largo"
+     ],
+     "why": "Pelo is masculine, so the word for long is largo.",
+     "topic": "Body and people",
+     "lesson": 25
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Building sentences",
+   "note": "Tap the words in the right order.",
+   "items": [
+    {
+     "type": "order",
+     "q": "Put the words in order: It is half past three.",
+     "words": [
+      "Son",
+      "las",
+      "tres",
+      "y",
+      "media"
+     ],
+     "why": "For any hour except one, use Son las, then the number, then y media.",
+     "topic": "Days months and time",
+     "lesson": 21,
+     "extra": [
+      "la",
+      "cuarto"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: I like playing tennis.",
+     "words": [
+      "Me",
+      "gusta",
+      "jugar",
+      "al",
+      "tenis"
+     ],
+     "why": "After me gusta use the infinitive, and sports use jugar al (a + el = al).",
+     "topic": "Hobbies",
+     "lesson": 29,
+     "extra": [
+      "el"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: My brother is called Luis.",
+     "words": [
+      "Mi",
+      "hermano",
+      "se",
+      "llama",
+      "Luis"
+     ],
+     "why": "Se llama means is called, and mi stays the same before a singular noun.",
+     "topic": "Colours family and animals",
+     "lesson": 12,
+     "extra": [
+      "tu"
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: I want an apple, please.",
+     "words": [
+      "Quiero",
+      "una",
+      "manzana",
+      "por",
+      "favor"
+     ],
+     "why": "Manzana is feminine, so it is una manzana. Por favor can also come first.",
+     "topic": "Food and questions",
+     "lesson": 22,
+     "extra": [
+      "un"
+     ],
+     "alt": [
+      [
+       "Por",
+       "favor",
+       "quiero",
+       "una",
+       "manzana"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: There is a book on the table.",
+     "words": [
+      "Hay",
+      "un",
+      "libro",
+      "en",
+      "la",
+      "mesa"
+     ],
+     "why": "Hay means there is. Mesa is feminine, so it is la mesa. You can also start with En la mesa.",
+     "topic": "School",
+     "lesson": 14,
+     "extra": [
+      "el"
+     ],
+     "alt": [
+      [
+       "En",
+       "la",
+       "mesa",
+       "hay",
+       "un",
+       "libro"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: It is cold and I wear a coat.",
+     "words": [
+      "Hace",
+      "frío",
+      "y",
+      "llevo",
+      "un",
+      "abrigo"
+     ],
+     "why": "Hace frío means it is cold and llevo means I wear. You can also start with Llevo un abrigo.",
+     "topic": "House town weather and clothes",
+     "lesson": 28,
+     "extra": [
+      "calor"
+     ],
+     "alt": [
+      [
+       "Llevo",
+       "un",
+       "abrigo",
+       "y",
+       "hace",
+       "frío"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: The park is near the school.",
+     "words": [
+      "El",
+      "parque",
+      "está",
+      "cerca",
+      "del",
+      "colegio"
+     ],
+     "why": "Use está for where things are, and de + el becomes del. You can also start with Cerca del colegio.",
+     "topic": "House town weather and clothes",
+     "lesson": 27,
+     "extra": [
+      "de"
+     ],
+     "alt": [
+      [
+       "Cerca",
+       "del",
+       "colegio",
+       "está",
+       "el",
+       "parque"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

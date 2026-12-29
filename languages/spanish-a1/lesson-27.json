@@ -11,7 +11,7 @@
   {"type":"match","q":"Match the places.","pairs":[["el colegio","school"],["la tienda","shop"],["el parque","park"],["la biblioteca","library"],["el supermercado","supermarket"]]},
   {"type":"type","q":"Write in Spanish: *the park*","a":["el parque"],"why":"Parque ends in -e and is masculine: el parque."},
   {"type":"choice","q":"What does **al lado de** mean?","opts":["next to","far from","behind","in front of"],"a":0,"why":"Al lado de means next to."},
-  {"type":"order","q":"Build the sentence: *The park is near the school.*","words":["El","parque","está","cerca","del","colegio"],"extra":["al"],"why":"De + el becomes del: cerca del colegio."},
+  {"type":"order","q":"Build the sentence: *The park is near the school.*","words":["El","parque","está","cerca","del","colegio"],"extra":["al"],"alt":[["Cerca","del","colegio","está","el","parque"]],"why":"De + el becomes del: cerca del colegio."},
   {"type":"type","q":"Fill the gap: La tienda está ___ lado de la biblioteca. (next to, one word)","a":["al"],"why":"Al lado de means next to."},
   {"type":"type","q":"Fill the gap: El colegio está cerca ___ parque. (de + el)","a":["del"],"why":"De + el joins to make del."},
   {"type":"sort","q":"Where do you do it?","groups":["Buy things","Read or learn"],"items":[["la tienda",0],["el supermercado",0],["la biblioteca",1],["el colegio",1]],"why":"You buy things in a tienda or supermercado. You read or learn in a biblioteca or colegio."},

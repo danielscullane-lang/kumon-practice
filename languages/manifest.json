@@ -1175,6 +1175,202 @@
     "mins": 40,
     "pass": 50
    }
+  },
+  {
+   "id": "spanish-a1",
+   "lang": "spanish",
+   "level": "A1",
+   "title": "Spanish A1: Primeros Pasos",
+   "blurb": "Greetings, numbers, family, food, school, town and everyday sentences in Spanish. 30 short lessons, then the A1 test.",
+   "lessons": [
+    {
+     "id": "spanish-a1-01",
+     "title": "Hola! Hello and goodbye",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "spanish-a1-02",
+     "title": "Me llamo: saying who you are",
+     "icon": "🙋",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "spanish-a1-03",
+     "title": "Los números: 0 to 20",
+     "icon": "🔢",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "spanish-a1-04",
+     "title": "El alfabeto, ñ and accents",
+     "icon": "🔤",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "spanish-a1-05",
+     "title": "El, la, los, las: the",
+     "icon": "📘",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "spanish-a1-06",
+     "title": "Un, una: a and some",
+     "icon": "🎁",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "spanish-a1-07",
+     "title": "Plurals: more than one",
+     "icon": "📚",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "spanish-a1-08",
+     "title": "Ser: I am, you are",
+     "icon": "🌍",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "spanish-a1-09",
+     "title": "Tener: I have, and my age",
+     "icon": "🎂",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "spanish-a1-10",
+     "title": "Revision 1: lessons 1 to 9",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "spanish-a1-11",
+     "title": "Los colores: colours",
+     "icon": "🎨",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "spanish-a1-12",
+     "title": "La familia: family and my, your, his",
+     "icon": "👪",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "spanish-a1-13",
+     "title": "Los animales: animals",
+     "icon": "🐶",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "spanish-a1-14",
+     "title": "En el colegio: school things",
+     "icon": "🎒",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "spanish-a1-15",
+     "title": "Verbos en -ar: hablar, cantar, bailar",
+     "icon": "💃",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "spanish-a1-16",
+     "title": "Verbos en -er e -ir: comer, vivir",
+     "icon": "🍎",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "spanish-a1-17",
+     "title": "Me gusta: saying what you like",
+     "icon": "💛",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "spanish-a1-18",
+     "title": "Los días y los meses: days and months",
+     "icon": "📅",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "spanish-a1-19",
+     "title": "Números del 21 al 100: bigger numbers",
+     "icon": "💯",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "spanish-a1-20",
+     "title": "Revisión 2: lessons 11 to 19",
+     "icon": "⭐",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "spanish-a1-21",
+     "title": "¿Qué hora es? Telling the time",
+     "icon": "🕐",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "spanish-a1-22",
+     "title": "La comida: food and drink",
+     "icon": "🍎",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "spanish-a1-23",
+     "title": "¿Quién? ¿Qué? ¿Dónde? Asking questions",
+     "icon": "❓",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "spanish-a1-24",
+     "title": "Estar: how you feel and where things are",
+     "icon": "📍",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "spanish-a1-25",
+     "title": "El cuerpo: body and describing people",
+     "icon": "🧑",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "spanish-a1-26",
+     "title": "Mi casa: house and rooms",
+     "icon": "🏠",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "spanish-a1-27",
+     "title": "En la ciudad: town places and where they are",
+     "icon": "🏙️",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "spanish-a1-28",
+     "title": "El tiempo y la ropa: weather and clothes",
+     "icon": "🌦️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "spanish-a1-29",
+     "title": "Mis aficiones: hobbies",
+     "icon": "⚽",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "spanish-a1-30",
+     "title": "Sobre mí: revision and writing about me",
+     "icon": "🌟",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Spanish A1 Test",
+    "questions": 40,
+    "marks": 40,
+    "mins": 35,
+    "pass": 50
+   }
   }
  ]
 }

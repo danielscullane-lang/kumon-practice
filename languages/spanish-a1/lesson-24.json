@@ -14,12 +14,12 @@
   {"type":"choice","q":"Which sentence correctly says **I am from Ireland**?","opts":["Soy de Irlanda","Estoy de Irlanda","Tengo de Irlanda","Está de Irlanda"],"a":0,"why":"Where you are from uses ser: Soy de Irlanda."},
   {"type":"sort","q":"Which sentence needs ser, and which needs estar?","groups":["ser","estar"],"items":[["Soy Lía",0],["Estoy cansada",1],["Es mi madre",0],["Está en casa",1],["Soy de Cork",0],["Estoy contento",1]],"why":"Ser is for who someone is and where they come from. Estar is for feelings and where something is."},
   {"type":"order","q":"Build the sentence: *The book is on the table.*","words":["El","libro","está","en","la","mesa"],"extra":["es"],"why":"El libro está en la mesa. Location uses estar."},
-  {"type":"type","q":"Write in Spanish (a girl speaking): *I am tired.*","a":["estoy cansada"],"why":"A girl says cansada, ending in -a."},
+  {"type":"type","q":"Write in Spanish (a girl speaking): *I am tired.*","a":["estoy cansada","yo estoy cansada"],"why":"A girl says cansada, ending in -a."},
   {"type":"choice","q":"A boy says he is happy. Which is right?","opts":["Estoy contento","Estoy contenta","Estoy contentos","Estoy contentas"],"a":0,"why":"A boy uses contento, ending in -o."},
   {"type":"read","passage":"**Mía:** ¿Cómo estás, Leo?\n**Leo:** Estoy cansado. ¿Y tú?\n**Mía:** Estoy contenta. Mi gato está en casa.\n(¿Y tú? = And you?)","items":[
     {"type":"choice","q":"How is Leo?","opts":["Tired","Happy","Sad","Hungry"],"a":0,"why":"Leo says: Estoy cansado."},
     {"type":"choice","q":"Where is Mía's cat?","opts":["At home","On the table","At school","In the garden"],"a":0,"why":"Mi gato está en casa."}]},
-  {"type":"type","q":"Answer **¿Cómo estás?** Say you are very well, with a full sentence.","a":["estoy muy bien"],"why":"Estoy muy bien."},
+  {"type":"type","q":"Answer **¿Cómo estás?** Say you are very well, with a full sentence.","a":["estoy muy bien","yo estoy muy bien"],"why":"Estoy muy bien."},
   {"type":"type","q":"Fill the gap with tener: Yo ___ ocho años. (Lesson 9)","a":["tengo"],"why":"Yo tengo. Age uses tener, not estar."},
   {"type":"type","q":"Fill the gap: Mi madre ___ en casa.","a":["está"],"why":"Ella está, with an accent."},
   {"type":"write","q":"Write two sentences: how you feel today and where you are.","model":"Estoy contenta. Estoy en casa.","checks":["I used estoy","I used contenta, cansada or triste correctly","I used en casa or another place","I wrote the accent in está or estás if I used them"]}

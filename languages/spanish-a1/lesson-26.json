@@ -14,7 +14,7 @@
   {"type":"type","q":"Fill the gap: ___ un jardín. (There is)","a":["hay"],"why":"Hay means there is, with un or una."},
   {"type":"type","q":"Fill the gap: El sofá ___ en el salón.","a":["está"],"why":"El sofá is a particular thing, so está."},
   {"type":"sort","q":"Is it el or la?","groups":["el","la"],"items":[["cocina",1],["dormitorio",0],["baño",0],["casa",1],["salón",0],["mesa",1]],"why":"Dormitorio, baño and salón are masculine. Cocina, casa and mesa are feminine. (Lesson 5)"},
-  {"type":"order","q":"Build the sentence: *There is a table in the kitchen.*","words":["Hay","una","mesa","en","la","cocina"],"extra":["está"],"why":"Hay una mesa en la cocina."},
+  {"type":"order","q":"Build the sentence: *There is a table in the kitchen.*","words":["Hay","una","mesa","en","la","cocina"],"extra":["está"],"alt":[["En","la","cocina","hay","una","mesa"]],"why":"Hay una mesa en la cocina."},
   {"type":"read","passage":"**Mi casa**\nMi casa es blanca. En mi casa hay tres dormitorios y dos baños. Hay un jardín. El gato está en el salón.\n(tres = three)","items":[
     {"type":"choice","q":"How many bathrooms are there?","opts":["2","3","1","4"],"a":0,"why":"Hay dos baños."},
     {"type":"type","q":"Where is the cat? Write the room in Spanish with its article.","a":["el salón","en el salón"],"why":"El gato está en el salón."}]},

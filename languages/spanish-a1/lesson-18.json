@@ -14,7 +14,7 @@
   {"type":"type","q":"Write **Sunday** in Spanish. Remember the small letter.","a":["domingo"],"why":"Domingo, with a small d."},
   {"type":"type","q":"Write **March** in Spanish.","a":["marzo"],"why":"Marzo, with a small m."},
   {"type":"sort","q":"Is it a day or a month?","groups":["Day","Month"],"items":[["lunes",0],["mayo",1],["viernes",0],["abril",1],["domingo",0],["octubre",1]],"why":"Lunes, viernes and domingo are days. Mayo, abril and octubre are months."},
-  {"type":"order","q":"Build the sentence: *My birthday is on the tenth of May.*","words":["Mi","cumpleaños","es","el","diez","de","mayo"],"extra":["la"],"why":"Mi cumpleaños es el diez de mayo."},
+  {"type":"order","q":"Build the sentence: *My birthday is on the tenth of May.*","words":["Mi","cumpleaños","es","el","diez","de","mayo"],"extra":["la"],"alt":[["El","diez","de","mayo","es","mi","cumpleaños"]],"why":"Mi cumpleaños es el diez de mayo."},
   {"type":"choice","q":"Which month comes after **julio**?","opts":["agosto","junio","septiembre","mayo"],"a":0,"why":"Julio is July, so the next month is agosto (August)."},
   {"type":"read","passage":"Hola, me llamo Pablo. Mi cumpleaños es el doce de abril. Tengo ocho años. Hoy es miércoles. Mañana es jueves.\n(hoy = today, mañana = tomorrow)","items":[
     {"type":"choice","q":"In which month is Pablo's birthday?","opts":["April","May","March","June"],"a":0,"why":"El doce de abril. Abril is April."},

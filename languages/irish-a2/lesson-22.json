@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-22","title":"Le and do: liom, leis, dom, dó","icon":"🎁",
+ "goal":"use liom, leis, léi, leo and dom, dó, di, dóibh to say who likes things and who things are for",
+ "intro":"Hoo-hoo! Poppy here. You know liom and duit already. Today we meet all the family of le (with) and do (to, for).",
+ "teach":[
+  {"heading":"le: who likes it?","text":"**Is maith liom** means I like. Change **liom** and you change who likes it. Is maith leis bainne means he likes milk.","table":{"head":["Irish","English"],"rows":[["**liom**","with me"],["**leat**","with you"],["**leis**","with him"],["**léi**","with her"],["**linn**","with us"],["**leo**","with them"]]},"tip":"Léi has a fada. Without it the spelling is wrong. Is maith léi arán."},
+  {"heading":"do: who is it for?","text":"The word **do** also changes. You met **duit** in **Dia duit**. **Tabhair dom** means give me. **Tá bronntanas dom** means there is a present for me.","table":{"head":["Irish","English"],"rows":[["**dom**","to me, for me"],["**duit**","to you, for you"],["**dó**","to him, for him"],["**di**","to her, for her"],["**dúinn**","to us, for us"],["**dóibh**","to them, for them"]]},"tip":"Tá bronntanas di. A present for her. Tá cáca dó. A cake for him."}
+ ],
+ "words":[{"t":"liom","en":"with me"},{"t":"leis","en":"with him"},{"t":"léi","en":"with her"},{"t":"linn","en":"with us"},{"t":"leo","en":"with them"},{"t":"dom","en":"to me, for me"},{"t":"duit","en":"to you, for you"},{"t":"dó","en":"to him, for him"},{"t":"di","en":"to her, for her"},{"t":"dúinn","en":"to us, for us"},{"t":"dóibh","en":"to them, for them"},{"t":"bronntanas","en":"present"}],
+ "activities":[
+  {"type":"match","q":"Match each word with its meaning.","pairs":[["liom","with me"],["leis","with him"],["léi","with her"],["linn","with us"],["leo","with them"],["leat","with you"]]},
+  {"type":"match","q":"Match each word with its meaning.","pairs":[["dom","for me"],["duit","for you"],["dó","for him"],["di","for her"],["dúinn","for us"],["dóibh","for them"]]},
+  {"type":"choice","q":"What does **Is maith léi bainne** mean?","opts":["She likes milk","He likes milk","I like milk","They like milk"],"a":0,"why":"Léi means with her: she likes milk."},
+  {"type":"type","q":"Write in Irish: *He likes cheese.*","a":["is maith leis cáis"],"why":"Is maith leis cáis. Cáis has a fada."},
+  {"type":"type","q":"Write in Irish: *She likes bread.*","a":["is maith léi arán"],"why":"Is maith léi arán. Léi has a fada, and arán too."},
+  {"type":"choice","q":"Fill the gap: **Is maith ___ sceallóga.** (They like chips.)","opts":["leo","leis","léi","liom"],"a":0,"why":"Leo means with them."},
+  {"type":"order","q":"Build the sentence: *Give me the book.*","words":["Tabhair","dom","an","leabhar"],"extra":["duit"],"why":"Tabhair dom an leabhar. Dom means to me."},
+  {"type":"type","q":"Finish the sentence with one word: **Tá bronntanas ___.** (A present for him.)","a":["dó"],"why":"Dó means for him. It has a fada."},
+  {"type":"sort","q":"Is the sentence about a boy or a girl?","groups":["A boy (he)","A girl (she)"],"items":[["Is maith leis tae",0],["Is maith léi anraith",1],["Tá cáca dó",0],["Tá cáca di",1],["Is maith leis úll",0],["Is maith léi banana",1]],"why":"Leis and dó are for him. Léi and di are for her."},
+  {"type":"read","passage":"Is mise Eoin. Is maith liom sceallóga. Is maith le Mamaí tae. Is maith le Daidí cáis. Is maith linn arán. Tá cáca dúinn.","items":[
+    {"type":"choice","q":"Who likes tea?","opts":["Mamaí","Daidí","Eoin","Nobody"],"a":0,"why":"Is maith le Mamaí tae."},
+    {"type":"type","q":"What does Daidí like? Write the Irish word.","a":["cáis"],"why":"Is maith le Daidí cáis. Cáis means cheese."},
+    {"type":"choice","q":"Who is the cake for?","opts":["Us","Him","Her","Them"],"a":0,"why":"Dúinn means for us."}]},
+  {"type":"choice","q":"In **Dia duit**, what does **duit** mean?","opts":["to you","to me","to him","to them"],"a":0,"why":"Duit means to you. Dia duit is God to you."},
+  {"type":"type","q":"Write in Irish: *I have a cat.* (from lesson 21)","a":["tá cat agam"],"why":"Tá cat agam."},
+  {"type":"write","q":"Write three sentences. Say what you like, what a friend likes, and one thing that is for someone.","model":"Is maith liom bainne. Is maith léi arán. Tá bronntanas dó.","checks":["I used Is maith liom for me","I used leis or léi for a friend","I used dó, di or dom for something that is for someone","I checked my fadas"]}
+ ],
+ "recap":"liom, leis, léi, linn, leo for liking; dom, dó, di, dúinn, dóibh for who it is for"
+}

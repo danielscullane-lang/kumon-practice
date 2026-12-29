@@ -1,0 +1,30 @@
+{
+ "id":"irish-a2-28","title":"The town: places, transport and directions","icon":"🗺️",
+ "goal":"name places in town, ask where they are and follow simple directions",
+ "intro":"Hoo-hoo! Poppy here. I fly over the town every night. Today you will read directions and find your way around.",
+ "teach":[
+  {"heading":"Places in town","text":"Here are places you might find in a town. Remember **an** means 'the'.","table":{"head":["Irish","English"],"rows":[["**siopa**","shop"],["**banc**","bank"],["**leabharlann**","library"],["**ospidéal**","hospital"],["**bialann**","restaurant"],["**páirc**","park"],["**séipéal**","church"]]}},
+  {"heading":"Directions","text":"Ask **Cá bhfuil an banc?** (Where is the bank?) and read the answer. Use **sé** for a boy word like banc and **sí** for a girl word like leabharlann.","table":{"head":["Irish","English"],"rows":[["**Cas ar chlé.**","Turn left."],["**Cas ar dheis.**","Turn right."],["**Téigh díreach ar aghaidh.**","Go straight ahead."],["**Tá sé ar chlé.**","It is on the left."],["**Tá sí ar dheis.**","It is on the right."]]},"tip":"Learn ar chlé and ar dheis whole. Both change after ar."},
+  {"heading":"Getting there","text":"Ways to travel: **bus**, **carr** (car), **traein** (train), **rothar** (bicycle), **bád** (boat). Say **Tá mé ag dul go dtí an siopa** for 'I am going to the shop'.","table":{"head":["Irish","English"],"rows":[["**carr**","car"],["**traein**","train"],["**rothar**","bicycle"],["**bád**","boat"]]}}
+ ],
+ "words":[{"t":"banc","en":"bank"},{"t":"leabharlann","en":"library"},{"t":"ospidéal","en":"hospital"},{"t":"bialann","en":"restaurant"},{"t":"páirc","en":"park"},{"t":"cas ar chlé","en":"turn left"},{"t":"cas ar dheis","en":"turn right"},{"t":"díreach ar aghaidh","en":"straight ahead"},{"t":"cá bhfuil?","en":"where is?"},{"t":"carr","en":"car"},{"t":"traein","en":"train"},{"t":"rothar","en":"bicycle"}],
+ "activities":[
+  {"type":"match","q":"Match the place to the English.","pairs":[["siopa","shop"],["banc","bank"],["leabharlann","library"],["ospidéal","hospital"],["bialann","restaurant"],["páirc","park"]]},
+  {"type":"match","q":"Match the directions.","pairs":[["ar chlé","left"],["ar dheis","right"],["díreach ar aghaidh","straight ahead"]]},
+  {"type":"choice","q":"What does **Cas ar chlé** mean?","opts":["Turn left","Turn right","Go straight ahead","Stop here"],"a":0,"why":"Ar chlé is on the left."},
+  {"type":"type","q":"Write in Irish: *Turn right.*","a":["cas ar dheis"],"why":"Cas ar dheis. Dheis has the soft d after ar."},
+  {"type":"order","q":"Build the question: *Where is the bank?*","words":["Cá","bhfuil","an","banc"],"extra":["sé"],"why":"Cá bhfuil an banc?"},
+  {"type":"type","q":"Finish the sentence: **Tá an siopa ___.** (on the left)","a":["ar chlé"],"why":"Tá an siopa ar chlé."},
+  {"type":"sort","q":"Is it a way to travel or a place in town?","groups":["Transport","Place in town"],"items":[["bus",0],["traein",0],["rothar",0],["banc",1],["siopa",1],["bialann",1]],"why":"Bus, traein and rothar help you travel. Banc, siopa and bialann are places."},
+  {"type":"read","passage":"Cailín: Dia duit! Cá bhfuil an leabharlann?\nBuachaill: Téigh díreach ar aghaidh. Cas ar chlé.\nBuachaill: Tá an leabharlann ansin.\nCailín: Go raibh maith agat!","items":[
+    {"type":"choice","q":"What is the girl looking for?","opts":["The library","The bank","The shop","The park"],"a":0,"why":"Cá bhfuil an leabharlann? means Where is the library?"},
+    {"type":"choice","q":"Which way does she turn?","opts":["Left","Right","Back","She does not turn"],"a":0,"why":"Cas ar chlé means turn left."},
+    {"type":"type","q":"Which word in the passage means straight? Write it.","a":["díreach"],"why":"Díreach ar aghaidh means straight ahead."}]},
+  {"type":"choice","q":"What does **Tá mé ag dul go dtí an siopa** mean?","opts":["I am going to the shop","I am in the shop","I like the shop","The shop is here"],"a":0,"why":"Ag dul go dtí means going to."},
+  {"type":"type","q":"Write the Irish word for *bicycle*.","a":["rothar"],"why":"Rothar means bicycle."},
+  {"type":"type","q":"Finish the sentence: **Tá Mamaí sa ___.** (shop, from lesson 23)","a":["siopa"],"why":"Sa siopa stays the same, because it starts with s."},
+  {"type":"choice","q":"What does **Tá cóta dearg orm** mean? (from lesson 26)","opts":["I am wearing a red coat","I have a red coat","He is wearing a red coat","I like a red coat"],"a":0,"why":"Tá ... orm tells what is on me."},
+  {"type":"write","q":"Write three short sentences. Say where you are going, what is on your left or right, and one direction.","model":"Tá mé ag dul go dtí an siopa. Tá an banc ar chlé. Cas ar dheis.","checks":["I used Tá mé ag dul go dtí an ...","I used ar chlé or ar dheis","I used a place word from this lesson","I checked my fadas"]}
+ ],
+ "recap":"siopa, banc, leabharlann, bialann, páirc, Cas ar chlé, Cas ar dheis and Téigh díreach ar aghaidh"
+}

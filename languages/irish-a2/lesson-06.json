@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-06","title":"What I do: the present tense","icon":"🥛",
+ "goal":"say what you and others do every day with ólaim, ithim, léim, scríobhaim, dúnaim and tógaim",
+ "intro":"So far you can say what is happening right now. Today Poppy teaches you what you do every day. The verb changes its ending, so look closely.",
+ "teach":[
+  {"heading":"I do: the verb gets an ending","text":"In Irish the verb comes first and carries the ending. Short verbs add **-aim** (or **-im**) to say I do.","table":{"head":["Irish","English"],"rows":[["**ólaim**","I drink"],["**ithim**","I eat"],["**léim**","I read"],["**scríobhaim**","I write"],["**dúnaim**","I close"],["**tógaim**","I take, I lift"]]},"tip":"Ól, scríobh, dún and tóg are broad verbs, so they end in -aim. Ith and léigh are slender, so they end in -im."},
+  {"heading":"He does, she does","text":"For he or she, add **-ann** (or **-eann**) and then **sé** or **sí**. A slender verb like ith needs the e: itheann.","table":{"head":["Irish","English"],"rows":[["**ólann sé**","he drinks"],["**itheann sí**","she eats"],["**léann sé**","he reads"],["**scríobhann sí**","she writes"],["**dúnann sé**","he closes"],["**tógann sí**","she takes"]]},"tip":"Léigh is a special one: léim and léann."},
+  {"heading":"Sentences","text":"After the verb, add what you do it to.","table":{"head":["Irish","English"],"rows":[["**Ólaim bainne.**","I drink milk."],["**Ithim arán.**","I eat bread."],["**Itheann sí arán.**","She eats bread."],["**Dúnaim an doras.**","I close the door."],["**Tógann sé an leabhar.**","He takes the book."]]}}
+ ],
+ "words":[{"t":"ólaim","en":"I drink"},{"t":"ithim","en":"I eat"},{"t":"léim","en":"I read"},{"t":"scríobhaim","en":"I write"},{"t":"dúnaim","en":"I close"},{"t":"tógaim","en":"I take, I lift"},{"t":"ólann sé","en":"he drinks"},{"t":"itheann sí","en":"she eats"},{"t":"léann sé","en":"he reads"},{"t":"gach lá","en":"every day"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ithim arán** mean?","opts":["I eat bread","I drink bread","She eats bread","I read bread"],"a":0,"why":"Ithim means I eat."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["ólaim","I drink"],["ithim","I eat"],["léim","I read"],["scríobhaim","I write"],["dúnaim","I close"]]},
+  {"type":"type","q":"Write in Irish: *I drink milk.*","a":["ólaim bainne"],"why":"Ólaim bainne. The ending -aim means I."},
+  {"type":"type","q":"Write in Irish: *She eats.* (two words)","a":["itheann sí"],"why":"Itheann sí. Ith adds -eann."},
+  {"type":"type","q":"Fill the gap: **___ sé leabhar.** (He reads a book.)","a":["léann"],"why":"Léann sé. Léim is I read, léann sé is he reads."},
+  {"type":"order","q":"Build the sentence: *I close the door.*","words":["Dúnaim","an","doras"],"extra":["Dúnann"],"why":"Dúnaim an doras."},
+  {"type":"sort","q":"Does the verb end in -aim (broad) or -im (slender) for I?","groups":["-aim","-im"],"items":[["ólaim",0],["scríobhaim",0],["dúnaim",0],["ithim",1],["léim",1],["tógaim",0]],"why":"Ól, scríobh, dún and tóg use -aim. Ith and léigh use -im."},
+  {"type":"read","passage":"Is mise Seán. Ólaim bainne gach maidin. Ithim arán. Léann Mamaí leabhar. Ólann Daidí tae. (gach maidin = every morning)","items":[
+    {"type":"choice","q":"What does Seán drink?","opts":["Milk","Tea","Water","Juice"],"a":0,"why":"Ólaim bainne means I drink milk."},
+    {"type":"choice","q":"Who reads a book?","opts":["Mamaí","Daidí","Seán","The cat"],"a":0,"why":"Léann Mamaí leabhar."},
+    {"type":"type","q":"What does Daidí drink? Write the Irish word.","a":["tae"],"why":"Ólann Daidí tae."}]},
+  {"type":"choice","q":"Which means *He eats*?","opts":["Itheann sé","Ithim","Ólann sé","Léann sí"],"a":0,"why":"Itheann is eats and sé is he."},
+  {"type":"type","q":"Write in Irish: *She is reading.* (from lesson 1)","a":["tá sí ag léamh"],"why":"Tá sí ag léamh. That is the right-now way."},
+  {"type":"choice","q":"What does **gach lá** mean?","opts":["Every day","Every night","Every week","Today"],"a":0,"why":"Gach lá means every day."},
+  {"type":"write","q":"Write two sentences about what you eat and drink every day.","model":"Ithim arán gach lá. Ólaim bainne gach lá.","checks":["I used ithim or ólaim","I added what I eat or drink","I put the fadas in ólaim","I started each sentence with a capital letter"]}
+ ],
+ "recap":"ólaim, ithim, léim, scríobhaim, dúnaim, tógaim and ólann sé, itheann sí, léann sé"
+}

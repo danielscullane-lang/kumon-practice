@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-23","title":"Sa and as: in the and from","icon":"🏠",
+ "goal":"say where you are with sa and where you are from with Is as",
+ "intro":"Hoo-hoo! Poppy here. I live in a tree. In Irish, 'in the' is sa. Today you will say where things are and where people come from.",
+ "teach":[
+  {"heading":"sa means 'in the'","text":"Write **sa** before the place. After sa, most words go soft (séimhiú): **sa chistin**, **sa ghairdín**. Words that start with **t**, and **s** words like these, stay the same: **sa siopa**, **sa scoil**, **sa teach**.","table":{"head":["Irish","English"],"rows":[["**Tá mé sa teach.**","I am in the house."],["**Tá Mamaí sa chistin.**","Mam is in the kitchen."],["**Tá an madra sa ghairdín.**","The dog is in the garden."],["**Tá Daidí sa siopa.**","Dad is in the shop."],["**Tá Alannah sa scoil.**","Alannah is in the school."]]},"tip":"Cistin becomes chistin and gairdín becomes ghairdín. Teach these phrases whole."},
+  {"heading":"Is as ... mé","text":"To say where you come from, write **Is as** and the place, then who. Use **mé** for me, **é** for a boy and **í** for a girl. Ask a friend: **Cad as duit?**","table":{"head":["Irish","English"],"rows":[["**Is as Éirinn mé.**","I am from Ireland."],["**Is as Sasana í.**","She is from England."],["**Is as Albain é.**","He is from Scotland."],["**Is as Meiriceá é.**","He is from America."],["**Cad as duit?**","Where are you from?"]]},"tip":"Éirinn has a fada on the first E. Meiriceá has a fada at the end."}
+ ],
+ "words":[{"t":"sa","en":"in the"},{"t":"teach","en":"house"},{"t":"cistin","en":"kitchen"},{"t":"gairdín","en":"garden"},{"t":"siopa","en":"shop"},{"t":"scoil","en":"school"},{"t":"is as","en":"is from"},{"t":"Éire","en":"Ireland"},{"t":"Sasana","en":"England"},{"t":"Albain","en":"Scotland"},{"t":"Meiriceá","en":"America"},{"t":"cad as duit?","en":"where are you from?"}],
+ "activities":[
+  {"type":"match","q":"Match each place to its English.","pairs":[["teach","house"],["cistin","kitchen"],["gairdín","garden"],["siopa","shop"],["scoil","school"],["seomra","room"]]},
+  {"type":"choice","q":"Which is correct for *in the kitchen*?","opts":["sa chistin","sa cistin","sa bhistin","sa gcistin"],"a":0,"why":"Sa makes cistin go soft: sa chistin."},
+  {"type":"type","q":"Finish the sentence with one word: **Tá an madra sa ___.** (garden)","a":["ghairdín"],"why":"Sa ghairdín. Gairdín goes soft after sa, and it has a fada."},
+  {"type":"order","q":"Build the sentence: *Mam is in the kitchen.*","words":["Tá","Mamaí","sa","chistin"],"extra":["cistin"],"why":"Tá Mamaí sa chistin."},
+  {"type":"type","q":"Write in Irish: *I am from Ireland.*","a":["is as éirinn mé"],"why":"Is as Éirinn mé. Éirinn has a fada."},
+  {"type":"type","q":"Write in Irish: *She is from England.*","a":["is as sasana í"],"why":"Is as Sasana í. Í is for a girl and has a fada."},
+  {"type":"choice","q":"What does **Is as Albain é** mean?","opts":["He is from Scotland","She is from Scotland","I am from Scotland","He is from England"],"a":0,"why":"Albain is Scotland and é is he."},
+  {"type":"match","q":"Match each country to its English.","pairs":[["Éire","Ireland"],["Sasana","England"],["Albain","Scotland"],["Meiriceá","America"]]},
+  {"type":"sort","q":"Is the place inside the house or outside it?","groups":["Inside the house","Outside the house"],"items":[["cistin",0],["seomra suí",0],["gairdín",1],["siopa",1],["scoil",1],["seomra leapa",0]],"why":"A cistin and the rooms are inside. Gairdín, siopa and scoil are outside."},
+  {"type":"read","passage":"Is mise Ciara. Is as Éirinn mé. Tá mé sa scoil. Tá Seán sa ghairdín. Is as Sasana é Seán.","items":[
+    {"type":"choice","q":"Where is Ciara from?","opts":["Ireland","England","Scotland","America"],"a":0,"why":"Is as Éirinn mé means I am from Ireland."},
+    {"type":"choice","q":"Where is Seán now?","opts":["In the garden","In the school","In the kitchen","In the shop"],"a":0,"why":"Tá Seán sa ghairdín."},
+    {"type":"type","q":"Where is Seán from? Write the Irish word.","a":["sasana"],"why":"Is as Sasana é Seán."}]},
+  {"type":"choice","q":"What does **Cad is ainm duit?** mean? (from A1 lesson 2)","opts":["What is your name?","Where are you from?","How are you?","What is this?"],"a":0,"why":"Cad is ainm duit? means What is your name?"},
+  {"type":"type","q":"Write in Irish: *I am hungry.* (from lesson 21)","a":["tá ocras orm"],"why":"Tá ocras orm."},
+  {"type":"write","q":"Write three sentences. Say where you are from, where you are now, and where a friend is.","model":"Is as Éirinn mé. Tá mé sa teach. Tá Poppy sa ghairdín.","checks":["I used Is as with a place and mé","I used sa with a place","I made cistin and gairdín go soft after sa","I checked my fadas"]}
+ ],
+ "recap":"sa teach, sa chistin, sa ghairdín, sa siopa, and Is as Éirinn mé, Is as Sasana í, Is as Albain é"
+}

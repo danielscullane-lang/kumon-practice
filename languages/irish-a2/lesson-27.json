@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-27","title":"Shopping and menus","icon":"🛒",
+ "goal":"ask for things in a shop, ask the price and read a short menu",
+ "intro":"Hoo-hoo! Poppy here. Time to go shopping! Today you will ask for food, ask how much it costs and read a menu.",
+ "teach":[
+  {"heading":"In the shop","text":"To ask for something, write **Ba mhaith liom** and the thing. Ask the price with **Cá mhéad atá air?** The shopkeeper says **Seo duit** when giving you something. Answer with **Go raibh maith agat**.","table":{"head":["Irish","English"],"rows":[["**Ba mhaith liom bainne.**","I would like milk."],["**Cá mhéad atá air?**","How much is it?"],["**Tá sé trí euro.**","It is three euro."],["**Seo duit.**","Here you are."],["**Go raibh maith agat.**","Thank you."]]},"tip":"Learn Ba mhaith liom as one phrase. Mhaith is just a spelling to remember."},
+  {"heading":"A menu","text":"Read the prices on this menu. The numbers are: 2 is **dhá**, 3 is **trí**, 4 is **ceithre**, 5 is **cúig**, 6 is **sé**, 10 is **deich**.","table":{"head":["Menu","Price"],"rows":[["**anraith** (soup)","3 euro"],["**ceapaire** (sandwich)","5 euro"],["**sceallóga** (chips)","4 euro"],["**tae** (tea)","2 euro"],["**sú oráiste** (orange juice)","6 euro"]]},"tip":"Write the price like this: Tá sé cúig euro. The word euro does not change."}
+ ],
+ "words":[{"t":"ba mhaith liom","en":"I would like"},{"t":"cá mhéad atá air?","en":"how much is it?"},{"t":"seo duit","en":"here you are"},{"t":"euro","en":"euro"},{"t":"ceapaire","en":"sandwich"},{"t":"anraith","en":"soup"},{"t":"sceallóga","en":"chips"},{"t":"tae","en":"tea"},{"t":"bainne","en":"milk"},{"t":"sú oráiste","en":"orange juice"},{"t":"siopa","en":"shop"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ba mhaith liom tae** mean?","opts":["I would like tea","I like tea","I do not like tea","Do you like tea?"],"a":0,"why":"Ba mhaith liom means I would like."},
+  {"type":"match","q":"Match the menu item to its price.","pairs":[["anraith","3 euro"],["ceapaire","5 euro"],["sceallóga","4 euro"],["tae","2 euro"],["sú oráiste","6 euro"]]},
+  {"type":"type","q":"Write in Irish: *I would like soup.*","a":["ba mhaith liom anraith"],"why":"Ba mhaith liom anraith."},
+  {"type":"order","q":"Build the question: *How much is it?*","words":["Cá","mhéad","atá","air"],"extra":["uirthi"],"why":"Cá mhéad atá air? Air is for a masculine thing."},
+  {"type":"type","q":"A sandwich costs 5 euro. Write the number word: **Tá sé ___ euro.**","a":["cúig"],"why":"Cúig is 5, with a fada on the ú."},
+  {"type":"choice","q":"The shopkeeper says **Seo duit**. What does it mean?","opts":["Here you are","Thank you","Goodbye","How much is it?"],"a":0,"why":"Seo duit means here you are."},
+  {"type":"read","passage":"Siopadóir: Dia duit!\nCailín: Dia is Muire duit! Ba mhaith liom anraith agus tae.\nSiopadóir: Seo duit.\nCailín: Cá mhéad atá air?\nSiopadóir: Tá sé cúig euro.\nCailín: Seo duit. Go raibh maith agat. Slán!","items":[
+    {"type":"choice","q":"What does the girl want?","opts":["Soup and tea","A sandwich and milk","Chips and juice","Only tea"],"a":0,"why":"Ba mhaith liom anraith agus tae."},
+    {"type":"type","q":"What is the price? Write the number word.","a":["cúig"],"why":"Tá sé cúig euro."},
+    {"type":"choice","q":"Why does the girl say Go raibh maith agat?","opts":["To say thank you","To say hello","To ask the price","To say goodbye"],"a":0,"why":"Go raibh maith agat means thank you."}]},
+  {"type":"choice","q":"Tea is 2 euro and chips are 4 euro. How much for both?","opts":["sé euro","cúig euro","deich euro","ceithre euro"],"a":0,"why":"2 and 4 make 6, which is sé."},
+  {"type":"type","q":"Two teas cost 2 euro each. Write the total: **Tá siad ___ euro.**","a":["ceithre"],"why":"2 and 2 make 4, which is ceithre."},
+  {"type":"sort","q":"Is it food or a drink?","groups":["Food","Drink"],"items":[["anraith",0],["ceapaire",0],["tae",1],["bainne",1],["sú oráiste",1],["sceallóga",0]],"why":"Tae, bainne and sú oráiste are drinks. The others are food."},
+  {"type":"type","q":"Write in Irish: *He likes soup.* (from lesson 22)","a":["is maith leis anraith"],"why":"Is maith leis anraith."},
+  {"type":"type","q":"Write in Irish: *I am thirsty.* (from lesson 21)","a":["tá tart orm"],"why":"Tá tart orm."},
+  {"type":"write","q":"You are in a cafe. Write what you would like and ask the price.","model":"Ba mhaith liom ceapaire agus tae. Cá mhéad atá air?","checks":["I used Ba mhaith liom","I used a food or drink word","I asked Cá mhéad atá air?","I checked my fadas"]}
+ ],
+ "recap":"Ba mhaith liom, Cá mhéad atá air?, Seo duit, and reading a menu with prices"
+}

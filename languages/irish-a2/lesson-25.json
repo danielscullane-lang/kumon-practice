@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-25","title":"Adjectives: big cows and small kitchens","icon":"🐄",
+ "goal":"put adjectives after nouns and soften the adjective after a feminine noun",
+ "intro":"Hoo-hoo! Poppy here. In Irish the describing word comes after the noun. And here is a secret: after a girl word, the describing word goes soft!",
+ "teach":[
+  {"heading":"Boy words stay the same","text":"A describing word (adjective) comes after the noun. With masculine nouns it does not change: **cat mór**, **teach nua**, **madra gasta**, **leabhar deas**.","table":{"head":["Irish","English"],"rows":[["**cat mór**","a big cat"],["**teach nua**","a new house"],["**madra gasta**","a fast dog"],["**leabhar deas**","a nice book"],["**teach álainn**","a beautiful house"]]},"tip":"Mór has a fada. Álainn has a fada too."},
+  {"heading":"Girl words soften the adjective","text":"With feminine nouns the adjective goes soft (séimhiú): m becomes **mh**, b becomes **bh**, d becomes **dh**, g becomes **gh**. Words starting with a vowel or n do not change.","table":{"head":["Irish","English"],"rows":[["**bó mhór**","a big cow"],["**caora bheag**","a small sheep"],["**cistin bheag**","a small kitchen"],["**cathaoir bhuí**","a yellow chair"],["**fuinneog mhór**","a big window"],["**bó dheas**","a nice cow"],["**cistin álainn**","a beautiful kitchen"]]},"tip":"Bó, caora, cistin, cathaoir and fuinneog are feminine. Cat and teach are masculine."}
+ ],
+ "words":[{"t":"mór","en":"big"},{"t":"beag","en":"small"},{"t":"nua","en":"new"},{"t":"deas","en":"nice"},{"t":"álainn","en":"beautiful"},{"t":"gasta","en":"fast"},{"t":"bó mhór","en":"a big cow"},{"t":"caora bheag","en":"a small sheep"},{"t":"cistin bheag","en":"a small kitchen"},{"t":"cathaoir bhuí","en":"a yellow chair"}],
+ "activities":[
+  {"type":"match","q":"Match the describing word to its meaning.","pairs":[["mór","big"],["beag","small"],["nua","new"],["deas","nice"],["álainn","beautiful"],["gasta","fast"]]},
+  {"type":"choice","q":"Which is right for *a big cow*? (Bó is feminine.)","opts":["bó mhór","bó mór","mhór bó","bó bhór"],"a":0,"why":"Bó is feminine, so mór becomes mhór: bó mhór."},
+  {"type":"type","q":"Write in Irish: *a small kitchen*","a":["cistin bheag"],"why":"Cistin is feminine, so beag becomes bheag."},
+  {"type":"type","q":"Write in Irish: *a yellow chair*","a":["cathaoir bhuí"],"why":"Cathaoir is feminine, so buí becomes bhuí. Keep both fadas."},
+  {"type":"type","q":"Write in Irish: *a new house*","a":["teach nua"],"why":"Teach is masculine, so nua does not change."},
+  {"type":"order","q":"Build the sentence: *It is a big cow.*","words":["Is","bó","mhór","í"],"extra":["mór","é"],"why":"Is bó mhór í. Bó is feminine, so use í and mhór."},
+  {"type":"order","q":"Build the sentence: *It is a big cat.*","words":["Is","cat","mór","é"],"extra":["mhór","í"],"why":"Is cat mór é. Cat is masculine, so mór stays the same."},
+  {"type":"sort","q":"Is the noun masculine or feminine?","groups":["Masculine","Feminine"],"items":[["cat",0],["bó",1],["madra",0],["caora",1],["teach",0],["cistin",1]],"why":"Bó, caora and cistin are feminine. Cat, madra and teach are masculine."},
+  {"type":"read","passage":"Is mise Seán. Tá teach nua agam. Tá cistin bheag sa teach. Tá fuinneog mhór sa chistin. Tá cat gasta againn. Is cat deas é.","items":[
+    {"type":"choice","q":"What is new?","opts":["The house","The cat","The window","The kitchen"],"a":0,"why":"Teach nua is a new house."},
+    {"type":"choice","q":"What size is the kitchen?","opts":["Small","Big","New","Fast"],"a":0,"why":"Cistin bheag is a small kitchen."},
+    {"type":"type","q":"Which word in the passage means fast? Write it.","a":["gasta"],"why":"Cat gasta is a fast cat."}]},
+  {"type":"type","q":"Write in Irish: *She has a big cat.* (from lesson 21)","a":["tá cat mór aici"],"why":"Tá cat mór aici. Cat is masculine, so mór stays."},
+  {"type":"type","q":"Write in Irish: *a small cow*","a":["bó bheag"],"why":"Bó is feminine, so beag becomes bheag."},
+  {"type":"choice","q":"Fill the gap: **Tá cat dubh sa ___.** (in the garden, from lesson 23)","opts":["ghairdín","gairdín","hairdín","chairdín"],"a":0,"why":"Sa makes gairdín go soft: sa ghairdín."},
+  {"type":"write","q":"Write three short phrases with a noun and a describing word. Use one feminine noun.","model":"cat mór, teach nua, cistin bheag","checks":["I put the describing word after the noun","I made the adjective soft after a feminine noun","I kept masculine adjectives the same","I checked my fadas"]}
+ ],
+ "recap":"cat mór, teach nua, but bó mhór, caora bheag, cistin bheag, cathaoir bhuí with feminine nouns"
+}

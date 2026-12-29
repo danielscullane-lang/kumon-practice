@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-02","title":"Numbers 20 to 100","icon":"🔢",
+ "goal":"read and write the counting numbers from 20 to 100",
+ "intro":"Can you count to ten in Irish? Brilliant! Today Poppy takes you all the way to a hundred.",
+ "teach":[
+  {"heading":"The tens","text":"Here are the big counting numbers. Learn them one at a time. They are spelled very differently, so look closely.","table":{"head":["Irish","Number"],"rows":[["**fiche**","20"],["**tríocha**","30"],["**daichead**","40"],["**caoga**","50"],["**seasca**","60"],["**seachtó**","70"],["**ochtó**","80"],["**nócha**","90"],["**céad**","100"]]},"tip":"Tríocha, seachtó and nócha have fadas. Keep them."},
+  {"heading":"Numbers in between","text":"For 21, 22 and so on, say the ten and then add **a** and the counting number you know from A1. Before **haon** and **hocht**, the a adds an h.","table":{"head":["Irish","Number"],"rows":[["**fiche a haon**","21"],["**fiche a cúig**","25"],["**tríocha a trí**","33"],["**daichead a hocht**","48"],["**caoga a naoi**","59"]]},"tip":"A haon and a hocht have an h. A dó, a trí, a cúig and a naoi do not."}
+ ],
+ "words":[{"t":"fiche","en":"twenty"},{"t":"tríocha","en":"thirty"},{"t":"daichead","en":"forty"},{"t":"caoga","en":"fifty"},{"t":"seasca","en":"sixty"},{"t":"seachtó","en":"seventy"},{"t":"ochtó","en":"eighty"},{"t":"nócha","en":"ninety"},{"t":"céad","en":"one hundred"}],
+ "activities":[
+  {"type":"match","q":"Match the number to the Irish.","pairs":[["20","fiche"],["30","tríocha"],["40","daichead"],["50","caoga"],["60","seasca"]]},
+  {"type":"choice","q":"Which one is **80**?","opts":["ochtó","seachtó","seasca","nócha"],"a":0,"why":"Ochtó is 80. Seachtó is 70."},
+  {"type":"type","q":"Write in Irish: *70*","a":["seachtó"],"why":"Seachtó has a fada on the ó."},
+  {"type":"type","q":"Write in Irish: *100*","a":["céad"],"why":"Céad has a fada on the é."},
+  {"type":"type","q":"Write in Irish: *90*","a":["nócha"],"why":"Nócha has a fada on the ó."},
+  {"type":"order","q":"Build the number: *25*","words":["fiche","a","cúig"],"extra":["deich"],"why":"Fiche a cúig is 20 and 5."},
+  {"type":"order","q":"Build the number: *32*","words":["tríocha","a","dó"],"extra":["daichead"],"why":"Tríocha a dó is 30 and 2."},
+  {"type":"sort","q":"Is each number under 50, or 50 and over?","groups":["Under 50","50 or more"],"items":[["fiche",0],["tríocha",0],["daichead",0],["caoga",1],["seasca",1],["ochtó",1],["céad",1]],"why":"Fiche, tríocha and daichead are 20, 30 and 40. Caoga is 50 and the others are bigger."},
+  {"type":"read","passage":"Tá Poppy ag comhaireamh. Fiche, daichead, seasca, ochtó, céad. Tá sí ag comhaireamh go céad. (ag comhaireamh = counting, go = up to)","items":[
+    {"type":"choice","q":"What is Poppy doing?","opts":["Counting","Reading","Writing","Drinking"],"a":0,"why":"Tá sí ag comhaireamh means she is counting."},
+    {"type":"choice","q":"What is the last number?","opts":["céad","ochtó","nócha","caoga"],"a":0,"why":"Céad is 100."},
+    {"type":"type","q":"Write the number word from the passage that means 60.","a":["seasca"],"why":"Seasca is 60."}]},
+  {"type":"type","q":"Write the counting number *8* in Irish. (from A1)","a":["a hocht","hocht"],"why":"A hocht is the counting number 8."},
+  {"type":"choice","q":"Which means **fiche a haon**?","opts":["21","12","31","20"],"a":0,"why":"Fiche is 20 and a haon is 1, so 21."},
+  {"type":"type","q":"Finish the pattern: fiche, tríocha, ___, caoga","a":["daichead"],"why":"The pattern goes 20, 30, 40, 50."},
+  {"type":"write","q":"Write these numbers in Irish words: 20, 50 and 100.","model":"fiche, caoga, céad","checks":["I wrote fiche for 20","I wrote caoga for 50","I wrote céad with its fada","I checked every letter"]}
+ ],
+ "recap":"fiche, tríocha, daichead, caoga, seasca, seachtó, ochtó, nócha, céad and numbers like fiche a haon"
+}

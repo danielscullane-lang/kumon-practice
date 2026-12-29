@@ -1,0 +1,661 @@
+{
+ "title": "Irish A2 Test",
+ "version": 1,
+ "mins": 40,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which number is 60?",
+     "opts": [
+      "seasca",
+      "seachtó",
+      "caoga",
+      "ochtó"
+     ],
+     "a": 0,
+     "why": "Seasca is 60. Seachtó is 70, caoga is 50 and ochtó is 80.",
+     "topic": "Numbers and prices",
+     "lesson": 2
+    },
+    {
+     "type": "match",
+     "q": "Match the Irish to the English.",
+     "pairs": [
+      [
+       "Márta",
+       "March"
+      ],
+      [
+       "Lúnasa",
+       "August"
+      ],
+      [
+       "Samhain",
+       "November"
+      ],
+      [
+       "an geimhreadh",
+       "winter"
+      ],
+      [
+       "an samhradh",
+       "summer"
+      ]
+     ],
+     "why": "Márta is March, Lúnasa is August, Samhain is November, an geimhreadh is winter and an samhradh is summer.",
+     "topic": "Time and dates",
+     "lesson": 4
+    },
+    {
+     "type": "choice",
+     "q": "What time is it? Tá sé ceathrú chun a sé.",
+     "opts": [
+      "A quarter to six",
+      "A quarter past six",
+      "Half past six",
+      "A quarter past five"
+     ],
+     "a": 0,
+     "why": "Ceathrú chun means a quarter to, so it is a quarter to six.",
+     "topic": "Time and dates",
+     "lesson": 5
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means She eats bread?",
+     "opts": [
+      "Itheann sí arán.",
+      "Ithim arán.",
+      "Itheann sé arán.",
+      "Ní itheann sí arán."
+     ],
+     "a": 0,
+     "why": "Itheann sí means she eats. Ithim is I eat, sé is he and ní makes it negative.",
+     "topic": "Present tense",
+     "lesson": 6
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means I was not sick?",
+     "opts": [
+      "Ní raibh mé tinn.",
+      "Ní bheidh mé tinn.",
+      "Tá mé tinn.",
+      "An raibh tú tinn?"
+     ],
+     "a": 0,
+     "why": "Ní raibh means was not. Ní bheidh is will not be and tá is is.",
+     "topic": "Past tense",
+     "lesson": 13
+    },
+    {
+     "type": "sort",
+     "q": "Is each sentence about now, yesterday or tomorrow?",
+     "groups": [
+      "Now",
+      "Yesterday",
+      "Tomorrow"
+     ],
+     "items": [
+      [
+       "Ólaim bainne.",
+       0
+      ],
+      [
+       "Scríobhaim litir.",
+       0
+      ],
+      [
+       "Chonaic mé madra.",
+       1
+      ],
+      [
+       "Chuaigh mé ar scoil.",
+       1
+      ],
+      [
+       "Rachaidh mé abhaile.",
+       2
+      ],
+      [
+       "Feicfidh mé an dochtúir.",
+       2
+      ]
+     ],
+     "why": "Ólaim and scríobhaim are present. Chonaic mé and chuaigh mé are past. Rachaidh mé and feicfidh mé are future: the verb ends in -aidh or -fidh.",
+     "topic": "Future tense",
+     "lesson": 17
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means He is not a doctor?",
+     "opts": [
+      "Ní dochtúir é.",
+      "Ní dochtúir í.",
+      "Is dochtúir é.",
+      "An dochtúir é?"
+     ],
+     "a": 0,
+     "why": "Ní plus the job plus é means he is not. Í is she and Is makes it a yes.",
+     "topic": "Is and jobs",
+     "lesson": 18
+    },
+    {
+     "type": "match",
+     "q": "Match the job to its meaning.",
+     "pairs": [
+      [
+       "feirmeoir",
+       "farmer"
+      ],
+      [
+       "cócaire",
+       "cook"
+      ],
+      [
+       "tiománaí",
+       "driver"
+      ],
+      [
+       "siopadóir",
+       "shopkeeper"
+      ],
+      [
+       "banaltra",
+       "nurse"
+      ]
+     ],
+     "why": "Feirmeoir is farmer, cócaire is cook, tiománaí is driver, siopadóir is shopkeeper and banaltra is nurse.",
+     "topic": "Is and jobs",
+     "lesson": 18
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means He is from Scotland?",
+     "opts": [
+      "Is as Albain é.",
+      "Is as Sasana é.",
+      "Is as Albain í.",
+      "Is as Éirinn é."
+     ],
+     "a": 0,
+     "why": "Albain is Scotland. Sasana is England and Éirinn is Ireland. É means he.",
+     "topic": "Is and jobs",
+     "lesson": 23
+    },
+    {
+     "type": "choice",
+     "q": "Which means the books?",
+     "opts": [
+      "na leabhair",
+      "an leabhar",
+      "na leabhar",
+      "na cait"
+     ],
+     "a": 0,
+     "why": "Leabhar becomes leabhair in the plural, and na goes before it: na leabhair.",
+     "topic": "Plurals and adjectives",
+     "lesson": 24
+    },
+    {
+     "type": "choice",
+     "q": "Which is correct for a big cow?",
+     "opts": [
+      "bó mhór",
+      "bó mór",
+      "mór bó",
+      "bó bheag"
+     ],
+     "a": 0,
+     "why": "Bó is feminine, so the describing word goes soft: mór becomes mhór. The describing word comes after the noun.",
+     "topic": "Plurals and adjectives",
+     "lesson": 25
+    },
+    {
+     "type": "choice",
+     "q": "Tá gúna gorm uirthi. What is she wearing?",
+     "opts": [
+      "A blue dress",
+      "A blue coat",
+      "A green dress",
+      "A blue skirt"
+     ],
+     "a": 0,
+     "why": "Gúna is dress and gorm is blue. Uirthi means on her, so she is wearing it.",
+     "topic": "Clothes and shopping",
+     "lesson": 26
+    },
+    {
+     "type": "choice",
+     "q": "What does Cas ar dheis mean?",
+     "opts": [
+      "Turn right",
+      "Turn left",
+      "Go straight ahead",
+      "Where is the bank?"
+     ],
+     "a": 0,
+     "why": "Cas ar dheis means turn right. Cas ar chlé is turn left.",
+     "topic": "Town and directions",
+     "lesson": 28
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Reading messages and notices",
+   "note": "Read each text, then answer the questions.",
+   "items": [
+    {
+     "type": "read",
+     "passage": "A Áine,\nInné bhí mé tinn. Bhí tinneas cinn orm agus bhí slaghdán orm. Chuaigh mé chuig an dochtúir. Anois tá mé go maith. Beidh mé ar scoil amárach.\nLe grá,\nSeán\n(chuig = to, anois = now)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "What was wrong with Seán yesterday?",
+       "opts": [
+        "He had a headache and a cold",
+        "He had a toothache",
+        "He had a sore tummy",
+        "He was tired"
+       ],
+       "a": 0,
+       "why": "Tinneas cinn is a headache and slaghdán is a cold."
+      },
+      {
+       "type": "choice",
+       "q": "Who did Seán go to see?",
+       "opts": [
+        "The doctor",
+        "The nurse",
+        "The teacher",
+        "The farmer"
+       ],
+       "a": 0,
+       "why": "Chuaigh mé chuig an dochtúir means I went to the doctor."
+      },
+      {
+       "type": "choice",
+       "q": "When will Seán be at school?",
+       "opts": [
+        "Tomorrow",
+        "Yesterday",
+        "Tonight",
+        "Now"
+       ],
+       "a": 0,
+       "why": "Beidh mé ar scoil amárach means I will be at school tomorrow."
+      }
+     ],
+     "topic": "Health and feelings",
+     "lesson": 15
+    },
+    {
+     "type": "read",
+     "passage": "A Dhaidí,\nTá mé sa trá. Bhí sé fuar ar maidin, ach anois tá sé grianmhar agus te. Ithim ceapaire agus ólaim sú oráiste. Chonaic mé madra mór. Beidh mé sa bhaile amárach.\nLe grá,\nCiara\n(trá = beach, ach = but)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "What is the weather like now?",
+       "opts": [
+        "Sunny and hot",
+        "Cold",
+        "Raining",
+        "Windy"
+       ],
+       "a": 0,
+       "why": "Anois tá sé grianmhar agus te means now it is sunny and hot."
+      },
+      {
+       "type": "choice",
+       "q": "What does Ciara drink?",
+       "opts": [
+        "Orange juice",
+        "Milk",
+        "Tea",
+        "Water"
+       ],
+       "a": 0,
+       "why": "Ólaim sú oráiste means I drink orange juice."
+      },
+      {
+       "type": "choice",
+       "q": "What did Ciara see?",
+       "opts": [
+        "A big dog",
+        "A big cat",
+        "A small dog",
+        "A big horse"
+       ],
+       "a": 0,
+       "why": "Chonaic mé madra mór means I saw a big dog."
+      }
+     ],
+     "topic": "Messages and notices",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Bus go dtí an scoil\nBus 1: a hocht a chlog\nBus 2: ceathrú chun a naoi\nBus 3: leathuair tar éis a naoi\nBus 4: a deich a chlog\n(go dtí = to)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "What time is Bus 2?",
+       "opts": [
+        "A quarter to nine",
+        "A quarter past nine",
+        "Half past nine",
+        "A quarter to ten"
+       ],
+       "a": 0,
+       "why": "Ceathrú chun a naoi means a quarter to nine."
+      },
+      {
+       "type": "choice",
+       "q": "Which bus goes at half past nine?",
+       "opts": [
+        "Bus 3",
+        "Bus 1",
+        "Bus 2",
+        "Bus 4"
+       ],
+       "a": 0,
+       "why": "Leathuair tar éis a naoi means half past nine, and that is Bus 3."
+      },
+      {
+       "type": "choice",
+       "q": "Which bus goes at ten o'clock?",
+       "opts": [
+        "Bus 4",
+        "Bus 3",
+        "Bus 2",
+        "Bus 1"
+       ],
+       "a": 0,
+       "why": "A deich a chlog means ten o'clock, and that is Bus 4."
+      }
+     ],
+     "topic": "Time and dates",
+     "lesson": 5
+    },
+    {
+     "type": "read",
+     "passage": "Anraith: 3 euro\nCeapaire: 5 euro\nSceallóga: 4 euro\nTae: 2 euro\nBainne: 2 euro\nSú oráiste: 6 euro",
+     "items": [
+      {
+       "type": "choice",
+       "q": "How much is the sandwich?",
+       "opts": [
+        "5 euro",
+        "3 euro",
+        "4 euro",
+        "6 euro"
+       ],
+       "a": 0,
+       "why": "Ceapaire is a sandwich and it is 5 euro."
+      },
+      {
+       "type": "choice",
+       "q": "Ba mhaith liom anraith agus tae. How much is that altogether?",
+       "opts": [
+        "5 euro",
+        "3 euro",
+        "6 euro",
+        "7 euro"
+       ],
+       "a": 0,
+       "why": "Soup is 3 euro and tea is 2 euro, so 5 euro."
+      },
+      {
+       "type": "choice",
+       "q": "Ba mhaith liom ceapaire agus sceallóga. How much is that altogether?",
+       "opts": [
+        "9 euro",
+        "8 euro",
+        "10 euro",
+        "7 euro"
+       ],
+       "a": 0,
+       "why": "A sandwich is 5 euro and chips are 4 euro, so 9 euro."
+      }
+     ],
+     "topic": "Clothes and shopping",
+     "lesson": 27
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Writing",
+   "note": "Type your answer in Irish or tap the words in order. Check your fadas.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write 70 in Irish (one word).",
+     "a": [
+      "seachtó"
+     ],
+     "why": "Seachtó is 70. Do not forget the fada on the ó.",
+     "topic": "Numbers and prices",
+     "lesson": 2
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with a number in Irish: Tá an peann ___ euro. (3)",
+     "a": [
+      "trí"
+     ],
+     "why": "Trí is three: Tá an peann trí euro. The word euro never changes.",
+     "topic": "Numbers and prices",
+     "lesson": 3
+    },
+    {
+     "type": "type",
+     "q": "Which month comes between Aibreán and Meitheamh? Write it in Irish.",
+     "a": [
+      "Bealtaine"
+     ],
+     "why": "The months go Aibreán, Bealtaine, Meitheamh: April, May, June.",
+     "topic": "Time and dates",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: It is three o'clock.",
+     "a": [
+      "Tá sé a trí a chlog"
+     ],
+     "why": "Tá sé, then a and the number, then a chlog: Tá sé a trí a chlog.",
+     "topic": "Time and dates",
+     "lesson": 5
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: She eats bread.",
+     "a": [
+      "Itheann sí arán"
+     ],
+     "why": "For she, the verb ends in -eann and sí follows it: itheann sí.",
+     "topic": "Present tense",
+     "lesson": 6
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I open the door.",
+     "a": [
+      "Osclaím an doras"
+     ],
+     "why": "Oscail is a longer verb, so I open is osclaím with a fada on the í.",
+     "topic": "Present tense",
+     "lesson": 7
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: He does not drink tea.",
+     "words": [
+      "Ní",
+      "ólann",
+      "sé",
+      "tae"
+     ],
+     "extra": [
+      "ólaim",
+      "An"
+     ],
+     "why": "Ní comes first, then the verb ólann, then sé, then the drink.",
+     "topic": "Present tense",
+     "lesson": 8
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I play hurling.",
+     "a": [
+      "Imrím iománaíocht",
+      "Imrím iomáint"
+     ],
+     "why": "Imrím means I play, and iománaíocht is hurling.",
+     "topic": "Present tense",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish (past tense): I drank milk.",
+     "a": [
+      "D'ól mé bainne"
+     ],
+     "why": "Ól starts with a vowel, so the past tense has d' in front: d'ól mé.",
+     "topic": "Past tense",
+     "lesson": 11
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: I did not eat cheese.",
+     "words": [
+      "Níor",
+      "ith",
+      "mé",
+      "cáis"
+     ],
+     "extra": [
+      "Ní",
+      "d'ith"
+     ],
+     "why": "Níor goes before the verb in the past tense, and there is no d': níor ith mé.",
+     "topic": "Past tense",
+     "lesson": 12
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I was not tired.",
+     "a": [
+      "Ní raibh mé tuirseach",
+      "Ní raibh tuirse orm"
+     ],
+     "why": "Ní raibh means was not: ní raibh mé tuirseach.",
+     "topic": "Past tense",
+     "lesson": 13
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish (past tense): I went to school.",
+     "a": [
+      "Chuaigh mé ar scoil"
+     ],
+     "why": "Chuaigh mé means I went. Ar scoil means to school.",
+     "topic": "Past tense",
+     "lesson": 14
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I have a cold.",
+     "a": [
+      "Tá slaghdán orm"
+     ],
+     "why": "The cold sits on you: tá slaghdán orm.",
+     "topic": "Health and feelings",
+     "lesson": 15
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I will be here tomorrow.",
+     "a": [
+      "Beidh mé anseo amárach",
+      "Amárach beidh mé anseo"
+     ],
+     "why": "Beidh mé means I will be. Amárach, tomorrow, can go at the end or the start.",
+     "topic": "Future tense",
+     "lesson": 16
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: She will drink milk.",
+     "a": [
+      "Ólfaidh sí bainne"
+     ],
+     "why": "Ólfaidh is the future of ól. Sí follows it.",
+     "topic": "Future tense",
+     "lesson": 17
+    },
+    {
+     "type": "order",
+     "q": "Build the sentence: He is not a doctor.",
+     "words": [
+      "Ní",
+      "dochtúir",
+      "é"
+     ],
+     "extra": [
+      "í",
+      "Is"
+     ],
+     "why": "Ní is the no, dochtúir is the job and é means he.",
+     "topic": "Is and jobs",
+     "lesson": 18
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: Tá madra ___. (She has a dog.)",
+     "a": [
+      "aici"
+     ],
+     "why": "Aici means at her, so Tá madra aici means she has a dog.",
+     "topic": "Prepositional pronouns",
+     "lesson": 21
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: Is maith ___ bainne. (She likes milk.)",
+     "a": [
+      "léi"
+     ],
+     "why": "Léi means with her: Is maith léi bainne.",
+     "topic": "Prepositional pronouns",
+     "lesson": 22
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: a small kitchen",
+     "a": [
+      "cistin bheag"
+     ],
+     "why": "Cistin is feminine, so beag goes soft: bheag.",
+     "topic": "Plurals and adjectives",
+     "lesson": 25
+    },
+    {
+     "type": "type",
+     "q": "Write in Irish: I would like a sandwich.",
+     "a": [
+      "Ba mhaith liom ceapaire"
+     ],
+     "why": "Ba mhaith liom means I would like, and ceapaire is a sandwich.",
+     "topic": "Clothes and shopping",
+     "lesson": 27
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-20","title":"Revision 2: past, future, jobs and wishes","icon":"🏅",
+ "goal":"practise everything from lessons 11 to 19: past tense, bhí, health, future, jobs and Ba mhaith liom",
+ "intro":"Hoo-hoo! You have learned so much. Today Poppy wants to see you use the past, the future, jobs and wishes all together. Take your time!",
+ "teach":[
+  {"heading":"Past, now and future","text":"Remember the three times. The past: **d'ól mé**, **bhí mé**, **chuaigh mé**. Now: **ólaim**, **tá mé**. The future: **ólfaidh mé**, **beidh mé**, **rachaidh mé**.","table":{"head":["Past","Future"],"rows":[["**d'ól mé** (I drank)","**ólfaidh mé** (I will drink)"],["**bhí mé** (I was)","**beidh mé** (I will be)"],["**chuaigh mé** (I went)","**rachaidh mé** (I will go)"],["**chonaic mé** (I saw)","**feicfidh mé** (I will see)"]]},"tip":"Níor + verb is no in the past. Ní bheidh is no in the future."},
+  {"heading":"Jobs, health and wishes","text":"Remember the little phrases. **Is múinteoir mé** (jobs), **Tá tinneas cinn orm** (health), **Ba mhaith liom bainne** (I would like) and **An raibh tú tinn?** (were you sick?).","table":{"head":["Irish","English"],"rows":[["**Is banaltra í.**","She is a nurse."],["**Tá slaghdán orm.**","I have a cold."],["**Ar mhaith leat teacht?**","Would you like to come?"],["**Ní raibh mé tinn.**","I was not sick."]]}}
+ ],
+ "words":[{"t":"inné","en":"yesterday"},{"t":"amárach","en":"tomorrow"},{"t":"níor","en":"did not"},{"t":"bhí","en":"was"},{"t":"beidh","en":"will be"},{"t":"tinneas cinn","en":"headache"},{"t":"cóisir","en":"party"},{"t":"múinteoir","en":"teacher"},{"t":"dochtúir","en":"doctor"}],
+ "activities":[
+  {"type":"match","q":"Match the past to the future.","pairs":[["d'ól mé","ólfaidh mé"],["bhí mé","beidh mé"],["chuaigh mé","rachaidh mé"],["rinne mé","déanfaidh mé"],["tháinig mé","tiocfaidh mé"]]},
+  {"type":"choice","q":"What does **Níor ith mé arán** mean?","opts":["I did not eat bread","I will not eat bread","I ate bread","I was not eating bread"],"a":0,"why":"Níor ith mé means I did not eat (lesson 12)."},
+  {"type":"type","q":"Write in Irish: *I bought an apple yesterday.*","a":["cheannaigh mé úll inné","inné cheannaigh mé úll"],"why":"Cheannaigh mé úll inné (lesson 11)."},
+  {"type":"type","q":"Write in Irish: *I was tired.*","a":["bhí mé tuirseach"],"why":"Bhí mé tuirseach (lesson 13)."},
+  {"type":"type","q":"Write in Irish: *I will go to school tomorrow.*","a":["rachaidh mé ar scoil amárach","amárach rachaidh mé ar scoil"],"why":"Rachaidh mé ar scoil amárach (lesson 17)."},
+  {"type":"order","q":"Build the question: *Did you eat bread?*","words":["Ar","ith","tú","arán"],"extra":["d'ith"],"why":"Ar ith tú arán? (lesson 12)"},
+  {"type":"order","q":"Build the sentence: *I will not be here tomorrow.*","words":["Ní","bheidh","mé","anseo","amárach"],"extra":["beidh"],"why":"Ní bheidh mé anseo amárach. (lesson 16)"},
+  {"type":"sort","q":"Is each sentence in the past or the future?","groups":["Past","Future"],"items":[["Chonaic mé madra",0],["Beidh sé fuar",1],["Thug mé bronntanas dó",0],["Íosfaidh mé ceapaire",1],["Bhí sé grianmhar",0],["Léifidh sí leabhar",1]],"why":"Chonaic, thug and bhí are past. Beidh, íosfaidh and léifidh are future."},
+  {"type":"choice","q":"Which sentence means: *She has a cold*?","opts":["Tá slaghdán uirthi","Tá slaghdán air","Tá tinneas cinn uirthi","Tá codladh uirthi"],"a":0,"why":"Slaghdán is a cold and uirthi is on her (lesson 15)."},
+  {"type":"read","passage":"Dia duit! Is mise Cian. Inné chuaigh mé ar scoil. Bhí mé tinn. Bhí tinneas cinn orm. Chonaic mé an dochtúir. Amárach beidh mé go maith. Beidh cóisir agam. Ar mhaith leat teacht?","items":[
+    {"type":"choice","q":"What was wrong with Cian?","opts":["A headache","A cold","A toothache","He was hungry"],"a":0,"why":"Bhí tinneas cinn orm means I had a headache."},
+    {"type":"type","q":"Who did Cian see? Write the Irish word.","a":["dochtúir","an dochtúir"],"why":"Chonaic mé an dochtúir means I saw the doctor."},
+    {"type":"choice","q":"What will Cian have tomorrow?","opts":["A party","A test","A cold","A sandwich"],"a":0,"why":"Beidh cóisir agam means I will have a party."}]},
+  {"type":"choice","q":"A friend asks **Ar mhaith leat cáca?** You say yes. What do you write?","opts":["Ba mhaith","Níor mhaith","Is ea","Bhí"],"a":0,"why":"Ba mhaith means yes, I would."},
+  {"type":"type","q":"Write in Irish: *He is a farmer.*","a":["is feirmeoir é"],"why":"Is feirmeoir é (lesson 18)."},
+  {"type":"write","q":"Write four sentences. Say what you did yesterday, what the weather was like, what you will do tomorrow, and what you would like.","model":"Inné chuaigh mé ar scoil. Bhí sé fuar. Amárach rachaidh mé abhaile. Ba mhaith liom bainne.","checks":["I used a past tense verb","I used bhí for the weather","I used a future tense verb","I wrote Ba mhaith liom","I checked my fadas"]}
+ ],
+ "recap":"Revision of the past, bhí, health, the future, jobs and Ba mhaith liom"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-30","title":"Revision 3 and all about me","icon":"🌟",
+ "goal":"use present, past and future and tell a short story about yourself in Irish",
+ "intro":"Hoo-hoo! Poppy here. You have come so far! Today we put it all together and you write about yourself.",
+ "teach":[
+  {"heading":"Now, then and next","text":"Irish changes the verb for now, yesterday and tomorrow. Keep these three patterns.","table":{"head":["Now","Past","Future"],"rows":[["**ithim**","**d'ith mé**","**íosfaidh mé**"],["**ólaim**","**d'ól mé**","**ólfaidh mé**"],["**léim**","**léigh mé**","**léifidh mé**"],["**tá mé**","**bhí mé**","**beidh mé**"]]},"tip":"Words that begin with a vowel get d' in the past: d'ith mé, d'ól mé."},
+  {"heading":"All about me","text":"Use what you know to say who you are. Mix the patterns you learned in A1 and A2.","table":{"head":["Irish","English"],"rows":[["**Is mise Alannah.**","I am Alannah."],["**Tá mé ocht mbliana d'aois.**","I am eight years old."],["**Is as Éirinn mé.**","I am from Ireland."],["**Tá madra agam.**","I have a dog."],["**Is maith liom bainne.**","I like milk."],["**Inné d'ith mé ceapaire.**","Yesterday I ate a sandwich."],["**Amárach beidh mé sa bhaile.**","Tomorrow I will be at home."]]}}
+ ],
+ "words":[{"t":"ithim","en":"I eat"},{"t":"d'ith mé","en":"I ate"},{"t":"íosfaidh mé","en":"I will eat"},{"t":"bhí mé","en":"I was"},{"t":"beidh mé","en":"I will be"},{"t":"inné","en":"yesterday"},{"t":"amárach","en":"tomorrow"},{"t":"is as","en":"is from"},{"t":"is maith liom","en":"I like"},{"t":"mbliana d'aois","en":"years old"}],
+ "activities":[
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["ólaim","I drink"],["d'ól mé","I drank"],["ólfaidh mé","I will drink"],["tá mé","I am"],["bhí mé","I was"],["beidh mé","I will be"]]},
+  {"type":"sort","q":"Is it now, yesterday or tomorrow?","groups":["Now","Yesterday","Tomorrow"],"items":[["ithim",0],["d'ith mé",1],["íosfaidh mé",2],["léim",0],["léigh mé",1],["léifidh mé",2]],"why":"The ending and the start of the verb change with the time."},
+  {"type":"type","q":"Write in Irish: *I ate an apple.*","a":["d'ith mé úll"],"why":"D'ith mé úll. The d' goes before a vowel."},
+  {"type":"type","q":"Write in Irish: *I will be at home tomorrow.*","a":["beidh mé sa bhaile amárach","amárach beidh mé sa bhaile"],"why":"Beidh mé sa bhaile amárach."},
+  {"type":"order","q":"Build the sentence: *I read a book.*","words":["Léigh","mé","leabhar"],"extra":["léim"],"why":"Léigh mé leabhar. Léim is the present."},
+  {"type":"read","passage":"Is mise Ciara. Tá mé ocht mbliana d'aois. Is as Éirinn mé. Tá madra agam. Is maith liom bainne. Inné d'ith mé ceapaire. Amárach beidh mé sa scoil.","items":[
+    {"type":"choice","q":"How old is Ciara?","opts":["Eight","Seven","Nine","Ten"],"a":0,"why":"Ocht mbliana d'aois is eight years old."},
+    {"type":"type","q":"What animal does Ciara have? Write the Irish word.","a":["madra"],"why":"Tá madra agam."},
+    {"type":"choice","q":"What did she eat yesterday?","opts":["A sandwich","Soup","Chips","An apple"],"a":0,"why":"Inné d'ith mé ceapaire: yesterday I ate a sandwich."}]},
+  {"type":"type","q":"Write in Irish: *She has a cat.* (from lesson 21)","a":["tá cat aici"],"why":"Tá cat aici."},
+  {"type":"choice","q":"What does **Is maith leis arán** mean? (from lesson 22)","opts":["He likes bread","She likes bread","I like bread","They like bread"],"a":0,"why":"Leis means with him."},
+  {"type":"type","q":"Write in Irish: *a big cow* (from lesson 25)","a":["bó mhór"],"why":"Bó is feminine, so mór becomes mhór."},
+  {"type":"type","q":"Write in Irish: *a blue jumper* (from lesson 26)","a":["geansaí gorm"],"why":"Geansaí is masculine, so gorm stays."},
+  {"type":"choice","q":"What does **Cas ar dheis** mean? (from lesson 28)","opts":["Turn right","Turn left","Go straight","Stop"],"a":0,"why":"Ar dheis means on the right."},
+  {"type":"write","q":"Final task: write five or six sentences about yourself. Say your name, your age, where you are from, something you have, something you like, and something you did yesterday or will do tomorrow.","model":"Is mise Alannah. Tá mé ocht mbliana d'aois. Is as Éirinn mé. Tá madra agam. Is maith liom bainne. Amárach beidh mé sa bhaile.","checks":["I wrote Is mise and my name","I said my age and where I am from","I used Tá ... agam and Is maith liom","I used the past or the future","I checked my fadas and capital letters"]}
+ ],
+ "recap":"present, past and future with ithim, d'ith mé, íosfaidh mé, and writing about yourself"
+}

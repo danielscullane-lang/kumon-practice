@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-19","title":"Ba mhaith liom: I would like","icon":"🎉",
+ "goal":"say what you would like, what you love and hate, and invite a friend to a party",
+ "intro":"Hoo-hoo! Is there something you would like very much? Today you will say what you would like and invite a friend to a cóisir (party)!",
+ "teach":[
+  {"heading":"I would like...","text":"You know **Is maith liom** (I like). To say you would like something, use **Ba mhaith liom** and then the thing. You can add a verb like **ól** (to drink), **ithe** (to eat) or **léamh** (to read). Two more feelings: **Is breá liom** (I love) and **Is fuath liom** (I hate).","table":{"head":["Irish","English"],"rows":[["**Ba mhaith liom bainne.**","I would like milk."],["**Ba mhaith liom léamh.**","I would like to read."],["**Ba mhaith liom ithe.**","I would like to eat."],["**Is breá liom cáca.**","I love cake."],["**Is fuath liom anraith.**","I hate soup."]]},"tip":"Ba mhaith has the séimhiú: mh. Learn it as one phrase."},
+  {"heading":"Asking a friend","text":"To ask, write **Ar mhaith leat ...?** The answers are **Ba mhaith** (yes, I would) and **Níor mhaith** (no, I would not). A **cóisir** is a party. Say **Beidh cóisir agam** for I will have a party.","table":{"head":["Irish","English"],"rows":[["**Ar mhaith leat teacht?**","Would you like to come?"],["**Ba mhaith.**","Yes, I would."],["**Níor mhaith.**","No, I would not."],["**Níor mhaith liom ól.**","I would not like to drink."],["**Beidh cóisir agam.**","I will have a party."]]}}
+ ],
+ "words":[{"t":"ba mhaith liom","en":"I would like"},{"t":"níor mhaith liom","en":"I would not like"},{"t":"ar mhaith leat?","en":"would you like?"},{"t":"is breá liom","en":"I love"},{"t":"is fuath liom","en":"I hate"},{"t":"cóisir","en":"party"},{"t":"teacht","en":"to come"},{"t":"ithe","en":"to eat"},{"t":"ól","en":"to drink"},{"t":"léamh","en":"to read"},{"t":"cáca","en":"cake"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ba mhaith liom bainne** mean?","opts":["I would like milk","I like milk","I drank milk","I will drink milk"],"a":0,"why":"Ba mhaith liom means I would like."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Is maith liom","I like"],["Ba mhaith liom","I would like"],["Is breá liom","I love"],["Is fuath liom","I hate"],["Ar mhaith leat?","Would you like?"]]},
+  {"type":"type","q":"Write in Irish: *I would like cake.*","a":["ba mhaith liom cáca"],"why":"Ba mhaith liom cáca. Cáca has a fada."},
+  {"type":"type","q":"Write in Irish: *I love cake.*","a":["is breá liom cáca"],"why":"Is breá liom cáca. Breá has a fada."},
+  {"type":"order","q":"Build the question: *Would you like to come?*","words":["Ar","mhaith","leat","teacht"],"extra":["liom"],"why":"Ar mhaith leat teacht? Leat is you."},
+  {"type":"order","q":"Build the sentence: *I will have a party.*","words":["Beidh","cóisir","agam"],"extra":["agat"],"why":"Beidh cóisir agam. Agam means with me."},
+  {"type":"sort","q":"Is each phrase a good feeling or a bad feeling?","groups":["Good feeling","Bad feeling"],"items":[["Is breá liom cáca",0],["Is fuath liom anraith",1],["Is maith liom arán",0],["Ní maith liom tae",1],["Is fuath liom slaghdán",1],["Is breá liom bainne",0]],"why":"Is breá liom and Is maith liom are good feelings. Is fuath liom and Ní maith liom are not."},
+  {"type":"read","passage":"A Sheáin,\nBeidh cóisir agam amárach. Ar mhaith leat teacht? Beidh cáca agus bainne ann. Ba mhaith liom peil a imirt. Is breá liom peil!\nLe grá,\nÁine\n(ann = there, a imirt = to play)","items":[
+    {"type":"choice","q":"What is Áine going to have?","opts":["A party","A cold","A cat","A test"],"a":0,"why":"Beidh cóisir agam means I will have a party."},
+    {"type":"type","q":"What will there be to drink? Write the Irish word.","a":["bainne"],"why":"Beidh cáca agus bainne ann means there will be cake and milk."},
+    {"type":"choice","q":"What does Áine love?","opts":["Football","Cake","Soup","Reading"],"a":0,"why":"Is breá liom peil means I love football."}]},
+  {"type":"type","q":"Answer in Irish: **Ar mhaith leat cáca?** Say yes (two words).","a":["ba mhaith"],"why":"Ba mhaith means yes, I would."},
+  {"type":"type","q":"Write in Irish: *Tomorrow I will see the doctor.* (from lesson 17)","a":["feicfidh mé an dochtúir amárach","amárach feicfidh mé an dochtúir"],"why":"Feicfidh mé an dochtúir amárach."},
+  {"type":"choice","q":"What does **Is múinteoir í** mean? (from lesson 18)","opts":["She is a teacher","He is a teacher","She was a teacher","She will be a teacher"],"a":0,"why":"Is múinteoir í means she is a teacher."},
+  {"type":"write","q":"Write three sentences. Say what you would like, what you love, and invite a friend.","model":"Ba mhaith liom bainne. Is breá liom cáca. Ar mhaith leat teacht?","checks":["I wrote Ba mhaith liom","I wrote Is breá liom or Is fuath liom","I wrote Ar mhaith leat ...?","I checked my fadas"]}
+ ],
+ "recap":"Ba mhaith liom, Is breá liom, Is fuath liom, Ar mhaith leat?, Ba mhaith / Níor mhaith, cóisir"
+}

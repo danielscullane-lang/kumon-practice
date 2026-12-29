@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-17","title":"The future: planning tomorrow","icon":"📅",
+ "goal":"say what you will do tomorrow with seven useful future tense verbs",
+ "intro":"Hoo-hoo! What will you do tomorrow? Poppy has big plans. Let us learn the verbs for planning, all ending in a similar way.",
+ "teach":[
+  {"heading":"Future tense verbs","text":"Look at the endings: most of these end in **-faidh**. Use the same form with mé, tú, sé, sí and siad. Put the person after the verb, as always. Learn these as whole words.","table":{"head":["Irish","English"],"rows":[["**rachaidh mé**","I will go"],["**déanfaidh mé**","I will do, I will make"],["**íosfaidh mé**","I will eat"],["**ólfaidh mé**","I will drink"],["**léifidh mé**","I will read"],["**tiocfaidh mé**","I will come"],["**feicfidh mé**","I will see"]]},"tip":"Rachaidh, déanfaidh, tiocfaidh and feicfidh match the irregular verbs chuaigh, rinne, tháinig and chonaic."},
+  {"heading":"Making plans","text":"Add **amárach** (tomorrow) or **anocht** (tonight). The verb stays the same with sé and sí: **rachaidh sé**, **íosfaidh sí**.","table":{"head":["Irish","English"],"rows":[["**Rachaidh mé ar scoil amárach.**","I will go to school tomorrow."],["**Íosfaidh mé ceapaire.**","I will eat a sandwich."],["**Ólfaidh sí bainne.**","She will drink milk."],["**Léifidh sé leabhar.**","He will read a book."],["**Feicfidh mé an dochtúir.**","I will see the doctor."]]}}
+ ],
+ "words":[{"t":"rachaidh","en":"will go"},{"t":"déanfaidh","en":"will do, will make"},{"t":"íosfaidh","en":"will eat"},{"t":"ólfaidh","en":"will drink"},{"t":"léifidh","en":"will read"},{"t":"tiocfaidh","en":"will come"},{"t":"feicfidh","en":"will see"},{"t":"ceapaire","en":"sandwich"},{"t":"amárach","en":"tomorrow"}],
+ "activities":[
+  {"type":"choice","q":"What does **Íosfaidh mé ceapaire** mean?","opts":["I will eat a sandwich","I ate a sandwich","I eat a sandwich","I will make a sandwich"],"a":0,"why":"Íosfaidh mé means I will eat."},
+  {"type":"match","q":"Match the past to the future.","pairs":[["chuaigh mé","rachaidh mé"],["rinne mé","déanfaidh mé"],["tháinig mé","tiocfaidh mé"],["chonaic mé","feicfidh mé"],["léigh mé","léifidh mé"]]},
+  {"type":"type","q":"Write in Irish: *I will go to school tomorrow.*","a":["rachaidh mé ar scoil amárach","amárach rachaidh mé ar scoil"],"why":"Rachaidh mé ar scoil amárach."},
+  {"type":"type","q":"Fill the gap: **___ mé bainne.** (I will drink milk.)","a":["ólfaidh"],"why":"Ólfaidh mé bainne."},
+  {"type":"order","q":"Build the sentence: *I will read a book.*","words":["Léifidh","mé","leabhar"],"extra":["Léigh"],"why":"Léifidh mé leabhar."},
+  {"type":"order","q":"Build the sentence: *She will come tomorrow.*","words":["Tiocfaidh","sí","amárach"],"extra":["sé"],"why":"Tiocfaidh sí amárach."},
+  {"type":"sort","q":"Is each sentence about the past or the future?","groups":["Past","Future"],"items":[["Chonaic mé madra",0],["Feicfidh mé madra",1],["Rinne mé pictiúr",0],["Déanfaidh mé pictiúr",1],["Chuaigh mé abhaile",0],["Rachaidh mé abhaile",1]],"why":"Chonaic, rinne and chuaigh are past. Feicfidh, déanfaidh and rachaidh are future."},
+  {"type":"read","passage":"Dia duit! Is mise Siobhán. Amárach beidh mé ar scoil. Rachaidh mé ar scoil ar maidin. Íosfaidh mé ceapaire agus ólfaidh mé bainne. Léifidh mé leabhar. Feicfidh mé Áine. Tiocfaidh sí chuig an scoil.\n(chuig = to)","items":[
+    {"type":"choice","q":"What will Siobhán eat?","opts":["A sandwich","An apple","Bread and butter","Soup"],"a":0,"why":"Íosfaidh mé ceapaire means I will eat a sandwich."},
+    {"type":"type","q":"What will Siobhán read? Write the Irish word.","a":["leabhar"],"why":"Léifidh mé leabhar means I will read a book."},
+    {"type":"choice","q":"Who will Siobhán see?","opts":["Áine","Seán","The doctor","Her teacher"],"a":0,"why":"Feicfidh mé Áine means I will see Áine."}]},
+  {"type":"type","q":"Write in Irish: *I will not be tired.* (from lesson 16)","a":["ní bheidh mé tuirseach"],"why":"Ní bheidh mé tuirseach."},
+  {"type":"choice","q":"What does **Tá tinneas boilg orm** mean? (from lesson 15)","opts":["I have a tummy ache","I have a toothache","I have a headache","I have a cold"],"a":0,"why":"Tinneas boilg is a tummy ache."},
+  {"type":"write","q":"Write three sentences about what you will do tomorrow.","model":"Amárach rachaidh mé ar scoil. Íosfaidh mé ceapaire. Léifidh mé leabhar.","checks":["I used at least two future verbs","I wrote amárach","I put the verb first, then mé","I checked my fadas"]}
+ ],
+ "recap":"Future tense: rachaidh, déanfaidh, íosfaidh, ólfaidh, léifidh, tiocfaidh and feicfidh"
+}

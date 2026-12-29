@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-16","title":"The future with beidh","icon":"⏩",
+ "goal":"say what will be, and what will not be, tomorrow and tonight",
+ "intro":"Hoo-hoo! You know tá (is) and bhí (was). Today meet the third one: beidh (will be). Poppy will be at your party tomorrow!",
+ "teach":[
+  {"heading":"Beidh means will be","text":"Use **beidh** with the same little words: mé, tú, sé, sí, siad. To say will not be, write **ní bheidh**. To ask, write **An mbeidh ...?** and answer **Beidh** (yes) or **Ní bheidh** (no).","table":{"head":["Irish","English"],"rows":[["**Beidh mé anseo.**","I will be here."],["**Beidh sé fuar.**","It will be cold."],["**Ní bheidh mé tuirseach.**","I will not be tired."],["**An mbeidh tú anseo?**","Will you be here?"],["**Beidh. / Ní bheidh.**","Yes, I will. / No, I will not."]]},"tip":"The first letter changes: beidh, ní bheidh, an mbeidh. Learn the three together."},
+  {"heading":"When will it be?","text":"Use **amárach** (tomorrow) and **anocht** (tonight) to say when. You can also say what the weather will be like.","table":{"head":["Irish","English"],"rows":[["**Beidh mé ar scoil amárach.**","I will be at school tomorrow."],["**Beidh sé grianmhar amárach.**","It will be sunny tomorrow."],["**Beidh siad anseo anocht.**","They will be here tonight."],["**Ní bheidh sé fliuch.**","It will not be wet."]]}}
+ ],
+ "words":[{"t":"beidh","en":"will be"},{"t":"ní bheidh","en":"will not be"},{"t":"an mbeidh?","en":"will ... be?"},{"t":"amárach","en":"tomorrow"},{"t":"anocht","en":"tonight"},{"t":"fliuch","en":"wet"},{"t":"grianmhar","en":"sunny"},{"t":"fuar","en":"cold"},{"t":"anseo","en":"here"}],
+ "activities":[
+  {"type":"choice","q":"What does **Beidh sé fuar amárach** mean?","opts":["It will be cold tomorrow","It was cold yesterday","It is cold today","It will not be cold"],"a":0,"why":"Beidh means will be, and amárach means tomorrow."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["tá mé","I am"],["bhí mé","I was"],["beidh mé","I will be"],["ní bheidh mé","I will not be"],["an mbeidh tú?","will you be?"]]},
+  {"type":"type","q":"Write in Irish: *I will be here.*","a":["beidh mé anseo"],"why":"Beidh mé anseo."},
+  {"type":"type","q":"Write in Irish: *She will be tired.*","a":["beidh sí tuirseach"],"why":"Beidh sí tuirseach. Sí has a fada."},
+  {"type":"order","q":"Build the sentence: *I will not be tired.*","words":["Ní","bheidh","mé","tuirseach"],"extra":["beidh"],"why":"Ní bheidh mé tuirseach. Ní changes beidh to bheidh."},
+  {"type":"order","q":"Build the question: *Will you be here tonight?*","words":["An","mbeidh","tú","anseo","anocht"],"extra":["beidh"],"why":"An mbeidh tú anseo anocht? An makes beidh into mbeidh."},
+  {"type":"sort","q":"Is each sentence about the past, now or the future?","groups":["Past","Now","Future"],"items":[["Bhí mé tinn",0],["Tá mé go maith",1],["Beidh mé ar scoil",2],["Bhí sé fuar",0],["Tá sé te",1],["Beidh sé grianmhar",2]],"why":"Bhí is past, tá is now and beidh is the future."},
+  {"type":"read","passage":"Dia duit! Is mise Cian. Amárach beidh mé ar scoil. Beidh sé fuar agus beidh sé ag cur báistí. Anocht beidh Áine anseo. Ní bheidh sí tuirseach. Beidh cóisir againn!\n(cóisir = party, againn = we have)","items":[
+    {"type":"choice","q":"What will the weather be like tomorrow?","opts":["Cold and rainy","Hot and sunny","Windy only","Snowy"],"a":0,"why":"Beidh sé fuar agus beidh sé ag cur báistí means it will be cold and it will be raining."},
+    {"type":"type","q":"Who will be here tonight? Write the name.","a":["áine","aine"],"why":"Anocht beidh Áine anseo means Áine will be here tonight."},
+    {"type":"choice","q":"Will Áine be tired?","opts":["No","Yes","We cannot tell","Only at school"],"a":0,"why":"Ní bheidh sí tuirseach means she will not be tired."}]},
+  {"type":"type","q":"Answer in Irish: **An mbeidh tú ar scoil amárach?** Say yes (one word).","a":["beidh"],"why":"Beidh means yes, I will be."},
+  {"type":"type","q":"Write in Irish: *It was cold yesterday.* (from lesson 13)","a":["bhí sé fuar inné","inné bhí sé fuar"],"why":"Bhí sé fuar inné."},
+  {"type":"choice","q":"What does **Tá slaghdán orm** mean? (from lesson 15)","opts":["I have a cold","I have a headache","I am sleepy","I am hungry"],"a":0,"why":"Slaghdán is a cold."},
+  {"type":"write","q":"Write two sentences about tomorrow. Say where you will be and what the weather will be like.","model":"Beidh mé ar scoil amárach. Beidh sé fuar.","checks":["I used beidh","I wrote amárach","I wrote a weather word","I checked my fadas"]}
+ ],
+ "recap":"Beidh, ní bheidh, An mbeidh tú?, amárach and anocht"
+}

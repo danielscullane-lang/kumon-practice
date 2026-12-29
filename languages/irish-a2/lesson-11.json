@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-11","title":"The past tense: what I did","icon":"⏪",
+ "goal":"write what you did yesterday using regular past tense verbs",
+ "intro":"Hoo-hoo! Poppy here. Until now you said what you do. Today you will write what you DID. In Irish the start of the verb changes, so keep your eyes open!",
+ "teach":[
+  {"heading":"The past tense changes the start","text":"For the past tense, the first letter of the verb changes. Most verbs get a **h** after the first letter (this is called séimhiú). If the verb starts with a vowel (a, e, i, o, u) or with **f**, you write **d'** in front. Then write who did it: **mé** (I), **tú** (you), **sé** (he), **sí** (she).","table":{"head":["Present","Past"],"rows":[["ólaim (I drink)","**d'ól mé** (I drank)"],["ithim (I eat)","**d'ith mé** (I ate)"],["léim (I read)","**léigh mé** (I read)"],["scríobhaim (I write)","**scríobh mé** (I wrote)"]]},"tip":"Léigh keeps its l, and scríobh starts with sc, which does not change here."},
+  {"heading":"More past tense verbs","text":"Look at how the first letter changes. **ceannaím** becomes **cheannaigh mé**. **tógaim** becomes **thóg mé**. **dúnaim** becomes **dhún mé**. Verbs like **oscail** and **éist** start with vowels, so you write d' first. Add **inné** (yesterday) to say when.","table":{"head":["Irish","English"],"rows":[["**cheannaigh mé**","I bought"],["**thóg mé**","I took"],["**dhún mé**","I closed"],["**d'oscail mé**","I opened"],["**d'éist mé**","I listened"],["**d'imir mé**","I played"]]},"tip":"Ceannaigh ends in -igh in the past tense, but the others stay short: thóg mé, dhún mé."}
+ ],
+ "words":[{"t":"d'ól mé","en":"I drank"},{"t":"d'ith mé","en":"I ate"},{"t":"léigh mé","en":"I read"},{"t":"scríobh mé","en":"I wrote"},{"t":"d'oscail mé","en":"I opened"},{"t":"d'éist mé","en":"I listened"},{"t":"cheannaigh mé","en":"I bought"},{"t":"thóg mé","en":"I took"},{"t":"dhún mé","en":"I closed"},{"t":"d'imir mé","en":"I played"},{"t":"inné","en":"yesterday"}],
+ "activities":[
+  {"type":"choice","q":"What does **D'ith mé arán** mean?","opts":["I ate bread","I eat bread","I drank bread","I bought bread"],"a":0,"why":"D'ith mé means I ate."},
+  {"type":"match","q":"Match the present tense to the past tense.","pairs":[["ólaim","d'ól mé"],["ithim","d'ith mé"],["léim","léigh mé"],["scríobhaim","scríobh mé"],["dúnaim","dhún mé"]]},
+  {"type":"type","q":"Write in Irish: *I drank milk.*","a":["d'ól mé bainne"],"why":"D'ól mé bainne. Ól starts with a vowel, so d' goes in front."},
+  {"type":"type","q":"Fill the gap: **___ mé an doras.** (I closed the door.)","a":["dhún"],"why":"Dhún mé an doras. Dún becomes dhún in the past tense."},
+  {"type":"order","q":"Build the sentence: *I bought an apple.*","words":["Cheannaigh","mé","úll"],"extra":["ceannaím"],"why":"Cheannaigh mé úll. The verb comes first."},
+  {"type":"order","q":"Build the sentence: *I played football yesterday.*","words":["d'imir","mé","peil","inné"],"extra":["imrím"],"alt":[["inné","d'imir","mé","peil"]],"why":"D'imir mé peil inné. Imir starts with a vowel, so d' goes in front."},
+  {"type":"sort","q":"Which verbs need d' in front in the past tense?","groups":["Needs d'","Does not need d'"],"items":[["ól",0],["ith",0],["oscail",0],["éist",0],["léigh",1],["scríobh",1]],"why":"Verbs that start with a vowel need d'. Léigh and scríobh start with a consonant."},
+  {"type":"read","passage":"Is mise Aoife. Inné d'ith mé arán agus d'ól mé bainne. Léigh mé leabhar. Scríobh mé litir. (litir = letter)","items":[
+    {"type":"choice","q":"What did Aoife drink?","opts":["Milk","Tea","Water","Juice"],"a":0,"why":"D'ól mé bainne means I drank milk."},
+    {"type":"type","q":"Which word in the passage means *yesterday*? Write it.","a":["inné"],"why":"Inné means yesterday. It has a fada on the é."},
+    {"type":"choice","q":"What did Aoife write?","opts":["A letter","A book","A name","A story"],"a":0,"why":"Scríobh mé litir means I wrote a letter."}]},
+  {"type":"type","q":"Write in Irish: *I have a cat.* (from A1)","a":["tá cat agam"],"why":"Tá cat agam. You learned agam in A1 lesson 19."},
+  {"type":"choice","q":"What does **Is maith liom úll** mean? (from A1)","opts":["I like an apple","I ate an apple","I bought an apple","I do not like an apple"],"a":0,"why":"Is maith liom means I like."},
+  {"type":"write","q":"Write two sentences about yesterday. Say one thing you ate or drank and one thing you read or wrote.","model":"Inné d'ith mé arán. Léigh mé leabhar.","checks":["I used a past tense verb with mé","I used d' before a vowel verb like ól or ith","I wrote inné","I checked my fadas"]}
+ ],
+ "recap":"Past tense with mé: d'ól mé, d'ith mé, léigh mé, scríobh mé, cheannaigh mé, thóg mé, dhún mé, d'oscail mé"
+}

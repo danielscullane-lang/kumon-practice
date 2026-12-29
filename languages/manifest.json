@@ -587,6 +587,202 @@
     "mins": 35,
     "pass": 50
    }
+  },
+  {
+   "id": "irish-a2",
+   "lang": "irish",
+   "level": "A2",
+   "title": "Irish A2: Ag Dul Ar Aghaidh",
+   "blurb": "Take your Irish further: read and write about what you do, did and will do, shop, travel, send a postcard and more. 30 short lessons, then the A2 test.",
+   "lessons": [
+    {
+     "id": "irish-a2-01",
+     "title": "Fáilte ar ais: what are you doing?",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "irish-a2-02",
+     "title": "Numbers 20 to 100",
+     "icon": "🔢",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "irish-a2-03",
+     "title": "Euro and prices",
+     "icon": "💶",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "irish-a2-04",
+     "title": "Months and seasons",
+     "icon": "📅",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "irish-a2-05",
+     "title": "What time is it?",
+     "icon": "🕒",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "irish-a2-06",
+     "title": "What I do: the present tense",
+     "icon": "🥛",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "irish-a2-07",
+     "title": "Longer verbs: osclaím and ceannaím",
+     "icon": "🚪",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "irish-a2-08",
+     "title": "Ní ólaim: saying no and asking",
+     "icon": "❓",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "irish-a2-09",
+     "title": "Hobbies and sport",
+     "icon": "⚽",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "irish-a2-10",
+     "title": "Revision 1: lessons 1 to 9",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "irish-a2-11",
+     "title": "The past tense: what I did",
+     "icon": "⏪",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "irish-a2-12",
+     "title": "Past tense: no and questions",
+     "icon": "❓",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "irish-a2-13",
+     "title": "Bhí: was and were, and yesterday's weather",
+     "icon": "🌦️",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "irish-a2-14",
+     "title": "Irregular past tense: a story about yesterday",
+     "icon": "📖",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "irish-a2-15",
+     "title": "Health: I am not well",
+     "icon": "🤒",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "irish-a2-16",
+     "title": "The future with beidh",
+     "icon": "⏩",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "irish-a2-17",
+     "title": "The future: planning tomorrow",
+     "icon": "📅",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "irish-a2-18",
+     "title": "Jobs: Is múinteoir mé",
+     "icon": "👩‍🏫",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "irish-a2-19",
+     "title": "Ba mhaith liom: I would like",
+     "icon": "🎉",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "irish-a2-20",
+     "title": "Revision 2: past, future, jobs and wishes",
+     "icon": "🏅",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "irish-a2-21",
+     "title": "Ag and ar: agam, orm and more",
+     "icon": "🧩",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "irish-a2-22",
+     "title": "Le and do: liom, leis, dom, dó",
+     "icon": "🎁",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "irish-a2-23",
+     "title": "Sa and as: in the and from",
+     "icon": "🏠",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "irish-a2-24",
+     "title": "Plurals: more than one",
+     "icon": "🐈",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "irish-a2-25",
+     "title": "Adjectives: big cows and small kitchens",
+     "icon": "🐄",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "irish-a2-26",
+     "title": "Clothes: what are you wearing?",
+     "icon": "🧥",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "irish-a2-27",
+     "title": "Shopping and menus",
+     "icon": "🛒",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "irish-a2-28",
+     "title": "The town: places, transport and directions",
+     "icon": "🗺️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "irish-a2-29",
+     "title": "Messages, notices and postcards",
+     "icon": "✉️",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "irish-a2-30",
+     "title": "Revision 3 and all about me",
+     "icon": "🌟",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Irish A2 Test",
+    "questions": 45,
+    "marks": 45,
+    "mins": 40,
+    "pass": 50
+   }
   }
  ]
 }

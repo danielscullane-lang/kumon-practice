@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-21","title":"Ag and ar: agam, orm and more","icon":"🧩",
+ "goal":"use agam, aige, aici, againn, acu and orm, air, uirthi, orthu to say who has what and how people feel",
+ "intro":"Hoo-hoo! Poppy here. Two tiny words, ag and ar, change shape for each person. Learn the shapes and you can say who has things and how everyone feels.",
+ "teach":[
+  {"heading":"ag: who has it?","text":"You know **Tá cat agam** (I have a cat). The word **ag** changes for each person. Use **aige** for a boy or man and **aici** for a girl or woman.","table":{"head":["Irish","English"],"rows":[["**agam**","at me (I have)"],["**agat**","at you"],["**aige**","at him"],["**aici**","at her"],["**againn**","at us"],["**acu**","at them"]]},"tip":"Tá madra aige means He has a dog. Tá madra aici means She has a dog. One letter tells you who!"},
+  {"heading":"ar: how do you feel?","text":"In Irish a feeling sits on you. **Tá ocras orm** is 'Hunger is on me'. The word **ar** changes too.","table":{"head":["Irish","English"],"rows":[["**orm**","on me"],["**ort**","on you"],["**air**","on him"],["**uirthi**","on her"],["**orainn**","on us"],["**orthu**","on them"]]},"tip":"Tá ocras orm. Tá tart air. Tá áthas uirthi. Tá brón orthu."}
+ ],
+ "words":[{"t":"agam","en":"I have (at me)"},{"t":"aige","en":"he has (at him)"},{"t":"aici","en":"she has (at her)"},{"t":"againn","en":"we have (at us)"},{"t":"acu","en":"they have (at them)"},{"t":"orm","en":"on me"},{"t":"air","en":"on him"},{"t":"uirthi","en":"on her"},{"t":"orthu","en":"on them"},{"t":"ocras","en":"hunger"},{"t":"tart","en":"thirst"},{"t":"áthas","en":"joy, happiness"}],
+ "activities":[
+  {"type":"match","q":"Match the little word to its meaning.","pairs":[["agam","at me"],["agat","at you"],["aige","at him"],["aici","at her"],["againn","at us"],["acu","at them"]]},
+  {"type":"choice","q":"What does **Tá madra aige** mean?","opts":["He has a dog","She has a dog","I have a dog","They have a dog"],"a":0,"why":"Aige means at him, so he has a dog."},
+  {"type":"type","q":"Write in Irish: *She has a dog.*","a":["tá madra aici"],"why":"Tá madra aici. Aici is for a girl or woman."},
+  {"type":"order","q":"Build the sentence: *He has a book.*","words":["Tá","leabhar","aige"],"extra":["aici"],"why":"Tá leabhar aige."},
+  {"type":"choice","q":"Fill the gap: **Tá ocras ___.** (He is hungry.)","opts":["air","uirthi","orm","orthu"],"a":0,"why":"Air means on him: Tá ocras air."},
+  {"type":"type","q":"Write in Irish: *I am happy.* (Use áthas.)","a":["tá áthas orm"],"why":"Tá áthas orm. Orm means on me, and áthas has a fada."},
+  {"type":"sort","q":"Is the sentence about a boy or a girl?","groups":["A boy (he)","A girl (she)"],"items":[["Tá tart air",0],["Tá áthas uirthi",1],["Tá ocras air",0],["Tá brón uirthi",1],["Tá peann aige",0],["Tá cóipleabhar aici",1]],"why":"Air and aige are for him. Uirthi and aici are for her."},
+  {"type":"read","passage":"Is mise Ciara. Tá deartháir agam. Tá madra aige. Tá ocras air. Tá áthas orm. Tá cat againn.","items":[
+    {"type":"choice","q":"Who has a dog?","opts":["Ciara's brother","Ciara","Ciara's sister","Nobody"],"a":0,"why":"Tá madra aige: aige is him, her brother."},
+    {"type":"choice","q":"How does Ciara feel?","opts":["Happy","Hungry","Sad","Thirsty"],"a":0,"why":"Tá áthas orm means I am happy."},
+    {"type":"type","q":"What animal do they have together? Write the Irish word.","a":["cat"],"why":"Tá cat againn means we have a cat."}]},
+  {"type":"type","q":"Write in Irish: *We have a horse.*","a":["tá capall againn"],"why":"Tá capall againn. Againn means at us."},
+  {"type":"choice","q":"Fill the gap: **Tá brón ___.** (They are sad.)","opts":["orthu","air","orm","uirthi"],"a":0,"why":"Orthu means on them."},
+  {"type":"order","q":"Build the sentence: *They are thirsty.*","words":["Tá","tart","orthu"],"extra":["air"],"why":"Tá tart orthu."},
+  {"type":"type","q":"Write in Irish: *I like milk.* (from A1 lesson 25)","a":["is maith liom bainne"],"why":"Is maith liom bainne."},
+  {"type":"write","q":"Write three sentences. Say something you have, something a friend has, and how you feel.","model":"Tá cat agam. Tá madra aici. Tá áthas orm.","checks":["I used agam for me","I used aige or aici for a friend","I used orm with a feeling","I checked my fadas"]}
+ ],
+ "recap":"agam, aige, aici, againn, acu for having things; orm, air, uirthi, orthu for feelings"
+}

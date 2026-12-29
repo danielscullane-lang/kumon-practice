@@ -1,0 +1,30 @@
+{
+ "id":"irish-a2-10","title":"Revision 1: lessons 1 to 9","icon":"⭐",
+ "goal":"practise numbers, prices, months, time, the present tense and hobbies together",
+ "intro":"Time for a big revision, Alannah! Poppy has mixed up everything from lessons 1 to 9. Take your time and check your fadas.",
+ "teach":[
+  {"heading":"Lessons 1 to 5 at a glance","text":"Numbers, prices, months and time. Read each row and check you remember it.","table":{"head":["Irish","English"],"rows":[["**Tá mé ag ól tae.**","I am drinking tea."],["**fiche, tríocha, daichead, caoga**","20, 30, 40, 50"],["**Cá mhéad atá air? Tá sé deich euro.**","How much is it? It is ten euro."],["**Eanáir, Márta, Meitheamh, Nollaig**","January, March, June, December"],["**Tá sé ceathrú chun a ceathair.**","It is quarter to four."]]}},
+  {"heading":"Lessons 6 to 9 at a glance","text":"The present tense, saying no, asking questions and hobbies.","table":{"head":["Irish","English"],"rows":[["**Ólaim bainne. Itheann sí arán.**","I drink milk. She eats bread."],["**Osclaím an doras. Ceannaíonn sé arán.**","I open the door. He buys bread."],["**Ní ithim cáis. An ólann tú tae?**","I do not eat cheese. Do you drink tea?"],["**Imrím peil. Is breá liom damhsa.**","I play football. I love dancing."]]},"tip":"Check the fadas on ní, ólaim, imrím, breá and each í in the longer verbs."}
+ ],
+ "words":[{"t":"fiche","en":"twenty"},{"t":"caoga","en":"fifty"},{"t":"cá mhéad atá air?","en":"how much is it?"},{"t":"a chlog","en":"o'clock"},{"t":"an samhradh","en":"summer"},{"t":"ólaim","en":"I drink"},{"t":"osclaím","en":"I open"},{"t":"ní","en":"not"},{"t":"imrím","en":"I play"},{"t":"is breá liom","en":"I love"}],
+ "activities":[
+  {"type":"match","q":"Match the number to the Irish.","pairs":[["40","daichead"],["60","seasca"],["80","ochtó"],["90","nócha"],["50","caoga"]]},
+  {"type":"choice","q":"What does **Cá mhéad atá air?** mean?","opts":["How much is it?","What time is it?","Where is it?","Do you like it?"],"a":0,"why":"Cá mhéad atá air? asks the price."},
+  {"type":"type","q":"Write in Irish: *It is twenty euro.*","a":["tá sé fiche euro"],"why":"Tá sé fiche euro."},
+  {"type":"choice","q":"Which month comes after **Aibreán**?","opts":["Bealtaine","Márta","Meitheamh","Iúil"],"a":0,"why":"Aibreán is April and Bealtaine is May."},
+  {"type":"type","q":"Write the Irish for *summer*, with an.","a":["an samhradh","samhradh"],"why":"An samhradh is summer."},
+  {"type":"order","q":"Build the sentence: *It is quarter to four.*","words":["Tá","sé","ceathrú","chun","a","ceathair"],"extra":["tar"],"why":"Tá sé ceathrú chun a ceathair."},
+  {"type":"type","q":"Write in Irish: *I drink milk.*","a":["ólaim bainne"],"why":"Ólaim bainne."},
+  {"type":"type","q":"Write in Irish: *She opens the door.*","a":["osclaíonn sí an doras"],"why":"Osclaíonn sí an doras. The verb has the í ending."},
+  {"type":"type","q":"Write in Irish: *I do not eat cheese.*","a":["ní ithim cáis"],"why":"Ní ithim cáis."},
+  {"type":"sort","q":"Does each word belong to money or months?","groups":["Money","Months"],"items":[["euro",0],["cent",0],["Márta",1],["Iúil",1],["Lúnasa",1],["Cá mhéad atá air?",0]],"why":"Euro and cent are money. Márta, Iúil and Lúnasa are months."},
+  {"type":"read","passage":"Dia duit! Is mise Aoife. Tá sé a hocht a chlog. Ithim arán agus ólaim bainne. Tosaíonn an scoil ag a naoi a chlog. Is breá liom an scoil! Imrím cispheil. Ní imrím leadóg.","items":[
+    {"type":"choice","q":"What time is it?","opts":["Eight o'clock","Nine o'clock","Seven o'clock","Twelve o'clock"],"a":0,"why":"Tá sé a hocht a chlog."},
+    {"type":"choice","q":"What does Aoife drink?","opts":["Milk","Tea","Water","Juice"],"a":0,"why":"Ólaim bainne means I drink milk."},
+    {"type":"type","q":"Which sport does Aoife play? Write it.","a":["cispheil"],"why":"Imrím cispheil means I play basketball."}]},
+  {"type":"order","q":"Build the question: *Do you eat bread?*","words":["An","itheann","tú","arán"],"extra":["Ithim"],"why":"An itheann tú arán?"},
+  {"type":"choice","q":"What does **Is breá liom damhsa** mean?","opts":["I love dancing","I like dancing","I do not like dancing","I am dancing"],"a":0,"why":"Is breá liom means I love."},
+  {"type":"write","q":"Write three sentences about yourself. Say what you drink, what you play and what time school starts.","model":"Ólaim bainne. Imrím peil. Tosaíonn an scoil ag a naoi a chlog.","checks":["I wrote a sentence with ólaim or ithim","I wrote a sentence with imrím and a sport","I wrote a time with a chlog","I checked every fada"]}
+ ],
+ "recap":"Revision of lessons 1 to 9: numbers, prices, months, time, the present tense, questions and hobbies"
+}

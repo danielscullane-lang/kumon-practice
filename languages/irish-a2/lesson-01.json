@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-01","title":"Fáilte ar ais: what are you doing?","icon":"👋",
+ "goal":"remember your A1 Irish and say what people are doing with ag ithe, ag ól, ag léamh, ag scríobh and ag obair",
+ "intro":"Fáilte ar ais! Welcome back, Alannah. Poppy has been waiting for you. Today we wake up your A1 Irish and learn how to say what people are doing right now.",
+ "teach":[
+  {"heading":"Remember your A1 Irish","text":"You can already say who you are, how you are, what you have and what you like. Read each one and say it in your head.","table":{"head":["Irish","English"],"rows":[["**Is mise Alannah.**","I am Alannah."],["**Tá mé go maith.**","I am well."],["**Tá cat agam.**","I have a cat."],["**Is maith liom bainne.**","I like milk."]]},"tip":"Mind the fadas in mé, tá and maith. They are part of the spelling."},
+  {"heading":"Tá mé ag ...: I am doing something","text":"To say what you are doing now, write **Tá**, then who, then **ag**, then the action word. The action word never changes.","table":{"head":["Irish","English"],"rows":[["**Tá mé ag ithe.**","I am eating."],["**Tá mé ag ól.**","I am drinking."],["**Tá mé ag léamh.**","I am reading."],["**Tá mé ag scríobh.**","I am writing."],["**Tá mé ag obair.**","I am working."]]}},
+  {"heading":"Other people too","text":"Swap **mé** for sé, sí, siad or a name. For now use drinks that do not change: **bainne**, **uisce** and **tae**.","table":{"head":["Irish","English"],"rows":[["**Tá sí ag léamh.**","She is reading."],["**Tá an cat ag ól bainne.**","The cat is drinking milk."],["**Tá Daidí ag obair.**","Daidí is working."],["**Tá siad ag scríobh.**","They are writing."]]},"tip":"Some words change after ag, so only use bainne, uisce and tae after ag ól until you learn why."}
+ ],
+ "words":[{"t":"ag ithe","en":"eating"},{"t":"ag ól","en":"drinking"},{"t":"ag léamh","en":"reading"},{"t":"ag scríobh","en":"writing"},{"t":"ag obair","en":"working"},{"t":"bainne","en":"milk"},{"t":"uisce","en":"water"},{"t":"tae","en":"tea"},{"t":"anois","en":"now"},{"t":"fáilte ar ais","en":"welcome back"}],
+ "activities":[
+  {"type":"choice","q":"What does **Tá sí ag léamh** mean?","opts":["She is reading","She is writing","He is reading","They are reading"],"a":0,"why":"Sí means she and ag léamh means reading."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["tá mé ag ithe","I am eating"],["tá mé ag ól","I am drinking"],["tá mé ag léamh","I am reading"],["tá mé ag scríobh","I am writing"],["tá mé ag obair","I am working"]]},
+  {"type":"type","q":"Write in Irish: *I am drinking milk.*","a":["tá mé ag ól bainne"],"why":"Tá mé ag ól bainne. Tá comes first."},
+  {"type":"order","q":"Build the sentence: *She is writing.*","words":["Tá","sí","ag","scríobh"],"extra":["sé"],"why":"Tá sí ag scríobh. Sí means she."},
+  {"type":"choice","q":"Fill the gap: **Tá an cat ___ bainne.** (The cat is drinking milk.)","opts":["ag ól","ag léamh","ag obair","ag scríobh"],"a":0,"why":"Ag ól means drinking."},
+  {"type":"type","q":"Poppy asks **Conas atá tú?** Answer in Irish: *I am well.* (from A1)","a":["tá mé go maith","tá mé ceart go leor"],"why":"Tá mé go maith. You learned this in A1."},
+  {"type":"sort","q":"Is the person eating or drinking, or doing something else?","groups":["Eating or drinking","Reading, writing or working"],"items":[["ag ithe",0],["ag ól",0],["ag léamh",1],["ag scríobh",1],["ag obair",1]],"why":"Ag ithe and ag ól are about food and drink. The others are about school and work."},
+  {"type":"read","passage":"Dia duit! Is mise Alannah. Tá mé go maith. Tá cat agam. Tá an cat ag ól bainne. Tá Daidí ag obair. Tá Mamaí ag léamh.","items":[
+    {"type":"choice","q":"What is the cat doing?","opts":["Drinking milk","Eating","Reading","Working"],"a":0,"why":"Tá an cat ag ól bainne means the cat is drinking milk."},
+    {"type":"choice","q":"Who is working?","opts":["Daidí","Mamaí","Alannah","The cat"],"a":0,"why":"Tá Daidí ag obair means Daidí is working."},
+    {"type":"type","q":"What animal does Alannah have? Write the Irish word.","a":["cat"],"why":"Tá cat agam means I have a cat."}]},
+  {"type":"order","q":"Build the sentence: *I like milk.* (from A1)","words":["Is","maith","liom","bainne"],"extra":["leat"],"why":"Is maith liom bainne."},
+  {"type":"type","q":"Write the missing word: **Tá siad ag ___.** (They are writing.)","a":["scríobh"],"why":"Ag scríobh means writing."},
+  {"type":"choice","q":"What does **Tá sé ag ól uisce** mean?","opts":["He is drinking water","He is drinking milk","She is drinking water","He is eating"],"a":0,"why":"Uisce is water and sé is he."},
+  {"type":"write","q":"Write three short sentences. Say hello, say how you are, and say what you are doing now.","model":"Dia duit! Tá mé go maith. Tá mé ag léamh.","checks":["I started with a greeting","I used Tá mé with a describing word","I wrote Tá mé ag and an action word","I checked my fadas"]}
+ ],
+ "recap":"Tá mé ag ithe, ag ól, ag léamh, ag scríobh and ag obair, with your A1 Irish"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-14","title":"Irregular past tense: a story about yesterday","icon":"📖",
+ "goal":"use chuaigh, chonaic, rinne, tháinig and thug, and read a short story about yesterday",
+ "intro":"Hoo-hoo! Some Irish verbs do not follow the rules. They are very useful, so Poppy wants you to meet five of them today. Then you will read a little story!",
+ "teach":[
+  {"heading":"Five important verbs","text":"These past tense verbs are irregular. Learn them as whole words, with **mé** after them. Four of them show an h after the first letter (chuaigh, chonaic, tháinig, thug). Rinne has no h, so learn it as it is.","table":{"head":["Irish","English"],"rows":[["**chuaigh mé**","I went"],["**chonaic mé**","I saw"],["**rinne mé**","I made, I did"],["**tháinig mé**","I came"],["**thug mé**","I gave"]]},"tip":"You can use the same verb with sé and sí: chuaigh sé, chonaic sí."},
+  {"heading":"Using them in sentences","text":"Put the verb first, then the person, then the rest. Use the words you know, such as **ar scoil** (to school), **inné** (yesterday) and **anseo** (here).","table":{"head":["Irish","English"],"rows":[["**Chuaigh mé ar scoil.**","I went to school."],["**Chonaic mé madra.**","I saw a dog."],["**Rinne mé pictiúr.**","I made a picture."],["**Tháinig sí isteach.**","She came in."],["**Thug mé bronntanas dó.**","I gave him a present."]]}}
+ ],
+ "words":[{"t":"chuaigh","en":"went"},{"t":"chonaic","en":"saw"},{"t":"rinne","en":"made, did"},{"t":"tháinig","en":"came"},{"t":"thug","en":"gave"},{"t":"isteach","en":"in"},{"t":"abhaile","en":"home (going home)"},{"t":"bronntanas","en":"present, gift"},{"t":"pictiúr","en":"picture"},{"t":"ar scoil","en":"to school"}],
+ "activities":[
+  {"type":"choice","q":"What does **Chonaic mé madra** mean?","opts":["I saw a dog","I went to a dog","I made a dog","I gave a dog"],"a":0,"why":"Chonaic means saw, and madra is a dog."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["chuaigh mé","I went"],["chonaic mé","I saw"],["rinne mé","I made"],["tháinig mé","I came"],["thug mé","I gave"]]},
+  {"type":"type","q":"Write in Irish: *I went to school.*","a":["chuaigh mé ar scoil"],"why":"Chuaigh mé ar scoil."},
+  {"type":"type","q":"Fill the gap: **___ mé pictiúr.** (I made a picture.)","a":["rinne"],"why":"Rinne mé pictiúr."},
+  {"type":"order","q":"Build the sentence: *She came in.*","words":["Tháinig","sí","isteach"],"extra":["sé"],"why":"Tháinig sí isteach. Sí means she."},
+  {"type":"order","q":"Build the sentence: *He saw a horse.*","words":["Chonaic","sé","capall"],"extra":["sí"],"why":"Chonaic sé capall. Capall is a horse."},
+  {"type":"sort","q":"Which verbs are regular from lesson 11, and which are irregular?","groups":["Regular (lesson 11)","Irregular (new)"],"items":[["d'ól",0],["léigh",0],["chuaigh",1],["chonaic",1],["dhún",0],["tháinig",1]],"why":"Chuaigh, chonaic and tháinig are irregular. D'ól, léigh and dhún are regular."},
+  {"type":"read","passage":"Inné chuaigh mé ar scoil. Bhí sé grianmhar. Chonaic mé cat beag ansin. Tháinig Seán isteach. Rinne mé pictiúr. Thug mé an pictiúr dó. Bhí sé sásta.","items":[
+    {"type":"choice","q":"Where did the writer go?","opts":["To school","To the shop","Home","To bed"],"a":0,"why":"Chuaigh mé ar scoil means I went to school."},
+    {"type":"choice","q":"What did the writer see?","opts":["A small cat","A big cat","A horse","A dog"],"a":0,"why":"Chonaic mé cat beag means I saw a small cat."},
+    {"type":"type","q":"Who came in? Write the name.","a":["seán","sean"],"why":"Tháinig Seán isteach means Seán came in."},
+    {"type":"choice","q":"What did the writer do with the picture?","opts":["Gave it to Seán","Closed it","Bought it","Read it"],"a":0,"why":"Thug mé an pictiúr dó means I gave him the picture."}]},
+  {"type":"type","q":"Write in Irish: *It was sunny.* (from lesson 13)","a":["bhí sé grianmhar"],"why":"Bhí sé grianmhar."},
+  {"type":"choice","q":"What does **Níor léigh mé leabhar** mean? (from lesson 12)","opts":["I did not read a book","I read a book","Did you read a book?","I was not reading"],"a":0,"why":"Níor léigh mé means I did not read."},
+  {"type":"write","q":"Write three short sentences about yesterday. Use chuaigh, chonaic or rinne.","model":"Inné chuaigh mé ar scoil. Chonaic mé madra. Rinne mé pictiúr.","checks":["I used at least two irregular verbs","I put the verb first","I wrote inné","I checked my fadas"]}
+ ],
+ "recap":"Irregular past tense: chuaigh, chonaic, rinne, tháinig and thug"
+}

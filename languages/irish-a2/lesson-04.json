@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-04","title":"Months and seasons","icon":"📅",
+ "goal":"read and write the twelve months and the four seasons",
+ "intro":"Twelve months, four seasons! Poppy the owl loves every one. Which will be your favourite?",
+ "teach":[
+  {"heading":"The first six months","text":"Months start with a capital letter in Irish. Look at the fadas in Eanáir, Márta, Aibreán and Iúil.","table":{"head":["Irish","English"],"rows":[["**Eanáir**","January"],["**Feabhra**","February"],["**Márta**","March"],["**Aibreán**","April"],["**Bealtaine**","May"],["**Meitheamh**","June"]]}},
+  {"heading":"The last six months","text":"Two of these months have two words: Meán Fómhair and Deireadh Fómhair.","table":{"head":["Irish","English"],"rows":[["**Iúil**","July"],["**Lúnasa**","August"],["**Meán Fómhair**","September"],["**Deireadh Fómhair**","October"],["**Samhain**","November"],["**Nollaig**","December"]]},"tip":"Nollaig is also the word for Christmas."},
+  {"heading":"The four seasons","text":"Say what you think of each season with **Is maith liom** and **Ní maith liom**. Put **an** (the) before the season.","table":{"head":["Irish","English"],"rows":[["**an t-earrach**","spring"],["**an samhradh**","summer"],["**an fómhar**","autumn"],["**an geimhreadh**","winter"],["**Is maith liom an samhradh.**","I like summer."],["**Tá an geimhreadh fuar.**","Winter is cold."]]},"tip":"An t-earrach has a little t and a hyphen. Do not forget them."}
+ ],
+ "words":[{"t":"Eanáir","en":"January"},{"t":"Márta","en":"March"},{"t":"Bealtaine","en":"May"},{"t":"Meitheamh","en":"June"},{"t":"Samhain","en":"November"},{"t":"Nollaig","en":"December"},{"t":"an t-earrach","en":"spring"},{"t":"an samhradh","en":"summer"},{"t":"an fómhar","en":"autumn"},{"t":"an geimhreadh","en":"winter"}],
+ "activities":[
+  {"type":"match","q":"Match the season to the English.","pairs":[["an t-earrach","spring"],["an samhradh","summer"],["an fómhar","autumn"],["an geimhreadh","winter"]]},
+  {"type":"match","q":"Match the month to the English.","pairs":[["Márta","March"],["Bealtaine","May"],["Meitheamh","June"],["Iúil","July"],["Lúnasa","August"]]},
+  {"type":"type","q":"Write the Irish for *January*.","a":["eanáir"],"why":"Eanáir has a fada on the á."},
+  {"type":"type","q":"Which month comes after Eanáir? Write it.","a":["feabhra"],"why":"The order is Eanáir, Feabhra, Márta."},
+  {"type":"choice","q":"Which month comes after **Márta**?","opts":["Aibreán","Feabhra","Bealtaine","Meitheamh"],"a":0,"why":"Márta is March and Aibreán is April."},
+  {"type":"choice","q":"What month is **Samhain**?","opts":["November","October","September","December"],"a":0,"why":"Samhain is November."},
+  {"type":"order","q":"Build the sentence: *I like summer.*","words":["Is","maith","liom","an","samhradh"],"extra":["geimhreadh"],"why":"Is maith liom an samhradh."},
+  {"type":"sort","q":"Is each word a month or a season?","groups":["Month","Season"],"items":[["Eanáir",0],["an samhradh",1],["Nollaig",0],["an geimhreadh",1],["Iúil",0],["an fómhar",1]],"why":"Eanáir, Nollaig and Iúil are months. The others are seasons."},
+  {"type":"read","passage":"Is mise Poppy. Is maith liom an samhradh. Tá sé te. Ní maith liom an geimhreadh. Tá sé fuar. Ach is maith liom an Nollaig! (ach = but)","items":[
+    {"type":"choice","q":"Which season does Poppy like?","opts":["Summer","Winter","Spring","Autumn"],"a":0,"why":"Is maith liom an samhradh means I like summer."},
+    {"type":"type","q":"Which season does Poppy not like? Write it with an.","a":["an geimhreadh","geimhreadh"],"why":"Ní maith liom an geimhreadh."},
+    {"type":"choice","q":"Does Poppy like Christmas?","opts":["Yes","No","We cannot tell","Only in summer"],"a":0,"why":"Is maith liom an Nollaig means I like Christmas."}]},
+  {"type":"type","q":"Write the Irish for *cold*. (from A1, weather)","a":["fuar"],"why":"Tá sé fuar means it is cold."},
+  {"type":"type","q":"Write the Irish for *Monday*. (from A1)","a":["dé luain"],"why":"Dé Luain is Monday."},
+  {"type":"write","q":"Write two sentences. Say which season you like and which you do not like.","model":"Is maith liom an samhradh. Ní maith liom an geimhreadh.","checks":["I wrote Is maith liom with a season","I wrote Ní maith liom with a different season","I put an before each season","I wrote the fada on Ní"]}
+ ],
+ "recap":"the twelve months from Eanáir to Nollaig and the seasons an t-earrach, an samhradh, an fómhar and an geimhreadh"
+}

@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-12","title":"Past tense: no and questions","icon":"❓",
+ "goal":"say what you did not do and ask a friend what they did",
+ "intro":"Hoo-hoo! Did you eat your breakfast? Today you will learn to say no and to ask questions about yesterday. Poppy did not eat any mice, honest!",
+ "teach":[
+  {"heading":"Saying what you did not do","text":"To say you did not do something, use **níor** and the verb. After níor the verb keeps the séimhiú if it has one, but it does not need d'. Níor has a fada on the í.","table":{"head":["Irish","English"],"rows":[["**Níor ól mé bainne.**","I did not drink milk."],["**Níor ith mé arán.**","I did not eat bread."],["**Níor léigh mé leabhar.**","I did not read a book."],["**Níor scríobh mé litir.**","I did not write a letter."],["**Níor cheannaigh mé úll.**","I did not buy an apple."]]},"tip":"Níor ól mé, not níor d'ól mé. The d' goes away after níor."},
+  {"heading":"Asking questions","text":"To ask a question, use **Ar** and the verb. To answer yes, use the verb from the question in the past tense: **D'ól**. To answer no, use **Níor** and the verb: **Níor ól**.","table":{"head":["Irish","English"],"rows":[["**Ar ól tú bainne?**","Did you drink milk?"],["**D'ól.**","Yes, I did."],["**Níor ól.**","No, I did not."],["**Ar ith tú arán?**","Did you eat bread?"],["**Ar cheannaigh tú úll?**","Did you buy an apple?"]]},"tip":"Ar cheannaigh tú? Keep the séimhiú after ar: cheannaigh."}
+ ],
+ "words":[{"t":"níor ól mé","en":"I did not drink"},{"t":"níor ith mé","en":"I did not eat"},{"t":"níor léigh mé","en":"I did not read"},{"t":"níor scríobh mé","en":"I did not write"},{"t":"níor cheannaigh mé","en":"I did not buy"},{"t":"ar ól tú?","en":"did you drink?"},{"t":"ar ith tú?","en":"did you eat?"},{"t":"ar léigh tú?","en":"did you read?"},{"t":"d'ól","en":"yes, I drank"},{"t":"níor ól","en":"no, I did not drink"}],
+ "activities":[
+  {"type":"choice","q":"What does **Níor ith mé arán** mean?","opts":["I did not eat bread","I ate bread","Did you eat bread?","I do not eat bread"],"a":0,"why":"Níor ith mé means I did not eat."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Níor ól mé","I did not drink"],["Ar ól tú?","Did you drink?"],["D'ól","Yes, I drank"],["Níor ól","No, I did not drink"],["Ar léigh tú?","Did you read?"]]},
+  {"type":"type","q":"Write in Irish: *I did not read a book.*","a":["níor léigh mé leabhar"],"why":"Níor léigh mé leabhar. Níor has a fada."},
+  {"type":"type","q":"Fill the gap: **___ ith mé cáis.** (I did not eat cheese.)","a":["níor"],"why":"Níor goes before the verb to say did not."},
+  {"type":"order","q":"Build the question: *Did you eat bread?*","words":["Ar","ith","tú","arán"],"extra":["d'ith"],"why":"Ar ith tú arán? Use ar to ask, with no d'."},
+  {"type":"order","q":"Build the sentence: *I did not buy an apple.*","words":["Níor","cheannaigh","mé","úll"],"extra":["ceannaigh"],"why":"Níor cheannaigh mé úll. Keep the séimhiú: cheannaigh."},
+  {"type":"sort","q":"Is each sentence a statement, a question or a no?","groups":["Question","I did not"],"items":[["Ar ól tú bainne?",0],["Níor ól mé bainne",1],["Ar léigh tú leabhar?",0],["Níor scríobh mé litir",1],["Ar ith tú arán?",0],["Níor ith mé arán",1]],"why":"Ar begins a question. Níor means did not."},
+  {"type":"read","passage":"Seán: Ar ith tú arán inné?\nÁine: D'ith. Níor ól mé bainne, ach d'ól mé tae.\nSeán: Ar léigh tú leabhar?\nÁine: Níor léigh.\n(ach = but)","items":[
+    {"type":"choice","q":"Did Áine eat bread?","opts":["Yes","No","We cannot tell","Only a little"],"a":0,"why":"D'ith means yes, I ate."},
+    {"type":"choice","q":"What did Áine drink?","opts":["Tea","Milk","Water","Nothing"],"a":0,"why":"D'ól mé tae means I drank tea."},
+    {"type":"type","q":"Áine did not read a book. Which word shows this? Write the answer she gave.","a":["níor léigh"],"why":"Níor léigh means no, I did not read."}]},
+  {"type":"type","q":"Write in Irish: *I closed the door.* (from lesson 11)","a":["dhún mé an doras"],"why":"Dhún mé an doras."},
+  {"type":"choice","q":"What does **Is maith liom bainne** mean? (from A1)","opts":["I like milk","I drank milk","I did not drink milk","Do you like milk?"],"a":0,"why":"Is maith liom means I like."},
+  {"type":"write","q":"Write two sentences. Say one thing you did not eat or drink yesterday and one thing you did not read or write.","model":"Níor ith mé cáis inné. Níor scríobh mé litir.","checks":["I used níor with a verb","I wrote the fada on níor","I used mé after the verb","I wrote inné"]}
+ ],
+ "recap":"Níor ól mé, níor ith mé, níor léigh mé, Ar ól tú?, and the answers D'ól and Níor ól"
+}

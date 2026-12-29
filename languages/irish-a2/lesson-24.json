@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-24","title":"Plurals: more than one","icon":"🐈",
+ "goal":"read and write the plurals of everyday nouns, such as cait, leabhair and madraí",
+ "intro":"Hoo-hoo! Poppy here. One mouse is nice, but two mice are better! Irish plurals take a few shapes. Learn them with the words, one by one.",
+ "teach":[
+  {"heading":"Plurals that change inside","text":"Some words make the plural by a small change near the end. Look at the little letter **i** that appears.","table":{"head":["One","More than one"],"rows":[["**cat**","**cait**"],["**leabhar**","**leabhair**"],["**capall**","**capaill**"],["**éan**","**éin**"]]},"tip":"Cait, leabhair, capaill and éin all have an i in them. Mind the fadas on éan and éin."},
+  {"heading":"Plurals with a new ending","text":"Other words add an ending: **í**, **a** or something special. Learn each plural with its word.","table":{"head":["One","More than one"],"rows":[["**madra**","**madraí**"],["**páiste**","**páistí**"],["**úll**","**úlla**"],["**bróg**","**bróga**"],["**ubh**","**uibheacha**"]]},"tip":"Ubh (egg) is special: uibheacha. You met it as uibheacha in A1."},
+  {"heading":"na means 'the' for many","text":"Use **na** before a plural word: **na cait**, **na leabhair**, **na madraí**. Say **Tá cait agam** for 'I have cats'.","table":{"head":["Irish","English"],"rows":[["**na cait**","the cats"],["**na leabhair**","the books"],["**na madraí**","the dogs"],["**na páistí**","the children"],["**Tá na capaill sa ghairdín.**","The horses are in the garden."]]}}
+ ],
+ "words":[{"t":"cait","en":"cats"},{"t":"madraí","en":"dogs"},{"t":"leabhair","en":"books"},{"t":"capaill","en":"horses"},{"t":"páistí","en":"children"},{"t":"úlla","en":"apples"},{"t":"éin","en":"birds"},{"t":"uibheacha","en":"eggs"},{"t":"bróga","en":"shoes"},{"t":"na","en":"the (many)"}],
+ "activities":[
+  {"type":"match","q":"Match one to many.","pairs":[["cat","cait"],["leabhar","leabhair"],["capall","capaill"],["madra","madraí"],["páiste","páistí"],["bróg","bróga"]]},
+  {"type":"choice","q":"What is the plural of **úll**?","opts":["úlla","úll","úllí","úlaí"],"a":0,"why":"One apple is úll and many apples are úlla."},
+  {"type":"type","q":"Write the plural of **éan** (bird).","a":["éin"],"why":"Éan becomes éin. Keep the fada."},
+  {"type":"type","q":"Write in Irish: *I have cats.*","a":["tá cait agam"],"why":"Tá cait agam. No word for 'some' is needed."},
+  {"type":"order","q":"Build the sentence: *The books are here.*","words":["Tá","na","leabhair","anseo"],"extra":["leabhar"],"why":"Tá na leabhair anseo. Na goes with a plural."},
+  {"type":"sort","q":"Is the word one thing or many?","groups":["One","Many"],"items":[["cat",0],["madraí",1],["leabhair",1],["páiste",0],["capaill",1],["úll",0]],"why":"Madraí, leabhair and capaill are plurals. Cat, páiste and úll are single."},
+  {"type":"choice","q":"Fill the gap: **Tá na ___ sa ghairdín.** (The dogs are in the garden.)","opts":["madraí","madra","capall","páiste"],"a":0,"why":"Madraí is dogs, many. The garden is sa ghairdín."},
+  {"type":"read","passage":"Is mise Áine. Tá cait agam. Tá na cait sa teach. Tá madraí ag Seán. Tá na madraí sa ghairdín. Tá áthas orm.","items":[
+    {"type":"choice","q":"Where are the cats?","opts":["In the house","In the garden","In the school","In the shop"],"a":0,"why":"Tá na cait sa teach."},
+    {"type":"choice","q":"Who has dogs?","opts":["Seán","Áine","Mamaí","Nobody"],"a":0,"why":"Tá madraí ag Seán."},
+    {"type":"type","q":"Which word means cats? Write it.","a":["cait"],"why":"Cait is the plural of cat."}]},
+  {"type":"choice","q":"What does **Is maith liom úlla** mean?","opts":["I like apples","I have apples","I do not like apples","Do you like apples?"],"a":0,"why":"Is maith liom means I like, and úlla is apples."},
+  {"type":"type","q":"Write in Irish: *She has eggs.* (from lesson 21)","a":["tá uibheacha aici"],"why":"Tá uibheacha aici. Aici is for a girl."},
+  {"type":"order","q":"Build the sentence: *The children are in the school.*","words":["Tá","na","páistí","sa","scoil"],"extra":["páiste"],"why":"Tá na páistí sa scoil. Scoil stays the same after sa."},
+  {"type":"write","q":"Write three sentences. Say what many things you have, what you like, and where some animals are.","model":"Tá cait agam. Is maith liom úlla. Tá na madraí sa ghairdín.","checks":["I wrote one plural word correctly","I used Tá ... agam or Is maith liom","I used na with a plural","I checked my fadas"]}
+ ],
+ "recap":"cait, leabhair, capaill, éin, madraí, páistí, úlla, bróga, uibheacha, and na before a plural"
+}

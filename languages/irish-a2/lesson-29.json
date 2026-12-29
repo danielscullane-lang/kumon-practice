@@ -1,0 +1,31 @@
+{
+ "id":"irish-a2-29","title":"Messages, notices and postcards","icon":"✉️",
+ "goal":"read short notices and timetables, and write a short note or postcard",
+ "intro":"Hoo-hoo! Poppy here. Let us write a postcard! You will also read doors, notices and a timetable, just like in real life.",
+ "teach":[
+  {"heading":"Start and end a note","text":"Start with **A** and the name. The name goes soft: **A Mhamaí**, **A Dhaidí**. A name that starts with a vowel stays the same: **A Áine**. End with **Le grá** (with love) and sign your name.","table":{"head":["Irish","English"],"rows":[["**A Mhamaí,**","Dear Mam,"],["**A Dhaidí,**","Dear Dad,"],["**A Áine,**","Dear Áine,"],["**Le grá,**","With love,"],["**Slán!**","Goodbye!"]]}},
+  {"heading":"Notices","text":"Short signs are everywhere. Here are three you can read.","table":{"head":["Irish","English"],"rows":[["**Oscailte**","Open"],["**Dúnta**","Closed"],["**Fáilte**","Welcome"],["**Tá an siopa dúnta.**","The shop is closed."]]}},
+  {"heading":"A postcard","text":"**A Mhamaí,**\nTá mé sa trá. Tá sé grianmhar agus te. Beidh mé sa bhaile amárach.\n**Le grá,**\nAlannah","tip":"Sa trá means on the beach. Sa bhaile means at home."}
+ ],
+ "words":[{"t":"A Mhamaí","en":"Dear Mam"},{"t":"A Dhaidí","en":"Dear Dad"},{"t":"le grá","en":"with love"},{"t":"slán","en":"goodbye"},{"t":"oscailte","en":"open"},{"t":"dúnta","en":"closed"},{"t":"fáilte","en":"welcome"},{"t":"sa trá","en":"on the beach"},{"t":"sa bhaile","en":"at home"},{"t":"amárach","en":"tomorrow"}],
+ "activities":[
+  {"type":"match","q":"Match the words to the English.","pairs":[["A Mhamaí","Dear Mam"],["Le grá","With love"],["Slán","Goodbye"],["Oscailte","Open"],["Dúnta","Closed"],["Fáilte","Welcome"]]},
+  {"type":"choice","q":"A sign on a shop door says **Dúnta**. The shop is...","opts":["closed","open","new","big"],"a":0,"why":"Dúnta means closed."},
+  {"type":"type","q":"Write in Irish: *Dear Dad,*","a":["a dhaidí"],"why":"A Dhaidí. The name goes soft after A."},
+  {"type":"order","q":"Build the sentence: *I am at the beach.*","words":["Tá","mé","sa","trá"],"extra":["bhaile"],"why":"Tá mé sa trá."},
+  {"type":"type","q":"Write in Irish: *I will be at home tomorrow.*","a":["beidh mé sa bhaile amárach","amárach beidh mé sa bhaile"],"why":"Beidh mé sa bhaile amárach. Bhaile goes soft after sa."},
+  {"type":"read","passage":"A Mhamaí,\nTá mé sa trá. Tá sé grianmhar agus te. Tá áthas orm. Beidh mé sa bhaile amárach.\nLe grá,\nÁine","items":[
+    {"type":"choice","q":"Who wrote the postcard?","opts":["Áine","Mamaí","Daidí","Seán"],"a":0,"why":"The name at the end is Áine."},
+    {"type":"choice","q":"How does Áine feel?","opts":["Happy","Hungry","Sad","Tired"],"a":0,"why":"Tá áthas orm means I am happy."},
+    {"type":"choice","q":"What is the weather like?","opts":["Sunny and warm","Cold and rainy","Windy","Snowy"],"a":0,"why":"Grianmhar is sunny and te is warm."},
+    {"type":"type","q":"When will she be home? Write the Irish word.","a":["amárach"],"why":"Amárach means tomorrow."}]},
+  {"type":"read","passage":"Bus 1: a hocht a chlog\nBus 2: a deich a chlog\nBus 3: a dó dhéag a chlog","items":[
+    {"type":"choice","q":"Which bus is at ten o'clock?","opts":["Bus 2","Bus 1","Bus 3","None"],"a":0,"why":"A deich a chlog is ten o'clock."},
+    {"type":"choice","q":"Which bus is at twelve o'clock?","opts":["Bus 3","Bus 1","Bus 2","None"],"a":0,"why":"A dó dhéag a chlog is twelve o'clock."}]},
+  {"type":"sort","q":"Does it start a note or end it?","groups":["Start","End"],"items":[["A Mhamaí",0],["Le grá",1],["A Dhaidí",0],["Slán",1],["A Áine",0]],"why":"Notes start with A and a name, and end with Le grá or Slán."},
+  {"type":"type","q":"Write in Irish: *I would like tea.* (from lesson 27)","a":["ba mhaith liom tae"],"why":"Ba mhaith liom tae."},
+  {"type":"type","q":"Write in Irish: *Turn left.* (from lesson 28)","a":["cas ar chlé"],"why":"Cas ar chlé."},
+  {"type":"write","q":"Write a short postcard to Mamaí or Daidí. Say where you are, what the weather is like and when you will be home.","model":"A Mhamaí,\nTá mé sa trá. Tá sé te. Beidh mé sa bhaile amárach.\nLe grá,\nAlannah","checks":["I started with A and a soft name","I said where I am","I said when I will be home","I ended with Le grá and my name"]}
+ ],
+ "recap":"A Mhamaí, Le grá, Oscailte, Dúnta, Tá mé sa trá, Beidh mé sa bhaile amárach"
+}

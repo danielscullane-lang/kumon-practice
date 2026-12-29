@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-08","title":"Ní ólaim: saying no and asking","icon":"❓",
+ "goal":"say what you do not do and ask questions with An ... tú?",
+ "intro":"Now you can say what you do. What about what you do not do? Poppy does not eat cheese. Ní itheann Poppy cáis!",
+ "teach":[
+  {"heading":"Saying no with ní","text":"To say you do not do something, put **ní** before the verb. Keep the verb ending. Some verbs also change their first letter after ní (**Ní dhúnaim**), so learn that one as a whole phrase.","table":{"head":["Irish","English"],"rows":[["**Ní ólaim bainne.**","I do not drink milk."],["**Ní ithim cáis.**","I do not eat cheese."],["**Ní léim.**","I do not read."],["**Ní ólann sé tae.**","He does not drink tea."],["**Ní itheann sí arán.**","She does not eat bread."],["**Ní dhúnaim an doras.**","I do not close the door."]]},"tip":"Ní has a fada on the í."},
+  {"heading":"Asking and answering","text":"To ask a question, start with **An**. There is no word for yes or no. Say the verb again for yes, or use **ní** for no.","table":{"head":["Irish","English"],"rows":[["**An ólann tú bainne?**","Do you drink milk?"],["**Ólaim.**","Yes, I do."],["**Ní ólaim.**","No, I do not."],["**An itheann tú cáis?**","Do you eat cheese?"],["**Ithim. / Ní ithim.**","Yes, I do. / No, I do not."],["**An ndúnann tú an doras?**","Do you close the door?"]]},"tip":"After An, some verbs start differently, like dúnann becoming ndúnann. Learn An ndúnann tú? as a whole phrase."}
+ ],
+ "words":[{"t":"ní","en":"not"},{"t":"an?","en":"question word"},{"t":"ní ólaim","en":"I do not drink"},{"t":"ní ithim","en":"I do not eat"},{"t":"ní léim","en":"I do not read"},{"t":"ní ólann sé","en":"he does not drink"},{"t":"ní itheann sí","en":"she does not eat"},{"t":"an ólann tú?","en":"do you drink?"},{"t":"an itheann tú?","en":"do you eat?"},{"t":"an léann tú?","en":"do you read?"}],
+ "activities":[
+  {"type":"choice","q":"What does **Ní ithim cáis** mean?","opts":["I do not eat cheese","I eat cheese","Do you eat cheese?","She does not eat cheese"],"a":0,"why":"Ní means not, ithim means I eat."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["Ní ólaim","I do not drink"],["Ní ithim","I do not eat"],["Ní léim","I do not read"],["An ólann tú?","Do you drink?"],["An itheann tú?","Do you eat?"]]},
+  {"type":"type","q":"Write in Irish: *I do not drink tea.*","a":["ní ólaim tae"],"why":"Ní ólaim tae. Ní has a fada."},
+  {"type":"type","q":"Write in Irish: *Do you eat bread?*","a":["an itheann tú arán"],"why":"An itheann tú arán?"},
+  {"type":"type","q":"Poppy asks **An ólann tú bainne?** Answer yes in one word.","a":["ólaim","ólaim bainne"],"why":"Say the verb again: Ólaim."},
+  {"type":"type","q":"Poppy asks **An itheann tú cáis?** Answer no.","a":["ní ithim","ní ithim cáis"],"why":"Ní ithim means no, I do not."},
+  {"type":"order","q":"Build the sentence: *She does not eat cheese.*","words":["Ní","itheann","sí","cáis"],"extra":["Ithim"],"why":"Ní itheann sí cáis."},
+  {"type":"sort","q":"Is the answer yes or no?","groups":["Yes","No"],"items":[["Ólaim",0],["Ní ólaim",1],["Ithim",0],["Ní ithim",1],["Léim",0],["Ní léim",1]],"why":"Ní means no. Without ní, it is yes."},
+  {"type":"read","passage":"An ólann tú bainne? Ólaim. An itheann tú cáis? Ní ithim. An léann tú gach lá? Léim. Is maith liom léamh! (léamh = reading)","items":[
+    {"type":"choice","q":"Does the speaker eat cheese?","opts":["No","Yes","Only at school","We cannot tell"],"a":0,"why":"Ní ithim means I do not eat."},
+    {"type":"choice","q":"Does the speaker read every day?","opts":["Yes","No","Only on Sunday","We cannot tell"],"a":0,"why":"Léim means yes, I do read."},
+    {"type":"type","q":"Which words say *I do not eat*? Write them.","a":["ní ithim"],"why":"Ní ithim means I do not eat."}]},
+  {"type":"choice","q":"Fill the gap: **___ ólann sé tae.** (He does not drink tea.)","opts":["Ní","An","Is","Tá"],"a":0,"why":"Ní makes the sentence negative."},
+  {"type":"type","q":"Write in Irish: *I buy milk.* (from lesson 7)","a":["ceannaím bainne"],"why":"Ceannaím bainne."},
+  {"type":"write","q":"Write two sentences. Say one thing you drink or eat and one you do not.","model":"Ólaim bainne. Ní ithim cáis.","checks":["I wrote one sentence with ólaim or ithim","I wrote one sentence with ní","I wrote the fada on ní","I checked my fadas"]}
+ ],
+ "recap":"Ní ólaim, Ní ithim, Ní léim, An ólann tú? and answering with the verb or ní"
+}

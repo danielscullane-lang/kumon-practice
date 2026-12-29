@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-05","title":"What time is it?","icon":"🕒",
+ "goal":"ask and tell the time on the hour, half past and quarter past and to, and read a school timetable",
+ "intro":"Tick tock! Poppy the owl is awake at night but you have school in the morning. Let's learn to tell the time in Irish.",
+ "teach":[
+  {"heading":"On the hour","text":"Ask **Cén t-am é?** (What time is it?). Answer with **Tá sé** and the counting number, then **a chlog** (o'clock).","table":{"head":["Irish","English"],"rows":[["**Cén t-am é?**","What time is it?"],["**Tá sé a haon a chlog.**","It is one o'clock."],["**Tá sé a trí a chlog.**","It is three o'clock."],["**Tá sé a hocht a chlog.**","It is eight o'clock."],["**Tá sé a dó dhéag a chlog.**","It is twelve o'clock."]]},"tip":"A haon and a hocht have an h. Dó dhéag has an h too."},
+  {"heading":"Half past and quarters","text":"For half past and quarters, there is no a chlog. Say **leathuair tar éis** (half past), **ceathrú tar éis** (quarter past) or **ceathrú chun** (quarter to), then the next hour.","table":{"head":["Irish","English"],"rows":[["**Tá sé leathuair tar éis a trí.**","It is half past three."],["**Tá sé ceathrú tar éis a trí.**","It is quarter past three."],["**Tá sé ceathrú chun a ceathair.**","It is quarter to four."]]},"tip":"Chun a ceathair means to four, so it is quarter to four, which is 3:45."},
+  {"heading":"At school","text":"Use **ag** to say when something happens. This is how you read a timetable.","table":{"head":["Irish","English"],"rows":[["**Tá an scoil ag a naoi a chlog.**","School is at nine o'clock."],["**Tá an lón ag a haon a chlog.**","Lunch is at one o'clock."]]}}
+ ],
+ "words":[{"t":"Cén t-am é?","en":"What time is it?"},{"t":"a chlog","en":"o'clock"},{"t":"leathuair tar éis","en":"half past"},{"t":"ceathrú tar éis","en":"quarter past"},{"t":"ceathrú chun","en":"quarter to"},{"t":"lón","en":"lunch"},{"t":"scoil","en":"school"},{"t":"anois","en":"now"}],
+ "activities":[
+  {"type":"choice","q":"What does **Cén t-am é?** mean?","opts":["What time is it?","What day is it?","Who is it?","How are you?"],"a":0,"why":"Cén t-am é? asks the time."},
+  {"type":"match","q":"Match the Irish to the time.","pairs":[["Tá sé a trí a chlog","3:00"],["Tá sé leathuair tar éis a trí","3:30"],["Tá sé ceathrú tar éis a trí","3:15"],["Tá sé ceathrú chun a ceathair","3:45"]]},
+  {"type":"type","q":"Write in Irish: *It is nine o'clock.*","a":["tá sé a naoi a chlog"],"why":"Tá sé a naoi a chlog."},
+  {"type":"type","q":"Write in Irish: *It is twelve o'clock.*","a":["tá sé a dó dhéag a chlog"],"why":"A dó dhéag is twelve. Dhéag has the fada."},
+  {"type":"order","q":"Build the sentence: *It is half past five.*","words":["Tá","sé","leathuair","tar","éis","a","cúig"],"extra":["chun"],"why":"Tá sé leathuair tar éis a cúig."},
+  {"type":"sort","q":"Does the time use a chlog, or is it a half or a quarter?","groups":["On the hour (a chlog)","Half or quarter"],"items":[["Tá sé a seacht a chlog",0],["Tá sé leathuair tar éis a seacht",1],["Tá sé ceathrú chun a hocht",1],["Tá sé a deich a chlog",0],["Tá sé ceathrú tar éis a naoi",1]],"why":"A chlog is only for the exact hour."},
+  {"type":"read","passage":"Tá sé a naoi a chlog. Tá Alannah sa scoil. Tá sé a dó dhéag a chlog. Tá Alannah ag ithe anois. Tá sé leathuair tar éis a trí. Tá Alannah sa bhaile. (sa scoil = in school, sa bhaile = at home)","items":[
+    {"type":"choice","q":"What is Alannah doing at twelve o'clock?","opts":["Eating","Reading","Working","Writing"],"a":0,"why":"Tá Alannah ag ithe anois."},
+    {"type":"choice","q":"Where is Alannah at nine o'clock?","opts":["At school","At home","In the shop","In the garden"],"a":0,"why":"Tá Alannah sa scoil."},
+    {"type":"type","q":"Where is she at half past three? Write it.","a":["sa bhaile"],"why":"Sa bhaile means at home."}]},
+  {"type":"type","q":"Write in Irish: *It is five o'clock.*","a":["tá sé a cúig a chlog"],"why":"Tá sé a cúig a chlog."},
+  {"type":"choice","q":"Which one means *The school is at nine o'clock*?","opts":["Tá an scoil ag a naoi a chlog","Tá an lón ag a naoi a chlog","Tá an scoil ag a haon a chlog","Tá sé a naoi a chlog"],"a":0,"why":"Scoil is school and a naoi is nine."},
+  {"type":"type","q":"Write in Irish: *I am drinking tea.* (from lesson 1)","a":["tá mé ag ól tae"],"why":"Tá mé ag ól tae."},
+  {"type":"write","q":"Write two sentences about your day. Say when school is and when lunch is.","model":"Tá an scoil ag a naoi a chlog. Tá an lón ag a haon a chlog.","checks":["I began with Tá an","I wrote the time with ag a and a chlog","I used a haon or a hocht correctly with h","I checked my fadas"]}
+ ],
+ "recap":"Cén t-am é?, a chlog, leathuair tar éis, ceathrú tar éis, ceathrú chun and timetables"
+}

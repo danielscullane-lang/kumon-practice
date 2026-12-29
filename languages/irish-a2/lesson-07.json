@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-07","title":"Longer verbs: osclaím and ceannaím","icon":"🚪",
+ "goal":"use the present tense of longer verbs like oscail, ceannaigh and tosaigh, and know how they differ from short verbs",
+ "intro":"Some verbs are longer and have different endings. Poppy calls them the big verbs. Look out for the fada on the í!",
+ "teach":[
+  {"heading":"Longer verbs","text":"Verbs with two syllables, like **oscail** (open), **ceannaigh** (buy) and **tosaigh** (start), use the ending **-aím** for I and **-aíonn** for he or she. The í has a fada.","table":{"head":["Irish","English"],"rows":[["**osclaím**","I open"],["**ceannaím**","I buy"],["**tosaím**","I start"],["**osclaíonn sí**","she opens"],["**ceannaíonn sé**","he buys"],["**tosaíonn sé**","he starts"]]},"tip":"Some longer verbs lose a little bit in the middle: oscail gives osclaím."},
+  {"heading":"Short verbs and longer verbs","text":"Short verbs (one syllable) use -aim, -im, -ann and -eann. **Éist** (listen) is short, so it uses **éistim** and **éisteann sé**. Long verbs use the í ending.","table":{"head":["Irish","English"],"rows":[["**Osclaím an doras.**","I open the door."],["**Ceannaíonn Mamaí bainne.**","Mamaí buys milk."],["**Tosaíonn an scoil ag a naoi a chlog.**","School starts at nine o'clock."],["**Éistim leis an múinteoir.**","I listen to the teacher."],["**Éisteann sí leis an múinteoir.**","She listens to the teacher."]]}}
+ ],
+ "words":[{"t":"osclaím","en":"I open"},{"t":"ceannaím","en":"I buy"},{"t":"tosaím","en":"I start"},{"t":"éistim","en":"I listen"},{"t":"osclaíonn sí","en":"she opens"},{"t":"ceannaíonn sé","en":"he buys"},{"t":"tosaíonn","en":"starts"},{"t":"éisteann sé","en":"he listens"},{"t":"leis an múinteoir","en":"to the teacher"}],
+ "activities":[
+  {"type":"choice","q":"What does **Osclaím an doras** mean?","opts":["I open the door","I close the door","She opens the door","I take the door"],"a":0,"why":"Osclaím means I open."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["osclaím","I open"],["ceannaím","I buy"],["tosaím","I start"],["éistim","I listen"],["ceannaíonn sé","he buys"]]},
+  {"type":"type","q":"Write in Irish: *I buy bread.*","a":["ceannaím arán"],"why":"Ceannaím arán. The í has a fada."},
+  {"type":"type","q":"Write in Irish: *She opens the door.*","a":["osclaíonn sí an doras"],"why":"Osclaíonn sí an doras."},
+  {"type":"type","q":"Fill the gap: **___ sé arán.** (He buys bread.)","a":["ceannaíonn"],"why":"Ceannaíonn is he buys."},
+  {"type":"order","q":"Build the sentence: *School starts at nine o'clock.*","words":["Tosaíonn","an","scoil","ag","a","naoi","a","chlog"],"extra":["Tosaím"],"why":"Tosaíonn an scoil ag a naoi a chlog."},
+  {"type":"sort","q":"Is the verb a short verb (first group) or a longer verb (í ending)?","groups":["Short verbs","Longer verbs (í)"],"items":[["ithim",0],["osclaím",1],["ólaim",0],["ceannaím",1],["tosaím",1],["éistim",0]],"why":"Longer verbs have -aím. Ith, ól and éist are short verbs."},
+  {"type":"read","passage":"Is mise Alannah. Osclaím mo mhála. Ceannaíonn Mamaí bainne. Tosaíonn an rang ag a naoi a chlog. Éistim leis an múinteoir. (mála = bag, rang = class)","items":[
+    {"type":"choice","q":"Who buys milk?","opts":["Mamaí","Alannah","The teacher","Daidí"],"a":0,"why":"Ceannaíonn Mamaí bainne."},
+    {"type":"type","q":"When does the class start? Write the time.","a":["a naoi a chlog","ag a naoi a chlog","a naoi"],"why":"Tosaíonn an rang ag a naoi a chlog."},
+    {"type":"choice","q":"What does Alannah do in class?","opts":["She listens to the teacher","She opens the door","She buys milk","She eats"],"a":0,"why":"Éistim leis an múinteoir means I listen to the teacher."}]},
+  {"type":"type","q":"Write in Irish: *I close the door.* (from lesson 6)","a":["dúnaim an doras"],"why":"Dúnaim an doras."},
+  {"type":"type","q":"Write in Irish: *It is three o'clock.* (from lesson 5)","a":["tá sé a trí a chlog"],"why":"Tá sé a trí a chlog."},
+  {"type":"write","q":"Write two sentences about what you open or buy or what Mamaí buys.","model":"Osclaím an doras. Ceannaíonn Mamaí bainne.","checks":["I used osclaím or ceannaím or osclaíonn or ceannaíonn","I wrote the fada on the í","I added a thing after the verb","I started each sentence with a capital letter"]}
+ ],
+ "recap":"osclaím, ceannaím, tosaím and éistim, with osclaíonn, ceannaíonn and tosaíonn"
+}

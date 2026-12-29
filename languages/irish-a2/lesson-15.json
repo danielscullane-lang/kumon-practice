@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-15","title":"Health: I am not well","icon":"🤒",
+ "goal":"say what hurts or how you feel, and name people who help us when we are sick",
+ "intro":"Hoo-hoo! Poppy has a sore wing today. Do you know how to say what hurts in Irish? Let us learn.",
+ "teach":[
+  {"heading":"Saying what hurts","text":"To say you are sick, write **Tá mé tinn**. To say what hurts, write **Tá tinneas** and then the body part, then **orm** (on me). You know **orm** from A1 (Tá ocras orm).","table":{"head":["Irish","English"],"rows":[["**Tá mé tinn.**","I am sick."],["**Tá tinneas cinn orm.**","I have a headache."],["**Tá tinneas fiacaile orm.**","I have a toothache."],["**Tá tinneas boilg orm.**","I have a sore tummy."],["**Tá slaghdán orm.**","I have a cold."],["**Tá codladh orm.**","I am sleepy."]]},"tip":"Tinneas means sickness or pain. The next word tells you where it hurts."},
+  {"heading":"Other people and helpers","text":"For someone else, change **orm**. Use **air** (on him), **uirthi** (on her) and **ort** (on you). A **dochtúir** is a doctor and a **banaltra** is a nurse. They help us when we are sick.","table":{"head":["Irish","English"],"rows":[["**Tá tinneas cinn air.**","He has a headache."],["**Tá slaghdán uirthi.**","She has a cold."],["**Tá tinneas boilg ort.**","You have a sore tummy."],["**dochtúir**","doctor"],["**banaltra**","nurse"]]}}
+ ],
+ "words":[{"t":"tinn","en":"sick"},{"t":"tinneas cinn","en":"headache"},{"t":"tinneas fiacaile","en":"toothache"},{"t":"tinneas boilg","en":"tummy ache"},{"t":"slaghdán","en":"a cold"},{"t":"codladh","en":"sleep, sleepiness"},{"t":"orm","en":"on me"},{"t":"dochtúir","en":"doctor"},{"t":"banaltra","en":"nurse"}],
+ "activities":[
+  {"type":"choice","q":"What does **Tá tinneas cinn orm** mean?","opts":["I have a headache","I have a toothache","I have a cold","I am sleepy"],"a":0,"why":"Tinneas cinn is a headache."},
+  {"type":"match","q":"Match the Irish to the English.","pairs":[["tinneas cinn","headache"],["tinneas fiacaile","toothache"],["tinneas boilg","tummy ache"],["slaghdán","a cold"],["codladh","sleepiness"]]},
+  {"type":"type","q":"Write in Irish: *I have a cold.*","a":["tá slaghdán orm"],"why":"Tá slaghdán orm. Slaghdán has a fada on the a."},
+  {"type":"type","q":"Write in Irish: *I am sick.*","a":["tá mé tinn"],"why":"Tá mé tinn."},
+  {"type":"order","q":"Build the sentence: *I have a toothache.*","words":["Tá","tinneas","fiacaile","orm"],"extra":["cinn"],"why":"Tá tinneas fiacaile orm. Fiacaile is for a tooth."},
+  {"type":"order","q":"Build the sentence: *She has a cold.*","words":["Tá","slaghdán","uirthi"],"extra":["air"],"why":"Tá slaghdán uirthi. Uirthi means on her."},
+  {"type":"sort","q":"Who helps with sickness, and which words are things that hurt?","groups":["People who help","Where it hurts"],"items":[["dochtúir",0],["banaltra",0],["tinneas cinn",1],["tinneas fiacaile",1],["tinneas boilg",1]],"why":"A dochtúir and a banaltra help. Tinneas cinn, fiacaile and boilg tell what hurts."},
+  {"type":"read","passage":"Is mise Máire. Inné bhí mé tinn. Bhí tinneas cinn orm agus bhí slaghdán orm. Chuaigh mé chuig an dochtúir. Bhí banaltra ansin. Bhí mé tuirseach. Anois tá mé go maith.\n(chuig = to, anois = now)","items":[
+    {"type":"choice","q":"What was wrong with Máire?","opts":["A headache and a cold","A toothache","A sore tummy","She was hungry"],"a":0,"why":"Tinneas cinn is a headache and slaghdán is a cold."},
+    {"type":"type","q":"Who did Máire go to see? Write the Irish word.","a":["dochtúir","an dochtúir"],"why":"Chuaigh mé chuig an dochtúir means I went to the doctor."},
+    {"type":"choice","q":"How is Máire now?","opts":["Well","Sick","Hungry","Sleepy"],"a":0,"why":"Tá mé go maith means I am well."}]},
+  {"type":"type","q":"Write in Irish: *I went to school.* (from lesson 14)","a":["chuaigh mé ar scoil"],"why":"Chuaigh mé ar scoil."},
+  {"type":"choice","q":"What does **Bhí ocras orm** mean? (from lesson 13)","opts":["I was hungry","I am hungry","I was thirsty","I was not hungry"],"a":0,"why":"Bhí is was, and ocras orm is hunger on me."},
+  {"type":"write","q":"Write two sentences. Say how you were or what hurt, and what helps (a dochtúir or a banaltra).","model":"Bhí tinneas cinn orm. Chonaic mé dochtúir.","checks":["I used tinneas or slaghdán or tinn","I used orm","I wrote dochtúir or banaltra","I checked my fadas"]}
+ ],
+ "recap":"Tá mé tinn, Tá tinneas cinn orm, tinneas fiacaile, tinneas boilg, Tá slaghdán orm, dochtúir and banaltra"
+}

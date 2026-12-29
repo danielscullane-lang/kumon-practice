@@ -1,0 +1,27 @@
+{
+ "id":"irish-a2-03","title":"Euro and prices","icon":"💶",
+ "goal":"ask how much something costs and read and write simple prices in euro and cent",
+ "intro":"Poppy has found a little shop in the wood. Let's go shopping in Irish! You will need your numbers.",
+ "teach":[
+  {"heading":"How much is it?","text":"To ask the price, write **Cá mhéad atá air?** To answer, write **Tá sé** and then the price. The words **euro** and **cent** never change.","table":{"head":["Irish","English"],"rows":[["**Cá mhéad atá air?**","How much is it?"],["**Tá sé cúig euro.**","It is five euro."],["**Tá sé deich euro.**","It is ten euro."],["**Tá sé fiche cent.**","It is twenty cent."],["**Tá sé caoga cent.**","It is fifty cent."]]},"tip":"Cá mhéad is how much. Mhéad has an h after the m."},
+  {"heading":"Things in the shop","text":"Name the thing, then say the price. These words are all boys, so they use **air** and **sé**. Use **an** (the) before them.","table":{"head":["Irish","English"],"rows":[["**Tá an leabhar deich euro.**","The book is ten euro."],["**Tá an peann trí euro.**","The pen is three euro."],["**Tá an cóipleabhar cúig euro.**","The copybook is five euro."],["**Seo duit.**","Here you are."]]},"tip":"When you pay, say Seo duit (here you are) and Go raibh maith agat (thank you)."}
+ ],
+ "words":[{"t":"euro","en":"euro"},{"t":"cent","en":"cent"},{"t":"Cá mhéad atá air?","en":"How much is it?"},{"t":"Tá sé cúig euro.","en":"It is five euro."},{"t":"siopa","en":"shop"},{"t":"Seo duit.","en":"Here you are."},{"t":"leabhar","en":"book"},{"t":"peann","en":"pen"},{"t":"cóipleabhar","en":"copybook"}],
+ "activities":[
+  {"type":"choice","q":"What does **Cá mhéad atá air?** mean?","opts":["How much is it?","Where is it?","What is it?","Who is it?"],"a":0,"why":"Cá mhéad means how much."},
+  {"type":"match","q":"Match the price tag to the Irish.","pairs":[["5 euro","cúig euro"],["10 euro","deich euro"],["20 euro","fiche euro"],["30 euro","tríocha euro"],["50 cent","caoga cent"]]},
+  {"type":"type","q":"Write in Irish: *It is ten euro.*","a":["tá sé deich euro"],"why":"Tá sé deich euro. Euro does not change."},
+  {"type":"order","q":"Build the question: *How much is it?*","words":["Cá","mhéad","atá","air"],"extra":["orm"],"why":"Cá mhéad atá air?"},
+  {"type":"order","q":"Build the sentence: *The book is twenty euro.*","words":["Tá","an","leabhar","fiche","euro"],"extra":["cent"],"why":"Tá an leabhar fiche euro."},
+  {"type":"sort","q":"Is the price in euro or in cent?","groups":["Euro","Cent"],"items":[["deich euro",0],["caoga cent",1],["fiche euro",0],["tríocha cent",1],["seasca euro",0],["seachtó cent",1]],"why":"The last word tells you: euro or cent."},
+  {"type":"read","passage":"Tá Alannah sa siopa. Tá leabhar agus peann ann. Tá an leabhar deich euro. Tá an peann trí euro. Seo duit! Go raibh maith agat! (sa siopa = in the shop, ann = there)","items":[
+    {"type":"choice","q":"How much is the book?","opts":["Ten euro","Three euro","Thirty euro","Five euro"],"a":0,"why":"Tá an leabhar deich euro."},
+    {"type":"type","q":"How much is the pen? Write the price in Irish.","a":["trí euro","tá sé trí euro"],"why":"Tá an peann trí euro."},
+    {"type":"choice","q":"Which costs more?","opts":["The book","The pen","They cost the same","We cannot tell"],"a":0,"why":"Ten euro is more than three euro."}]},
+  {"type":"type","q":"Write the Irish for *please*. (from A1)","a":["le do thoil"],"why":"Le do thoil means please."},
+  {"type":"type","q":"Write the number word: *40 cent* in Irish.","a":["daichead cent"],"why":"Daichead is forty."},
+  {"type":"choice","q":"Poppy gives you the money. What do you say? (from A1)","opts":["Go raibh maith agat","Dia duit","Slán","Cá mhéad atá air?"],"a":0,"why":"Go raibh maith agat means thank you."},
+  {"type":"write","q":"Write two sentences. Name a thing in the shop and say how much it is.","model":"Tá an peann cúig euro. Tá an leabhar fiche euro.","checks":["I began with Tá","I used the name of a thing and an","I wrote a price with euro or cent","I checked my fadas"]}
+ ],
+ "recap":"Cá mhéad atá air?, Tá sé cúig euro, and prices in euro and cent"
+}

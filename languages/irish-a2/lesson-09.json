@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-09","title":"Hobbies and sport","icon":"⚽",
+ "goal":"say what sports you play and what activities you like or love",
+ "intro":"Do you like sport? Poppy loves to fly! Today you will say what you play and what you love to do.",
+ "teach":[
+  {"heading":"Imrím: I play","text":"To say you play a sport, use **imrím** (I play) and then the sport. For he or she, use **imríonn** and then **sé** or **sí**.","table":{"head":["Irish","English"],"rows":[["**Imrím peil.**","I play football."],["**Imrím iománaíocht.**","I play hurling."],["**Imrím camógaíocht.**","I play camogie."],["**Imrím leadóg.**","I play tennis."],["**Imrím cispheil.**","I play basketball."],["**Imríonn sí leadóg.**","She plays tennis."]]},"tip":"Imir is a longer verb, so it ends in -ím and -íonn."},
+  {"heading":"Doing things","text":"Use **ag** for what you are doing right now. Use **Is maith liom** (I like) or **Is breá liom** (I love) with the plain word.","table":{"head":["Irish","English"],"rows":[["**Tá mé ag snámh.**","I am swimming."],["**Tá mé ag rith.**","I am running."],["**Tá mé ag damhsa.**","I am dancing."],["**Tá mé ag rothaíocht.**","I am cycling."],["**Is maith liom snámh.**","I like swimming."],["**Is breá liom damhsa.**","I love dancing."],["**Ní maith liom rith.**","I do not like running."]]},"tip":"Is breá liom is stronger than Is maith liom. Think: I love it."}
+ ],
+ "words":[{"t":"peil","en":"football"},{"t":"iománaíocht","en":"hurling"},{"t":"camógaíocht","en":"camogie"},{"t":"leadóg","en":"tennis"},{"t":"cispheil","en":"basketball"},{"t":"snámh","en":"swimming"},{"t":"rith","en":"running"},{"t":"damhsa","en":"dancing"},{"t":"rothaíocht","en":"cycling"},{"t":"is breá liom","en":"I love"},{"t":"imrím","en":"I play"}],
+ "activities":[
+  {"type":"choice","q":"What does **Imrím leadóg** mean?","opts":["I play tennis","I play football","I like tennis","I buy tennis"],"a":0,"why":"Imrím means I play and leadóg is tennis."},
+  {"type":"match","q":"Match the sport to the English.","pairs":[["peil","football"],["iománaíocht","hurling"],["camógaíocht","camogie"],["leadóg","tennis"],["cispheil","basketball"]]},
+  {"type":"type","q":"Write in Irish: *I play hurling.*","a":["imrím iománaíocht"],"why":"Imrím iománaíocht. The fadas are in imrím and iománaíocht."},
+  {"type":"type","q":"Fill the gap: **Is breá liom ___.** (I love dancing.)","a":["damhsa"],"why":"Damhsa is dancing."},
+  {"type":"order","q":"Build the sentence: *I love football.*","words":["Is","breá","liom","peil"],"extra":["maith"],"why":"Is breá liom peil."},
+  {"type":"order","q":"Build the sentence: *She plays camogie.*","words":["Imríonn","sí","camógaíocht"],"extra":["Imrím"],"why":"Imríonn sí camógaíocht."},
+  {"type":"sort","q":"Do you use imrím (play) or tá mé ag (am doing)?","groups":["Imrím ...","Tá mé ag ..."],"items":[["peil",0],["leadóg",0],["snámh",1],["rith",1],["cispheil",0],["rothaíocht",1]],"why":"You play peil, leadóg and cispheil. You are swimming, running or cycling."},
+  {"type":"read","passage":"Is mise Cian. Imrím peil agus iománaíocht. Is breá liom peil. Ní maith liom snámh. Tá deirfiúr agam. Imríonn sí camógaíocht. (deirfiúr = sister)","items":[
+    {"type":"choice","q":"Which sport does Cian love?","opts":["Football","Tennis","Swimming","Basketball"],"a":0,"why":"Is breá liom peil means I love football."},
+    {"type":"choice","q":"Does Cian like swimming?","opts":["No","Yes","Only in summer","We cannot tell"],"a":0,"why":"Ní maith liom snámh means I do not like swimming."},
+    {"type":"type","q":"Which sport does his sister play? Write it.","a":["camógaíocht"],"why":"Imríonn sí camógaíocht."}]},
+  {"type":"type","q":"Write in Irish: *I do not drink milk.* (from lesson 8)","a":["ní ólaim bainne"],"why":"Ní ólaim bainne."},
+  {"type":"order","q":"Build the question: *Do you play tennis?* (from lesson 8)","words":["An","imríonn","tú","leadóg"],"extra":["Imrím"],"why":"An imríonn tú leadóg?"},
+  {"type":"choice","q":"What does **Tá mé ag rothaíocht** mean?","opts":["I am cycling","I am running","I am swimming","I am dancing"],"a":0,"why":"Rothaíocht is cycling."},
+  {"type":"write","q":"Write two sentences. Say one sport you play and one thing you love to do.","model":"Imrím peil. Is breá liom damhsa.","checks":["I wrote imrím with a sport","I wrote Is breá liom or Is maith liom with an activity","I wrote the fadas in imrím and breá","I started each sentence with a capital letter"]}
+ ],
+ "recap":"Imrím peil, iománaíocht, camógaíocht, leadóg and cispheil, and Tá mé ag snámh, ag rith, ag damhsa and ag rothaíocht"
+}

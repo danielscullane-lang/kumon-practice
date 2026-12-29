@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-18","title":"Jobs: Is múinteoir mé","icon":"👩‍🏫",
+ "goal":"say and write what jobs people have, and answer yes or no questions about jobs",
+ "intro":"Hoo-hoo! What do you want to be when you grow up? Today you will learn the names of jobs. Poppy thinks owls make very good teachers!",
+ "teach":[
+  {"heading":"Is and a job","text":"To say what someone's job is, write **Is** and then the job, then who. For a boy or man use **é**. For a girl or woman use **í**. For yourself use **mé**. Notice there is no word for 'a' in Irish.","table":{"head":["Irish","English"],"rows":[["**Is múinteoir mé.**","I am a teacher."],["**Is dochtúir é.**","He is a doctor."],["**Is banaltra í.**","She is a nurse."],["**Is garda é.**","He is a guard (police officer)."],["**Is cócaire í.**","She is a cook."]]},"tip":"The job comes before the person: Is garda é. This is not like tá."},
+  {"heading":"More jobs, and questions","text":"For no, write **Ní** and the job. To ask, write **An** and the job. Answer **Is ea** (yes) or **Ní hea** (no).","table":{"head":["Irish","English"],"rows":[["**Is feirmeoir é.**","He is a farmer."],["**Is tiománaí é.**","He is a driver."],["**Is siopadóir í.**","She is a shopkeeper."],["**Ní dochtúir é.**","He is not a doctor."],["**An múinteoir í? Is ea. / Ní hea.**","Is she a teacher? Yes. / No."]]}}
+ ],
+ "words":[{"t":"múinteoir","en":"teacher"},{"t":"dochtúir","en":"doctor"},{"t":"banaltra","en":"nurse"},{"t":"garda","en":"guard, police officer"},{"t":"feirmeoir","en":"farmer"},{"t":"cócaire","en":"cook"},{"t":"tiománaí","en":"driver"},{"t":"siopadóir","en":"shopkeeper"},{"t":"is ea","en":"yes (it is)"},{"t":"ní hea","en":"no (it is not)"}],
+ "activities":[
+  {"type":"choice","q":"What does **Is banaltra í** mean?","opts":["She is a nurse","He is a nurse","I am a nurse","She is a doctor"],"a":0,"why":"Banaltra is a nurse, and í means she."},
+  {"type":"match","q":"Match the job to the English.","pairs":[["múinteoir","teacher"],["feirmeoir","farmer"],["cócaire","cook"],["tiománaí","driver"],["siopadóir","shopkeeper"]]},
+  {"type":"type","q":"Write in Irish: *I am a teacher.*","a":["is múinteoir mé"],"why":"Is múinteoir mé."},
+  {"type":"type","q":"Write in Irish: *He is a doctor.*","a":["is dochtúir é"],"why":"Is dochtúir é. É means he."},
+  {"type":"order","q":"Build the sentence: *She is a cook.*","words":["Is","cócaire","í"],"extra":["é"],"why":"Is cócaire í. Í is she."},
+  {"type":"order","q":"Build the sentence: *He is not a farmer.*","words":["Ní","feirmeoir","é"],"extra":["Is"],"why":"Ní feirmeoir é."},
+  {"type":"sort","q":"Is the sentence about a man or boy, or a woman or girl?","groups":["He (é)","She (í)"],"items":[["Is garda é",0],["Is banaltra í",1],["Is feirmeoir é",0],["Is cócaire í",1],["Is tiománaí é",0],["Is siopadóir í",1]],"why":"É means he and í means she."},
+  {"type":"read","passage":"Is mise Aoife. Is múinteoir é m'athair. Is banaltra í mo mháthair. Is feirmeoir é mo sheanathair. Is cócaire í mo sheanmháthair. Ní dochtúir é m'athair.\n(athair = father, máthair = mother)","items":[
+    {"type":"choice","q":"What is Aoife's mother?","opts":["A nurse","A teacher","A cook","A doctor"],"a":0,"why":"Is banaltra í mo mháthair means her mother is a nurse."},
+    {"type":"type","q":"What is Aoife's grandfather? Write the Irish word.","a":["feirmeoir"],"why":"Is feirmeoir é mo sheanathair means her grandfather is a farmer."},
+    {"type":"choice","q":"Is Aoife's father a doctor?","opts":["No","Yes","We cannot tell","Only at home"],"a":0,"why":"Ní dochtúir é m'athair means her father is not a doctor."}]},
+  {"type":"type","q":"Answer in Irish: **An dochtúir é?** The answer is no. (two words)","a":["ní hea"],"why":"Ní hea means no, it is not."},
+  {"type":"type","q":"Write in Irish: *Tomorrow I will go to school.* (from lesson 17)","a":["amárach rachaidh mé ar scoil","rachaidh mé ar scoil amárach"],"why":"Rachaidh mé ar scoil amárach."},
+  {"type":"choice","q":"What does **Chonaic mé madra** mean? (from lesson 14)","opts":["I saw a dog","I will see a dog","I went to a dog","I made a dog"],"a":0,"why":"Chonaic mé means I saw."},
+  {"type":"write","q":"Write two sentences about the jobs of two people. Use é for a boy or man and í for a girl or woman.","model":"Is dochtúir é Seán. Is banaltra í Áine.","checks":["I wrote Is and a job","I used mé, é or í correctly","I wrote the fadas","I started with a capital letter"]}
+ ],
+ "recap":"Is múinteoir mé, Is dochtúir é, Is banaltra í, Ní ... é, and the answers Is ea and Ní hea"
+}

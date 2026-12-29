@@ -1,0 +1,29 @@
+{
+ "id":"irish-a2-26","title":"Clothes: what are you wearing?","icon":"🧥",
+ "goal":"name clothes, add colours and say what someone is wearing with orm, air and uirthi",
+ "intro":"Hoo-hoo! Poppy here. I only wear feathers, but you have lots of clothes! Today you will name them and say what colour they are.",
+ "teach":[
+  {"heading":"Clothes words","text":"These are the clothes words for today. Remember the colours come after the noun, as in A1.","table":{"head":["Irish","English"],"rows":[["**cóta**","coat"],["**geansaí**","jumper"],["**léine**","shirt"],["**bríste**","trousers"],["**sciorta**","skirt"],["**gúna**","dress"],["**hata**","hat"],["**bróga**","shoes"],["**stocaí**","socks"],["**scairf**","scarf"]]},"tip":"Bróga and stocaí are plurals. Bríste is one word in Irish for trousers."},
+  {"heading":"Add a colour","text":"Put the colour after the clothes word. After a feminine noun like **léine** or **scairf** the colour goes soft. For plural clothes the colour gets an **a**.","table":{"head":["Irish","English"],"rows":[["**cóta dearg**","a red coat"],["**geansaí gorm**","a blue jumper"],["**hata buí**","a yellow hat"],["**léine bhán**","a white shirt"],["**scairf ghlas**","a green scarf"],["**bróga dubha**","black shoes"],["**stocaí bána**","white socks"]]}},
+  {"heading":"Tá ... orm","text":"To say what someone is wearing, write **Tá** + clothes + **orm**, **air**, **uirthi** or **orthu**. The clothes are 'on' you, just like a feeling!","table":{"head":["Irish","English"],"rows":[["**Tá cóta dearg orm.**","I am wearing a red coat."],["**Tá hata buí air.**","He is wearing a yellow hat."],["**Tá gúna gorm uirthi.**","She is wearing a blue dress."],["**Tá bróga dubha orthu.**","They are wearing black shoes."]]}}
+ ],
+ "words":[{"t":"cóta","en":"coat"},{"t":"geansaí","en":"jumper"},{"t":"léine","en":"shirt"},{"t":"bríste","en":"trousers"},{"t":"sciorta","en":"skirt"},{"t":"gúna","en":"dress"},{"t":"hata","en":"hat"},{"t":"bróga","en":"shoes"},{"t":"stocaí","en":"socks"},{"t":"scairf","en":"scarf"}],
+ "activities":[
+  {"type":"match","q":"Match the clothes to the English.","pairs":[["cóta","coat"],["geansaí","jumper"],["bríste","trousers"],["sciorta","skirt"],["hata","hat"],["bróga","shoes"]]},
+  {"type":"type","q":"Write in Irish: *a red coat*","a":["cóta dearg"],"why":"Cóta is masculine, so dearg stays the same."},
+  {"type":"type","q":"Write in Irish: *a white shirt*","a":["léine bhán"],"why":"Léine is feminine, so bán becomes bhán."},
+  {"type":"type","q":"Write in Irish: *black shoes*","a":["bróga dubha"],"why":"Bróga is plural, so dubh becomes dubha."},
+  {"type":"order","q":"Build the sentence: *I am wearing a blue jumper.*","words":["Tá","geansaí","gorm","orm"],"extra":["ort"],"why":"Tá geansaí gorm orm."},
+  {"type":"order","q":"Build the sentence: *She is wearing a yellow hat.*","words":["Tá","hata","buí","uirthi"],"extra":["air"],"why":"Tá hata buí uirthi. Uirthi is on her."},
+  {"type":"choice","q":"Fill the gap: **Tá scairf ghlas ___.** (He is wearing a green scarf.)","opts":["air","uirthi","orm","orthu"],"a":0,"why":"Air means on him."},
+  {"type":"sort","q":"Where do you wear it?","groups":["Top half","Legs and feet"],"items":[["cóta",0],["hata",0],["geansaí",0],["bríste",1],["bróga",1],["stocaí",1]],"why":"Cóta, hata and geansaí are worn on the top half. Bríste, bróga and stocaí are for legs and feet."},
+  {"type":"read","passage":"Is mise Áine. Tá cóta dearg orm. Tá hata buí orm. Tá bróga dubha orm. Tá Seán anseo. Tá geansaí gorm air.","items":[
+    {"type":"choice","q":"What colour is Áine's hat?","opts":["Yellow","Red","Blue","Black"],"a":0,"why":"Hata buí is a yellow hat."},
+    {"type":"choice","q":"Who is wearing a blue jumper?","opts":["Seán","Áine","Mamaí","Nobody"],"a":0,"why":"Tá geansaí gorm air: air is him, Seán."},
+    {"type":"type","q":"Which word in the passage means shoes? Write it.","a":["bróga"],"why":"Bróga means shoes."}]},
+  {"type":"type","q":"Write in Irish: *I am hungry.* (from lesson 21)","a":["tá ocras orm"],"why":"Tá ocras orm."},
+  {"type":"type","q":"Write in Irish: *a small cow* (from lesson 25)","a":["bó bheag"],"why":"Bó is feminine, so beag becomes bheag."},
+  {"type":"write","q":"Write three sentences. Say what you are wearing today and its colour.","model":"Tá geansaí gorm orm. Tá bríste dubh orm. Tá bróga bána orm.","checks":["I used Tá ... orm","I put the colour after the clothes word","I used a clothes word from this lesson","I checked my fadas"]}
+ ],
+ "recap":"cóta, geansaí, léine, bríste, sciorta, gúna, hata, bróga, stocaí, scairf and Tá ... orm"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"irish-a2-13","title":"Bhí: was and were, and yesterday's weather","icon":"🌦️",
+ "goal":"say how you and the weather were in the past, and ask and answer questions with bhí",
+ "intro":"Hoo-hoo! Was it cold yesterday? Was it sunny this morning? Today you will learn the past of tá. It is bhí.",
+ "teach":[
+  {"heading":"Bhí means was or were","text":"You know **tá** (is, am, are). The past is **bhí** (was, were). Use the same little words after it. To say was not, write **ní raibh**. To ask, write **An raibh ...?** and answer **Bhí** (yes) or **Ní raibh** (no).","table":{"head":["Irish","English"],"rows":[["**Bhí mé tuirseach.**","I was tired."],["**Bhí sí sásta.**","She was happy."],["**Ní raibh mé tinn.**","I was not sick."],["**An raibh tú anseo?**","Were you here?"],["**Bhí. / Ní raibh.**","Yes, I was. / No, I was not."]]},"tip":"Bhí starts with bh, and the question word is An raibh. Learn Bhí, Ní raibh and An raibh together."},
+  {"heading":"When and what was the weather?","text":"Use time words to say when: **inné** (yesterday), **aréir** (last night), **ar maidin** (this morning). For the weather, the words from A1 stay the same, just change tá to bhí.","table":{"head":["Irish","English"],"rows":[["**Bhí sé fuar inné.**","It was cold yesterday."],["**Bhí sé te.**","It was hot."],["**Bhí sé grianmhar ar maidin.**","It was sunny this morning."],["**Bhí sé ag cur báistí aréir.**","It was raining last night."],["**Bhí ocras orm.**","I was hungry."]]}}
+ ],
+ "words":[{"t":"bhí","en":"was, were"},{"t":"ní raibh","en":"was not, were not"},{"t":"an raibh?","en":"was? were?"},{"t":"inné","en":"yesterday"},{"t":"aréir","en":"last night"},{"t":"ar maidin","en":"this morning"},{"t":"fuar","en":"cold"},{"t":"te","en":"hot, warm"},{"t":"grianmhar","en":"sunny"},{"t":"ag cur báistí","en":"raining"},{"t":"gaofar","en":"windy"}],
+ "activities":[
+  {"type":"choice","q":"What does **Bhí sé fuar inné** mean?","opts":["It was cold yesterday","It is cold today","It was hot yesterday","It will be cold"],"a":0,"why":"Bhí is was, fuar is cold and inné is yesterday."},
+  {"type":"match","q":"Match the present to the past.","pairs":[["tá mé","bhí mé"],["tá sí","bhí sí"],["tá siad","bhí siad"],["níl mé","ní raibh mé"],["an bhfuil tú?","an raibh tú?"]]},
+  {"type":"type","q":"Write in Irish: *I was tired.*","a":["bhí mé tuirseach"],"why":"Bhí mé tuirseach. Bhí is the past of tá."},
+  {"type":"type","q":"Write in Irish: *It was sunny.*","a":["bhí sé grianmhar"],"why":"Bhí sé grianmhar."},
+  {"type":"order","q":"Build the sentence: *I was not hungry.*","words":["Ní","raibh","ocras","orm"],"extra":["bhí"],"why":"Ní raibh ocras orm. You use raibh after ní."},
+  {"type":"order","q":"Build the question: *Were you here yesterday?*","words":["An","raibh","tú","anseo","inné"],"extra":["bhí"],"why":"An raibh tú anseo inné? Use raibh in questions."},
+  {"type":"sort","q":"Does each sentence tell about now or about the past?","groups":["Now (tá)","Past (bhí)"],"items":[["Tá sé fuar",0],["Bhí sé te",1],["Tá mé tuirseach",0],["Bhí mé tinn",1],["Bhí sé gaofar",1],["Tá sí sásta",0]],"why":"Tá is now. Bhí is the past."},
+  {"type":"read","passage":"Dia duit! Is mise Seán. Inné bhí sé fuar. Bhí sé ag cur báistí ar maidin. Bhí mé tuirseach aréir. Ní raibh ocras orm. Ar maidin bhí sé grianmhar.","items":[
+    {"type":"choice","q":"What was the weather like yesterday?","opts":["Cold","Hot","Windy","Snowy"],"a":0,"why":"Bhí sé fuar inné means it was cold yesterday."},
+    {"type":"type","q":"How was Seán last night? Write the word for how he was.","a":["tuirseach"],"why":"Bhí mé tuirseach aréir means I was tired last night."},
+    {"type":"choice","q":"Was Seán hungry?","opts":["No","Yes","We cannot tell","Only in the morning"],"a":0,"why":"Ní raibh ocras orm means I was not hungry."}]},
+  {"type":"type","q":"Answer in Irish: **An raibh tú tuirseach?** Say yes (one word).","a":["bhí"],"why":"Bhí means yes, I was."},
+  {"type":"type","q":"Write in Irish: *I drank milk yesterday.* (from lesson 11)","a":["d'ól mé bainne inné","inné d'ól mé bainne"],"why":"D'ól mé bainne inné."},
+  {"type":"choice","q":"What does **Níor ith mé arán** mean? (from lesson 12)","opts":["I did not eat bread","I was not eating bread","I ate bread","Did you eat bread?"],"a":0,"why":"Níor ith mé means I did not eat."},
+  {"type":"write","q":"Write two sentences about yesterday. Say what the weather was like and how you were.","model":"Bhí sé fuar inné. Bhí mé sásta.","checks":["I used bhí","I wrote a weather word like fuar, te or grianmhar","I wrote how I was","I checked my fadas"]}
+ ],
+ "recap":"Bhí, ní raibh, an raibh?, and time words like inné, aréir and ar maidin"
+}

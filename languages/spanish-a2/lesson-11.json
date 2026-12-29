@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-11","title":"Voy a jugar: plans with ir a","icon":"🗓️",
+ "goal":"say what you are going to do using ir a + a verb",
+ "intro":"¡Hola otra vez! Poppy here. Tonight I am going to fly over the hills. What are you going to do? Today you learn how to talk about plans.",
+ "teach":[
+  {"heading":"Ir a + a verb","text":"To say what you are going to do, use a form of **ir**, then **a**, then a verb in its basic form (the infinitive). **Voy a jugar** means I am going to play. The second verb never changes.","table":{"head":["Person","ir a + verb"],"rows":[["yo","**voy a** jugar"],["tú","**vas a** comer"],["él, ella","**va a** leer"],["nosotros","**vamos a** viajar"],["vosotros","**vais a** cantar"],["ellos, ellas","**van a** bailar"]]},"tip":"Voy al parque means I go to a place. Voy a nadar means I am going to do something. Look at what comes after a."},
+  {"heading":"Words for plans","text":"Put a time word at the start or the end. **Mañana voy a nadar** and **Voy a nadar mañana** both mean the same thing.","table":{"head":["Spanish","English"],"rows":[["**mañana**","tomorrow"],["**esta tarde**","this afternoon"],["**esta noche**","tonight"],["**el sábado**","on Saturday"],["**el próximo verano**","next summer"],["**Vamos a viajar.**","We are going to travel."]]}}
+ ],
+ "words":[{"t":"voy a","en":"I am going to"},{"t":"vas a","en":"you are going to"},{"t":"va a","en":"he / she is going to"},{"t":"vamos a","en":"we are going to"},{"t":"mañana","en":"tomorrow"},{"t":"esta tarde","en":"this afternoon"},{"t":"esta noche","en":"tonight"},{"t":"el sábado","en":"on Saturday"},{"t":"el próximo verano","en":"next summer"},{"t":"viajar","en":"to travel"},{"t":"visitar","en":"to visit"}],
+ "activities":[
+  {"type":"match","q":"Match the time words.","pairs":[["mañana","tomorrow"],["esta tarde","this afternoon"],["esta noche","tonight"],["el sábado","on Saturday"],["el próximo verano","next summer"]]},
+  {"type":"choice","q":"What does **Voy a jugar** mean?","opts":["I am going to play","I played","I go to the game","I want a game"],"a":0,"why":"Voy a + a verb says what you are going to do."},
+  {"type":"type","q":"Fill the gap: *Ella ___ a leer.*","a":["va"],"why":"Ella goes with va: va a leer."},
+  {"type":"type","q":"Fill the gap: *Nosotros ___ a viajar.*","a":["vamos"],"why":"Nosotros goes with vamos: vamos a viajar."},
+  {"type":"order","q":"Build the sentence: *Tomorrow I am going to play football.*","words":["Mañana","voy","a","jugar","al","fútbol"],"extra":["vamos"],"alt":[["Voy","a","jugar","al","fútbol","mañana"]],"why":"Mañana voy a jugar al fútbol. The time word can go first or last."},
+  {"type":"sort","q":"Is it going to a place, or a plan to do something?","groups":["Going to a place (ir + a + place)","A plan (ir a + verb)"],"items":[["Voy al parque",0],["Vamos a la playa",0],["Van al colegio",0],["Voy a nadar",1],["Vamos a comer",1],["Van a cantar",1]],"why":"After a, a place means you go there. After a, a verb means it is a plan."},
+  {"type":"read","passage":"Mañana voy al parque con mi amiga Lucía. Vamos a jugar al fútbol. Esta tarde voy a leer un libro. El próximo verano mi familia va a viajar a España.\n(mi familia = my family)","items":[
+    {"type":"choice","q":"Where is the girl going tomorrow?","opts":["To the park","To the beach","To school","To Spain"],"a":0,"why":"Mañana voy al parque."},
+    {"type":"choice","q":"What are Lucía and the girl going to play?","opts":["Football","Tennis","Basketball","Nothing"],"a":0,"why":"Vamos a jugar al fútbol."},
+    {"type":"type","q":"Which Spanish words in the text mean *next summer*?","a":["el próximo verano","próximo verano"],"why":"El próximo verano means next summer."}]},
+  {"type":"type","q":"Write in Spanish: *I am going to eat.*","a":["voy a comer","yo voy a comer"],"why":"Voy a comer."},
+  {"type":"choice","q":"Choose the right word: *Mi hermano ___ a bailar.*","opts":["va","voy","vas","vamos"],"a":0,"why":"Mi hermano is he, so va."},
+  {"type":"type","q":"Write in Spanish: *tomorrow*","a":["mañana"],"why":"Mañana means tomorrow."},
+  {"type":"type","q":"Fill the gap: *Mañana quiero ___ a la playa.* (ir, Lesson 6)","a":["ir"],"why":"After quiero we use the infinitive: quiero ir."},
+  {"type":"order","q":"Build the sentence: *We are going to travel.*","words":["Vamos","a","viajar"],"extra":["voy"],"why":"Vamos a viajar."},
+  {"type":"write","q":"Write two sentences about what you are going to do this weekend. Use ir a and a time word.","model":"El sábado voy a jugar al fútbol. Mañana voy a leer un libro.","checks":["I used voy a before a verb","The verb after a is in its basic form","I used a time word such as mañana or el sábado","I wrote the accent on mañana"]}
+ ],
+ "recap":"voy a, vas a, va a, vamos a, vais a, van a + infinitive, with mañana, esta tarde and el próximo verano"
+}

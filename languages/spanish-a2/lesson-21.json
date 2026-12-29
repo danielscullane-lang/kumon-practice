@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-21","title":"La ropa: este, esta, estos, estas","icon":"👗",
+ "goal":"name clothes and point to them with este, esta, estos and estas",
+ "intro":"¡Hola! Poppy here. Owls wear feathers, but you need clothes! Today you will name them and say which one you like: this one, these ones.",
+ "teach":[
+  {"heading":"La ropa (clothes)","text":"**La ropa** means clothes. Some clothes are usually plural in Spanish, like **los pantalones** (trousers) and **los calcetines** (socks). You already know **la camiseta**, **la falda**, **los zapatos** and **el abrigo**.","table":{"head":["Spanish","English"],"rows":[["**el vestido**","dress"],["**los pantalones**","trousers"],["**el jersey**","jumper"],["**la camisa**","shirt"],["**los calcetines**","socks"]]},"tip":"Jersey looks like the English word jersey, but in Spain it means jumper. The plural is jerséis."},
+  {"heading":"This and these","text":"To point to something near you, use **este, esta, estos, estas**. The word must match the noun in gender and number. Put it before the noun, like **este jersey** (this jumper) or **estas faldas** (these skirts).","table":{"head":["","One thing","Many things"],"rows":[["masculine","**este** jersey","**estos** pantalones"],["feminine","**esta** camisa","**estas** faldas"]]},"tip":"Pantalones and calcetines are plural words, so use estos: estos pantalones, estos calcetines."}
+ ],
+ "words":[{"t":"la ropa","en":"clothes"},{"t":"el vestido","en":"dress"},{"t":"los pantalones","en":"trousers"},{"t":"el jersey","en":"jumper"},{"t":"la camisa","en":"shirt"},{"t":"los calcetines","en":"socks"},{"t":"este / esta","en":"this"},{"t":"estos / estas","en":"these"},{"t":"bonito","en":"nice, pretty"},{"t":"grande","en":"big"}],
+ "activities":[
+  {"type":"match","q":"Match each piece of clothing to its English meaning.","pairs":[["el vestido","dress"],["los pantalones","trousers"],["el jersey","jumper"],["la camisa","shirt"],["los calcetines","socks"]]},
+  {"type":"choice","q":"What does **la ropa** mean?","opts":["clothes","shoes","a shop","colours"],"a":0,"why":"La ropa means clothes."},
+  {"type":"choice","q":"Choose the right word: ___ jersey es azul. (this jumper)","opts":["Este","Esta","Estos","Estas"],"a":0,"why":"Jersey is masculine and one thing, so este."},
+  {"type":"type","q":"Fill the gap: ___ camisa es blanca. (this shirt)","a":["esta"],"why":"Camisa is feminine and one thing, so esta."},
+  {"type":"type","q":"Fill the gap: ___ pantalones son negros. (these trousers)","a":["estos"],"why":"Pantalones is masculine and plural, so estos."},
+  {"type":"type","q":"Fill the gap: ___ faldas son rojas. (these skirts)","a":["estas"],"why":"Faldas is feminine and plural, so estas."},
+  {"type":"sort","q":"Is the phrase about one thing or many things?","groups":["One thing","Many things"],"items":[["este jersey",0],["esta camisa",0],["este vestido",0],["estos pantalones",1],["estas faldas",1],["estos calcetines",1]],"why":"Este and esta go with one thing. Estos and estas go with many things."},
+  {"type":"order","q":"Build the sentence: *I like this dress.*","words":["Me","gusta","este","vestido"],"extra":["esta"],"why":"Me gusta este vestido. Vestido is masculine, so este."},
+  {"type":"read","passage":"Hoy voy a la tienda de ropa. Quiero comprar un jersey verde y unos pantalones negros. Este jersey es bonito, pero estos pantalones son muy grandes. Mi madre dice: Esta camisa es perfecta.\n(bonito = nice, pero = but, grandes = big)","items":[
+    {"type":"choice","q":"What colour is the jumper?","opts":["Green","Black","Blue","White"],"a":0,"why":"Un jersey verde."},
+    {"type":"choice","q":"Which clothes are too big?","opts":["The trousers","The jumper","The shirt","The socks"],"a":0,"why":"Estos pantalones son muy grandes."},
+    {"type":"type","q":"Which word in the text means 'this' before jersey?","a":["este"],"why":"Este jersey. Jersey is masculine."}]},
+  {"type":"type","q":"Write in Spanish: *I wear a skirt.* (Lesson A1 28)","a":["llevo una falda","yo llevo una falda"],"why":"Llevo una falda."},
+  {"type":"type","q":"Fill the gap: Hoy voy ___ colegio. (a + el, Lesson 2)","a":["al"],"why":"A + el joins to make al."},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Estos pantalones son negros.","Estas pantalones son negros.","Este pantalones es negro.","Esta pantalones es negra."],"a":0,"why":"Pantalones is masculine and plural, so estos and negros."},
+  {"type":"write","q":"Write two sentences about clothes you like. Use este, esta, estos or estas.","model":"Me gusta este jersey. Me gustan estos calcetines.","checks":["I used este, esta, estos or estas","The word matches the noun (one or many, masculine or feminine)","I used me gusta for one thing and me gustan for many","I used accents where needed"]}
+ ],
+ "recap":"clothes (vestido, pantalones, jersey, camisa, calcetines) and este, esta, estos, estas"
+}

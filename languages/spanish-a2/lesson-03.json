@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-03","title":"Hacer y el tiempo","icon":"🌦️",
+ "goal":"use hacer (to do, to make) and talk about the weather",
+ "intro":"¿Qué tiempo hace? Poppy here. As an owl I always check the weather before I fly. Today you learn hacer, and the weather phrases that use it.",
+ "teach":[
+  {"heading":"Hacer: to do or to make","text":"Only the **yo** form is odd: **hago**. The other forms are normal. We use **hacer** for homework: **Hago los deberes** (I do my homework).","table":{"head":["Person","hacer"],"rows":[["yo","**hago**"],["tú","**haces**"],["él, ella","**hace**"],["nosotros","**hacemos**"],["vosotros","**hacéis**"],["ellos, ellas","**hacen**"]]},"tip":"Hacéis has an accent on the e. Hago is the odd one out."},
+  {"heading":"The weather","text":"For most weather Spanish says **hace** (it does, it makes), not es. For rain and snow there is just one word. Ask: **¿Qué tiempo hace?** (What is the weather like?).","table":{"head":["Spanish","English"],"rows":[["**Hace sol.**","It is sunny."],["**Hace frío.**","It is cold."],["**Hace calor.**","It is hot."],["**Hace viento.**","It is windy."],["**Llueve.**","It is raining."],["**Nieva.**","It is snowing."]]}}
+ ],
+ "words":[{"t":"hacer","en":"to do, to make"},{"t":"hago","en":"I do, I make"},{"t":"los deberes","en":"homework"},{"t":"hace sol","en":"it is sunny"},{"t":"hace frío","en":"it is cold"},{"t":"hace calor","en":"it is hot"},{"t":"hace viento","en":"it is windy"},{"t":"llueve","en":"it is raining"},{"t":"nieva","en":"it is snowing"},{"t":"¿Qué tiempo hace?","en":"What is the weather like?"},{"t":"hoy","en":"today"}],
+ "activities":[
+  {"type":"match","q":"Match the weather phrases.","pairs":[["Hace sol","It is sunny"],["Hace frío","It is cold"],["Hace calor","It is hot"],["Hace viento","It is windy"],["Llueve","It is raining"],["Nieva","It is snowing"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ los deberes.* (hacer)","a":["hago"],"why":"The yo form of hacer is hago."},
+  {"type":"choice","q":"Complete: *Nosotros ___ los deberes.*","opts":["hacemos","hacen","hace","hago"],"a":0,"why":"Nosotros goes with hacemos."},
+  {"type":"type","q":"Fill the gap: *Tú ___ los deberes.* (hacer)","a":["haces"],"why":"Tú haces. Only yo is odd."},
+  {"type":"order","q":"Build the sentence: *It is cold today.*","words":["Hoy","hace","frío"],"alt":[["Hace","frío","hoy"]],"extra":["es"],"why":"Spanish says hace frío, not es frío."},
+  {"type":"type","q":"Write in Spanish: *What is the weather like?*","a":["¿qué tiempo hace?"],"why":"¿Qué tiempo hace? Qué has an accent."},
+  {"type":"sort","q":"Is the weather sun and warmth, or cold, rain and snow?","groups":["Sun and warmth","Cold, rain or snow"],"items":[["Hace sol",0],["Hace calor",0],["Hace frío",1],["Nieva",1],["Llueve",1]],"why":"Sol and calor are about sun and heat. Frío, nieva and llueve are the grey, cold ones."},
+  {"type":"read","passage":"Es sábado. En Irlanda llueve y hace viento. En España hace sol y hace calor. Yo no voy a la playa. Hago los deberes y leo un libro.\n(un libro = a book)","items":[
+    {"type":"choice","q":"What is the weather like in Ireland?","opts":["Raining and windy","Sunny and hot","Cold and snowy","Hot and windy"],"a":0,"why":"En Irlanda llueve y hace viento."},
+    {"type":"choice","q":"What is the weather like in Spain?","opts":["Sunny and hot","Raining","Windy","Snowy"],"a":0,"why":"En España hace sol y hace calor."},
+    {"type":"type","q":"Which word means I do in the text?","a":["hago"],"why":"Hago los deberes means I do my homework."}]},
+  {"type":"choice","q":"Which sentence means It is hot?","opts":["Hace calor.","Es calor.","Está calor.","Va calor."],"a":0,"why":"Hot weather is hace calor."},
+  {"type":"type","q":"Write in Spanish: *It is raining.* (one word)","a":["llueve"],"why":"Llueve is one word."},
+  {"type":"type","q":"Fill the gap: *Mi madre ___ a la tienda.* (ir, Lesson 2)","a":["va"],"why":"Mi madre is she, so va."},
+  {"type":"choice","q":"Complete: *Ellos ___ los deberes en casa.*","opts":["hacen","hace","hacemos","hago"],"a":0,"why":"Ellos goes with hacen."},
+  {"type":"type","q":"Write in Spanish: *I live in Ireland.* (Lesson 1)","a":["vivo en irlanda","yo vivo en irlanda"],"why":"Vivo en Irlanda."},
+  {"type":"write","q":"Write two sentences: what the weather is like today, and one thing you do.","model":"Hoy llueve. Hago los deberes.","checks":["I wrote a weather phrase such as hace sol or llueve","I did not use es for the weather","I used hago when I wrote about me","I started with a capital letter"]}
+ ],
+ "recap":"hacer: hago, haces, hace, hacemos, hacéis, hacen; hace sol, hace frío, hace calor, hace viento, llueve, nieva"
+}

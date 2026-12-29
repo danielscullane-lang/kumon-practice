@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-02","title":"Ir: voy al colegio","icon":"🚶",
+ "goal":"use the verb ir (to go) with a, al and a la to say where you go",
+ "intro":"¡Vamos! Poppy here. Today we learn ir, a very small verb that is full of surprises. It does not follow the usual endings, so look carefully.",
+ "teach":[
+  {"heading":"Ir means to go","text":"**Ir** is an **irregular** verb. Its forms look nothing like the infinitive, so you must learn them. Use **a** to say where you go.","table":{"head":["Person","ir"],"rows":[["yo","**voy**"],["tú","**vas**"],["él, ella","**va**"],["nosotros","**vamos**"],["vosotros","**vais**"],["ellos, ellas","**van**"]]},"tip":"None of the forms of ir has an accent. Ask a friend: ¿Adónde vas? (Where are you going?)"},
+  {"heading":"a + el = al","text":"With a masculine place, **a** and **el** join to make **al**. With a feminine place, you write **a la**. Never write a el.","table":{"head":["Spanish","English"],"rows":[["**Voy al colegio.**","I go to school."],["**Vamos al parque.**","We go to the park."],["**Voy a la playa.**","I go to the beach."],["**Van a la tienda.**","They go to the shop."],["**Ella va a la biblioteca.**","She goes to the library."]]}}
+ ],
+ "words":[{"t":"ir","en":"to go"},{"t":"voy","en":"I go"},{"t":"vamos","en":"we go"},{"t":"al","en":"to the (a + el)"},{"t":"a la","en":"to the (feminine)"},{"t":"la playa","en":"the beach"},{"t":"el parque","en":"the park"},{"t":"la tienda","en":"the shop"},{"t":"la biblioteca","en":"the library"},{"t":"¿Adónde vas?","en":"Where are you going?"}],
+ "activities":[
+  {"type":"match","q":"Match the person to the form of ir.","pairs":[["yo","voy"],["tú","vas"],["ella","va"],["nosotros","vamos"],["ellos","van"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ al colegio.* (ir)","a":["voy"],"why":"Yo voy. Ir is irregular."},
+  {"type":"choice","q":"Complete: *Nosotros ___ a la playa.*","opts":["vamos","van","vais","vas"],"a":0,"why":"Nosotros goes with vamos."},
+  {"type":"type","q":"Fill the gap: *Mi madre ___ a la tienda.* (ir)","a":["va"],"why":"Mi madre is she, so va."},
+  {"type":"type","q":"Fill the gap (a + el): *Voy ___ parque.*","a":["al"],"why":"A and el join to make al."},
+  {"type":"sort","q":"Which one is right: al or a la?","groups":["al ...","a la ..."],"items":[["colegio",0],["parque",0],["supermercado",0],["playa",1],["tienda",1],["biblioteca",1]],"why":"Masculine words take al. Feminine words take a la."},
+  {"type":"order","q":"Build the sentence: *We go to the beach.*","words":["Vamos","a","la","playa"],"extra":["al"],"why":"Playa is feminine, so a la playa."},
+  {"type":"type","q":"Write in Spanish: *Where are you going?* (to a friend)","a":["¿adónde vas?","¿a dónde vas?"],"why":"¿Adónde vas? The accent is on the o of dónde."},
+  {"type":"read","passage":"Hoy es sábado. Mi familia y yo vamos al parque. Mi padre va a la tienda. Mi hermana va a la biblioteca. Yo voy a la playa con mi amiga.\n(con = with)","items":[
+    {"type":"choice","q":"Where does the father go?","opts":["To the shop","To the library","To the beach","To the park"],"a":0,"why":"Mi padre va a la tienda."},
+    {"type":"choice","q":"Who goes to the beach?","opts":["The writer and a friend","The sister","The father","The whole family"],"a":0,"why":"Yo voy a la playa con mi amiga."},
+    {"type":"type","q":"Which word means I go in the text?","a":["voy"],"why":"Yo voy a la playa."}]},
+  {"type":"choice","q":"Complete: *Vosotros ___ al colegio.*","opts":["vais","vamos","van","voy"],"a":0,"why":"Vosotros goes with vais."},
+  {"type":"type","q":"Write in Spanish: *They go to the park.*","a":["van al parque","ellos van al parque","ellas van al parque"],"why":"Van al parque. They is van, and a + el is al."},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Voy a la tienda.","Voy al tienda.","Voy a el parque.","Vamos a la parque."],"a":0,"why":"Tienda is feminine: a la tienda. Parque is masculine: al parque."},
+  {"type":"type","q":"Fill the gap: *Tengo ocho ___.* (A2 Lesson 1)","a":["años"],"why":"Tengo ocho años."},
+  {"type":"write","q":"Write two sentences about where you go. Use voy and one other form of ir.","model":"Voy al colegio. Mi familia va a la playa.","checks":["I used voy for me","I used al with a masculine place or a la with a feminine one","I wrote the second sentence with va, vamos or van","My sentences start with a capital letter and end with a full stop"]}
+ ],
+ "recap":"ir: voy, vas, va, vamos, vais, van; a + el = al; a la with feminine places"
+}

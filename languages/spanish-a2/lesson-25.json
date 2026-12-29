@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-25","title":"Lo que he hecho: pretérito perfecto","icon":"✅",
+ "goal":"say what you have done today or this week, using he, has, ha + a participle",
+ "intro":"¡Hola! Poppy here. Have you done your homework? Today you will learn to say what you have done, with two small words working together.",
+ "teach":[
+  {"heading":"Haber + participle","text":"To say what you have done, use **haber** with a **participle**. We use it for today, this week and things you have already done. The participle never changes: **he hablado**, **ha hablado**, **han hablado**.","table":{"head":["Person","haber + hablado"],"rows":[["yo","**he** hablado"],["tú","**has** hablado"],["él / ella","**ha** hablado"],["nosotros","**hemos** hablado"],["vosotros","**habéis** hablado"],["ellos / ellas","**han** hablado"]]},"tip":"Habéis has an accent on the e. The other five forms have no accent."},
+  {"heading":"Making the participle","text":"For **-ar** verbs, remove -ar and add **-ado**. For **-er** and **-ir** verbs, remove the ending and add **-ido**. Use these time words: **hoy** (today), **esta semana** (this week) and **ya** (already).","table":{"head":["Verb","Participle"],"rows":[["hablar","**hablado**"],["comer","**comido**"],["vivir","**vivido**"],["**Ya he comido.**","I have already eaten."],["**Hoy hemos hablado.**","Today we have spoken."]]}},
+  {"heading":"Irregular participles","text":"Six useful verbs have a different participle. Learn them by heart. They also never change, so say **he hecho**, **ha hecho** and **han hecho**.","table":{"head":["Verb","Participle"],"rows":[["hacer","**hecho**"],["ver","**visto**"],["escribir","**escrito**"],["decir","**dicho**"],["poner","**puesto**"],["volver","**vuelto**"]]},"tip":"Never say hacido or escribido. Use hecho and escrito."}
+ ],
+ "words":[{"t":"he hablado","en":"I have spoken"},{"t":"has comido","en":"you have eaten"},{"t":"ha vivido","en":"he or she has lived"},{"t":"hemos hecho","en":"we have done"},{"t":"habéis visto","en":"you (plural) have seen"},{"t":"han escrito","en":"they have written"},{"t":"dicho","en":"said"},{"t":"puesto","en":"put"},{"t":"vuelto","en":"returned"},{"t":"hoy","en":"today"},{"t":"esta semana","en":"this week"},{"t":"ya","en":"already"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its participle.","pairs":[["hablar","hablado"],["comer","comido"],["hacer","hecho"],["ver","visto"],["escribir","escrito"]]},
+  {"type":"type","q":"Write the participle of **ver**.","a":["visto"],"why":"Ver has an irregular participle: visto."},
+  {"type":"type","q":"Fill the gap: Hoy yo ___ comido pan. (haber)","a":["he"],"why":"Yo goes with he."},
+  {"type":"type","q":"Fill the gap: Mi madre ___ hablado con la profesora. (haber)","a":["ha"],"why":"Mi madre is she, so ha."},
+  {"type":"type","q":"Fill the gap: Nosotros ___ vivido en Irlanda. (haber)","a":["hemos"],"why":"Nosotros goes with hemos."},
+  {"type":"type","q":"Fill the gap: Mis amigos ___ vuelto a casa. (haber)","a":["han"],"why":"Mis amigos is they, so han."},
+  {"type":"order","q":"Build the sentence: *We have spoken with my mother.*","words":["Hemos","hablado","con","mi","madre"],"extra":["hablamos"],"why":"Hemos hablado con mi madre."},
+  {"type":"sort","q":"Is the participle regular or irregular?","groups":["Regular","Irregular"],"items":[["hablado",0],["comido",0],["vivido",0],["hecho",1],["visto",1],["escrito",1]],"why":"Hablar, comer and vivir follow the pattern. Hacer, ver and escribir do not."},
+  {"type":"choice","q":"Which sentence is correct?","opts":["He escrito una carta.","He escribido una carta.","He escribir una carta.","Tengo escribido una carta."],"a":0,"why":"Escribir has the irregular participle escrito."},
+  {"type":"read","passage":"Hola, soy Marta. Esta semana he hecho muchas cosas. He escrito una carta. He visto a mis amigos en el parque. Mi hermano ha vuelto de Madrid. Ya he puesto la mesa.\n(muchas cosas = many things, la carta = letter, la mesa = table)","items":[
+    {"type":"choice","q":"What did Marta write?","opts":["A letter","A story","A list","A name"],"a":0,"why":"He escrito una carta."},
+    {"type":"choice","q":"Who has come back from Madrid?","opts":["Her brother","Her mother","Her friend","Marta"],"a":0,"why":"Mi hermano ha vuelto de Madrid."},
+    {"type":"type","q":"Which participle in the text means 'seen'?","a":["visto"],"why":"He visto a mis amigos."}]},
+  {"type":"type","q":"Fill the gap: Yo ___ un regalo a mi amiga. (dar, present, Lesson 5)","a":["doy"],"why":"Yo doy."},
+  {"type":"type","q":"Write in Spanish: *I have written.*","a":["he escrito","yo he escrito"],"why":"He escrito."},
+  {"type":"write","q":"Write two sentences about what you have done this week. Use he and a participle.","model":"Esta semana he hecho los deberes. He visto a mis amigos.","checks":["I used he with a participle","I used hecho, visto or another correct participle","I wrote the participle without changing its ending","I used accents where needed"]}
+ ],
+ "recap":"he, has, ha, hemos, habéis, han + participle; hecho, visto, escrito, dicho, puesto, vuelto; hoy, esta semana, ya"
+}

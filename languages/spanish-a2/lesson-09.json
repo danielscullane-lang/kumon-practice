@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-09","title":"Mi rutina: reflexive verbs","icon":"⏰",
+ "goal":"describe your daily routine with reflexive verbs such as me levanto and me acuesto",
+ "intro":"Poppy here. I wake up at night and go to bed in the morning! What does your day look like? Today you learn verbs that need a little extra word: me, te, se.",
+ "teach":[
+  {"heading":"Reflexive verbs","text":"A reflexive verb has an extra little word because you do the action to yourself. The infinitive ends in **-se**: **levantarse** (to get up). Put the small word before the verb. The endings are normal.","table":{"head":["Person","levantarse"],"rows":[["yo","**me levanto**"],["tú","**te levantas**"],["él, ella","**se levanta**"],["nosotros","**nos levantamos**"],["vosotros","**os levantáis**"],["ellos, ellas","**se levantan**"]]},"tip":"Me, te, se, nos, os, se. Learn the little words in this order."},
+  {"heading":"My day","text":"Here are the verbs for a day. **Lavarse** and **ducharse** are regular. **Vestirse** changes in the middle (me visto) and **acostarse** changes o to ue (me acuesto), but nosotros keeps its o: **nos acostamos**.","table":{"head":["Spanish","English"],"rows":[["**Me levanto a las siete.**","I get up at seven."],["**Me lavo.**","I wash."],["**Me ducho.**","I have a shower."],["**Me visto.**","I get dressed."],["**Me acuesto a las ocho.**","I go to bed at eight."],["**Ella se acuesta.**","She goes to bed."]]}}
+ ],
+ "words":[{"t":"levantarse","en":"to get up"},{"t":"lavarse","en":"to wash"},{"t":"ducharse","en":"to have a shower"},{"t":"vestirse","en":"to get dressed"},{"t":"acostarse","en":"to go to bed"},{"t":"me levanto","en":"I get up"},{"t":"me visto","en":"I get dressed"},{"t":"me acuesto","en":"I go to bed"},{"t":"me, te, se, nos, os, se","en":"the little words"},{"t":"por la noche","en":"at night"}],
+ "activities":[
+  {"type":"match","q":"Match each form to its meaning.","pairs":[["me levanto","I get up"],["me lavo","I wash"],["me ducho","I have a shower"],["me visto","I get dressed"],["me acuesto","I go to bed"]]},
+  {"type":"type","q":"Fill the gap: *___ levanto a las siete.*","a":["me"],"why":"Yo goes with me: me levanto."},
+  {"type":"choice","q":"Complete: *Ella ___ lava.*","opts":["se","me","te","nos"],"a":0,"why":"Ella goes with se."},
+  {"type":"type","q":"Fill the gap: *Nosotros ___ lavamos.*","a":["nos"],"why":"Nosotros goes with nos."},
+  {"type":"type","q":"Fill the gap: *Tú ___ duchas.*","a":["te"],"why":"Tú goes with te."},
+  {"type":"order","q":"Build the sentence: *I get up at seven.*","words":["Me","levanto","a","las","siete"],"extra":["se"],"why":"Me levanto a las siete."},
+  {"type":"sort","q":"Which person does each reflexive form match?","groups":["yo (I)","ella (she)"],"items":[["me levanto",0],["me lavo",0],["me ducho",0],["se levanta",1],["se lava",1],["se ducha",1]],"why":"Me goes with yo and ends in -o. Se goes with ella and ends in -a."},
+  {"type":"read","passage":"**Mi rutina**\nMe levanto a las siete. Me lavo y me visto. Luego voy al colegio. Por la noche me ducho y me acuesto a las ocho.\n(luego = then, por la noche = at night)","items":[
+    {"type":"choice","q":"What time does she get up?","opts":["Seven","Eight","Six","Nine"],"a":0,"why":"Me levanto a las siete."},
+    {"type":"choice","q":"What does she do at night?","opts":["Has a shower and goes to bed","Goes to school","Gets up","Gets dressed"],"a":0,"why":"Por la noche me ducho y me acuesto."},
+    {"type":"type","q":"Copy the words from the text that mean I get dressed.","a":["me visto"],"why":"Me visto means I get dressed."}]},
+  {"type":"choice","q":"Complete: *Mis hermanos ___ levantan.*","opts":["se","me","nos","te"],"a":0,"why":"Mis hermanos is they, so se levantan."},
+  {"type":"type","q":"Write in Spanish: *I wash.*","a":["me lavo","yo me lavo"],"why":"Me lavo."},
+  {"type":"type","q":"Fill the gap: *Tengo ___ estudiar.* (Lesson 8)","a":["que"],"why":"Tener que plus a verb."},
+  {"type":"type","q":"Fill the gap: *Mi hermana ___ a casa.* (volver, Lesson 7)","a":["vuelve"],"why":"Mi hermana is she, so vuelve."},
+  {"type":"choice","q":"What does **Se acuesta a las nueve** mean?","opts":["She goes to bed at nine","I go to bed at nine","She gets up at nine","They go to bed at nine"],"a":0,"why":"Se acuesta is she goes to bed."},
+  {"type":"write","q":"Write two sentences about your routine. Use two reflexive verbs.","model":"Me levanto a las siete. Me acuesto a las ocho.","checks":["I used me with verbs for I","I used a las before the hour","I wrote levanto, lavo, ducho, visto or acuesto correctly","I started with a capital letter"]}
+ ],
+ "recap":"reflexive verbs: me levanto, me lavo, me ducho, me visto, me acuesto; me, te, se, nos, os, se"
+}

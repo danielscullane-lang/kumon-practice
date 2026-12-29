@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-30","title":"Repaso 3 y Mi mundo","icon":"🌍",
+ "goal":"review the whole A2 course and write a short email about your week",
+ "intro":"¡Hola! Poppy here. You have flown a long way! Today we review everything, then you write a real email in Spanish about your week.",
+ "teach":[
+  {"heading":"What you can do now","text":"You can talk about the present, the past and plans. You can describe clothes, travel, health and jobs. Here is a quick map of the main forms.","table":{"head":["Idea","Example"],"rows":[["Present, irregular","**Voy** al colegio. **Hago** los deberes."],["Plans","**Voy a** jugar mañana."],["Have done","**He hecho** los deberes."],["Yesterday","Ayer **comí** pan. Ayer **fui** al cine."],["Health","**Me duele** la cabeza. **Me duelen** los pies."],["Pointing","**Este** jersey, **estas** faldas."]]},"tip":"Check your accents: comí, habló, médico, autobús."},
+  {"heading":"How to write your email","text":"Plan five short parts, one sentence each. First greet your friend. Then say how you are or where you are. Then say what you have done this week. Then say what you did yesterday. Last, say a plan for tomorrow and say goodbye.","table":{"head":["Part","Example"],"rows":[["Greeting","**Querida Ana:**"],["How are you?","**Hola, ¿cómo estás?**"],["This week","**Esta semana he hecho los deberes.**"],["Yesterday","**Ayer fui al parque. Fue divertido.**"],["Plan and goodbye","**Mañana voy a nadar. Un saludo,**"]]}}
+ ],
+ "words":[{"t":"voy / vas / va","en":"I go / you go / he goes"},{"t":"he hecho","en":"I have done"},{"t":"fui / fue","en":"I went / he, she went or was"},{"t":"comí","en":"I ate"},{"t":"voy a + verb","en":"I am going to ..."},{"t":"me duele","en":"it hurts me"},{"t":"este / estos","en":"this / these"},{"t":"a la derecha","en":"to the right"},{"t":"Querida / Querido","en":"Dear"},{"t":"Un saludo","en":"Best wishes"}],
+ "activities":[
+  {"type":"type","q":"Fill the gap: Yo ___ al colegio en autobús. (ir, present)","a":["voy"],"why":"Yo voy. (Lessons 2 and 22)"},
+  {"type":"choice","q":"Choose the right word: Me ___ los pies.","opts":["duelen","duele","duelo","dueles"],"a":0,"why":"Los pies is plural, so me duelen. (Lesson 23)"},
+  {"type":"type","q":"Fill the gap: Hace mucho ___ . (cold)","a":["frío"],"why":"Hace frío means it is cold. (Lesson 3)"},
+  {"type":"type","q":"Fill the gap: Yo ___ jugar al tenis. (querer, present)","a":["quiero"],"why":"Querer changes e to ie: quiero. (Lesson 6)"},
+  {"type":"type","q":"Fill the gap: Esta semana he ___ los deberes. (hacer)","a":["hecho"],"why":"Hecho is the irregular participle of hacer. (Lesson 25)"},
+  {"type":"type","q":"Fill the gap: Ayer yo ___ pizza. (comer, past)","a":["comí"],"why":"Yo, past, -er verb: comí. (Lesson 26)"},
+  {"type":"choice","q":"Choose the right word: Ayer ___ al cine. (ir, yo, past)","opts":["fui","voy","fue","fueron"],"a":0,"why":"Yo goes with fui. (Lesson 27)"},
+  {"type":"choice","q":"Choose the right word: ___ pantalones son negros.","opts":["Estos","Estas","Este","Esta"],"a":0,"why":"Pantalones is masculine and plural, so estos. (Lesson 21)"},
+  {"type":"type","q":"Fill the gap: Los zapatos ___ veinte euros. (costar, plural)","a":["cuestan"],"why":"Zapatos is plural, so cuestan. (Lesson 18)"},
+  {"type":"match","q":"Match the Spanish with the English.","pairs":[["Lo siento","I am sorry"],["Un abrazo","A hug (closing)"],["todo recto","straight on"],["a la derecha","to the right"],["¿Cuánto cuesta?","How much is it?"]]},
+  {"type":"order","q":"Build the sentence: *My mother is a doctor and works in a hospital.*","words":["Mi","madre","es","médica","y","trabaja","en","un","hospital"],"extra":["médico"],"why":"Mi madre es médica y trabaja en un hospital. (Lesson 24)"},
+  {"type":"sort","q":"Is the sentence about the past or the future?","groups":["Past","Future"],"items":[["Ayer fui al cine",0],["Anoche comí pizza",0],["He escrito una carta",0],["Mañana voy a nadar",1],["Voy a jugar el sábado",1],["Vamos a viajar",1]],"why":"Ayer, anoche and he escrito are about the past. Voy a and vamos a are plans for the future."},
+  {"type":"read","passage":"Hola, me llamo Lucas. Esta semana he escrito una carta. Ayer fui al parque con mi madre. Hoy me duele la cabeza, pero hace sol. Mañana voy a nadar con mi padre.\n(pero = but)","items":[
+    {"type":"choice","q":"What did Lucas do yesterday?","opts":["He went to the park","He wrote a letter","He went swimming","He went to the doctor"],"a":0,"why":"Ayer fui al parque."},
+    {"type":"type","q":"What hurts today? Write the part of the body in Spanish.","a":["la cabeza","cabeza"],"why":"Me duele la cabeza."},
+    {"type":"choice","q":"What is the weather today?","opts":["Sunny","Cold","Rainy","Windy"],"a":0,"why":"Hace sol."}]},
+  {"type":"write","q":"Write your email to a friend, five or six sentences. Say hello, how you are, one thing you have done this week, where you went yesterday and what you will do tomorrow. End with Un saludo or Un abrazo.","model":"Querida Ana:\nHola, ¿cómo estás? Esta semana he hecho los deberes y he visto a mis amigos. Ayer fui al parque. Fue divertido. Mañana voy a nadar.\nUn saludo,\nAlannah","checks":["I began with Querida or Querido and a name","I used he and a participle for this week (he hecho, he visto)","I used fui, fue or comí for yesterday","I used voy a for a plan","I ended with Un saludo or Un abrazo and my name","I checked my accents, capitals and full stops"]}
+ ],
+ "recap":"the whole A2 course: irregular verbs, plans, past tenses, health, clothes, travel, jobs and writing an email"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a2-24","title":"Las profesiones","icon":"👩‍⚕️",
+ "goal":"name jobs, say what people do and say what you want to be",
+ "intro":"¡Hola! Poppy here. What do you want to be when you grow up? Today you will learn the names of jobs and where people work.",
+ "teach":[
+  {"heading":"Jobs for men and women","text":"Many jobs change their ending for a man or a woman: **-o** for a man and **-a** for a woman. After **ser**, do not use **un** or **una**: **Mi madre es médica.**","table":{"head":["Man","Woman"],"rows":[["**médico**","**médica**"],["**profesor**","**profesora**"],["**cocinero**","**cocinera**"],["**enfermero**","**enfermera**"],["**bombero**","(firefighter)"]]},"tip":"Médico has an accent on the e. Say Es médico, not Es un médico."},
+  {"heading":"Where do they work?","text":"Use **trabaja en** (works in) to say where. To say what you want to be, use **Quiero ser** and the job.","table":{"head":["Spanish","English"],"rows":[["**Mi padre es cocinero.**","My father is a cook."],["**Trabaja en un restaurante.**","He works in a restaurant."],["**Mi madre trabaja en un hospital.**","My mother works in a hospital."],["**Quiero ser profesora.**","I want to be a teacher."]]}}
+ ],
+ "words":[{"t":"médico / médica","en":"doctor"},{"t":"profesor / profesora","en":"teacher"},{"t":"cocinero / cocinera","en":"cook"},{"t":"enfermero / enfermera","en":"nurse"},{"t":"bombero","en":"firefighter"},{"t":"el hospital","en":"hospital"},{"t":"el restaurante","en":"restaurant"},{"t":"el colegio","en":"school"},{"t":"trabaja en","en":"works in"},{"t":"Quiero ser ...","en":"I want to be ..."}],
+ "activities":[
+  {"type":"match","q":"Match each job to its English meaning.","pairs":[["el médico","male doctor"],["la profesora","female teacher"],["el cocinero","male cook"],["el bombero","firefighter"],["la enfermera","female nurse"]]},
+  {"type":"choice","q":"Choose the right word: Mi madre es ___.","opts":["médica","médico","médicos","medica"],"a":0,"why":"A woman: médica, with an accent on the e."},
+  {"type":"type","q":"Fill the gap: Mi padre es ___. (cook)","a":["cocinero"],"why":"A man who cooks is cocinero."},
+  {"type":"type","q":"Fill the gap: Mi hermana es ___. (nurse)","a":["enfermera"],"why":"A woman: enfermera."},
+  {"type":"sort","q":"Is the job for a man or a woman?","groups":["Man (-o)","Woman (-a)"],"items":[["médico",0],["cocinero",0],["bombero",0],["médica",1],["profesora",1],["enfermera",1]],"why":"Jobs ending in -o are for a man. Jobs ending in -a are for a woman."},
+  {"type":"order","q":"Build the sentence: *I want to be a teacher.* (a girl speaking)","words":["Quiero","ser","profesora"],"extra":["profesor"],"why":"A girl says profesora. There is no una after ser."},
+  {"type":"read","passage":"Me llamo Hugo. Mi madre es médica y trabaja en un hospital. Mi padre es cocinero y trabaja en un restaurante. Mi hermana es profesora y trabaja en un colegio. Yo quiero ser bombero.","items":[
+    {"type":"choice","q":"Where does Hugo's mother work?","opts":["In a hospital","In a restaurant","In a school","In a shop"],"a":0,"why":"Mi madre trabaja en un hospital."},
+    {"type":"type","q":"What is Hugo's father's job? Write it in Spanish.","a":["cocinero"],"why":"Mi padre es cocinero."},
+    {"type":"choice","q":"What does Hugo want to be?","opts":["A firefighter","A teacher","A cook","A nurse"],"a":0,"why":"Yo quiero ser bombero."}]},
+  {"type":"choice","q":"Choose the right word: Mi padre ___ cocinero. (Lesson 14)","opts":["es","está","soy","son"],"a":0,"why":"Jobs use ser: mi padre es cocinero."},
+  {"type":"type","q":"Fill the gap: Mi madre ___ en un hospital. (trabajar, A1 Lesson 15)","a":["trabaja"],"why":"Mi madre is she, so trabaja."},
+  {"type":"type","q":"Write in Spanish: *He works in a school.*","a":["trabaja en un colegio","él trabaja en un colegio","trabaja en una escuela","él trabaja en una escuela"],"why":"Trabaja en un colegio."},
+  {"type":"choice","q":"How do you say *a female doctor*?","opts":["la médica","el médica","la médico","los médica"],"a":0,"why":"Feminine: la médica."},
+  {"type":"write","q":"Write two sentences: one job in your family and the job you want to do.","model":"Mi madre es profesora. Quiero ser médica.","checks":["I wrote the job without un or una","The ending matches a man (-o) or a woman (-a)","I used Quiero ser for my own wish","I used accents where needed"]}
+ ],
+ "recap":"jobs (médico, profesora, cocinero, bombero, enfermera), trabaja en, quiero ser"
+}

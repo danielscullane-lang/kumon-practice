@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-27","title":"Fui y fue: ir y ser en pasado","icon":"🎡",
+ "goal":"say where you went and how it was, using the simple past of ir and ser",
+ "intro":"¡Hola! Poppy here. Here is a surprise: ir (to go) and ser (to be) have exactly the same past forms. The sentence tells you which one it is!",
+ "teach":[
+  {"heading":"Fui, fue, fueron","text":"In the simple past, **ir** and **ser** look the same. **Fui al parque** means I went to the park. **Fue divertido** means It was fun. A place with **a** means went. A describing word means was.","table":{"head":["Person","ir / ser"],"rows":[["yo","**fui**"],["tú","**fuiste**"],["él / ella","**fue**"],["nosotros","**fuimos**"],["vosotros","**fuisteis**"],["ellos / ellas","**fueron**"]]},"tip":"Fui and fue have no accent."},
+  {"heading":"Said about yesterday","text":"Use these with **ayer** or **anoche**. For a girl or a thing that is feminine, the describing word ends in -a.","table":{"head":["Spanish","English"],"rows":[["**Ayer fui al parque.**","Yesterday I went to the park."],["**Fuimos al cine.**","We went to the cinema."],["**Fue muy divertido.**","It was great fun."],["**La fiesta fue aburrida.**","The party was boring."],["**Mis padres fueron a Madrid.**","My parents went to Madrid."]]}}
+ ],
+ "words":[{"t":"fui","en":"I went / I was"},{"t":"fuiste","en":"you went / you were"},{"t":"fue","en":"he, she went / was"},{"t":"fuimos","en":"we went / we were"},{"t":"fueron","en":"they went / were"},{"t":"el cine","en":"cinema"},{"t":"divertido","en":"fun"},{"t":"aburrido","en":"boring"},{"t":"ayer","en":"yesterday"},{"t":"anoche","en":"last night"}],
+ "activities":[
+  {"type":"match","q":"Match each past form to its person.","pairs":[["fui","yo"],["fuiste","tú"],["fue","él / ella"],["fuimos","nosotros"],["fueron","ellos"]]},
+  {"type":"choice","q":"Choose the right word: Ayer ___ al parque. (yo)","opts":["fui","fue","fuimos","fueron"],"a":0,"why":"Yo goes with fui."},
+  {"type":"type","q":"Fill the gap: Mi hermana ___ al cine ayer. (ir, past)","a":["fue"],"why":"Mi hermana is she: fue."},
+  {"type":"type","q":"Fill the gap: Nosotros ___ a la playa. (ir, past)","a":["fuimos"],"why":"Nosotros goes with fuimos."},
+  {"type":"type","q":"Fill the gap: Ellos ___ a Madrid. (ir, past)","a":["fueron"],"why":"Ellos goes with fueron."},
+  {"type":"type","q":"Fill the gap: Ayer tú ___ al colegio. (ir, past)","a":["fuiste"],"why":"Tú goes with fuiste."},
+  {"type":"order","q":"Build the sentence: *Yesterday I went to the cinema.*","words":["Ayer","fui","al","cine"],"extra":["voy"],"alt":[["Fui","al","cine","ayer"]],"why":"Ayer fui al cine. A + el makes al."},
+  {"type":"sort","q":"Does fue or fueron mean went, or was or were?","groups":["went (ir)","was or were (ser)"],"items":[["Fui al parque",0],["Fuimos a la playa",0],["Fueron al colegio",0],["Fue muy divertido",1],["La fiesta fue aburrida",1],["La comida fue buena",1]],"why":"With a place after it, the verb means went. With a describing word, it means was."},
+  {"type":"read","passage":"Ayer fui al cine con mi amiga Ana. Fue muy divertido. Mi hermano fue al parque con mi padre. Mi madre fue a la tienda.\n(divertido = fun)","items":[
+    {"type":"choice","q":"Where did the narrator go?","opts":["To the cinema","To the park","To the shop","To the beach"],"a":0,"why":"Fui al cine."},
+    {"type":"choice","q":"Where did her mother go?","opts":["To the shop","To the cinema","To the park","To school"],"a":0,"why":"Mi madre fue a la tienda."},
+    {"type":"type","q":"Who went to the park? Write the Spanish word for the person.","a":["mi hermano","su hermano","hermano","el hermano"],"why":"Mi hermano fue al parque con mi padre."}]},
+  {"type":"type","q":"Fill the gap: Hoy ___ al colegio. (ir, present, yo, Lesson 2)","a":["voy"],"why":"Yo voy in the present."},
+  {"type":"type","q":"Fill the gap: Ayer ___ pan. (comer, past, yo, Lesson 26)","a":["comí"],"why":"Yo, past, -er verb: comí."},
+  {"type":"choice","q":"Choose the right word: Mi madre ___ médica. (Lesson 14)","opts":["es","está","soy","somos"],"a":0,"why":"Jobs use ser: es."},
+  {"type":"write","q":"Write two sentences: where you went yesterday and how it was.","model":"Ayer fui al parque. Fue divertido.","checks":["I used fui for I went","I used fue or fuimos correctly","I wrote al or a la before the place","I used ayer or anoche"]}
+ ],
+ "recap":"fui, fuiste, fue, fuimos, fuisteis, fueron for both ir and ser; Ayer fui al parque; Fue divertido"
+}

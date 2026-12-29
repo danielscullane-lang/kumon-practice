@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-13","title":"Estoy leyendo: what is happening now","icon":"📖",
+ "goal":"say what is happening right now with estar + gerundio",
+ "intro":"Poppy here, and right now I am watching the moon! In Spanish we use estar and a special -ando or -iendo word for things happening now.",
+ "teach":[
+  {"heading":"Estar + gerundio","text":"To say what is happening now, use **estar** and the **gerundio** (the -ing word). For -ar verbs, change **-ar** to **-ando**. For -er and -ir verbs, change the ending to **-iendo**. The gerundio never changes.","table":{"head":["Person","estar + gerundio"],"rows":[["yo","**estoy** hablando"],["tú","**estás** comiendo"],["él, ella","**está** escribiendo"],["nosotros","**estamos** bailando"],["vosotros","**estáis** cantando"],["ellos, ellas","**están** leyendo"]]},"tip":"Estás, está, estáis and están have an accent. Estoy and estamos do not. Use ahora (now) to show it is happening now."},
+  {"heading":"Gerundios to know","text":"Most are easy. Watch out for **leer**: it becomes **leyendo**, with a y. And **dormir** becomes **durmiendo**, because the o changes to u. **Hacer** is regular: **haciendo**.","table":{"head":["Infinitive","Gerundio"],"rows":[["hablar","**hablando**"],["comer","**comiendo**"],["escribir","**escribiendo**"],["leer","**leyendo**"],["dormir","**durmiendo**"],["jugar","**jugando**"],["hacer","**haciendo**"]]}}
+ ],
+ "words":[{"t":"ahora","en":"now"},{"t":"hablando","en":"speaking"},{"t":"comiendo","en":"eating"},{"t":"escribiendo","en":"writing"},{"t":"leyendo","en":"reading"},{"t":"durmiendo","en":"sleeping"},{"t":"jugando","en":"playing"},{"t":"bailando","en":"dancing"},{"t":"cantando","en":"singing"},{"t":"haciendo","en":"doing, making"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its gerundio.","pairs":[["hablar","hablando"],["comer","comiendo"],["escribir","escribiendo"],["leer","leyendo"],["dormir","durmiendo"]]},
+  {"type":"choice","q":"Complete: *Ahora estoy ___.*","opts":["comiendo","comer","comendo","como"],"a":0,"why":"Estoy + gerundio: comiendo. Comer is an -er verb, so -iendo."},
+  {"type":"type","q":"Fill the gap: *Yo estoy ___.* (hablar)","a":["hablando"],"why":"Hablar is an -ar verb, so hablando."},
+  {"type":"type","q":"Fill the gap: *Mi madre está ___.* (escribir)","a":["escribiendo"],"why":"Escribir is an -ir verb, so escribiendo."},
+  {"type":"type","q":"Fill the gap: *Los niños están ___.* (jugar)","a":["jugando"],"why":"Jugar is an -ar verb, so jugando."},
+  {"type":"type","q":"Fill the gap: *Nosotros ___ cantando.*","a":["estamos"],"why":"Nosotros goes with estamos."},
+  {"type":"order","q":"Build the sentence: *My sister is reading a book.*","words":["Mi","hermana","está","leyendo","un","libro"],"extra":["lee"],"why":"Mi hermana está leyendo un libro."},
+  {"type":"sort","q":"Which ending does the gerundio have?","groups":["-ando","-iendo"],"items":[["hablando",0],["bailando",0],["cantando",0],["comiendo",1],["escribiendo",1],["viviendo",1]],"why":"-ar verbs make -ando. -er and -ir verbs make -iendo."},
+  {"type":"read","passage":"Son las ocho de la noche. Mi padre está leyendo en el salón. Mi madre está escribiendo un correo. Mi hermano está durmiendo. Yo estoy haciendo los deberes.\n(un correo = an email; los deberes = homework)","items":[
+    {"type":"choice","q":"Who is reading?","opts":["Her father","Her mother","Her brother","The girl"],"a":0,"why":"Mi padre está leyendo."},
+    {"type":"choice","q":"What is her brother doing?","opts":["Sleeping","Reading","Writing an email","Doing homework"],"a":0,"why":"Mi hermano está durmiendo."},
+    {"type":"type","q":"Which word in the text means *doing* (the girl's homework)?","a":["haciendo"],"why":"Estoy haciendo los deberes."}]},
+  {"type":"type","q":"Write in Spanish: *I am eating.*","a":["estoy comiendo","yo estoy comiendo"],"why":"Estoy comiendo."},
+  {"type":"type","q":"Fill the gap: *Yo ___ a casa a las cuatro.* (volver, Lesson 7)","a":["vuelvo"],"why":"Volver changes o to ue: yo vuelvo."},
+  {"type":"type","q":"Fill the gap: *Mañana ___ a leer.* (yo, Lesson 11)","a":["voy"],"why":"Yo goes with voy: voy a leer."},
+  {"type":"write","q":"Write three sentences about what people at home are doing right now.","model":"Mi madre está leyendo. Mi padre está comiendo. Yo estoy escribiendo.","checks":["I used a form of estar each time","I used a gerundio ending in -ando or -iendo","I used leyendo with a y if I wrote about reading","I checked the accent on está"]}
+ ],
+ "recap":"estoy, estás, está, estamos, estáis, están + gerundio: hablando, comiendo, escribiendo, leyendo, durmiendo"
+}

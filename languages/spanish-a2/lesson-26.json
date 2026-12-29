@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-26","title":"Ayer: el pasado simple","icon":"⏪",
+ "goal":"say what happened yesterday with regular verbs in the simple past",
+ "intro":"¡Hola! Poppy here. What did you do yesterday? Today you will learn the simple past, for things that are finished. Watch the accents!",
+ "teach":[
+  {"heading":"Past of -ar verbs","text":"For something that happened and finished, use the simple past. For **-ar** verbs the endings are **-é, -aste, -ó, -amos, -asteis, -aron**. The accents matter: **hablé** (I spoke) and **habló** (he spoke) are different.","table":{"head":["Person","hablar"],"rows":[["yo","**hablé**"],["tú","**hablaste**"],["él / ella","**habló**"],["nosotros","**hablamos**"],["vosotros","**hablasteis**"],["ellos / ellas","**hablaron**"]]},"tip":"Hablé and habló have an accent on the last letter. Hablaste and hablaron have no accent."},
+  {"heading":"Past of -er and -ir verbs","text":"**-er** and **-ir** verbs share the same endings: **-í, -iste, -ió, -imos, -isteis, -ieron**.","table":{"head":["Person","comer","vivir"],"rows":[["yo","**comí**","**viví**"],["tú","**comiste**","**viviste**"],["él / ella","**comió**","**vivió**"],["nosotros","**comimos**","**vivimos**"],["vosotros","**comisteis**","**vivisteis**"],["ellos / ellas","**comieron**","**vivieron**"]]},"tip":"Nosotros hablamos and vivimos look the same in the present and the past. The sentence tells you which."},
+  {"heading":"Time words for the past","text":"Words like these tell you the action is finished.","table":{"head":["Spanish","English"],"rows":[["**ayer**","yesterday"],["**anoche**","last night"],["**el año pasado**","last year"],["**Ayer hablé con mi amiga.**","Yesterday I spoke with my friend."],["**Anoche comí pizza.**","Last night I ate pizza."]]}}
+ ],
+ "words":[{"t":"ayer","en":"yesterday"},{"t":"anoche","en":"last night"},{"t":"el año pasado","en":"last year"},{"t":"hablé","en":"I spoke"},{"t":"habló","en":"he or she spoke"},{"t":"comí","en":"I ate"},{"t":"comió","en":"he or she ate"},{"t":"viví","en":"I lived"},{"t":"vivió","en":"he or she lived"},{"t":"escribí","en":"I wrote"},{"t":"bebió","en":"he or she drank"}],
+ "activities":[
+  {"type":"match","q":"Match the time words.","pairs":[["ayer","yesterday"],["anoche","last night"],["el año pasado","last year"],["hoy","today"],["mañana","tomorrow"]]},
+  {"type":"choice","q":"Choose the right word: Ayer ___ con mi amiga. (hablar, yo)","opts":["hablé","hablo","habló","hablaron"],"a":0,"why":"Yo, past, -ar verb: hablé."},
+  {"type":"type","q":"Fill the gap: Ayer yo ___ pan. (comer)","a":["comí"],"why":"Yo, past, -er verb: comí."},
+  {"type":"type","q":"Fill the gap: Mi madre ___ una carta. (escribir, past)","a":["escribió"],"why":"Mi madre is she: escribió, with an accent on the o."},
+  {"type":"type","q":"Fill the gap: El año pasado tú ___ en Madrid. (vivir)","a":["viviste"],"why":"Tú, past, -ir verb: viviste."},
+  {"type":"type","q":"Fill the gap: Ellos ___ muy bien. (cantar, past)","a":["cantaron"],"why":"Ellos, past, -ar verb: cantaron."},
+  {"type":"order","q":"Build the sentence: *Last night I ate bread.*","words":["Anoche","comí","pan"],"extra":["como"],"alt":[["Comí","pan","anoche"]],"why":"Anoche comí pan. The time word can go first or last."},
+  {"type":"sort","q":"Is the verb in the present or the past?","groups":["Present","Past"],"items":[["hablo",0],["como",0],["habla",0],["hablé",1],["comió",1],["habló",1]],"why":"Hablo, como and habla are present. Hablé, comió and habló are past, and the accent shows it."},
+  {"type":"read","passage":"Ayer hablé con mi amiga Ana. Ella vivió en Cork el año pasado. Anoche comí pizza y mi hermano bebió leche. Después escribí una carta.\n(después = afterwards)","items":[
+    {"type":"choice","q":"Who lived in Cork last year?","opts":["Ana","The narrator","Her brother","Her mother"],"a":0,"why":"Ella vivió en Cork. Ella is Ana."},
+    {"type":"choice","q":"What did the brother drink?","opts":["Milk","Water","Tea","Juice"],"a":0,"why":"Mi hermano bebió leche."},
+    {"type":"type","q":"Which word in the text means 'last night'?","a":["anoche"],"why":"Anoche means last night."}]},
+  {"type":"choice","q":"Which sentence is about yesterday?","opts":["Ayer comí pan.","Hoy he comido pan.","Hoy como pan.","Mañana voy a comer pan."],"a":0,"why":"Ayer and comí show a finished action in the past."},
+  {"type":"type","q":"Fill the gap: Hoy he ___ pan. (comer, Lesson 25)","a":["comido"],"why":"The participle of comer is comido."},
+  {"type":"write","q":"Write two sentences about yesterday. Use ayer or anoche and a past verb.","model":"Ayer hablé con mi amiga. Anoche comí pan.","checks":["I used ayer or anoche","I used a past verb like hablé or comí","I put the accent on hablé, comí or habló","My sentences start with a capital letter"]}
+ ],
+ "recap":"simple past of regular verbs (hablé, comí, viví) with ayer, anoche and el año pasado"
+}

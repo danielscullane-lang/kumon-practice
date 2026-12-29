@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-01","title":"Bienvenida otra vez: about me","icon":"👋",
+ "goal":"talk about yourself using me llamo, soy de, tengo ... años, vivo en and me gusta",
+ "intro":"¡Hola otra vez! Poppy here. You finished A1, so let us warm up your wings. Today you will say and write four sentences about yourself.",
+ "teach":[
+  {"heading":"Four sentences about me","text":"You already know how to introduce yourself. Here is a small text with the four key patterns. Remember that **tengo** means I have, and that we say **tengo ocho años** (I have eight years) for age.","table":{"head":["Spanish","English"],"rows":[["**Me llamo Ana.**","My name is Ana."],["**Soy de Irlanda.**","I am from Ireland."],["**Tengo ocho años.**","I am eight years old."],["**Vivo en Dublín.**","I live in Dublin."],["**Me gusta leer.**","I like reading."]]},"tip":"Dublín has an accent on the i. Names of countries and cities start with a capital letter."},
+  {"heading":"Questions to ask a friend","text":"To ask a friend, use the **tú** form. Notice that questions start with **¿** and end with **?**. Each question matches one of the sentences above.","table":{"head":["Question","English"],"rows":[["**¿Cómo te llamas?**","What is your name?"],["**¿De dónde eres?**","Where are you from?"],["**¿Cuántos años tienes?**","How old are you?"],["**¿Dónde vives?**","Where do you live?"],["**¿Qué te gusta?**","What do you like?"]]}}
+ ],
+ "words":[{"t":"me llamo","en":"my name is"},{"t":"soy de","en":"I am from"},{"t":"tengo ... años","en":"I am ... years old"},{"t":"vivo en","en":"I live in"},{"t":"me gusta","en":"I like"},{"t":"Irlanda","en":"Ireland"},{"t":"España","en":"Spain"},{"t":"¿Cómo te llamas?","en":"What is your name?"},{"t":"¿De dónde eres?","en":"Where are you from?"},{"t":"¿Dónde vives?","en":"Where do you live?"},{"t":"pero","en":"but"}],
+ "activities":[
+  {"type":"match","q":"Match each question to a good answer.","pairs":[["¿Cómo te llamas?","Me llamo Ana."],["¿De dónde eres?","Soy de Irlanda."],["¿Cuántos años tienes?","Tengo ocho años."],["¿Dónde vives?","Vivo en Dublín."],["¿Qué te gusta?","Me gusta leer."]]},
+  {"type":"choice","q":"What does **¿Dónde vives?** mean?","opts":["Where do you live?","Where are you from?","How old are you?","What is your name?"],"a":0,"why":"Vives comes from vivir, to live. ¿Dónde vives? is Where do you live?"},
+  {"type":"type","q":"Fill the gap: *Tengo nueve ___.*","a":["años"],"why":"Age uses años: tengo nueve años."},
+  {"type":"type","q":"Fill the gap: *Soy ___ Irlanda.*","a":["de"],"why":"Soy de means I am from."},
+  {"type":"order","q":"Build the sentence: *I live in Ireland.*","words":["Vivo","en","Irlanda"],"extra":["de"],"why":"Vivo en Irlanda. Vivir uses en for where you live."},
+  {"type":"type","q":"Write in Spanish: *I am eight years old.*","a":["tengo ocho años","tengo 8 años","yo tengo ocho años","yo tengo 8 años"],"why":"Tengo ocho años. In Spanish you have years."},
+  {"type":"choice","q":"Complete the question: *¿Cuántos años ___?*","opts":["tienes","tengo","tiene","eres"],"a":0,"why":"Asking a friend uses tú, so tienes."},
+  {"type":"sort","q":"Is each one a question or an answer?","groups":["Question","Answer"],"items":[["¿Cómo te llamas?",0],["¿Dónde vives?",0],["¿De dónde eres?",0],["Me llamo Ana.",1],["Vivo en Madrid.",1],["Tengo diez años.",1]],"why":"Questions begin with ¿ and end with ?. Answers are normal sentences."},
+  {"type":"read","passage":"Hola. Me llamo Lucía. Tengo ocho años. Soy de España, pero vivo en Irlanda. Tengo un gato negro. Me gusta jugar y leer.\n(pero = but, un gato negro = a black cat)","items":[
+    {"type":"choice","q":"Where is Lucía from?","opts":["Spain","Ireland","Dublin","France"],"a":0,"why":"Soy de España."},
+    {"type":"choice","q":"Where does Lucía live?","opts":["Ireland","Spain","Madrid","In a school"],"a":0,"why":"Vivo en Irlanda."},
+    {"type":"type","q":"What colour is her cat? Write the colour in Spanish.","a":["negro"],"why":"Un gato negro is a black cat."}]},
+  {"type":"type","q":"Write in Spanish: *I like reading.* (A1 Lesson 17)","a":["me gusta leer"],"why":"Me gusta plus the verb leer."},
+  {"type":"type","q":"Fill the gap: *Mi madre ___ en Dublín.* (vivir)","a":["vive"],"why":"Mi madre is she, so vive."},
+  {"type":"choice","q":"Which sentence says I am from Spain?","opts":["Soy de España.","Vivo en España.","Tengo España.","Me llamo España."],"a":0,"why":"Soy de means I am from."},
+  {"type":"write","q":"Write four sentences about you: your name, where you are from, your age and what you like.","model":"Me llamo Ana. Soy de Irlanda. Tengo ocho años. Me gusta leer.","checks":["I wrote my name with Me llamo","I used Soy de and a country with a capital letter","I wrote my age with Tengo ... años","I used Me gusta and a verb"]}
+ ],
+ "recap":"talking about yourself: me llamo, soy de, tengo ... años, vivo en, me gusta, and the matching questions"
+}

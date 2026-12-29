@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a2-12","title":"Planes para el fin de semana","icon":"🎒",
+ "goal":"read and write short plans using por la mañana, luego and después",
+ "intro":"Poppy here! A good plan has an order: first this, then that. Today you will read and write weekend plans in Spanish.",
+ "teach":[
+  {"heading":"Parts of the day","text":"To say when something happens, use **por la** and a part of the day. Add **el sábado** or **el domingo** to say which day. **El sábado por la mañana voy a nadar.**","table":{"head":["Spanish","English"],"rows":[["**por la mañana**","in the morning"],["**por la tarde**","in the afternoon"],["**por la noche**","at night"],["**el sábado**","on Saturday"],["**el domingo**","on Sunday"]]},"tip":"Mañana means tomorrow, and por la mañana means in the morning. Look at the little word por la."},
+  {"heading":"First, then, afterwards","text":"These words put your plans in order. **Primero** is first. **Luego** and **después** both mean then or afterwards. Use ir a with each plan.","table":{"head":["Spanish","English"],"rows":[["**primero**","first"],["**luego**","then"],["**después**","afterwards"],["**Primero voy al parque.**","First I go to the park."],["**Luego voy a comer con mi abuela.**","Then I am going to eat with my grandmother."]]}}
+ ],
+ "words":[{"t":"por la mañana","en":"in the morning"},{"t":"por la tarde","en":"in the afternoon"},{"t":"por la noche","en":"at night"},{"t":"primero","en":"first"},{"t":"luego","en":"then"},{"t":"después","en":"afterwards"},{"t":"el domingo","en":"on Sunday"},{"t":"la abuela","en":"grandmother"},{"t":"el abuelo","en":"grandfather"},{"t":"el cine","en":"the cinema"}],
+ "activities":[
+  {"type":"match","q":"Match the parts of the day.","pairs":[["por la mañana","in the morning"],["por la tarde","in the afternoon"],["por la noche","at night"],["el domingo","on Sunday"],["primero","first"]]},
+  {"type":"sort","q":"Is it a sequence word or a part of the day?","groups":["Sequence word","Part of the day"],"items":[["luego",0],["después",0],["primero",0],["por la mañana",1],["por la tarde",1],["por la noche",1]],"why":"Primero, luego and después put plans in order. Por la mañana, tarde and noche say when."},
+  {"type":"order","q":"Build the sentence: *First I go to the park.*","words":["Primero","voy","al","parque"],"extra":["va"],"alt":[["Voy","al","parque","primero"]],"why":"Primero voy al parque. Al is a + el."},
+  {"type":"order","q":"Build the sentence: *Then I am going to eat with my grandmother.*","words":["Luego","voy","a","comer","con","mi","abuela"],"extra":["vamos"],"alt":[["Voy","a","comer","con","mi","abuela","luego"]],"why":"Luego voy a comer con mi abuela."},
+  {"type":"read","passage":"**Mi sábado**\nPor la mañana voy a jugar al tenis con mi amigo Hugo. Luego vamos a comer en casa de mi abuela. Por la tarde voy a ver una película en el cine. Por la noche voy a dormir.\n(en casa de = at the house of; una película = a film)","items":[
+    {"type":"choice","q":"Who is she going to play tennis with?","opts":["Hugo","Her grandmother","Her mother","Nobody"],"a":0,"why":"Voy a jugar al tenis con mi amigo Hugo."},
+    {"type":"choice","q":"Where are they going to eat?","opts":["At her grandmother's house","At the cinema","At the park","At school"],"a":0,"why":"Vamos a comer en casa de mi abuela."},
+    {"type":"type","q":"Find the word in the text that means *then*.","a":["luego"],"why":"Luego means then."}]},
+  {"type":"type","q":"Fill the gap: *Por la ___ voy a dormir.* (at night)","a":["noche"],"why":"Por la noche means at night."},
+  {"type":"type","q":"Write in Spanish: *in the morning*","a":["por la mañana"],"why":"Por la mañana."},
+  {"type":"choice","q":"Choose the right word: *Mi madre ___ a cocinar el domingo.*","opts":["va","vas","voy","vamos"],"a":0,"why":"Mi madre is she, so va."},
+  {"type":"type","q":"Fill the gap: *Tú ___ a comer pizza.* (Lesson 11)","a":["vas"],"why":"Tú goes with vas."},
+  {"type":"type","q":"Fill the gap: *Tengo ___ estudiar el sábado.* (I have to study, Lesson 8)","a":["que"],"why":"Tener que + infinitive means to have to."},
+  {"type":"choice","q":"What does **el cine** mean?","opts":["the cinema","the park","the school","the beach"],"a":0,"why":"El cine is the cinema."},
+  {"type":"write","q":"Write three sentences about your weekend plan. Use primero or luego and a part of the day.","model":"El sábado por la mañana voy a nadar. Luego voy a comer con mi abuela. Por la noche voy a leer.","checks":["I used por la mañana, por la tarde or por la noche","I used primero, luego or después","I wrote voy a before a verb in its basic form","Each sentence starts with a capital letter and ends with a full stop"]}
+ ],
+ "recap":"por la mañana, por la tarde, por la noche, primero, luego and después to put plans in order"
+}

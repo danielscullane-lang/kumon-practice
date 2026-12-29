@@ -1,0 +1,328 @@
+{
+ "id": "spanish-a2-18",
+ "title": "En la tienda: prices",
+ "icon": "🛍️",
+ "goal": "ask how much something costs and read prices in euros",
+ "intro": "Poppy here. Owls do not use money, but you will! Today you go shopping in Spanish and read price labels.",
+ "teach": [
+  {
+   "heading": "How much does it cost?",
+   "text": "Spain uses euros and céntimos. Ask **¿Cuánto cuesta?** for one thing and **¿Cuánto cuestan?** for many things. The answer uses **cuesta** or **cuestan**. In Spain a price is written with a comma: **2,50 €** is **dos euros con cincuenta**.",
+   "table": {
+    "head": [
+     "Spanish",
+     "English"
+    ],
+    "rows": [
+     [
+      "**¿Cuánto cuesta el libro?**",
+      "How much does the book cost?"
+     ],
+     [
+      "**Cuesta cinco euros.**",
+      "It costs five euros."
+     ],
+     [
+      "**¿Cuánto cuestan los lápices?**",
+      "How much do the pencils cost?"
+     ],
+     [
+      "**Cuestan dos euros.**",
+      "They cost two euros."
+     ],
+     [
+      "**Cuesta cincuenta céntimos.**",
+      "It costs fifty cents."
+     ]
+    ]
+   },
+   "tip": "Un euro is one euro. After two, write euros: dos euros, tres euros."
+  },
+  {
+   "heading": "In the shop",
+   "text": "To say what you want to buy, use **Quiero comprar** and the thing. If something costs a lot, it is **caro** (expensive). If it costs little, it is **barato** (cheap).",
+   "table": {
+    "head": [
+     "Spanish",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Quiero comprar un libro.**",
+      "I want to buy a book."
+     ],
+     [
+      "**Es caro.**",
+      "It is expensive."
+     ],
+     [
+      "**Es barato.**",
+      "It is cheap."
+     ],
+     [
+      "**3,50 €**",
+      "tres euros con cincuenta"
+     ],
+     [
+      "**10 €**",
+      "diez euros"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "el euro",
+   "en": "euro"
+  },
+  {
+   "t": "el céntimo",
+   "en": "cent"
+  },
+  {
+   "t": "¿Cuánto cuesta?",
+   "en": "How much does it cost?"
+  },
+  {
+   "t": "¿Cuánto cuestan?",
+   "en": "How much do they cost?"
+  },
+  {
+   "t": "cuesta",
+   "en": "it costs"
+  },
+  {
+   "t": "cuestan",
+   "en": "they cost"
+  },
+  {
+   "t": "comprar",
+   "en": "to buy"
+  },
+  {
+   "t": "la tienda",
+   "en": "the shop"
+  },
+  {
+   "t": "caro",
+   "en": "expensive"
+  },
+  {
+   "t": "barato",
+   "en": "cheap"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the prices to the words.",
+   "pairs": [
+    [
+     "1 €",
+     "un euro"
+    ],
+    [
+     "2 €",
+     "dos euros"
+    ],
+    [
+     "5 €",
+     "cinco euros"
+    ],
+    [
+     "10 €",
+     "diez euros"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *¿Cuánto ___ los lápices?*",
+   "opts": [
+    "cuestan",
+    "cuesta",
+    "cuestas",
+    "cuestamos"
+   ],
+   "a": 0,
+   "why": "Los lápices is plural, so cuestan."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *¿Cuánto ___ el libro?* (costar)",
+   "a": [
+    "cuesta"
+   ],
+   "why": "El libro is one thing, so cuesta."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Las manzanas ___ tres euros.* (costar)",
+   "a": [
+    "cuestan"
+   ],
+   "why": "Las manzanas is plural, so cuestan."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *La manzana cuesta cincuenta ___.* (cents)",
+   "a": [
+    "céntimos"
+   ],
+   "why": "Céntimos means cents. It has an accent on the e."
+  },
+  {
+   "type": "choice",
+   "q": "How do you say **3,50 €**?",
+   "opts": [
+    "tres euros con cincuenta",
+    "treinta y cinco euros",
+    "tres euros con quince",
+    "cincuenta euros con tres"
+   ],
+   "a": 0,
+   "why": "The comma separates euros from céntimos: tres euros con cincuenta."
+  },
+  {
+   "type": "order",
+   "q": "Build the question: *How much does the ice cream cost?*",
+   "words": [
+    "Cuánto",
+    "cuesta",
+    "el",
+    "helado"
+   ],
+   "extra": [
+    "cuestan"
+   ],
+   "why": "¿Cuánto cuesta el helado? Helado is one thing."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I want to buy a book.*",
+   "words": [
+    "Quiero",
+    "comprar",
+    "un",
+    "libro"
+   ],
+   "extra": [
+    "compro"
+   ],
+   "why": "Quiero comprar un libro."
+  },
+  {
+   "type": "sort",
+   "q": "Does the thing use cuesta or cuestan?",
+   "groups": [
+    "cuesta (one)",
+    "cuestan (many)"
+   ],
+   "items": [
+    [
+     "el libro",
+     0
+    ],
+    [
+     "la mochila",
+     0
+    ],
+    [
+     "el helado",
+     0
+    ],
+    [
+     "los lápices",
+     1
+    ],
+    [
+     "las manzanas",
+     1
+    ],
+    [
+     "los libros",
+     1
+    ]
+   ],
+   "why": "One thing uses cuesta. Many things use cuestan."
+  },
+  {
+   "type": "read",
+   "passage": "**Tienda de Rosa**\nEl libro: 5 €\nLos lápices: 2 €\nLa mochila: 20 €\nEl helado: 1 €",
+   "items": [
+    {
+     "type": "choice",
+     "q": "How much is the backpack?",
+     "opts": [
+      "20 €",
+      "2 €",
+      "5 €",
+      "1 €"
+     ],
+     "a": 0,
+     "why": "La mochila: 20 €, veinte euros."
+    },
+    {
+     "type": "choice",
+     "q": "What costs five euros?",
+     "opts": [
+      "The book",
+      "The pencils",
+      "The ice cream",
+      "The backpack"
+     ],
+     "a": 0,
+     "why": "El libro: 5 €, cinco euros."
+    },
+    {
+     "type": "type",
+     "q": "Write the price of the pencils in words, for example: tres euros.",
+     "a": [
+      "dos euros",
+      "cuestan dos euros",
+      "los lápices cuestan dos euros"
+     ],
+     "why": "Los lápices: 2 €, so dos euros."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Spanish: *How much does the book cost?*",
+   "a": [
+    "cuánto cuesta el libro",
+    "¿cuánto cuesta el libro?"
+   ],
+   "why": "¿Cuánto cuesta el libro?"
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Compro la mochila. ___ compro.* (Lesson 16)",
+   "a": [
+    "la"
+   ],
+   "why": "La mochila is feminine and one, so la."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *El libro es ___ caro que el lápiz.* (more, Lesson 17)",
+   "a": [
+    "más"
+   ],
+   "why": "Más caro que means more expensive than."
+  },
+  {
+   "type": "write",
+   "q": "Write what you want to buy and how much it costs. Use quiero comprar and cuesta or cuestan.",
+   "model": "Quiero comprar un libro. Cuesta cinco euros.",
+   "checks": [
+    "I used quiero comprar and a thing",
+    "I used cuesta for one thing or cuestan for many",
+    "I wrote the price in words",
+    "I wrote euros after two or more"
+   ]
+  }
+ ],
+ "recap": "euros and céntimos, ¿Cuánto cuesta? ¿Cuánto cuestan? cuesta, cuestan and Quiero comprar"
+}

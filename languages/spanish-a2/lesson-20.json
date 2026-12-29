@@ -1,0 +1,324 @@
+{
+ "id": "spanish-a2-20",
+ "title": "Repaso 2: plans, now, comparing and shopping",
+ "icon": "🏆",
+ "goal": "review lessons 11 to 19",
+ "intro": "Poppy here. Time to show what you know! This is a mixed review of plans, what is happening now, ser or estar, porque, lo and la, comparing, shopping and food.",
+ "teach": [
+  {
+   "heading": "Quick review",
+   "text": "**Ir a + verb** is a plan: voy a jugar. **Estar + gerundio** is now: estoy leyendo. **Ser** is for who and what, **estar** is for where and feelings. **Por qué** asks, **porque** answers. **Lo, la, los, las** go before the verb. **Más que, menos que** compare. **Cuesta** is for one thing, **cuestan** for many.",
+   "table": {
+    "head": [
+     "Spanish",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Voy a jugar.**",
+      "I am going to play."
+     ],
+     [
+      "**Estoy comiendo.**",
+      "I am eating."
+     ],
+     [
+      "**Es alto. Está cansado.**",
+      "He is tall. He is tired."
+     ],
+     [
+      "**Lo veo.**",
+      "I see it."
+     ],
+     [
+      "**Más alta que**",
+      "taller than"
+     ],
+     [
+      "**Cuestan dos euros.**",
+      "They cost two euros."
+     ]
+    ]
+   },
+   "tip": "If you are unsure, go back to the lesson and have another look."
+  },
+  {
+   "heading": "Words to remember",
+   "text": "Plans: **mañana**, **esta tarde**, **el sábado**. Order: **primero**, **luego**, **después**. Joining: **y**, **o**, **pero**, **también**. Menu: **de primero**, **de segundo**, **de postre**, **la cuenta**.",
+   "table": {
+    "head": [
+     "Spanish",
+     "English"
+    ],
+    "rows": [
+     [
+      "**por la mañana**",
+      "in the morning"
+     ],
+     [
+      "**luego**",
+      "then"
+     ],
+     [
+      "**pero**",
+      "but"
+     ],
+     [
+      "**de postre**",
+      "for dessert"
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "voy a",
+   "en": "I am going to"
+  },
+  {
+   "t": "estoy leyendo",
+   "en": "I am reading"
+  },
+  {
+   "t": "por qué / porque",
+   "en": "why / because"
+  },
+  {
+   "t": "lo, la, los, las",
+   "en": "it, them"
+  },
+  {
+   "t": "más ... que",
+   "en": "more ... than"
+  },
+  {
+   "t": "cuesta / cuestan",
+   "en": "it costs / they cost"
+  },
+  {
+   "t": "la cuenta",
+   "en": "the bill"
+  },
+  {
+   "t": "de postre",
+   "en": "for dessert"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match the Spanish to the English.",
+   "pairs": [
+    [
+     "Voy a jugar",
+     "I am going to play"
+    ],
+    [
+     "Estoy comiendo",
+     "I am eating"
+    ],
+    [
+     "Es alto",
+     "He is tall"
+    ],
+    [
+     "Cuesta cinco euros",
+     "It costs five euros"
+    ],
+    [
+     "Porque",
+     "Because"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Mi madre ___ profesora y hoy ___ cansada.*",
+   "opts": [
+    "es ... está",
+    "está ... es",
+    "es ... es",
+    "está ... está"
+   ],
+   "a": 0,
+   "why": "A job uses ser (es). Feeling tired uses estar (está)."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Ahora ellos están ___.* (leer)",
+   "a": [
+    "leyendo"
+   ],
+   "why": "Leer becomes leyendo, with a y."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *¿___ estás triste?* (why)",
+   "a": [
+    "por qué"
+   ],
+   "why": "Por qué is two words with an accent."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Compro las manzanas. ___ compro.*",
+   "a": [
+    "las"
+   ],
+   "why": "Las manzanas is feminine and many, so las."
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *El elefante es ___ grande que el gato.*",
+   "opts": [
+    "más",
+    "menos",
+    "peor",
+    "mejor"
+   ],
+   "a": 0,
+   "why": "An elephant is bigger than a cat, so más grande que."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *Tomorrow we are going to play football.*",
+   "words": [
+    "Mañana",
+    "vamos",
+    "a",
+    "jugar",
+    "al",
+    "fútbol"
+   ],
+   "extra": [
+    "voy"
+   ],
+   "alt": [
+    [
+     "Vamos",
+     "a",
+     "jugar",
+     "al",
+     "fútbol",
+     "mañana"
+    ]
+   ],
+   "why": "Mañana vamos a jugar al fútbol. Nosotros goes with vamos."
+  },
+  {
+   "type": "sort",
+   "q": "Is it a plan or something happening now?",
+   "groups": [
+    "A plan (ir a)",
+    "Happening now (estar + gerundio)"
+   ],
+   "items": [
+    [
+     "Voy a leer",
+     0
+    ],
+    [
+     "Vamos a comer",
+     0
+    ],
+    [
+     "Van a viajar",
+     0
+    ],
+    [
+     "Estoy leyendo",
+     1
+    ],
+    [
+     "Estamos comiendo",
+     1
+    ],
+    [
+     "Están jugando",
+     1
+    ]
+   ],
+   "why": "Ir a + verb is a plan. Estar + gerundio is happening now."
+  },
+  {
+   "type": "read",
+   "passage": "Hoy es sábado. Clara está en casa y está leyendo. Está contenta porque mañana va a comer en un restaurante con su abuela. De primero va a comer sopa y de postre helado. Su abuela es alta, pero Clara es más alta.\n(su abuela = her grandmother; un restaurante = a restaurant)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What is Clara doing now?",
+     "opts": [
+      "Reading",
+      "Eating soup",
+      "Travelling",
+      "Sleeping"
+     ],
+     "a": 0,
+     "why": "Está leyendo."
+    },
+    {
+     "type": "choice",
+     "q": "Why is Clara happy?",
+     "opts": [
+      "She is going to eat at a restaurant tomorrow",
+      "She has a new book",
+      "It is her birthday",
+      "She is taller than her mother"
+     ],
+     "a": 0,
+     "why": "Porque mañana va a comer en un restaurante con su abuela."
+    },
+    {
+     "type": "type",
+     "q": "What is she going to eat for dessert? Write the Spanish word.",
+     "a": [
+      "helado"
+     ],
+     "why": "De postre helado."
+    },
+    {
+     "type": "choice",
+     "q": "Who is taller?",
+     "opts": [
+      "Clara",
+      "Her grandmother",
+      "They are the same",
+      "We do not know"
+     ],
+     "a": 0,
+     "why": "Clara es más alta."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *La ___, por favor.* (the bill)",
+   "a": [
+    "cuenta"
+   ],
+   "why": "La cuenta is the bill."
+  },
+  {
+   "type": "type",
+   "q": "Write in Spanish: *How much does it cost?*",
+   "a": [
+    "cuánto cuesta",
+    "¿cuánto cuesta?"
+   ],
+   "why": "¿Cuánto cuesta?"
+  },
+  {
+   "type": "write",
+   "q": "Write three sentences: one plan for tomorrow, one thing you are doing now, and one comparison.",
+   "model": "Mañana voy a jugar al fútbol. Estoy escribiendo. Mi perro es más grande que mi gato.",
+   "checks": [
+    "My plan uses voy a and a verb in its basic form",
+    "My sentence about now uses estoy and a gerundio",
+    "My comparison uses más ... que or menos ... que",
+    "I checked my accents on mañana and más"
+   ]
+  }
+ ],
+ "recap": "plans with ir a, estar + gerundio, ser or estar, porque, lo and la, comparing, shopping and the menu"
+}

@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-29","title":"Invitaciones, emails y avisos","icon":"✉️",
+ "goal":"read and answer an invitation and read signs and timetables",
+ "intro":"¡Hola! Poppy here. Parties, emails and notices are everywhere. Today you will say yes or no politely, and read a timetable.",
+ "teach":[
+  {"heading":"Invitations","text":"To invite a friend, ask **¿Quieres venir a mi fiesta?** To accept, say **Sí, vale** (Yes, OK). To say no politely, say **Lo siento, no puedo** (I am sorry, I cannot) and give a reason.","table":{"head":["Spanish","English"],"rows":[["**¿Quieres venir a mi fiesta?**","Do you want to come to my party?"],["**Sí, vale. ¡Gracias!**","Yes, OK. Thank you!"],["**Lo siento, no puedo.**","I am sorry, I cannot."],["**Tengo que ir al médico.**","I have to go to the doctor."]]}},
+  {"heading":"Emails and letters","text":"Start with **Querido** or **Querida** and a name. End with **Un saludo** (best wishes) or **Un abrazo** (to a friend or family).","table":{"head":["Spanish","English"],"rows":[["**Querido Pablo:**","Dear Pablo,"],["**Querida Sara:**","Dear Sara,"],["**Un saludo,**","Best wishes,"],["**Un abrazo,**","Love,"]]}},
+  {"heading":"Signs and timetables","text":"A **horario** is a timetable. Signs use single words. You will see these on doors and in shops.","table":{"head":["Spanish","English"],"rows":[["**Abierto**","Open"],["**Cerrado**","Closed"],["**Entrada**","Entrance"],["**Salida**","Exit"],["**el horario**","timetable"]]},"tip":"Salida has nothing to do with the English word salad. It means exit."}
+ ],
+ "words":[{"t":"¿Quieres venir?","en":"Do you want to come?"},{"t":"la fiesta","en":"party"},{"t":"Sí, vale","en":"Yes, OK"},{"t":"Lo siento","en":"I am sorry"},{"t":"no puedo","en":"I cannot"},{"t":"Un saludo","en":"Best wishes"},{"t":"el horario","en":"timetable"},{"t":"abierto","en":"open"},{"t":"cerrado","en":"closed"},{"t":"la entrada","en":"entrance"},{"t":"la salida","en":"exit"}],
+ "activities":[
+  {"type":"match","q":"Match the Spanish with the English.","pairs":[["¿Quieres venir?","Do you want to come?"],["Sí, vale","Yes, OK"],["Lo siento, no puedo","Sorry, I cannot"],["Un saludo","Best wishes"],["Cerrado","Closed"]]},
+  {"type":"choice","q":"What does **Lo siento, no puedo** mean?","opts":["I am sorry, I cannot","I like it, I can","Thank you, I want to","I am happy, I am here"],"a":0,"why":"Lo siento is I am sorry. No puedo is I cannot."},
+  {"type":"type","q":"Complete the answer: Sí, ___ . (OK)","a":["vale"],"why":"Sí, vale means Yes, OK."},
+  {"type":"order","q":"Build the question: *Do you want to come to my party?*","words":["Quieres","venir","a","mi","fiesta"],"extra":["quiero"],"why":"¿Quieres venir a mi fiesta? Quieres is the tú form."},
+  {"type":"sort","q":"Is it a yes or a no?","groups":["Yes","No"],"items":[["Sí, vale",0],["Claro, gracias",0],["Lo siento, no puedo",1],["Lo siento, tengo que estudiar",1]],"why":"Sí, vale and Claro are yes. Lo siento starts a polite no."},
+  {"type":"read","passage":"Querido Pablo:\n¿Quieres venir a mi fiesta? Es el sábado por la tarde.\nUn saludo,\nSara\n\nQuerida Sara:\nLo siento, no puedo. Tengo que ir al médico. ¡Feliz cumpleaños!\nUn saludo,\nPablo\n(tarde = afternoon, feliz cumpleaños = happy birthday)","items":[
+    {"type":"choice","q":"When is the party?","opts":["Saturday afternoon","Saturday morning","Sunday afternoon","Friday night"],"a":0,"why":"Es el sábado por la tarde."},
+    {"type":"choice","q":"Can Pablo come to the party?","opts":["No, he cannot","Yes, he can","He does not know","Yes, but he is late"],"a":0,"why":"Pablo says Lo siento, no puedo."},
+    {"type":"type","q":"Why can Pablo not come? He has to go to the ... (Spanish word)","a":["médico","el médico","medico"],"why":"Tengo que ir al médico."}]},
+  {"type":"read","passage":"Biblioteca\nHorario\nlunes a viernes: de 9:00 a 17:00\nsábado: de 10:00 a 13:00\ndomingo: cerrado\n(horario = timetable, cerrado = closed)","items":[
+    {"type":"choice","q":"When is the library closed?","opts":["Sunday","Saturday","Monday","Friday"],"a":0,"why":"Domingo: cerrado."},
+    {"type":"choice","q":"What time does the library open on Saturday?","opts":["10:00","9:00","13:00","17:00"],"a":0,"why":"Sábado: de 10:00 a 13:00."}]},
+  {"type":"choice","q":"A sign on a door says **Salida**. What does it mean?","opts":["Exit","Entrance","Open","Closed"],"a":0,"why":"Salida means exit."},
+  {"type":"type","q":"Fill the gap: Lo siento, no ___ . (poder, yo, Lesson 7)","a":["puedo"],"why":"Yo puedo. The o changes to ue."},
+  {"type":"type","q":"Fill the gap: Lo siento, no puedo. Me ___ la cabeza. (Lesson 23)","a":["duele"],"why":"La cabeza is one thing, so me duele."},
+  {"type":"write","q":"Write a short reply to a friend's invitation to a party. Say yes or no.","model":"Querida Sara: Sí, vale. ¡Gracias! Un saludo, Alannah","checks":["I began with Querido or Querida and a name","I said Sí, vale or Lo siento, no puedo","If I said no, I gave a reason","I ended with Un saludo or Un abrazo and my name"]}
+ ],
+ "recap":"invitations (¿Quieres venir?, Sí, vale, Lo siento, no puedo), emails (Querido, Un saludo) and signs (abierto, cerrado, entrada, salida, horario)"
+}

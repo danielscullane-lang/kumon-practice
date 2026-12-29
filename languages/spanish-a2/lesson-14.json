@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-14","title":"Ser o estar: who and where","icon":"🔀",
+ "goal":"choose between ser and estar",
+ "intro":"Poppy here. Spanish has two words for to be. It is like having two owls with two different jobs! Today you learn which one to call.",
+ "teach":[
+  {"heading":"Ser: who and what","text":"Use **ser** for who someone is, what they are like, where they are from and their job. These things do not change quickly. **Soy de Irlanda.** **Mi madre es profesora.** **Mi hermano es alto.**","table":{"head":["Use ser for","Example"],"rows":[["name, who","**Soy** Alannah."],["where from","**Soy** de Irlanda."],["job","Mi madre **es** profesora."],["what someone is like","Mi hermano **es** alto."]]},"tip":"Ser: soy, eres, es, somos, sois, son."},
+  {"heading":"Estar: where and how","text":"Use **estar** for where something is and for how someone feels. Feelings change quickly. **El libro está en la mesa.** **Estoy cansado.** Words like cansado and contento change for a girl: **cansada**, **contenta**.","table":{"head":["Use estar for","Example"],"rows":[["where something is","El gato **está** en la cama."],["how you feel","**Estoy** contenta."],["tired","Mi padre **está** cansado."],["sad","**Estás** triste."]]},"tip":"Estar: estoy, estás, está, estamos, estáis, están."}
+ ],
+ "words":[{"t":"cansado / cansada","en":"tired"},{"t":"contento / contenta","en":"happy"},{"t":"triste","en":"sad"},{"t":"alto / alta","en":"tall"},{"t":"simpático / simpática","en":"nice, friendly"},{"t":"el profesor / la profesora","en":"teacher"},{"t":"en casa","en":"at home"},{"t":"en el jardín","en":"in the garden"}],
+ "activities":[
+  {"type":"sort","q":"Which verb do you use?","groups":["Use ser (es, soy)","Use estar (está, estoy)"],"items":[["de Irlanda",0],["profesora",0],["alto",0],["cansado",1],["en casa",1],["contento",1]],"why":"Ser is for where you are from, jobs and what someone is like. Estar is for feelings and where something is."},
+  {"type":"choice","q":"Which verb do you use for *where you are from*?","opts":["ser","estar","tener","ir"],"a":0,"why":"Soy de Irlanda. Where you are from uses ser."},
+  {"type":"type","q":"Fill the gap: *Mi madre ___ profesora.*","a":["es"],"why":"A job uses ser: es."},
+  {"type":"type","q":"Fill the gap: *El gato ___ en la cama.*","a":["está"],"why":"Where something is uses estar: está."},
+  {"type":"type","q":"Fill the gap: *Yo ___ de Irlanda.*","a":["soy"],"why":"Where you are from uses ser: soy."},
+  {"type":"type","q":"Fill the gap: *Mis amigos ___ contentos.*","a":["están"],"why":"Feelings use estar. Mis amigos is they: están."},
+  {"type":"choice","q":"Choose the right word: *Mi hermano ___ cansado hoy.*","opts":["está","es","soy","eres"],"a":0,"why":"Feeling tired is how he is today, so está."},
+  {"type":"choice","q":"Choose the right word: *Mi hermana ___ alta.*","opts":["es","estoy","somos","eres"],"a":0,"why":"Tall describes what she is like, so es."},
+  {"type":"order","q":"Build the sentence: *My father is tired.*","words":["Mi","padre","está","cansado"],"extra":["es"],"why":"Mi padre está cansado. Tired is a feeling."},
+  {"type":"read","passage":"Me llamo Marta. Soy de Madrid, pero ahora estoy en Irlanda. Mi madre es profesora. Hoy está cansada. Mi padre es alto y simpático. Está en el jardín.\n(simpático = nice, friendly)","items":[
+    {"type":"choice","q":"Where is Marta from?","opts":["Madrid","Ireland","The garden","School"],"a":0,"why":"Soy de Madrid."},
+    {"type":"choice","q":"What is Marta's mother's job?","opts":["Teacher","Doctor","Cook","Nurse"],"a":0,"why":"Mi madre es profesora."},
+    {"type":"type","q":"Which word tells us how her mother feels today?","a":["cansada"],"why":"Hoy está cansada."},
+    {"type":"choice","q":"Where is her father?","opts":["In the garden","At school","In Madrid","In bed"],"a":0,"why":"Está en el jardín."}]},
+  {"type":"type","q":"Write in Spanish: *She is tired.* (a girl)","a":["está cansada","ella está cansada"],"why":"Está cansada. Cansada ends in -a for a girl."},
+  {"type":"type","q":"Fill the gap: *Mi madre está ___.* (comer, Lesson 13)","a":["comiendo"],"why":"Está + gerundio: comiendo."},
+  {"type":"write","q":"Write three sentences about you: one with soy, one with estoy, and one with mi madre or mi padre.","model":"Soy de Irlanda. Estoy contenta. Mi madre es simpática.","checks":["I used soy for who or where from","I used estoy for how I feel","I made contento or contenta match me","I used es for what someone is like"]}
+ ],
+ "recap":"ser for who, what, where from and jobs; estar for where and feelings (Es alto, Está cansado)"
+}

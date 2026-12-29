@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-22","title":"El transporte y las direcciones","icon":"🚌",
+ "goal":"say how you travel and read or write simple directions",
+ "intro":"¡Hola! Poppy here. I fly, but you might take a bus or walk. Today you will say how you travel and give directions to a friend.",
+ "teach":[
+  {"heading":"How do you go?","text":"To say how you travel, use **ir** and **en** with the transport: **Voy al colegio en autobús.** The only exception is on foot, which is **a pie**.","table":{"head":["Spanish","English"],"rows":[["**el autobús**","bus"],["**el tren**","train"],["**el coche**","car"],["**la bicicleta**","bicycle"],["**Voy en tren.**","I go by train."],["**Voy a pie.**","I go on foot."]]},"tip":"Autobús has an accent on the u: autobús."},
+  {"heading":"Giving directions","text":"To tell a friend where to go, use these short instructions. They are the **tú** commands: **sigue** (keep going), **gira** (turn) and **toma** (take).","table":{"head":["Spanish","English"],"rows":[["**Sigue todo recto.**","Go straight on."],["**Gira a la derecha.**","Turn right."],["**Gira a la izquierda.**","Turn left."],["**Toma la primera calle.**","Take the first street."],["**la calle**","the street"]]}}
+ ],
+ "words":[{"t":"el autobús","en":"bus"},{"t":"el tren","en":"train"},{"t":"el coche","en":"car"},{"t":"la bicicleta","en":"bicycle"},{"t":"a pie","en":"on foot"},{"t":"en autobús","en":"by bus"},{"t":"todo recto","en":"straight on"},{"t":"a la derecha","en":"to the right"},{"t":"a la izquierda","en":"to the left"},{"t":"la primera calle","en":"the first street"},{"t":"la calle","en":"the street"}],
+ "activities":[
+  {"type":"match","q":"Match each way to travel to its English meaning.","pairs":[["el autobús","bus"],["el tren","train"],["el coche","car"],["la bicicleta","bicycle"],["a pie","on foot"]]},
+  {"type":"type","q":"Fill the gap: Voy al colegio ___ autobús.","a":["en"],"why":"We travel en autobús."},
+  {"type":"type","q":"Fill the gap: Voy al parque ___ pie.","a":["a"],"why":"On foot is a pie. It is the exception."},
+  {"type":"choice","q":"How do you say *by train*?","opts":["en tren","a tren","de tren","con tren"],"a":0,"why":"Use en with transport: en tren."},
+  {"type":"match","q":"Match the directions.","pairs":[["todo recto","straight on"],["a la derecha","to the right"],["a la izquierda","to the left"],["la primera calle","the first street"]]},
+  {"type":"sort","q":"Is it a way to travel or a direction?","groups":["Transport","Direction"],"items":[["el autobús",0],["el tren",0],["la bicicleta",0],["todo recto",1],["a la derecha",1],["a la izquierda",1]],"why":"Autobús, tren and bicicleta are transport. The others tell you where to turn."},
+  {"type":"order","q":"Build the sentence: *Turn left.*","words":["Gira","a","la","izquierda"],"extra":["derecha"],"why":"Gira a la izquierda."},
+  {"type":"read","passage":"Para ir a la biblioteca, sigue todo recto. Toma la primera calle a la derecha. La biblioteca está al lado de la tienda.\n(sigue = keep going, toma = take)","items":[
+    {"type":"choice","q":"What do you do first?","opts":["Go straight on","Turn left","Take a bus","Walk home"],"a":0,"why":"Sigue todo recto."},
+    {"type":"choice","q":"Which street do you take?","opts":["The first street on the right","The first street on the left","The second street on the right","The last street"],"a":0,"why":"Toma la primera calle a la derecha."},
+    {"type":"type","q":"What is the library next to? Write the Spanish word.","a":["tienda","la tienda"],"why":"Al lado de la tienda."}]},
+  {"type":"type","q":"Fill the gap: Mi casa está ___ de la tienda. (near, A1 Lesson 27)","a":["cerca"],"why":"Cerca de means near."},
+  {"type":"type","q":"Fill the gap: Vamos ___ playa en coche. (to the, Lesson 2)","a":["a la"],"why":"A + la stays as two words: a la playa."},
+  {"type":"choice","q":"Choose the right word: Mi madre ___ en bicicleta.","opts":["va","voy","vamos","van"],"a":0,"why":"Mi madre is she, so va. (Lesson 2)"},
+  {"type":"type","q":"Write in Spanish: *on the right*","a":["a la derecha"],"why":"A la derecha."},
+  {"type":"write","q":"Write two sentences: how you go to school, and one direction for a friend.","model":"Voy al colegio en coche. Sigue todo recto.","checks":["I used en with a way to travel (or a pie)","I used a direction word like todo recto or a la derecha","I used accents where needed","My sentences start with a capital letter"]}
+ ],
+ "recap":"transport (en autobús, en tren, a pie) and directions (todo recto, a la derecha, a la izquierda, la primera calle)"
+}

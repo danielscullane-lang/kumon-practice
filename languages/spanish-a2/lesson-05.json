@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-05","title":"Decir, ver, dar, saber","icon":"🎁",
+ "goal":"use decir, ver, dar and saber, including sé nadar and doy un regalo",
+ "intro":"Poppy here. Four very useful verbs today: to say, to see, to give and to know. Each one has an odd yo form, so we will collect them like treasure.",
+ "teach":[
+  {"heading":"Decir and ver","text":"**Decir** (to say) changes e to i: **digo, dices, dice**, **decimos**. **Ver** (to see) is almost regular, but yo is **veo**.","table":{"head":["Person","decir","ver"],"rows":[["yo","**digo**","**veo**"],["tú","**dices**","**ves**"],["él, ella","**dice**","**ve**"],["nosotros","**decimos**","**vemos**"],["vosotros","**decís**","**veis**"],["ellos, ellas","**dicen**","**ven**"]]}},
+  {"heading":"Dar and saber","text":"**Dar** (to give) has **doy** for yo. **Saber** (to know) has **sé** for yo. The accent on **sé** makes it different from the little word se. With **saber** and an infinitive you say you know how to do something: **Sé nadar** (I can swim).","table":{"head":["Person","dar","saber"],"rows":[["yo","**doy**","**sé**"],["tú","**das**","**sabes**"],["él, ella","**da**","**sabe**"],["nosotros","**damos**","**sabemos**"],["vosotros","**dais**","**sabéis**"],["ellos, ellas","**dan**","**saben**"]]},"tip":"Doy un regalo means I give a present."}
+ ],
+ "words":[{"t":"decir","en":"to say"},{"t":"ver","en":"to see"},{"t":"dar","en":"to give"},{"t":"saber","en":"to know"},{"t":"digo","en":"I say"},{"t":"veo","en":"I see"},{"t":"doy","en":"I give"},{"t":"sé","en":"I know"},{"t":"un regalo","en":"a present"},{"t":"sé nadar","en":"I know how to swim"},{"t":"gracias","en":"thank you"}],
+ "activities":[
+  {"type":"match","q":"Match each form to its meaning.","pairs":[["digo","I say"],["veo","I see"],["doy","I give"],["sé","I know"],["ves","you see"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ nadar.* (saber)","a":["sé"],"why":"The yo form of saber is sé, with an accent."},
+  {"type":"choice","q":"Complete: *Yo ___ un regalo a mi madre.*","opts":["doy","das","da","damos"],"a":0,"why":"Yo goes with doy."},
+  {"type":"type","q":"Fill the gap: *Tú ___ un pájaro.* (ver)","a":["ves"],"why":"Tú ves."},
+  {"type":"type","q":"Fill the gap: *Mi hermano ___ nadar.* (saber)","a":["sabe"],"why":"Mi hermano is he, so sabe."},
+  {"type":"order","q":"Build the sentence: *I give a present.*","words":["Doy","un","regalo"],"extra":["da"],"why":"Doy un regalo."},
+  {"type":"sort","q":"Which person does each form match?","groups":["yo (I)","tú (you)"],"items":[["digo",0],["veo",0],["doy",0],["sé",0],["dices",1],["ves",1],["das",1],["sabes",1]],"why":"Digo, veo, doy and sé are yo forms. Dices, ves, das and sabes are tú forms."},
+  {"type":"read","passage":"Es mi cumpleaños. Mi madre me da un regalo. Veo un libro y un lápiz. Digo: Gracias. Mi padre sabe que me gusta leer.\n(me da = gives me, sabe que = knows that)","items":[
+    {"type":"choice","q":"What does the writer see in the present?","opts":["A book and a pencil","A bird","A bag","A cat"],"a":0,"why":"Veo un libro y un lápiz."},
+    {"type":"choice","q":"Who knows that the writer likes to read?","opts":["Her father","Her mother","A friend","Nobody"],"a":0,"why":"Mi padre sabe que me gusta leer."},
+    {"type":"type","q":"What word does the writer say? Write it in Spanish.","a":["gracias"],"why":"Digo: Gracias."}]},
+  {"type":"choice","q":"Complete: *Nosotros ___ un perro.*","opts":["vemos","veo","ves","ven"],"a":0,"why":"Nosotros goes with vemos."},
+  {"type":"type","q":"Write in Spanish: *I know.* (one word)","a":["sé"],"why":"Sé. Do not forget the accent."},
+  {"type":"type","q":"Fill the gap: *Yo ___ de casa.* (salir, Lesson 4)","a":["salgo"],"why":"The yo form of salir is salgo."},
+  {"type":"type","q":"Fill the gap: *Yo ___ los deberes.* (hacer, Lesson 3)","a":["hago"],"why":"The yo form of hacer is hago."},
+  {"type":"choice","q":"Which sentence means I know how to swim?","opts":["Sé nadar.","Veo nadar.","Doy nadar.","Digo nadar."],"a":0,"why":"Saber plus an infinitive means to know how to do something."},
+  {"type":"write","q":"Write two sentences. Use sé or veo, and one other verb from today.","model":"Sé nadar. Veo un pájaro.","checks":["I used sé, veo, doy or digo for me","I wrote the accent on sé, if I used it","I used a verb in its basic form after sé, if I used it","I started with a capital letter"]}
+ ],
+ "recap":"decir (digo), ver (veo), dar (doy), saber (sé); sé nadar, doy un regalo"
+}

@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-19","title":"En el restaurante: la carta","icon":"🍽️",
+ "goal":"read a menu and order a meal",
+ "intro":"Poppy here. I only eat mice, but you can order anything you like! Today you read a menu and order in Spanish.",
+ "teach":[
+  {"heading":"The menu","text":"In a restaurant you get **la carta** (the menu). A meal has three parts: **de primero** (first course), **de segundo** (main course) and **de postre** (dessert). The **camarero** (waiter) or **camarera** (waitress) brings your food.","table":{"head":["Spanish","English"],"rows":[["**la carta**","the menu"],["**el camarero**","the waiter"],["**de primero**","for the first course"],["**de segundo**","for the main course"],["**de postre**","for dessert"],["**la cuenta**","the bill"]]},"tip":"At the end you ask: La cuenta, por favor."},
+  {"heading":"Ordering","text":"Say what you want with **quiero** and the food. Use **o** to offer a choice. **De primero quiero sopa.** **¿Quieres pollo o pescado?**","table":{"head":["Spanish","English"],"rows":[["**la sopa**","soup"],["**la ensalada**","salad"],["**el pollo**","chicken"],["**el pescado**","fish"],["**el helado**","ice cream"],["**la fruta**","fruit"]]}}
+ ],
+ "words":[{"t":"la carta","en":"the menu"},{"t":"el camarero","en":"the waiter"},{"t":"de primero","en":"for the first course"},{"t":"de segundo","en":"for the main course"},{"t":"de postre","en":"for dessert"},{"t":"la cuenta","en":"the bill"},{"t":"la sopa","en":"soup"},{"t":"la ensalada","en":"salad"},{"t":"el pescado","en":"fish"},{"t":"el helado","en":"ice cream"},{"t":"la fruta","en":"fruit"}],
+ "activities":[
+  {"type":"match","q":"Match the restaurant words.","pairs":[["la carta","the menu"],["el camarero","the waiter"],["de postre","for dessert"],["la cuenta","the bill"],["de primero","for the first course"]]},
+  {"type":"choice","q":"What do you ask for at the end of the meal?","opts":["La cuenta","La carta","El postre","El camarero"],"a":0,"why":"La cuenta, por favor means the bill, please."},
+  {"type":"sort","q":"Which part of the meal is it? Use the menu in this lesson.","groups":["De primero","De segundo","De postre"],"items":[["la sopa",0],["la ensalada",0],["el pollo",1],["el pescado",1],["el helado",2],["la fruta",2]],"why":"Soup and salad start a meal. Chicken and fish are the main course. Ice cream and fruit are dessert."},
+  {"type":"type","q":"Fill the gap: *De ___ quiero helado.* (for dessert)","a":["postre"],"why":"De postre means for dessert."},
+  {"type":"type","q":"Fill the gap: *La ___, por favor.* (the bill)","a":["cuenta"],"why":"La cuenta is the bill."},
+  {"type":"type","q":"Fill the gap: *El ___ trae la carta.* (the waiter)","a":["camarero"],"why":"El camarero is the waiter."},
+  {"type":"order","q":"Build the sentence: *For the first course I want soup.*","words":["De","primero","quiero","sopa"],"extra":["segundo"],"alt":[["Quiero","sopa","de","primero"]],"why":"De primero quiero sopa."},
+  {"type":"read","passage":"**Restaurante El Búho**\nDe primero: sopa o ensalada\nDe segundo: pollo o pescado\nDe postre: helado o fruta\nPrecio del menú: 12 €\n(el búho = the owl)","items":[
+    {"type":"choice","q":"What can you choose for the main course?","opts":["Chicken or fish","Soup or salad","Ice cream or fruit","Bread or cheese"],"a":0,"why":"De segundo: pollo o pescado."},
+    {"type":"choice","q":"How many parts does the meal have?","opts":["Three","Two","Four","One"],"a":0,"why":"There is a primero, a segundo and a postre."},
+    {"type":"type","q":"Write the price of the menu in words, for example: nueve euros.","a":["doce euros","doce"],"why":"12 € is doce euros."}]},
+  {"type":"type","q":"Write in Spanish: *I am hungry.*","a":["tengo hambre","yo tengo hambre"],"why":"Tengo hambre."},
+  {"type":"type","q":"Fill the gap: *Como el pescado. ___ como.* (Lesson 16)","a":["lo"],"why":"El pescado is masculine and one, so lo."},
+  {"type":"type","q":"Fill the gap: *¿Cuánto ___ la sopa?* (costar, Lesson 18)","a":["cuesta"],"why":"La sopa is one thing, so cuesta."},
+  {"type":"type","q":"Fill the gap: *¿Quieres sopa ___ ensalada?* (or, Lesson 15)","a":["o"],"why":"O means or."},
+  {"type":"write","q":"Order a whole meal. Write what you want de primero, de segundo and de postre.","model":"De primero quiero sopa. De segundo quiero pescado. De postre quiero helado.","checks":["I wrote de primero, de segundo and de postre","I used quiero before each food","I chose foods from the menu","Each sentence starts with a capital letter and ends with a full stop"]}
+ ],
+ "recap":"la carta, el camarero, de primero, de segundo, de postre, la cuenta and ordering with quiero"
+}

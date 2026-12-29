@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-06","title":"Quiero, prefiero, empiezo","icon":"🍦",
+ "goal":"use stem-changing verbs querer, preferir and empezar (e becomes ie)",
+ "intro":"Poppy here. Some verbs change their middle letter, and today the change is e to ie. Look for the shape of a boot in the table!",
+ "teach":[
+  {"heading":"E becomes ie","text":"With **querer** (to want), **preferir** (to prefer) and **empezar** (to begin), the e in the stem becomes **ie** in yo, tú, él and ellos. Nosotros and vosotros keep the e. The endings are normal.","table":{"head":["Person","querer","preferir"],"rows":[["yo","**quiero**","**prefiero**"],["tú","**quieres**","**prefieres**"],["él, ella","**quiere**","**prefiere**"],["nosotros","**queremos**","**preferimos**"],["vosotros","**queréis**","**preferís**"],["ellos, ellas","**quieren**","**prefieren**"]]},"tip":"Draw a boot around the forms that change. Nosotros and vosotros are outside the boot."},
+  {"heading":"Using them","text":"**Empezar** works the same way: **empiezo, empiezas, empieza, empezamos, empezáis, empiezan**. After **querer** you can use a noun or a verb in its basic form.","table":{"head":["Spanish","English"],"rows":[["**Quiero un helado.**","I want an ice cream."],["**Prefiero el té.**","I prefer tea."],["**Queremos jugar.**","We want to play."],["**La clase empieza a las nueve.**","The class begins at nine."]]}}
+ ],
+ "words":[{"t":"querer","en":"to want"},{"t":"preferir","en":"to prefer"},{"t":"empezar","en":"to begin"},{"t":"quiero","en":"I want"},{"t":"prefiero","en":"I prefer"},{"t":"empieza","en":"it begins"},{"t":"el helado","en":"ice cream"},{"t":"el té","en":"tea"},{"t":"la clase","en":"the class"},{"t":"la fiesta","en":"the party"}],
+ "activities":[
+  {"type":"match","q":"Match each form to its meaning.","pairs":[["quiero","I want"],["prefiero","I prefer"],["empiezo","I begin"],["quieres","you want"],["queremos","we want"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ un helado.* (querer)","a":["quiero"],"why":"Yo quiero. The e becomes ie."},
+  {"type":"choice","q":"Complete: *Nosotros ___ jugar.*","opts":["queremos","quieremos","quiéremos","quieros"],"a":0,"why":"Nosotros keeps the e: queremos."},
+  {"type":"type","q":"Fill the gap: *Tú ___ el té.* (preferir)","a":["prefieres"],"why":"Tú prefieres. The e becomes ie."},
+  {"type":"type","q":"Fill the gap: *La clase ___ a las nueve.* (empezar)","a":["empieza"],"why":"La clase is it, so empieza."},
+  {"type":"order","q":"Build the sentence: *I prefer tea.*","words":["Prefiero","el","té"],"extra":["quiero"],"why":"Prefiero el té. Do not forget the accent on té."},
+  {"type":"sort","q":"Does the verb change e to ie, or keep the e?","groups":["Changes e to ie","Keeps the e"],"items":[["quiero",0],["prefieres",0],["empieza",0],["queremos",1],["preferimos",1],["empezamos",1]],"why":"Nosotros forms keep the e. The others change to ie."},
+  {"type":"read","passage":"Hoy es la fiesta de Marta. Marta quiere un helado de chocolate. Su amigo prefiere el té. Yo prefiero la leche. La fiesta empieza a las cuatro.\n(la fiesta = party, de chocolate = chocolate, su amigo = her friend)","items":[
+    {"type":"choice","q":"What does Marta want?","opts":["An ice cream","Tea","Milk","A present"],"a":0,"why":"Marta quiere un helado de chocolate."},
+    {"type":"choice","q":"What does her friend prefer?","opts":["Tea","Milk","Ice cream","Water"],"a":0,"why":"Su amigo prefiere el té."},
+    {"type":"type","q":"What time does the party begin? Write the time word in Spanish.","a":["cuatro","las cuatro","a las cuatro","4"],"why":"La fiesta empieza a las cuatro."}]},
+  {"type":"choice","q":"Complete: *Mis padres ___ el té.*","opts":["prefieren","prefiere","preferimos","prefiero"],"a":0,"why":"Mis padres is they, so prefieren."},
+  {"type":"type","q":"Write in Spanish: *I want a book.*","a":["quiero un libro","yo quiero un libro"],"why":"Quiero un libro."},
+  {"type":"type","q":"Fill the gap: *Yo ___ nadar.* (saber, Lesson 5)","a":["sé"],"why":"The yo form of saber is sé."},
+  {"type":"type","q":"Fill the gap: *Nosotros ___ al parque.* (ir, Lesson 2)","a":["vamos"],"why":"Nosotros goes with vamos."},
+  {"type":"choice","q":"Which sentence is spelled correctly?","opts":["Quiero un helado.","Quero un helado.","Querio un helado.","Quiro un helado."],"a":0,"why":"Querer changes e to ie: quiero."},
+  {"type":"write","q":"Write two sentences: one with quiero and one with prefiero.","model":"Quiero un helado. Prefiero el té.","checks":["I used quiero and prefiero, with ie","I wrote something after each verb","I wrote the accent on té, if I used it","I started with a capital letter"]}
+ ],
+ "recap":"querer, preferir, empezar: e becomes ie in yo, tú, él and ellos; nosotros keeps the e"
+}

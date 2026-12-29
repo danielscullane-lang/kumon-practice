@@ -1,0 +1,318 @@
+{
+ "id": "spanish-a2-16",
+ "title": "Lo, la, los, las: it and them",
+ "icon": "🔁",
+ "goal": "use lo, la, los and las instead of a thing you have already named",
+ "intro": "Poppy here. Do you ever say it instead of saying the same word again? Spanish does that too, with four tiny words.",
+ "teach": [
+  {
+   "heading": "Replacing a thing",
+   "text": "When you do not want to repeat a thing, use a small word instead. It matches the thing in gender and number: **lo** (masculine, one), **la** (feminine, one), **los** (masculine, many), **las** (feminine, many). It goes **before** the verb.",
+   "table": {
+    "head": [
+     "Sentence",
+     "Short form"
+    ],
+    "rows": [
+     [
+      "Veo **el perro**.",
+      "**Lo** veo."
+     ],
+     [
+      "Tengo **la mochila**.",
+      "**La** tengo."
+     ],
+     [
+      "Leo **los libros**.",
+      "**Los** leo."
+     ],
+     [
+      "Compro **las manzanas**.",
+      "**Las** compro."
+     ]
+    ]
+   },
+   "tip": "The small word goes before the verb: Lo veo, not Veo lo."
+  },
+  {
+   "heading": "No and more plans",
+   "text": "With **no**, the small word stays next to the verb: **No lo veo.** In a plan with ir a, it can go before **voy**: **Lo voy a comprar.** It can also join the end of the infinitive: **Voy a comprarlo.** Both mean I am going to buy it.",
+   "table": {
+    "head": [
+     "Spanish",
+     "English"
+    ],
+    "rows": [
+     [
+      "**Como el pan. Lo como.**",
+      "I eat the bread. I eat it."
+     ],
+     [
+      "**No la tengo.**",
+      "I do not have it."
+     ],
+     [
+      "**Las compro.**",
+      "I buy them."
+     ],
+     [
+      "**Los veo.**",
+      "I see them."
+     ]
+    ]
+   }
+  }
+ ],
+ "words": [
+  {
+   "t": "lo",
+   "en": "it, him (masculine)"
+  },
+  {
+   "t": "la",
+   "en": "it, her (feminine)"
+  },
+  {
+   "t": "los",
+   "en": "them (masculine)"
+  },
+  {
+   "t": "las",
+   "en": "them (feminine)"
+  },
+  {
+   "t": "comprar",
+   "en": "to buy"
+  },
+  {
+   "t": "ver",
+   "en": "to see"
+  },
+  {
+   "t": "tener",
+   "en": "to have"
+  },
+  {
+   "t": "el pan",
+   "en": "bread"
+  },
+  {
+   "t": "la pizza",
+   "en": "pizza"
+  },
+  {
+   "t": "las manzanas",
+   "en": "the apples"
+  }
+ ],
+ "activities": [
+  {
+   "type": "match",
+   "q": "Match each thing to the small word that replaces it.",
+   "pairs": [
+    [
+     "el libro",
+     "lo"
+    ],
+    [
+     "la mochila",
+     "la"
+    ],
+    [
+     "los lápices",
+     "los"
+    ],
+    [
+     "las manzanas",
+     "las"
+    ]
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Complete: *Veo el gato. ___ veo.*",
+   "opts": [
+    "Lo",
+    "La",
+    "Los",
+    "Las"
+   ],
+   "a": 0,
+   "why": "El gato is masculine and one, so lo."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Compro la pizza. ___ compro.*",
+   "a": [
+    "la"
+   ],
+   "why": "La pizza is feminine and one, so la."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Como las manzanas. ___ como.*",
+   "a": [
+    "las"
+   ],
+   "why": "Las manzanas is feminine and many, so las."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Tengo los libros. ___ tengo.*",
+   "a": [
+    "los"
+   ],
+   "why": "Los libros is masculine and many, so los."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Leo el libro. ___ leo.*",
+   "a": [
+    "lo"
+   ],
+   "why": "El libro is masculine and one, so lo."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I do not see it.* (el perro)",
+   "words": [
+    "No",
+    "lo",
+    "veo"
+   ],
+   "extra": [
+    "la"
+   ],
+   "why": "No lo veo. The small word stays before the verb."
+  },
+  {
+   "type": "order",
+   "q": "Build the sentence: *I buy it tomorrow.* (la mochila)",
+   "words": [
+    "La",
+    "compro",
+    "mañana"
+   ],
+   "extra": [
+    "lo"
+   ],
+   "alt": [
+    [
+     "Mañana",
+     "la",
+     "compro"
+    ]
+   ],
+   "why": "La compro mañana. Mochila is feminine."
+  },
+  {
+   "type": "sort",
+   "q": "Is it one thing or many things?",
+   "groups": [
+    "One thing (lo, la)",
+    "Many things (los, las)"
+   ],
+   "items": [
+    [
+     "el perro",
+     0
+    ],
+    [
+     "la casa",
+     0
+    ],
+    [
+     "el libro",
+     0
+    ],
+    [
+     "los lápices",
+     1
+    ],
+    [
+     "las manzanas",
+     1
+    ],
+    [
+     "las mochilas",
+     1
+    ]
+   ],
+   "why": "Singular words use lo or la. Plural words use los or las."
+  },
+  {
+   "type": "read",
+   "passage": "Tengo una mochila nueva. La llevo al colegio. Tengo tres lápices. Los uso mucho. Tengo un libro de inglés. Lo leo por la noche.\n(nueva = new; llevo = I take; uso = I use)",
+   "items": [
+    {
+     "type": "choice",
+     "q": "What does she take to school?",
+     "opts": [
+      "The new bag",
+      "The pencils",
+      "The English book",
+      "The cat"
+     ],
+     "a": 0,
+     "why": "La llevo al colegio. La means la mochila."
+    },
+    {
+     "type": "type",
+     "q": "Which small word stands for *los lápices*?",
+     "a": [
+      "los"
+     ],
+     "why": "Los uso mucho. Los means the pencils."
+    },
+    {
+     "type": "choice",
+     "q": "When does she read the book?",
+     "opts": [
+      "At night",
+      "In the morning",
+      "In the afternoon",
+      "At school"
+     ],
+     "a": 0,
+     "why": "Lo leo por la noche."
+    }
+   ]
+  },
+  {
+   "type": "type",
+   "q": "Write in Spanish: *I see it.* (el perro)",
+   "a": [
+    "lo veo"
+   ],
+   "why": "Lo veo."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Mañana ___ a comprar un libro.* (yo, Lesson 11)",
+   "a": [
+    "voy"
+   ],
+   "why": "Voy a comprar."
+  },
+  {
+   "type": "type",
+   "q": "Fill the gap: *Compro la mochila ___ me gusta.* (because, Lesson 15)",
+   "a": [
+    "porque"
+   ],
+   "why": "Porque means because."
+  },
+  {
+   "type": "write",
+   "q": "Write two pairs of sentences: name a thing, then use lo, la, los or las. For example: Compro el pan. Lo como.",
+   "model": "Tengo un libro. Lo leo. Compro las manzanas. Las como.",
+   "checks": [
+    "My small word matches the thing in gender and number",
+    "The small word goes before the verb",
+    "I wrote the thing first and the short form second",
+    "Each sentence starts with a capital letter"
+   ]
+  }
+ ],
+ "recap": "lo, la, los, las before the verb to replace a thing: Veo el perro, Lo veo"
+}

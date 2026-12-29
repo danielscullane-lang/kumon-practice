@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-07","title":"Puedo, duermo, vuelvo","icon":"🛌",
+ "goal":"use stem-changing verbs poder, dormir and volver (o becomes ue) and ask ¿Puedo ...?",
+ "intro":"Poppy here. Now for the second boot: o becomes ue. Owls sleep in the day, so I know all about dormir!",
+ "teach":[
+  {"heading":"O becomes ue","text":"With **poder** (can, to be able), **dormir** (to sleep) and **volver** (to come back), the o in the stem becomes **ue** in yo, tú, él and ellos. Nosotros and vosotros keep the o.","table":{"head":["Person","poder","dormir","volver"],"rows":[["yo","**puedo**","**duermo**","**vuelvo**"],["tú","**puedes**","**duermes**","**vuelves**"],["él, ella","**puede**","**duerme**","**vuelve**"],["nosotros","**podemos**","**dormimos**","**volvemos**"],["vosotros","**podéis**","**dormís**","**volvéis**"],["ellos, ellas","**pueden**","**duermen**","**vuelven**"]]},"tip":"You already know jugar: juego, juegas, juega. It changes in the same way."},
+  {"heading":"Asking and saying","text":"**Poder** is followed by a verb in its basic form. To ask politely start with **¿Puedo ...?** (Can I ...?). Use **volver a casa** for coming back home.","table":{"head":["Spanish","English"],"rows":[["**¿Puedo jugar?**","Can I play?"],["**Puedo nadar.**","I can swim."],["**Duermo en mi cama.**","I sleep in my bed."],["**Vuelvo a casa a las cuatro.**","I come back home at four."]]}}
+ ],
+ "words":[{"t":"poder","en":"can, to be able"},{"t":"dormir","en":"to sleep"},{"t":"volver","en":"to come back"},{"t":"puedo","en":"I can"},{"t":"duermo","en":"I sleep"},{"t":"vuelvo","en":"I come back"},{"t":"¿Puedo ...?","en":"Can I ...?"},{"t":"la cama","en":"the bed"},{"t":"a casa","en":"home"},{"t":"mucho","en":"a lot"}],
+ "activities":[
+  {"type":"match","q":"Match each form to its meaning.","pairs":[["puedo","I can"],["duermo","I sleep"],["vuelvo","I come back"],["puedes","you can"],["podemos","we can"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ nadar.* (poder)","a":["puedo"],"why":"Yo puedo. The o becomes ue."},
+  {"type":"choice","q":"Complete: *Nosotros ___ a casa a las cuatro.*","opts":["volvemos","vuelvemos","vuelven","vuelvo"],"a":0,"why":"Nosotros keeps the o: volvemos."},
+  {"type":"type","q":"Fill the gap: *Mi gato ___ mucho.* (dormir)","a":["duerme"],"why":"Mi gato is it, so duerme."},
+  {"type":"type","q":"Fill the gap: *Tú ___ jugar al fútbol.* (poder)","a":["puedes"],"why":"Tú puedes."},
+  {"type":"order","q":"Build the question: *Can I drink water?*","words":["¿Puedo","beber","agua?"],"extra":["puede"],"why":"¿Puedo beber agua? Poder is followed by the basic form of a verb."},
+  {"type":"sort","q":"Does the verb change o to ue, or keep the o?","groups":["Changes o to ue","Keeps the o"],"items":[["puedo",0],["duermes",0],["vuelve",0],["podemos",1],["dormimos",1],["volvemos",1]],"why":"Nosotros forms keep the o. The others change to ue."},
+  {"type":"read","passage":"Soy Leo. Duermo en mi cama hasta las siete. Luego voy al colegio. Mi hermana vuelve a casa a las cuatro. Yo puedo jugar en el parque.\n(hasta = until, luego = then)","items":[
+    {"type":"choice","q":"Until what time does Leo sleep?","opts":["Seven","Four","Eight","Nine"],"a":0,"why":"Duermo hasta las siete."},
+    {"type":"choice","q":"Who comes home at four?","opts":["His sister","Leo","His mother","His friend"],"a":0,"why":"Mi hermana vuelve a casa a las cuatro."},
+    {"type":"type","q":"Which form of poder does Leo use?","a":["puedo"],"why":"Yo puedo jugar en el parque."}]},
+  {"type":"choice","q":"Complete: *Ellos ___ a casa.*","opts":["vuelven","vuelve","volvemos","vuelvo"],"a":0,"why":"Ellos goes with vuelven."},
+  {"type":"type","q":"Write in Spanish: *Can I play?*","a":["¿puedo jugar?"],"why":"¿Puedo jugar?"},
+  {"type":"type","q":"Fill the gap: *Yo ___ el té.* (preferir, Lesson 6)","a":["prefiero"],"why":"Yo prefiero. The e becomes ie."},
+  {"type":"type","q":"Fill the gap: *Vosotros ___ a la playa.* (ir, Lesson 2)","a":["vais"],"why":"Vosotros goes with vais."},
+  {"type":"choice","q":"Which sentence is spelled correctly?","opts":["Duermo mucho.","Dormo mucho.","Duermo mucha.","Duremo mucho."],"a":0,"why":"Dormir changes o to ue: duermo."},
+  {"type":"write","q":"Write two sentences: one thing you can do, and when you come back home.","model":"Puedo nadar. Vuelvo a casa a las cuatro.","checks":["I used puedo and a verb in its basic form","I used vuelvo a casa and a time","I used a las before the hour","I started with a capital letter"]}
+ ],
+ "recap":"poder, dormir, volver: o becomes ue in yo, tú, él and ellos; nosotros keeps the o; ¿Puedo ...?"
+}

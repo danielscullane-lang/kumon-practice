@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-08","title":"Hay que, tengo que, puedes","icon":"📋",
+ "goal":"say what you must do and what you can do, using hay que, tener que and poder",
+ "intro":"Poppy here. Every nest has rules, and so does every class. Today you learn to read and write rules and polite requests.",
+ "teach":[
+  {"heading":"Hay que and tener que","text":"**Hay que** plus a verb tells everybody what one must do. **Tener que** plus a verb tells one person what they have to do. Remember **tener**: tengo, tienes, tiene, tenemos, tenéis, tienen.","table":{"head":["Spanish","English"],"rows":[["**Hay que leer.**","One must read."],["**Hay que estudiar.**","You have to study (everyone)."],["**Tengo que estudiar.**","I have to study."],["**Tienes que dormir.**","You have to sleep."],["**Tenemos que ir.**","We have to go."]]},"tip":"Always put que after hay and after the form of tener. The verb after que stays in its basic form."},
+  {"heading":"Poder: can and may","text":"**Puedes** plus a verb says what you are allowed to do. **No puedes** says you are not allowed. A polite request uses **¿Puedo ...?** and **por favor**.","table":{"head":["Spanish","English"],"rows":[["**Puedes entrar.**","You can come in."],["**No puedes correr aquí.**","You cannot run here."],["**¿Puedo entrar, por favor?**","May I come in, please?"],["**Puedes beber agua.**","You can drink water."]]}}
+ ],
+ "words":[{"t":"hay que","en":"one must"},{"t":"tener que","en":"to have to"},{"t":"tengo que","en":"I have to"},{"t":"puedes","en":"you can"},{"t":"entrar","en":"to come in"},{"t":"correr","en":"to run"},{"t":"aquí","en":"here"},{"t":"por favor","en":"please"},{"t":"la regla","en":"the rule"},{"t":"estudiar","en":"to study"}],
+ "activities":[
+  {"type":"match","q":"Match the sentence to its meaning.","pairs":[["Hay que leer","One must read"],["Tengo que estudiar","I have to study"],["Puedes entrar","You can come in"],["¿Puedo entrar?","Can I come in?"],["No puedes correr","You cannot run"]]},
+  {"type":"type","q":"Fill the gap: *Tengo ___ estudiar.*","a":["que"],"why":"Tener que plus a verb means to have to."},
+  {"type":"choice","q":"Complete: *Mis padres tienen ___ trabajar.*","opts":["que","de","por","para"],"a":0,"why":"Always tener que before the verb."},
+  {"type":"type","q":"Fill the gap: *Hay ___ leer.*","a":["que"],"why":"Hay que means one must."},
+  {"type":"type","q":"Fill the gap: *Tú ___ que dormir.* (tener)","a":["tienes"],"why":"Tú tienes. Tener also changes e to ie."},
+  {"type":"order","q":"Build the sentence: *I have to study.*","words":["Tengo","que","estudiar"],"extra":["tiene"],"why":"Tengo que estudiar."},
+  {"type":"sort","q":"Does the rule use hay que, or tener que?","groups":["Hay que (for everyone)","Tener que (for a person)"],"items":[["Hay que leer",0],["Hay que dormir",0],["Hay que estudiar",0],["Tengo que estudiar",1],["Tienes que dormir",1],["Tiene que leer",1]],"why":"Hay que has no person. Tener que changes with tengo, tienes and tiene."},
+  {"type":"read","passage":"**Reglas de la clase**\nHay que leer cada día. Hay que estudiar. No puedes correr aquí. Puedes beber agua. Tienes que entrar a las nueve.\n(cada día = every day, aquí = here)","items":[
+    {"type":"choice","q":"What can you do in the class?","opts":["Drink water","Run","Shout","Sleep"],"a":0,"why":"Puedes beber agua."},
+    {"type":"choice","q":"What time do you have to come in?","opts":["Nine","Eight","Ten","Seven"],"a":0,"why":"Tienes que entrar a las nueve."},
+    {"type":"type","q":"Fill the gap in the rule: *Hay ___ estudiar.*","a":["que"],"why":"Hay que estudiar."}]},
+  {"type":"choice","q":"How do you politely ask to come in?","opts":["¿Puedo entrar, por favor?","Hay que entrar, por favor.","Tengo entrar, por favor.","¿Tienes entrar, por favor?"],"a":0,"why":"A polite request starts with ¿Puedo ...? and ends with por favor."},
+  {"type":"type","q":"Write in Spanish: *You can come in.* (to a friend)","a":["puedes entrar","tú puedes entrar"],"why":"Puedes entrar."},
+  {"type":"type","q":"Fill the gap: *Yo ___ a casa a las tres.* (volver, Lesson 7)","a":["vuelvo"],"why":"Yo vuelvo. The o becomes ue."},
+  {"type":"type","q":"Fill the gap: *Yo ___ un helado.* (querer, Lesson 6)","a":["quiero"],"why":"Yo quiero. The e becomes ie."},
+  {"type":"write","q":"Write two sentences: one with Tengo que and one with Hay que.","model":"Tengo que estudiar. Hay que leer.","checks":["I wrote Tengo que and a verb in its basic form","I wrote Hay que and a verb in its basic form","I did not change the verb after que","I started with a capital letter"]}
+ ],
+ "recap":"hay que, tengo que, puedes, no puedes and ¿Puedo ...? for rules and polite requests"
+}

@@ -1,0 +1,802 @@
+{
+ "title": "Spanish A2 Test",
+ "version": 1,
+ "mins": 40,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Choose, match or sort. Read the Spanish texts carefully.",
+   "items": [
+    {
+     "type": "match",
+     "q": "Match each way of travelling to its English meaning.",
+     "pairs": [
+      [
+       "el tren",
+       "train"
+      ],
+      [
+       "la bicicleta",
+       "bicycle"
+      ],
+      [
+       "a pie",
+       "on foot"
+      ],
+      [
+       "el autobús",
+       "bus"
+      ]
+     ],
+     "why": "El tren is the train, la bicicleta is the bicycle, el autobús is the bus and a pie means on foot.",
+     "topic": "Clothes and transport",
+     "lesson": 22
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means 'It is cheap'?",
+     "opts": [
+      "Es barato.",
+      "Es caro.",
+      "Es bonito.",
+      "Es grande."
+     ],
+     "a": 0,
+     "why": "Barato means cheap. Caro means expensive.",
+     "topic": "Shopping and restaurant",
+     "lesson": 18
+    },
+    {
+     "type": "choice",
+     "q": "Nosotros ___ al parque.",
+     "opts": [
+      "vamos",
+      "voy",
+      "vais",
+      "van"
+     ],
+     "a": 0,
+     "why": "Nosotros means we, and the we form of ir is vamos.",
+     "topic": "Irregular verbs",
+     "lesson": 2
+    },
+    {
+     "type": "choice",
+     "q": "___ camisa es bonita. (this shirt)",
+     "opts": [
+      "Esta",
+      "Este",
+      "Estas",
+      "Estos"
+     ],
+     "a": 0,
+     "why": "Camisa is feminine and singular, so this is esta.",
+     "topic": "Clothes and transport",
+     "lesson": 21
+    },
+    {
+     "type": "choice",
+     "q": "You have finished eating and you want to pay. What do you ask for?",
+     "opts": [
+      "La cuenta",
+      "La carta",
+      "El postre",
+      "El camarero"
+     ],
+     "a": 0,
+     "why": "La cuenta is the bill. La carta is the menu.",
+     "topic": "Shopping and restaurant",
+     "lesson": 19
+    },
+    {
+     "type": "choice",
+     "q": "What does 'Quiero ser bombero' mean?",
+     "opts": [
+      "I want to be a firefighter.",
+      "I am a firefighter.",
+      "I want to be a doctor.",
+      "He wants to be a cook."
+     ],
+     "a": 0,
+     "why": "Quiero ser means I want to be, and bombero is a firefighter.",
+     "topic": "Health and jobs",
+     "lesson": 24
+    },
+    {
+     "type": "match",
+     "q": "Match each body part to its English meaning.",
+     "pairs": [
+      [
+       "la cabeza",
+       "head"
+      ],
+      [
+       "los pies",
+       "feet"
+      ],
+      [
+       "la garganta",
+       "throat"
+      ],
+      [
+       "las manos",
+       "hands"
+      ]
+     ],
+     "why": "La cabeza is the head, los pies are the feet, la garganta is the throat and las manos are the hands.",
+     "topic": "Health and jobs",
+     "lesson": 23
+    },
+    {
+     "type": "choice",
+     "q": "Mis padres ___ ir al cine.",
+     "opts": [
+      "quieren",
+      "queremos",
+      "quiero",
+      "queréis"
+     ],
+     "a": 0,
+     "why": "Mis padres means they, so use quieren (e becomes ie).",
+     "topic": "Stem-changing verbs",
+     "lesson": 6
+    },
+    {
+     "type": "choice",
+     "q": "Nosotros ___ jugar en el parque.",
+     "opts": [
+      "podemos",
+      "puedo",
+      "pueden",
+      "puedes"
+     ],
+     "a": 0,
+     "why": "Nosotros means we, and the we form of poder is podemos. Nosotros keeps the o.",
+     "topic": "Stem-changing verbs",
+     "lesson": 7
+    },
+    {
+     "type": "choice",
+     "q": "Mi hermano ___ a las siete.",
+     "opts": [
+      "se levanta",
+      "me levanto",
+      "te levantas",
+      "nos levantamos"
+     ],
+     "a": 0,
+     "why": "Mi hermano means he, so the reflexive word is se: se levanta.",
+     "topic": "Rules and routine",
+     "lesson": 9
+    },
+    {
+     "type": "choice",
+     "q": "Mi madre ___ cocinera.",
+     "opts": [
+      "es",
+      "está",
+      "soy",
+      "estoy"
+     ],
+     "a": 0,
+     "why": "Use ser (es) for a job.",
+     "topic": "Gerund and ser or estar",
+     "lesson": 14
+    },
+    {
+     "type": "sort",
+     "q": "Is each word clothes or transport?",
+     "groups": [
+      "Clothes",
+      "Transport"
+     ],
+     "items": [
+      [
+       "vestido",
+       0
+      ],
+      [
+       "tren",
+       1
+      ],
+      [
+       "jersey",
+       0
+      ],
+      [
+       "bicicleta",
+       1
+      ],
+      [
+       "calcetines",
+       0
+      ],
+      [
+       "coche",
+       1
+      ]
+     ],
+     "why": "Vestido, jersey and calcetines are clothes. Tren, bicicleta and coche are ways to travel.",
+     "topic": "Clothes and transport",
+     "lesson": 21
+    },
+    {
+     "type": "sort",
+     "q": "Is each job for a man or boy, or for a woman or girl?",
+     "groups": [
+      "Man or boy",
+      "Woman or girl"
+     ],
+     "items": [
+      [
+       "médico",
+       0
+      ],
+      [
+       "enfermera",
+       1
+      ],
+      [
+       "profesor",
+       0
+      ],
+      [
+       "cocinera",
+       1
+      ],
+      [
+       "cocinero",
+       0
+      ],
+      [
+       "profesora",
+       1
+      ]
+     ],
+     "why": "Jobs ending in -o are for a man and jobs ending in -a are for a woman.",
+     "topic": "Health and jobs",
+     "lesson": 24
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means 'The elephant is bigger than the cat'?",
+     "opts": [
+      "El elefante es más grande que el gato.",
+      "El elefante es menos grande que el gato.",
+      "El gato es más grande que el elefante.",
+      "El elefante es el más grande."
+     ],
+     "a": 0,
+     "why": "Más ... que means more than, so más grande que means bigger than.",
+     "topic": "Pronouns and comparing",
+     "lesson": 17
+    },
+    {
+     "type": "read",
+     "passage": "BIBLIOTECA\nHorario: de lunes a viernes, de las nueve a las dos. Sábado: de las diez a la una. Domingo: cerrado.\nAVISO: Puedes leer aquí. No puedes correr aquí.\n(de ... a ... = from ... to ...)",
+     "items": [
+      {
+       "type": "choice",
+       "q": "On which day is the library closed?",
+       "opts": [
+        "Sunday",
+        "Saturday",
+        "Friday",
+        "Monday"
+       ],
+       "a": 0,
+       "why": "Domingo: cerrado means Sunday: closed.",
+       "topic": "Holidays messages and notices",
+       "lesson": 29
+      },
+      {
+       "type": "choice",
+       "q": "What time does the library close on Saturday?",
+       "opts": [
+        "At one o'clock",
+        "At two o'clock",
+        "At ten o'clock",
+        "At nine o'clock"
+       ],
+       "a": 0,
+       "why": "Sábado: de las diez a la una, so it closes at one.",
+       "topic": "Holidays messages and notices",
+       "lesson": 29
+      },
+      {
+       "type": "choice",
+       "q": "What does the notice say you cannot do?",
+       "opts": [
+        "Run",
+        "Read",
+        "Come in on Saturday",
+        "Come in on Monday"
+       ],
+       "a": 0,
+       "why": "No puedes correr aquí means you cannot run here.",
+       "topic": "Rules and routine",
+       "lesson": 8
+      }
+     ],
+     "topic": "Holidays messages and notices",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Querida Sara:\n¿Quieres venir a mi fiesta el sábado? Es por la tarde, a las cinco. Vamos a bailar y a comer pizza. Mi madre está haciendo una tarta. (una tarta = a cake)\nUn abrazo,\nMarta",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Why is Marta writing to Sara?",
+       "opts": [
+        "To invite her to a party",
+        "To say she is sorry she cannot come",
+        "To say she is ill",
+        "To tell her about a holiday"
+       ],
+       "a": 0,
+       "why": "¿Quieres venir a mi fiesta? means Do you want to come to my party?",
+       "topic": "Holidays messages and notices",
+       "lesson": 29
+      },
+      {
+       "type": "choice",
+       "q": "What time is the party?",
+       "opts": [
+        "Five in the afternoon",
+        "Five in the morning",
+        "Three in the afternoon",
+        "Ten at night"
+       ],
+       "a": 0,
+       "why": "Por la tarde, a las cinco means in the afternoon, at five.",
+       "topic": "Future plans",
+       "lesson": 12
+      },
+      {
+       "type": "choice",
+       "q": "What is Marta's mother doing now?",
+       "opts": [
+        "Making a cake",
+        "Buying a cake",
+        "Eating pizza",
+        "Dancing"
+       ],
+       "a": 0,
+       "why": "Está haciendo is estar plus a gerundio, so she is making something right now.",
+       "topic": "Gerund and ser or estar",
+       "lesson": 13
+      }
+     ],
+     "topic": "Holidays messages and notices",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Querido Pablo:\nEstoy de vacaciones en Málaga. Hace mucho sol y hace calor. Ayer fui a la playa y nadé en el mar. Comí un helado. Fue muy divertido. Mañana voy a visitar un museo. (un museo = a museum)\nUn abrazo,\nLucía",
+     "items": [
+      {
+       "type": "choice",
+       "q": "Where is Lucía?",
+       "opts": [
+        "On holiday in Málaga",
+        "At home in Dublin",
+        "At school in Madrid",
+        "In a hotel in Ireland"
+       ],
+       "a": 0,
+       "why": "Estoy de vacaciones en Málaga means I am on holiday in Málaga.",
+       "topic": "Holidays messages and notices",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What did Lucía do yesterday?",
+       "opts": [
+        "She went to the beach and swam",
+        "She visited a museum",
+        "She stayed in her bed all day",
+        "She ate pizza at home"
+       ],
+       "a": 0,
+       "why": "Ayer fui a la playa y nadé en el mar means Yesterday I went to the beach and swam in the sea.",
+       "topic": "Perfect and past",
+       "lesson": 27
+      },
+      {
+       "type": "choice",
+       "q": "What is she going to do tomorrow?",
+       "opts": [
+        "Visit a museum",
+        "Swim in the sea",
+        "Eat an ice cream",
+        "Go home"
+       ],
+       "a": 0,
+       "why": "Voy a visitar un museo means I am going to visit a museum.",
+       "topic": "Future plans",
+       "lesson": 11
+      }
+     ],
+     "topic": "Holidays messages and notices",
+     "lesson": 28
+    },
+    {
+     "type": "read",
+     "passage": "RESTAURANTE EL SOL: La carta\nDe primero: sopa 3,50 € / ensalada 4 €\nDe segundo: pollo 8 € / pescado 9 €\nDe postre: helado 2,50 € / fruta 2 €",
+     "items": [
+      {
+       "type": "choice",
+       "q": "How much does the chicken cost?",
+       "opts": [
+        "8 euros",
+        "9 euros",
+        "4 euros",
+        "3,50 euros"
+       ],
+       "a": 0,
+       "why": "Pollo 8 € means the chicken costs eight euros.",
+       "topic": "Shopping and restaurant",
+       "lesson": 18
+      },
+      {
+       "type": "choice",
+       "q": "Which dessert is the cheapest?",
+       "opts": [
+        "The fruit",
+        "The ice cream",
+        "The soup",
+        "The fish"
+       ],
+       "a": 0,
+       "why": "Fruta costs 2 € and helado costs 2,50 €, so the fruit is cheaper.",
+       "topic": "Pronouns and comparing",
+       "lesson": 17
+      },
+      {
+       "type": "choice",
+       "q": "Leo orders soup, fish and fruit. How much does he pay?",
+       "opts": [
+        "14,50 €",
+        "13,50 €",
+        "15,50 €",
+        "12,50 €"
+       ],
+       "a": 0,
+       "why": "3,50 + 9 + 2 = 14,50, so he pays fourteen euros fifty.",
+       "topic": "Shopping and restaurant",
+       "lesson": 19
+      }
+     ],
+     "topic": "Shopping and restaurant",
+     "lesson": 19
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type the answer or tap the words in order. Check your accents.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Write the Spanish for 'It is hot' (about the weather).",
+     "a": [
+      "hace calor"
+     ],
+     "why": "For weather Spanish uses hace: hace calor.",
+     "topic": "Irregular verbs",
+     "lesson": 3,
+     "hint": "Use hacer"
+    },
+    {
+     "type": "type",
+     "q": "Complete: Yo ___ de casa a las ocho. (salir)",
+     "a": [
+      "salgo",
+      "yo salgo"
+     ],
+     "why": "Salir has -go in the yo form: salgo.",
+     "topic": "Irregular verbs",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Translate: I know how to swim.",
+     "a": [
+      "sé nadar",
+      "yo sé nadar"
+     ],
+     "why": "Saber plus an infinitive means to know how to. Yo is sé, with an accent.",
+     "topic": "Irregular verbs",
+     "lesson": 5,
+     "hint": "Use saber"
+    },
+    {
+     "type": "type",
+     "q": "Complete: Tú ___ en tu cama. (dormir)",
+     "a": [
+      "duermes",
+      "tú duermes"
+     ],
+     "why": "Dormir changes o to ue for tú: duermes.",
+     "topic": "Stem-changing verbs",
+     "lesson": 7
+    },
+    {
+     "type": "type",
+     "q": "Complete: Nosotros ___ a las nueve. (acostarse)",
+     "a": [
+      "nos acostamos",
+      "nosotros nos acostamos"
+     ],
+     "why": "Nosotros keeps the o and needs nos: nos acostamos.",
+     "topic": "Rules and routine",
+     "lesson": 9
+    },
+    {
+     "type": "type",
+     "q": "Translate: Tomorrow I am going to play.",
+     "a": [
+      "mañana voy a jugar",
+      "voy a jugar mañana",
+      "mañana yo voy a jugar",
+      "yo voy a jugar mañana"
+     ],
+     "why": "Use voy a plus the infinitive. The time word can go first or last.",
+     "topic": "Future plans",
+     "lesson": 11
+    },
+    {
+     "type": "type",
+     "q": "Complete: Mi hermana está ___ un libro. (leer)",
+     "a": [
+      "leyendo"
+     ],
+     "why": "Leer becomes leyendo, with a y, after estar.",
+     "topic": "Gerund and ser or estar",
+     "lesson": 13
+    },
+    {
+     "type": "type",
+     "q": "Complete with lo, la, los or las: Compro las manzanas. ___ compro.",
+     "a": [
+      "las"
+     ],
+     "why": "Manzanas is feminine and plural, so the small word is las.",
+     "topic": "Pronouns and comparing",
+     "lesson": 16
+    },
+    {
+     "type": "type",
+     "q": "Complete: Me ___ los ojos. (doler)",
+     "a": [
+      "duelen"
+     ],
+     "why": "The eyes are plural, so use me duelen.",
+     "topic": "Health and jobs",
+     "lesson": 23
+    },
+    {
+     "type": "type",
+     "q": "Complete: Hoy he ___ los deberes. (hacer)",
+     "a": [
+      "hecho"
+     ],
+     "why": "Hoy points to he plus a participle. The participle of hacer is hecho.",
+     "topic": "Perfect and past",
+     "lesson": 25
+    },
+    {
+     "type": "type",
+     "q": "Complete: Ayer yo ___ pizza. (comer)",
+     "a": [
+      "comí",
+      "yo comí"
+     ],
+     "why": "Ayer is finished time, so use the simple past: comí, with an accent.",
+     "topic": "Perfect and past",
+     "lesson": 26
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: I have to study today.",
+     "words": [
+      "Tengo",
+      "que",
+      "estudiar",
+      "hoy"
+     ],
+     "extra": [
+      "hay"
+     ],
+     "why": "Tengo que plus an infinitive means I have to. Hoy can go first or last.",
+     "topic": "Rules and routine",
+     "lesson": 8,
+     "alt": [
+      [
+       "Hoy",
+       "tengo",
+       "que",
+       "estudiar"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: Pablo is taller than Ana.",
+     "words": [
+      "Pablo",
+      "es",
+      "más",
+      "alto",
+      "que",
+      "Ana"
+     ],
+     "extra": [
+      "menos"
+     ],
+     "why": "Más ... que means more than, so más alto que means taller than.",
+     "topic": "Pronouns and comparing",
+     "lesson": 17
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: For dessert I want ice cream.",
+     "words": [
+      "De",
+      "postre",
+      "quiero",
+      "helado"
+     ],
+     "extra": [
+      "primero"
+     ],
+     "why": "De postre means for dessert. You can also start with Quiero.",
+     "topic": "Shopping and restaurant",
+     "lesson": 19,
+     "alt": [
+      [
+       "Quiero",
+       "helado",
+       "de",
+       "postre"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: We go to the beach by car.",
+     "words": [
+      "Vamos",
+      "a",
+      "la",
+      "playa",
+      "en",
+      "coche"
+     ],
+     "extra": [
+      "al"
+     ],
+     "why": "Playa is feminine, so use a la. Use en for transport. You can also start with En coche.",
+     "topic": "Clothes and transport",
+     "lesson": 22,
+     "alt": [
+      [
+       "En",
+       "coche",
+       "vamos",
+       "a",
+       "la",
+       "playa"
+      ],
+      [
+       "Vamos",
+       "en",
+       "coche",
+       "a",
+       "la",
+       "playa"
+      ],
+      [
+       "A",
+       "la",
+       "playa",
+       "vamos",
+       "en",
+       "coche"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: I am tired because I do not sleep.",
+     "words": [
+      "Estoy",
+      "cansado",
+      "porque",
+      "no",
+      "duermo"
+     ],
+     "extra": [
+      "está"
+     ],
+     "why": "Estoy cansado is a feeling, so use estar. Porque means because.",
+     "topic": "Gerund and ser or estar",
+     "lesson": 15,
+     "alt": [
+      [
+       "Porque",
+       "no",
+       "duermo",
+       "estoy",
+       "cansado"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: My friends went to the park last night.",
+     "words": [
+      "Mis",
+      "amigos",
+      "fueron",
+      "al",
+      "parque",
+      "anoche"
+     ],
+     "extra": [
+      "fue"
+     ],
+     "why": "Fueron is the they form of ir in the simple past. A + el = al. Anoche can also start the sentence.",
+     "topic": "Perfect and past",
+     "lesson": 27,
+     "alt": [
+      [
+       "Anoche",
+       "mis",
+       "amigos",
+       "fueron",
+       "al",
+       "parque"
+      ],
+      [
+       "Mis",
+       "amigos",
+       "anoche",
+       "fueron",
+       "al",
+       "parque"
+      ]
+     ]
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: Sorry, I cannot come.",
+     "words": [
+      "Lo",
+      "siento",
+      "no",
+      "puedo",
+      "venir"
+     ],
+     "extra": [
+      "vengo"
+     ],
+     "why": "Lo siento means I am sorry, and no puedo plus an infinitive means I cannot. You can also start with No puedo venir.",
+     "topic": "Holidays messages and notices",
+     "lesson": 29,
+     "alt": [
+      [
+       "No",
+       "puedo",
+       "venir",
+       "lo",
+       "siento"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

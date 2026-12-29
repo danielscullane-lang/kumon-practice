@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a2-23","title":"La salud: me duele, me duelen","icon":"🤒",
+ "goal":"say what hurts and how you feel, using me duele and me duelen",
+ "intro":"¡Hola! Poppy here. Even owls get a sore throat sometimes. Today you will learn to say what hurts and when to see the doctor.",
+ "teach":[
+  {"heading":"Me duele or me duelen?","text":"**Doler** means to hurt. Use **me duele** when one thing hurts and **me duelen** when more than one thing hurts. The body part comes after, with **el, la, los** or **las**.","table":{"head":["Spanish","English"],"rows":[["**Me duele la cabeza.**","My head hurts."],["**Me duele el estómago.**","My tummy hurts."],["**Me duele la garganta.**","My throat hurts."],["**Me duelen los pies.**","My feet hurt."],["**Me duelen las manos.**","My hands hurt."]]},"tip":"One thing: duele. Many things: duelen. The pie is one foot. Los pies are two."},
+  {"heading":"Feeling ill","text":"A boy says **Estoy enfermo** and a girl says **Estoy enferma**. You can also say **Tengo fiebre** (I have a fever). When you feel very ill, **Tengo que ir al médico** (I have to go to the doctor).","table":{"head":["Spanish","English"],"rows":[["**Estoy enfermo / enferma.**","I am ill."],["**Tengo fiebre.**","I have a fever."],["**Tengo que ir al médico.**","I have to go to the doctor."],["**el médico / la médica**","the doctor"]]}}
+ ],
+ "words":[{"t":"me duele","en":"it hurts me"},{"t":"me duelen","en":"they hurt me"},{"t":"la cabeza","en":"head"},{"t":"el estómago","en":"tummy"},{"t":"la garganta","en":"throat"},{"t":"el pie / los pies","en":"foot / feet"},{"t":"la mano / las manos","en":"hand / hands"},{"t":"los ojos","en":"eyes"},{"t":"la fiebre","en":"fever"},{"t":"enfermo / enferma","en":"ill"},{"t":"el médico","en":"doctor"}],
+ "activities":[
+  {"type":"match","q":"Match each body part to its English meaning.","pairs":[["la cabeza","head"],["el estómago","tummy"],["la garganta","throat"],["el pie","foot"],["la mano","hand"]]},
+  {"type":"choice","q":"Choose the right word: Me ___ la cabeza.","opts":["duele","duelen","duelo","dolen"],"a":0,"why":"La cabeza is one thing, so me duele."},
+  {"type":"choice","q":"Choose the right word: Me ___ los pies.","opts":["duelen","duele","duelo","dueles"],"a":0,"why":"Los pies is plural, so me duelen."},
+  {"type":"type","q":"Fill the gap: Me ___ el estómago.","a":["duele"],"why":"El estómago is one thing, so duele."},
+  {"type":"type","q":"Fill the gap: Me ___ las manos.","a":["duelen"],"why":"Las manos is plural, so duelen."},
+  {"type":"sort","q":"Does it go with me duele or me duelen?","groups":["me duele","me duelen"],"items":[["la cabeza",0],["el estómago",0],["la garganta",0],["los pies",1],["las manos",1],["los ojos",1]],"why":"One thing uses duele. Many things use duelen."},
+  {"type":"order","q":"Build the sentence: *My head hurts and I have a fever.*","words":["Me","duele","la","cabeza","y","tengo","fiebre"],"extra":["duelen"],"alt":[["Tengo","fiebre","y","me","duele","la","cabeza"]],"why":"Me duele la cabeza y tengo fiebre."},
+  {"type":"read","passage":"Médico: ¿Qué te pasa, Lucía?\nLucía: Estoy enferma. Me duele la garganta y tengo fiebre.\nMédico: Tienes que ir a casa y dormir.\n(¿Qué te pasa? = What is wrong?, dormir = to sleep)","items":[
+    {"type":"choice","q":"What hurts?","opts":["Lucía's throat","Lucía's head","Lucía's feet","Lucía's tummy"],"a":0,"why":"Me duele la garganta."},
+    {"type":"type","q":"What does Lucía have? Write the Spanish word.","a":["fiebre","la fiebre"],"why":"Tengo fiebre."},
+    {"type":"choice","q":"Where must Lucía go?","opts":["Home","To school","To the park","To the shop"],"a":0,"why":"Tienes que ir a casa."}]},
+  {"type":"type","q":"Fill the gap: Tengo que ___ al médico. (ir, Lesson 8)","a":["ir"],"why":"Tener que is followed by the infinitive: ir."},
+  {"type":"type","q":"Fill the gap: Hoy no ___ jugar. (poder, yo, Lesson 7)","a":["puedo"],"why":"Yo puedo. The o changes to ue."},
+  {"type":"type","q":"Write in Spanish: *I have a fever.*","a":["tengo fiebre","yo tengo fiebre"],"why":"Tengo fiebre."},
+  {"type":"choice","q":"A boy says: *I am ill.* What does he write?","opts":["Estoy enfermo","Estoy enferma","Soy enfermo","Estoy enfermos"],"a":0,"why":"A boy uses enfermo, and feelings use estar."},
+  {"type":"write","q":"Write two sentences: say how you feel and what hurts.","model":"Estoy enferma. Me duele la cabeza.","checks":["I used me duele for one thing or me duelen for many","I used el, la, los or las before the body part","I wrote enferma if I am a girl or enfermo if I am a boy","I used accents where needed"]}
+ ],
+ "recap":"me duele and me duelen, body parts, tengo fiebre, estoy enfermo or enferma and tengo que ir al médico"
+}

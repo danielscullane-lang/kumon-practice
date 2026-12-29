@@ -1,0 +1,31 @@
+{
+ "id":"spanish-a2-10","title":"Repaso 1: lessons 1 to 9","icon":"⭐",
+ "goal":"review irregular verbs, stem changes, hay que, reflexives and the weather",
+ "intro":"Poppy here. Well done, you have reached your first A2 review! Let us check all your new verbs together. Take your time and look at each form carefully.",
+ "teach":[
+  {"heading":"Irregular verbs: yo forms","text":"These verbs have a special yo form. Many end in **-go**. The other forms are mostly regular, so check the yo form first.","table":{"head":["Infinitive","yo"],"rows":[["ir (to go)","**voy**"],["hacer (to do, make)","**hago**"],["poner (to put)","**pongo**"],["salir (to leave)","**salgo**"],["venir (to come)","**vengo**"],["decir (to say)","**digo**"],["ver (to see)","**veo**"],["dar (to give)","**doy**"],["saber (to know)","**sé**"]]},"tip":"Nosotros, the we form, follows the normal pattern for these verbs: hacemos, ponemos, salimos, venimos."},
+  {"heading":"Stem changes and rules","text":"**E to ie**: quiero, prefiero, empiezo. **O to ue**: puedo, duermo, vuelvo. Nosotros keeps its vowel: queremos, podemos. For rules use **hay que**, **tengo que** or **puedes**.","table":{"head":["Spanish","English"],"rows":[["**Quiero un helado.**","I want an ice cream."],["**Vuelvo a casa.**","I come back home."],["**Hay que leer.**","One must read."],["**Tengo que estudiar.**","I have to study."]]}},
+  {"heading":"Reflexives and weather","text":"Reflexive verbs need me, te, se, nos, os or se: **me levanto**, **se acuesta**. The weather uses **hace** or one word: **Hace frío. Llueve. Nieva.**","table":{"head":["Spanish","English"],"rows":[["**Me levanto a las siete.**","I get up at seven."],["**Hace sol.**","It is sunny."],["**Llueve.**","It is raining."]]}}
+ ],
+ "words":[{"t":"voy","en":"I go"},{"t":"hago","en":"I do, I make"},{"t":"pongo","en":"I put"},{"t":"salgo","en":"I leave"},{"t":"vengo","en":"I come"},{"t":"quiero","en":"I want"},{"t":"puedo","en":"I can"},{"t":"tengo que","en":"I have to"},{"t":"hay que","en":"one must"},{"t":"me levanto","en":"I get up"},{"t":"hace sol","en":"it is sunny"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its yo form.","pairs":[["hacer","hago"],["poner","pongo"],["salir","salgo"],["venir","vengo"],["decir","digo"],["dar","doy"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ al colegio.* (ir)","a":["voy"],"why":"Yo voy. Ir is irregular."},
+  {"type":"choice","q":"Complete: *Nosotros ___ el té.* (preferir)","opts":["preferimos","prefiero","prefieren","prefierimos"],"a":0,"why":"Nosotros keeps the e: preferimos."},
+  {"type":"type","q":"Fill the gap: *Hoy ___ viento.*","a":["hace"],"why":"The weather uses hace: hace viento."},
+  {"type":"type","q":"Fill the gap: *Yo ___ la mesa.* (poner)","a":["pongo"],"why":"The yo form of poner is pongo."},
+  {"type":"order","q":"Build the sentence: *We go to the park.*","words":["Vamos","al","parque"],"extra":["voy"],"why":"Vamos al parque. A + el = al."},
+  {"type":"order","q":"Build the sentence: *She gets up at seven.*","words":["Se","levanta","a","las","siete"],"extra":["me"],"why":"Se levanta a las siete. Ella goes with se."},
+  {"type":"sort","q":"Does the verb change e to ie, or o to ue?","groups":["e to ie","o to ue"],"items":[["quiero",0],["prefiero",0],["empiezo",0],["puedo",1],["duermo",1],["vuelvo",1]],"why":"Querer, preferir and empezar change e to ie. Poder, dormir and volver change o to ue."},
+  {"type":"read","passage":"Hola, soy Nora. Vivo en Irlanda. Hoy llueve y hace frío. Me levanto a las ocho. Tengo que hacer los deberes. Luego voy al parque con mi padre. Prefiero el parque, pero hoy no puedo jugar.\n(luego = then, pero = but)","items":[
+    {"type":"choice","q":"What is the weather like?","opts":["Rainy and cold","Sunny and hot","Snowy","Windy and hot"],"a":0,"why":"Hoy llueve y hace frío."},
+    {"type":"type","q":"What time does Nora get up? Write the time word in Spanish.","a":["ocho","las ocho","a las ocho","8"],"why":"Me levanto a las ocho."},
+    {"type":"choice","q":"What does Nora have to do?","opts":["Her homework","Go to bed","Set the table","Swim"],"a":0,"why":"Tengo que hacer los deberes."}]},
+  {"type":"choice","q":"Complete: *Yo ___ un regalo a mi madre.*","opts":["doy","da","das","damos"],"a":0,"why":"The yo form of dar is doy."},
+  {"type":"type","q":"Write in Spanish: *I want a book.*","a":["quiero un libro","yo quiero un libro"],"why":"Quiero un libro."},
+  {"type":"type","q":"Fill the gap: *Tú ___ que estudiar.* (tener)","a":["tienes"],"why":"Tú tienes que estudiar."},
+  {"type":"type","q":"Fill the gap: *Mi madre ___ a casa a las cinco.* (volver)","a":["vuelve"],"why":"Mi madre is she, so vuelve."},
+  {"type":"write","q":"Write three sentences: your name, what time you get up, and what the weather is like today.","model":"Me llamo Ana. Me levanto a las siete. Hoy hace sol.","checks":["I used me llamo for my name","I used me levanto and a las with a time","I used hace or llueve for the weather","I started each sentence with a capital letter"]}
+ ],
+ "recap":"review: irregular verbs, stem changes, hay que and tener que, reflexives and the weather"
+}

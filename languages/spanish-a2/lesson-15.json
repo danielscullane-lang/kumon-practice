@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-15","title":"¿Por qué? Porque...","icon":"❓",
+ "goal":"ask why, give a reason, and join ideas with y, o, pero and también",
+ "intro":"Poppy here. Owls ask lots of questions: why, why, why! Today you learn to ask why and to give a reason.",
+ "teach":[
+  {"heading":"Por qué and porque","text":"To ask why, write **por qué** as two words with an accent on **qué**. In writing, a question has ¿ at the start. To answer, write **porque** as one word with no accent. It means because. **¿Por qué estás triste? Porque tengo frío.**","table":{"head":["Spanish","English"],"rows":[["**¿Por qué?**","Why?"],["**Porque**","Because"],["**¿Por qué estás contento?**","Why are you happy?"],["**Porque hoy es sábado.**","Because today is Saturday."]]},"tip":"Question: two words, with an accent (por qué). Answer: one word, no accent (porque)."},
+  {"heading":"Joining words","text":"Small words join ideas together. **Y** means and, **o** means or, **pero** means but and **también** means also.","table":{"head":["Spanish","English"],"rows":[["**y**","and"],["**o**","or"],["**pero**","but"],["**también**","also, too"],["**Me gusta el té, pero prefiero la leche.**","I like tea, but I prefer milk."],["**¿Quieres pan o queso?**","Do you want bread or cheese?"]]}}
+ ],
+ "words":[{"t":"¿por qué?","en":"why?"},{"t":"porque","en":"because"},{"t":"pero","en":"but"},{"t":"también","en":"also, too"},{"t":"y","en":"and"},{"t":"o","en":"or"},{"t":"triste","en":"sad"},{"t":"contento / contenta","en":"happy"},{"t":"hoy","en":"today"}],
+ "activities":[
+  {"type":"match","q":"Match the small words.","pairs":[["por qué","why"],["porque","because"],["pero","but"],["también","also"],["o","or"]]},
+  {"type":"choice","q":"Complete: *¿Por qué estás contenta? ___ hoy es sábado.*","opts":["Porque","Por qué","Pero","O"],"a":0,"why":"To give a reason, use porque: one word, no accent."},
+  {"type":"type","q":"Fill the gap: *¿___ estás cansado?* (why)","a":["por qué"],"why":"Por qué is two words with an accent on qué."},
+  {"type":"type","q":"Fill the gap: *Estoy contenta ___ voy a jugar.* (because)","a":["porque"],"why":"Porque is one word, no accent."},
+  {"type":"type","q":"Fill the gap: *Me gusta el fútbol, ___ no me gusta el tenis.* (but)","a":["pero"],"why":"Pero means but."},
+  {"type":"type","q":"Fill the gap: *¿Quieres té ___ leche?* (or)","a":["o"],"why":"O means or."},
+  {"type":"type","q":"Fill the gap: *Me gusta nadar y ___ me gusta bailar.* (also)","a":["también"],"why":"También means also. It has an accent on the e."},
+  {"type":"order","q":"Build the question: *Why are you sad?*","words":["Por","qué","estás","triste"],"extra":["Porque"],"why":"¿Por qué estás triste? Por qué is two words."},
+  {"type":"order","q":"Build the sentence: *I am sad because I am hungry.*","words":["Estoy","triste","porque","tengo","hambre"],"extra":["pero"],"why":"Estoy triste porque tengo hambre."},
+  {"type":"sort","q":"Does it ask a question or give a reason?","groups":["Asks why","Gives a reason"],"items":[["¿Por qué estás aquí?",0],["¿Por qué comes pan?",0],["¿Por qué bailas?",0],["Porque tengo hambre.",1],["Porque me gusta.",1],["Porque es sábado.",1]],"why":"¿Por qué...? asks. Porque... answers."},
+  {"type":"read","passage":"**Una fiesta**\nAna: ¿Por qué estás contenta, Lucía?\nLucía: Porque hoy es mi cumpleaños. Voy a comer pizza y también voy a jugar con mis amigos.\nAna: ¿Quieres tarta o helado?\nLucía: Quiero helado, pero no tengo hambre ahora.\n(tarta = cake; mi cumpleaños = my birthday)","items":[
+    {"type":"choice","q":"Why is Lucía happy?","opts":["It is her birthday","She has a new dog","It is Saturday","She is going to school"],"a":0,"why":"Porque hoy es mi cumpleaños."},
+    {"type":"choice","q":"What does Lucía want, cake or ice cream?","opts":["Ice cream","Cake","Pizza","Bread"],"a":0,"why":"Quiero helado."},
+    {"type":"type","q":"Which word in the passage means *but*?","a":["pero"],"why":"Quiero helado, pero no tengo hambre ahora."}]},
+  {"type":"type","q":"Fill the gap: *Estoy contenta porque mi madre ___ profesora.* (ser, Lesson 14)","a":["es"],"why":"A job uses ser: es."},
+  {"type":"type","q":"Fill the gap: *Estoy ___ un libro porque me gusta.* (leer, Lesson 13)","a":["leyendo"],"why":"Estar + gerundio: leyendo."},
+  {"type":"write","q":"Write a question with ¿Por qué...? and answer it with Porque.","model":"¿Por qué estás contenta? Porque hoy voy a jugar con mi amiga.","checks":["My question starts with ¿Por qué and ends with ?","I wrote por qué as two words with an accent","My answer starts with Porque as one word","I used a capital letter at the start of each sentence"]}
+ ],
+ "recap":"¿por qué? for questions, porque for reasons, and the joining words y, o, pero and también"
+}

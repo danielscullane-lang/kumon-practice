@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-04","title":"Poner, salir, venir","icon":"🚪",
+ "goal":"use poner, salir and venir, whose yo forms end in -go",
+ "intro":"Poppy here. Three more verbs share a secret: their yo form ends in -go. Spot the pattern and they will be easy to remember.",
+ "teach":[
+  {"heading":"Poner and salir","text":"**Poner** means to put or to place, and **poner la mesa** means to set the table. **Salir** means to go out or to leave. Both have **-go** in the yo form, then follow the usual endings.","table":{"head":["Person","poner","salir"],"rows":[["yo","**pongo**","**salgo**"],["tú","**pones**","**sales**"],["él, ella","**pone**","**sale**"],["nosotros","**ponemos**","**salimos**"],["vosotros","**ponéis**","**salís**"],["ellos, ellas","**ponen**","**salen**"]]},"tip":"Say where you leave from with de: Salgo de casa (I leave home)."},
+  {"heading":"Venir: to come","text":"**Venir** has **-go** in the yo form, and the middle changes to **ie** in some forms: **vengo, vienes, viene**. Nosotros keeps its e: **venimos**. Use **de** to say where you come from.","table":{"head":["Person","venir"],"rows":[["yo","**vengo**"],["tú","**vienes**"],["él, ella","**viene**"],["nosotros","**venimos**"],["vosotros","**venís**"],["ellos, ellas","**vienen**"]]},"tip":"Vengo de Irlanda means I come from Ireland."}
+ ],
+ "words":[{"t":"poner","en":"to put, to place"},{"t":"poner la mesa","en":"to set the table"},{"t":"salir","en":"to go out, to leave"},{"t":"venir","en":"to come"},{"t":"pongo","en":"I put"},{"t":"salgo","en":"I leave"},{"t":"vengo","en":"I come"},{"t":"de","en":"from, of"},{"t":"la casa","en":"the house, home"},{"t":"la mesa","en":"the table"},{"t":"la mochila","en":"the school bag"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its meaning.","pairs":[["poner","to put, to set"],["salir","to go out, to leave"],["venir","to come"],["ir","to go"],["hacer","to do, to make"]]},
+  {"type":"type","q":"Fill the gap: *Yo ___ la mesa.* (poner)","a":["pongo"],"why":"The yo form of poner is pongo."},
+  {"type":"type","q":"Fill the gap: *Yo ___ de casa a las ocho.* (salir)","a":["salgo"],"why":"The yo form of salir is salgo."},
+  {"type":"choice","q":"Complete: *Ella ___ de casa.*","opts":["sale","salgo","sales","salen"],"a":0,"why":"Ella takes the -e ending: sale."},
+  {"type":"type","q":"Fill the gap: *Nosotros ___ de Irlanda.* (venir)","a":["venimos"],"why":"Nosotros keeps the e: venimos."},
+  {"type":"order","q":"Build the sentence: *I come from Ireland.*","words":["Vengo","de","Irlanda"],"extra":["voy"],"why":"Vengo de Irlanda."},
+  {"type":"sort","q":"Which verb does each form belong to?","groups":["poner","salir","venir"],"items":[["pongo",0],["pones",0],["salgo",1],["sales",1],["vengo",2],["vienes",2]],"why":"Pongo and pones are poner, salgo and sales are salir, vengo and vienes are venir."},
+  {"type":"read","passage":"Hola, soy Ana. Vengo de Irlanda. Cada mañana salgo de casa a las ocho. Mi madre pone la mesa. Mi padre sale de casa a las siete.\n(cada mañana = every morning)","items":[
+    {"type":"choice","q":"Where does Ana come from?","opts":["Ireland","Spain","The school","Her house"],"a":0,"why":"Vengo de Irlanda."},
+    {"type":"choice","q":"Who sets the table?","opts":["Her mother","Her father","Ana","A friend"],"a":0,"why":"Mi madre pone la mesa."},
+    {"type":"type","q":"What time does Ana leave home? Write the time word in Spanish.","a":["ocho","las ocho","a las ocho","8"],"why":"Salgo de casa a las ocho."}]},
+  {"type":"choice","q":"Complete: *Los niños ___ del colegio.*","opts":["salen","sale","salgo","salimos"],"a":0,"why":"Los niños is they, so salen."},
+  {"type":"type","q":"Fill the gap: *Mi padre ___ la mochila en la mesa.* (poner)","a":["pone"],"why":"Mi padre is he, so pone."},
+  {"type":"choice","q":"What does **¿Vienes al parque?** mean?","opts":["Are you coming to the park?","Are you leaving the park?","Do you put the park?","Do you go to school?"],"a":0,"why":"Vienes is the tú form of venir, to come."},
+  {"type":"type","q":"Fill the gap: *Hoy ___ frío.* (hacer, Lesson 3)","a":["hace"],"why":"Hace frío means It is cold."},
+  {"type":"type","q":"Fill the gap: *Voy ___ colegio.* (Lesson 2)","a":["al"],"why":"A + el = al."},
+  {"type":"write","q":"Write two sentences: where you come from, and when you leave home.","model":"Vengo de Irlanda. Salgo de casa a las ocho.","checks":["I used vengo de and a country","I used salgo de casa and a time","I used a las before the hour","I started with a capital letter"]}
+ ],
+ "recap":"poner (pongo), salir (salgo), venir (vengo, vienes, viene); poner la mesa, salir de, venir de"
+}

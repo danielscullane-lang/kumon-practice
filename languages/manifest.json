@@ -1371,6 +1371,202 @@
     "mins": 35,
     "pass": 50
    }
+  },
+  {
+   "id": "spanish-a2",
+   "lang": "spanish",
+   "level": "A2",
+   "title": "Spanish A2: Más Allá",
+   "blurb": "Daily routines, plans, shopping, food, health, the past, postcards and emails in Spanish. 30 short lessons, then the A2 test.",
+   "lessons": [
+    {
+     "id": "spanish-a2-01",
+     "title": "Bienvenida otra vez: about me",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "spanish-a2-02",
+     "title": "Ir: voy al colegio",
+     "icon": "🚶",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "spanish-a2-03",
+     "title": "Hacer y el tiempo",
+     "icon": "🌦️",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "spanish-a2-04",
+     "title": "Poner, salir, venir",
+     "icon": "🚪",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "spanish-a2-05",
+     "title": "Decir, ver, dar, saber",
+     "icon": "🎁",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "spanish-a2-06",
+     "title": "Quiero, prefiero, empiezo",
+     "icon": "🍦",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "spanish-a2-07",
+     "title": "Puedo, duermo, vuelvo",
+     "icon": "🛌",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "spanish-a2-08",
+     "title": "Hay que, tengo que, puedes",
+     "icon": "📋",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "spanish-a2-09",
+     "title": "Mi rutina: reflexive verbs",
+     "icon": "⏰",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "spanish-a2-10",
+     "title": "Repaso 1: lessons 1 to 9",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "spanish-a2-11",
+     "title": "Voy a jugar: plans with ir a",
+     "icon": "🗓️",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "spanish-a2-12",
+     "title": "Planes para el fin de semana",
+     "icon": "🎒",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "spanish-a2-13",
+     "title": "Estoy leyendo: what is happening now",
+     "icon": "📖",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "spanish-a2-14",
+     "title": "Ser o estar: who and where",
+     "icon": "🔀",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "spanish-a2-15",
+     "title": "¿Por qué? Porque...",
+     "icon": "❓",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "spanish-a2-16",
+     "title": "Lo, la, los, las: it and them",
+     "icon": "🔁",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "spanish-a2-17",
+     "title": "Más que, menos que: comparing",
+     "icon": "⚖️",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "spanish-a2-18",
+     "title": "En la tienda: prices",
+     "icon": "🛍️",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "spanish-a2-19",
+     "title": "En el restaurante: la carta",
+     "icon": "🍽️",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "spanish-a2-20",
+     "title": "Repaso 2: plans, now, comparing and shopping",
+     "icon": "🏆",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "spanish-a2-21",
+     "title": "La ropa: este, esta, estos, estas",
+     "icon": "👗",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "spanish-a2-22",
+     "title": "El transporte y las direcciones",
+     "icon": "🚌",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "spanish-a2-23",
+     "title": "La salud: me duele, me duelen",
+     "icon": "🤒",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "spanish-a2-24",
+     "title": "Las profesiones",
+     "icon": "👩‍⚕️",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "spanish-a2-25",
+     "title": "Lo que he hecho: pretérito perfecto",
+     "icon": "✅",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "spanish-a2-26",
+     "title": "Ayer: el pasado simple",
+     "icon": "⏪",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "spanish-a2-27",
+     "title": "Fui y fue: ir y ser en pasado",
+     "icon": "🎡",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "spanish-a2-28",
+     "title": "Vacaciones: una postal",
+     "icon": "🏖️",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "spanish-a2-29",
+     "title": "Invitaciones, emails y avisos",
+     "icon": "✉️",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "spanish-a2-30",
+     "title": "Repaso 3 y Mi mundo",
+     "icon": "🌍",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "Spanish A2 Test",
+    "questions": 44,
+    "marks": 44,
+    "mins": 40,
+    "pass": 50
+   }
   }
  ]
 }

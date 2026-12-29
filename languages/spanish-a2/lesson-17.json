@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a2-17","title":"Más que, menos que: comparing","icon":"⚖️",
+ "goal":"compare people and things, and say who is the tallest or best",
+ "intro":"Poppy here. Who is taller, me or an elephant? Easy! Today you learn how to compare things in Spanish.",
+ "teach":[
+  {"heading":"More than, less than","text":"To compare, use **más ... que** (more than) or **menos ... que** (less than). The adjective matches the first person or thing. **Luis es más alto que Ana.** **Ana es más baja que Luis.** **El gato es menos grande que el perro.**","table":{"head":["Spanish","English"],"rows":[["**más alto que**","taller than"],["**más rápido que**","faster than"],["**menos alto que**","less tall than"],["**más grande que**","bigger than"],["**más pequeña que**","smaller than (feminine)"]]},"tip":"For good and bad, Spanish has special words: **mejor** (better) and **peor** (worse). Do not say más bueno."},
+  {"heading":"The most, the best","text":"To say the most, put **el** or **la** in front: **el más alto** (the tallest, masculine), **la más alta** (the tallest, feminine). For plurals use **los** and **las**. Best is **el mejor** and **la mejor**. Worst is **el peor** and **la peor**.","table":{"head":["Spanish","English"],"rows":[["**Carla es la más alta.**","Carla is the tallest."],["**Ana es la más baja.**","Ana is the shortest."],["**El elefante es el más grande.**","The elephant is the biggest."],["**Mi amigo es el mejor.**","My friend is the best."]]}}
+ ],
+ "words":[{"t":"más ... que","en":"more ... than"},{"t":"menos ... que","en":"less ... than"},{"t":"mejor","en":"better, best"},{"t":"peor","en":"worse, worst"},{"t":"grande","en":"big"},{"t":"pequeño / pequeña","en":"small"},{"t":"alto / alta","en":"tall"},{"t":"bajo / baja","en":"short"},{"t":"rápido / rápida","en":"fast"},{"t":"el más","en":"the most"}],
+ "activities":[
+  {"type":"match","q":"Match the comparing words.","pairs":[["más ... que","more than"],["menos ... que","less than"],["mejor","better"],["peor","worse"],["el más","the most"]]},
+  {"type":"choice","q":"Complete: *El elefante es ___ grande que el gato.*","opts":["más","menos","mejor","peor"],"a":0,"why":"An elephant is bigger than a cat, so más grande que."},
+  {"type":"type","q":"Fill the gap: *El gato es ___ grande que el elefante.* (less)","a":["menos"],"why":"Menos grande que means less big than."},
+  {"type":"type","q":"Fill the gap: *Sara es ___ alta que Lucía.* (Sara is taller)","a":["más"],"why":"Más alta que means taller than."},
+  {"type":"type","q":"Write in Spanish: *worse*","a":["peor"],"why":"Peor means worse."},
+  {"type":"type","q":"Fill the gap: *Mi amigo es mejor que yo.* Write the word for *better*.","a":["mejor"],"why":"Mejor means better. It is a special word."},
+  {"type":"choice","q":"Complete: *Carla es ___ más alta.*","opts":["la","el","los","lo"],"a":0,"why":"Carla is a girl, so la más alta."},
+  {"type":"order","q":"Build the sentence: *Luis is taller than Ana.*","words":["Luis","es","más","alto","que","Ana"],"extra":["menos"],"why":"Luis es más alto que Ana."},
+  {"type":"order","q":"Build the sentence: *Ana is the shortest.*","words":["Ana","es","la","más","baja"],"extra":["el"],"why":"Ana es la más baja."},
+  {"type":"sort","q":"Does it go up (more or better) or down (less or worse)?","groups":["Goes up","Goes down"],"items":[["más alto que",0],["mejor que",0],["más rápido que",0],["menos alto que",1],["peor que",1],["menos rápido que",1]],"why":"Más and mejor mean more or better. Menos and peor mean less or worse."},
+  {"type":"read","passage":"Tres amigos: Ana, Luis y Carla. Ana es alta. Luis es más alto que Ana. Carla es más alta que Luis. Carla es la más alta. Ana es la más baja.","items":[
+    {"type":"choice","q":"Who is the tallest?","opts":["Carla","Ana","Luis","They are the same"],"a":0,"why":"Carla es la más alta."},
+    {"type":"choice","q":"Who is the shortest?","opts":["Ana","Carla","Luis","Nobody"],"a":0,"why":"Ana es la más baja."},
+    {"type":"type","q":"Fill the gap: *Luis es ___ alto que Ana.* (more)","a":["más"],"why":"Luis es más alto que Ana."}]},
+  {"type":"type","q":"Fill the gap: *Veo el perro. ___ veo.* (Lesson 16)","a":["lo"],"why":"El perro is masculine and one, so lo."},
+  {"type":"type","q":"Fill the gap: *El elefante ___ grande.* (ser, Lesson 14)","a":["es"],"why":"What something is like uses ser: es."},
+  {"type":"write","q":"Write two sentences comparing two people or things. Use más ... que or menos ... que.","model":"Mi padre es más alto que mi madre. El perro es más grande que el gato.","checks":["I used más or menos with que","The adjective matches the first person or thing","I used es for what someone is like","I compared two different people or things"]}
+ ],
+ "recap":"más ... que, menos ... que, mejor, peor, el más and la más: Carla es la más alta"
+}

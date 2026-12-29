@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a2-28","title":"Vacaciones: una postal","icon":"🏖️",
+ "goal":"read and write a postcard from your holiday",
+ "intro":"¡Hola! Poppy here. Imagine you are on holiday in the sun. Today you will read a postcard and then write your own!",
+ "teach":[
+  {"heading":"Parts of a postcard","text":"A postcard is short. It starts with **Querida** or **Querido** and the name of your friend: **Querida** for a girl and **Querido** for a boy. It ends with **Un abrazo** (a hug) and your name.","table":{"head":["Spanish","English"],"rows":[["**Querida Ana:**","Dear Ana,"],["**Querido Pablo:**","Dear Pablo,"],["**Estoy de vacaciones en España.**","I am on holiday in Spain."],["**Hace sol.**","It is sunny."],["**Un abrazo,**","Love, (a hug)"]]},"tip":"Vacaciones is always plural: las vacaciones."},
+  {"heading":"What did you do?","text":"Say what you did with the simple past: **Ayer fui a la playa.** (Yesterday I went to the beach.) Say what you will do with **voy a**: **Mañana voy a nadar.**","table":{"head":["Spanish","English"],"rows":[["**la playa**","the beach"],["**el mar**","the sea"],["**el hotel**","the hotel"],["**Nadé en el mar.**","I swam in the sea."],["**Comí un helado.**","I ate an ice cream."],["**Mañana voy a nadar.**","Tomorrow I am going to swim."]]}}
+ ],
+ "words":[{"t":"Querida / Querido","en":"Dear"},{"t":"un abrazo","en":"a hug (closing)"},{"t":"las vacaciones","en":"holidays"},{"t":"estoy de vacaciones","en":"I am on holiday"},{"t":"la playa","en":"beach"},{"t":"el mar","en":"sea"},{"t":"el hotel","en":"hotel"},{"t":"el helado","en":"ice cream"},{"t":"nadé","en":"I swam"},{"t":"hace sol","en":"it is sunny"}],
+ "activities":[
+  {"type":"match","q":"Match the postcard phrases.","pairs":[["Querida Ana","Dear Ana"],["Un abrazo","A hug (closing)"],["Estoy de vacaciones","I am on holiday"],["la playa","the beach"],["el mar","the sea"]]},
+  {"type":"choice","q":"How do you start a postcard to your friend Ana?","opts":["Querida Ana","Querido Ana","Quiero Ana","Querida Ana y"],"a":0,"why":"Ana is a girl, so Querida."},
+  {"type":"type","q":"Fill the gap: Estoy de ___ en España.","a":["vacaciones"],"why":"Estoy de vacaciones means I am on holiday."},
+  {"type":"type","q":"Fill the gap: Hace ___ . (sun)","a":["sol"],"why":"Hace sol means it is sunny."},
+  {"type":"order","q":"Build the sentence: *I am on holiday in Madrid.*","words":["Estoy","de","vacaciones","en","Madrid"],"extra":["voy"],"why":"Estoy de vacaciones en Madrid."},
+  {"type":"sort","q":"Does it belong at the start or the end of a postcard?","groups":["Start","End"],"items":[["Querida Ana",0],["Querido Pablo",0],["Un abrazo",1],["Hasta luego",1]],"why":"A postcard starts with Querido or Querida and ends with Un abrazo or Hasta luego."},
+  {"type":"read","passage":"Querida Ana:\nEstoy de vacaciones en España. Hace mucho sol. Ayer fui a la playa y nadé en el mar. Comí un helado.\nUn abrazo,\nLucía","items":[
+    {"type":"choice","q":"Who wrote the postcard?","opts":["Lucía","Ana","Pablo","Poppy"],"a":0,"why":"Lucía signs at the end."},
+    {"type":"choice","q":"Where did Lucía go yesterday?","opts":["To the beach","To the shop","To school","To the cinema"],"a":0,"why":"Ayer fui a la playa."},
+    {"type":"type","q":"What is the weather like? Write the Spanish word for sun.","a":["sol"],"why":"Hace mucho sol."}]},
+  {"type":"type","q":"Fill the gap: El hotel ___ muy bonito. (ser, past, Lesson 27)","a":["fue"],"why":"El hotel is it: fue."},
+  {"type":"type","q":"Fill the gap: Ayer ___ un helado. (comer, past, yo, Lesson 26)","a":["comí"],"why":"Yo, past, -er verb: comí."},
+  {"type":"type","q":"Fill the gap: Hace ___ . (cold, Lesson 3)","a":["frío"],"why":"Hace frío means it is cold."},
+  {"type":"type","q":"Fill the gap: Mañana ___ a nadar. (ir, yo, Lesson 11)","a":["voy"],"why":"Voy a nadar means I am going to swim."},
+  {"type":"write","q":"Write a short postcard to a friend: start, where you are, the weather, one thing you did, an ending.","model":"Querido Pablo: Estoy de vacaciones en España. Hace sol. Ayer fui a la playa. Un abrazo, Alannah","checks":["I began with Querido or Querida and a name","I said where I am with Estoy de vacaciones en ...","I wrote about the weather with Hace ...","I said one thing I did, like Ayer fui a ...","I ended with Un abrazo and my name"]}
+ ],
+ "recap":"postcards: Querida, Estoy de vacaciones en, Hace sol, Ayer fui a la playa, Un abrazo"
+}

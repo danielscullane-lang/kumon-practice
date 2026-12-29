@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-12","title":"La familia: family and my, your, his","icon":"👪",
+ "goal":"name people in your family and say my, your and his or her in Spanish",
+ "intro":"¡Hola! Poppy here. Owls live in families too. Today you will name your own family and learn the little words mi, tu and su.",
+ "teach":[
+  {"heading":"Family words","text":"Remember: **el** goes with masculine words and **la** with feminine words. Many family words change **-o** to **-a** for girls. **Los padres** means the parents (mother and father). **Los hermanos** can mean brothers, or brothers and sisters together.","table":{"head":["Spanish","English"],"rows":[["**la familia**","the family"],["**el padre / la madre**","the father / the mother"],["**el hermano / la hermana**","the brother / the sister"],["**el abuelo / la abuela**","the grandfather / the grandmother"],["**el tío / la tía**","the uncle / the aunt"],["**los padres**","the parents"]]},"tip":"Tío and tía have an accent on the i. Do not forget it."},
+  {"heading":"My, your, his or her","text":"**Mi** means my, **tu** means your (a friend or family member) and **su** means his, her or their. They do not change for masculine and feminine. They add **-s** when the noun is plural: **mi madre**, **mis padres**, **tu hermano**, **tus hermanos**, **su abuela**, **sus abuelos**. To say a name use **se llama**: **Mi hermano se llama Pablo.**","table":{"head":["Spanish","English"],"rows":[["**mi madre**","my mother"],["**mis padres**","my parents"],["**tu hermano**","your brother"],["**su hermana**","his or her sister"],["**Mi abuelo se llama Luis.**","My grandfather is called Luis."]]}}
+ ],
+ "words":[{"t":"la familia","en":"the family"},{"t":"la madre","en":"the mother"},{"t":"el padre","en":"the father"},{"t":"el hermano","en":"the brother"},{"t":"la hermana","en":"the sister"},{"t":"el abuelo","en":"the grandfather"},{"t":"la abuela","en":"the grandmother"},{"t":"el tío","en":"the uncle"},{"t":"la tía","en":"the aunt"},{"t":"los padres","en":"the parents"},{"t":"mi / tu / su","en":"my / your / his, her"},{"t":"se llama","en":"is called"}],
+ "activities":[
+  {"type":"choice","q":"What does **la madre** mean?","opts":["the mother","the sister","the aunt","the grandmother"],"a":0,"why":"La madre is the mother."},
+  {"type":"match","q":"Match each family word to its English meaning.","pairs":[["madre","mother"],["padre","father"],["hermano","brother"],["hermana","sister"],["abuela","grandmother"]]},
+  {"type":"type","q":"Write in Spanish: *my sister*","a":["mi hermana"],"why":"Mi hermana. Mi does not change for feminine."},
+  {"type":"choice","q":"Which is correct? *my parents*","opts":["mis padres","mi padres","mis padre","tus padres"],"a":0,"why":"Padres is plural, so mi becomes mis."},
+  {"type":"sort","q":"Is the word masculine (el) or feminine (la)?","groups":["el (masculine)","la (feminine)"],"items":[["padre",0],["madre",1],["tío",0],["abuela",1],["hermano",0],["tía",1]],"why":"Words for males use el. Words for females use la."},
+  {"type":"order","q":"Build the sentence: *My grandfather is called Luis.*","words":["Mi","abuelo","se","llama","Luis"],"extra":["tu"],"why":"Mi abuelo se llama Luis."},
+  {"type":"type","q":"Write in Spanish: *your brother* (talking to a friend)","a":["tu hermano"],"why":"Tu hermano. Tu has no accent when it means your."},
+  {"type":"read","passage":"Hola, me llamo Marta. Tengo nueve años. Mi padre se llama Pedro y mi madre se llama Ana. Tengo un hermano. Se llama Luis. Tiene cinco años.\n(y = and, se llama = is called)","items":[
+    {"type":"choice","q":"How old is Luis?","opts":["five","nine","four","six"],"a":0,"why":"Luis tiene cinco años."},
+    {"type":"type","q":"Write the name of Marta's mother.","a":["ana"],"why":"Mi madre se llama Ana."},
+    {"type":"choice","q":"How many brothers does Marta have?","opts":["one","two","none","three"],"a":0,"why":"Tengo un hermano. Un means one."}]},
+  {"type":"type","q":"Write in Spanish: *I have a sister.*","a":["tengo una hermana","yo tengo una hermana"],"why":"Tengo una hermana. Hermana is feminine, so una."},
+  {"type":"choice","q":"What does **su madre** mean?","opts":["his or her mother","my mother","your mother (to a friend)","the mother"],"a":0,"why":"Su means his, her or their. Tu would mean your."},
+  {"type":"type","q":"Complete with the right form of **tener**: *Mi hermano ___ diez años.*","a":["tiene"],"why":"Él, ella and mi hermano all use tiene."},
+  {"type":"choice","q":"Which is correct?","opts":["la madre","el madre","los madre","un madre"],"a":0,"why":"Madre is feminine, so la madre."},
+  {"type":"write","q":"Write two sentences about your family. Say who you have, and a name. For example: Tengo un hermano. Se llama ...","model":"Tengo una hermana. Mi madre se llama Ana.","checks":["I used a family word correctly","I used mi, tu or su","I used un or una (or el or la) correctly","I started with a capital letter and put a full stop"]}
+ ],
+ "recap":"family words, mi, tu and su (mis, tus, sus for plurals), and se llama"
+}

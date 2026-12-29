@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a1-20","title":"Revisión 2: lessons 11 to 19","icon":"⭐",
+ "goal":"practise colours, family, animals, school, verbs, likes, dates and bigger numbers together",
+ "intro":"¡Hola! Poppy here. This is your second big review. Take your time, check each ending, and remember that every mistake helps you learn.",
+ "teach":[
+  {"heading":"Nouns and describing words","text":"The describing word goes **after** the noun and agrees: **la casa blanca**, **los gatos negros**. Mi, tu and su add **-s** for plurals: **mis padres**. **Hay** means there is or there are. Plurals: **pez** becomes **peces**, **lápiz** becomes **lápices**.","table":{"head":["Spanish","English"],"rows":[["**el perro negro**","the black dog"],["**la tortuga pequeña**","the small tortoise"],["**mis hermanos**","my brothers and sisters"],["**Hay un libro en la mochila.**","There is a book in the bag."]]}},
+  {"heading":"Verbs, likes and dates","text":"**-ar:** o, as, a, amos, áis, an. **-er:** o, es, e, emos, éis, en. **-ir:** o, es, e, imos, ís, en. Use **me gusta** with one thing or a verb and **me gustan** with plurals. Days and months have small letters.","table":{"head":["Spanish","English"],"rows":[["**Ella canta.**","She sings."],["**Nosotros comemos.**","We eat."],["**Me gustan los gatos.**","I like cats."],["**el veinte de octubre**","the twentieth of October"],["**cuarenta y cinco**","45"]]}}
+ ],
+ "words":[{"t":"el gato negro","en":"the black cat"},{"t":"mis padres","en":"my parents"},{"t":"los peces","en":"the fish (plural)"},{"t":"hay","en":"there is, there are"},{"t":"hablo","en":"I speak"},{"t":"comemos","en":"we eat"},{"t":"viven","en":"they live"},{"t":"me gustan","en":"I like (plural things)"},{"t":"me encanta","en":"I love"},{"t":"el cumpleaños","en":"the birthday"},{"t":"sesenta","en":"60"},{"t":"cien","en":"100"}],
+ "activities":[
+  {"type":"choice","q":"Complete: *la casa ___* (white)","opts":["blanca","blanco","blancos","blancas"],"a":0,"why":"Casa is feminine, so blanco becomes blanca."},
+  {"type":"match","q":"Match each family word to its English meaning.","pairs":[["abuelo","grandfather"],["hermana","sister"],["madre","mother"],["tío","uncle"],["padres","parents"]]},
+  {"type":"type","q":"Write in Spanish: *my parents*","a":["mis padres"],"why":"Padres is plural, so mi becomes mis."},
+  {"type":"choice","q":"What is the plural of **el pez**?","opts":["los peces","los pezes","los pez","las peces"],"a":0,"why":"Z becomes c before -es: peces."},
+  {"type":"sort","q":"Is it an animal or a school thing?","groups":["Animal","School"],"items":[["gato",0],["pez",0],["libro",1],["lápiz",1],["caballo",0],["pizarra",1]],"why":"Gato, pez and caballo are animals. Libro, lápiz and pizarra are school things."},
+  {"type":"type","q":"Complete: *Hay un libro ___ la mochila.* (in)","a":["en"],"why":"En means in or on."},
+  {"type":"order","q":"Build the sentence: *My mother works in the school.*","words":["Mi","madre","trabaja","en","el","colegio"],"extra":["trabajo"],"why":"Mi madre trabaja en el colegio. Madre is she, so trabaja."},
+  {"type":"type","q":"Complete: *Mis hermanos ___ pan.* (comer)","a":["comen","mis hermanos comen"],"why":"Mis hermanos is they, so comen."},
+  {"type":"type","q":"Write the **nosotros** form of **bailar**.","a":["bailamos","nosotros bailamos"],"why":"Bailamos. The nosotros ending for -ar verbs is -amos."},
+  {"type":"choice","q":"Complete: *Me ___ las manzanas.*","opts":["gustan","gusta","gustas","gusto"],"a":0,"why":"Las manzanas is plural, so me gustan."},
+  {"type":"type","q":"Write in Spanish: *I love dogs.*","a":["me encantan los perros"],"why":"Perros is plural, so me encantan los perros."},
+  {"type":"read","passage":"Hola, me llamo Sofía. Tengo nueve años. Mi cumpleaños es el veinte de octubre. Tengo un perro marrón y un gato negro. Me encantan los perros y los gatos.\n(un perro marrón = a brown dog)","items":[
+    {"type":"choice","q":"In which month is Sofía's birthday?","opts":["October","November","September","December"],"a":0,"why":"El veinte de octubre."},
+    {"type":"choice","q":"What colour is Sofía's dog?","opts":["brown","black","white","grey"],"a":0,"why":"Un perro marrón."},
+    {"type":"type","q":"How old is Sofía? Write the number word in Spanish.","a":["nueve","nueve años"],"why":"Tengo nueve años."}]},
+  {"type":"type","q":"Write **70** in Spanish.","a":["setenta"],"why":"Setenta is 70."},
+  {"type":"write","q":"Write three sentences about yourself. Say your age, when your birthday is, and an animal you like.","model":"Tengo ocho años. Mi cumpleaños es el cuatro de julio. Me gustan los perros.","checks":["I used tengo and años","I wrote el, a number, de and a month in small letters","I wrote me gusta or me gustan correctly","I started with a capital letter and put a full stop"]}
+ ],
+ "recap":"colours, family, animals, school words, regular verbs, likes, dates and numbers to 100"
+}

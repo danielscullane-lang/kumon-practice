@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-24","title":"Estar: how you feel and where things are","icon":"📍",
+ "goal":"use estar to say how you feel and where people and things are, and choose between ser and estar",
+ "intro":"Spanish has two words for to be! You already know ser. Poppy will show you the second one, estar.",
+ "teach":[
+  {"heading":"Estar: to be","text":"**Estar** is used for feelings and for where things are. It has accents on some forms, so be careful with **estás** and **está**.","table":{"head":["Who","Spanish"],"rows":[["yo (I)","**estoy**"],["tú (you)","**estás**"],["él, ella (he, she)","**está**"],["nosotros (we)","**estamos**"],["vosotros (you all)","**estáis**"],["ellos, ellas (they)","**están**"]]},"tip":"Feelings that end in -o change for girls: Estoy contento (boy), Estoy contenta (girl)."},
+  {"heading":"Feelings, places, and ser or estar","text":"Use **estar** for how you feel and for where something is. Use **ser** for who or what someone is, and where they are from.","table":{"head":["Spanish","English"],"rows":[["**Estoy contenta.**","I am happy (a girl)."],["**Estoy cansado.**","I am tired (a boy)."],["**Estoy triste.**","I am sad."],["**El libro está en la mesa.**","The book is on the table."],["**Mi madre está en casa.**","My mother is at home."],["**Soy de Irlanda.**","I am from Ireland (ser)."]]}}
+ ],
+ "words":[{"t":"estoy","en":"I am"},{"t":"estás","en":"you are"},{"t":"está","en":"he, she, it is"},{"t":"estamos","en":"we are"},{"t":"están","en":"they are"},{"t":"contento / contenta","en":"happy"},{"t":"triste","en":"sad"},{"t":"cansado / cansada","en":"tired"},{"t":"en casa","en":"at home"},{"t":"la mesa","en":"the table"}],
+ "activities":[
+  {"type":"match","q":"Match the form of estar to its meaning.","pairs":[["estoy","I am"],["estás","you are"],["está","he, she or it is"],["estamos","we are"],["están","they are"]]},
+  {"type":"type","q":"Fill the gap: Yo ___ contenta.","a":["estoy"],"why":"Yo estoy. The form for I is estoy."},
+  {"type":"type","q":"Fill the gap: Tú ___ en casa.","a":["estás"],"why":"Tú estás, with an accent on the a."},
+  {"type":"choice","q":"Which sentence correctly says **I am from Ireland**?","opts":["Soy de Irlanda","Estoy de Irlanda","Tengo de Irlanda","Está de Irlanda"],"a":0,"why":"Where you are from uses ser: Soy de Irlanda."},
+  {"type":"sort","q":"Which sentence needs ser, and which needs estar?","groups":["ser","estar"],"items":[["Soy Lía",0],["Estoy cansada",1],["Es mi madre",0],["Está en casa",1],["Soy de Cork",0],["Estoy contento",1]],"why":"Ser is for who someone is and where they come from. Estar is for feelings and where something is."},
+  {"type":"order","q":"Build the sentence: *The book is on the table.*","words":["El","libro","está","en","la","mesa"],"extra":["es"],"why":"El libro está en la mesa. Location uses estar."},
+  {"type":"type","q":"Write in Spanish (a girl speaking): *I am tired.*","a":["estoy cansada"],"why":"A girl says cansada, ending in -a."},
+  {"type":"choice","q":"A boy says he is happy. Which is right?","opts":["Estoy contento","Estoy contenta","Estoy contentos","Estoy contentas"],"a":0,"why":"A boy uses contento, ending in -o."},
+  {"type":"read","passage":"**Mía:** ¿Cómo estás, Leo?\n**Leo:** Estoy cansado. ¿Y tú?\n**Mía:** Estoy contenta. Mi gato está en casa.\n(¿Y tú? = And you?)","items":[
+    {"type":"choice","q":"How is Leo?","opts":["Tired","Happy","Sad","Hungry"],"a":0,"why":"Leo says: Estoy cansado."},
+    {"type":"choice","q":"Where is Mía's cat?","opts":["At home","On the table","At school","In the garden"],"a":0,"why":"Mi gato está en casa."}]},
+  {"type":"type","q":"Answer **¿Cómo estás?** Say you are very well, with a full sentence.","a":["estoy muy bien"],"why":"Estoy muy bien."},
+  {"type":"type","q":"Fill the gap with tener: Yo ___ ocho años. (Lesson 9)","a":["tengo"],"why":"Yo tengo. Age uses tener, not estar."},
+  {"type":"type","q":"Fill the gap: Mi madre ___ en casa.","a":["está"],"why":"Ella está, with an accent."},
+  {"type":"write","q":"Write two sentences: how you feel today and where you are.","model":"Estoy contenta. Estoy en casa.","checks":["I used estoy","I used contenta, cansada or triste correctly","I used en casa or another place","I wrote the accent in está or estás if I used them"]}
+ ],
+ "recap":"estoy, estás, está, estamos, están, feelings and places with estar, and ser or estar"
+}

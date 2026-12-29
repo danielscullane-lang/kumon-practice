@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-17","title":"Me gusta: saying what you like","icon":"💛",
+ "goal":"say and write what you like, love and do not like",
+ "intro":"¡Hola! Poppy here. I love mice, but I do not tell the mice. Today you will say what you like in Spanish, and it works a little differently from English.",
+ "teach":[
+  {"heading":"Me gusta and me gustan","text":"In Spanish you say that something is pleasing to you. Use **me gusta** when the thing is one thing, or when it is a verb: **Me gusta el chocolate. Me gusta bailar.** Use **me gustan** when there is more than one thing: **Me gustan los gatos.** Add **no** at the start to say you do not like it.","table":{"head":["Spanish","English"],"rows":[["**Me gusta la música.**","I like music."],["**Me gustan los perros.**","I like dogs."],["**No me gusta la leche.**","I do not like milk."],["**Me gusta leer.**","I like reading."],["**¿Te gusta el chocolate?**","Do you like chocolate?"]]},"tip":"Use el, la, los or las before the thing you like, even when English has no 'the'."},
+  {"heading":"Love it: me encanta","text":"**Me encanta** means I love it. It works exactly like me gusta: **Me encanta bailar. Me encantan los caballos.** To answer a question write **Sí, me gusta** (yes) or **No, no me gusta** (no). Sí with an accent means yes.","table":{"head":["Spanish","English"],"rows":[["**Me encanta bailar.**","I love dancing."],["**Me encantan los caballos.**","I love horses."],["**Sí, me gusta.**","Yes, I like it."],["**No, no me gusta.**","No, I do not like it."]]}}
+ ],
+ "words":[{"t":"me gusta","en":"I like (one thing)"},{"t":"me gustan","en":"I like (more than one)"},{"t":"no me gusta","en":"I do not like"},{"t":"me encanta","en":"I love"},{"t":"me encantan","en":"I love (more than one)"},{"t":"¿te gusta?","en":"do you like?"},{"t":"el chocolate","en":"the chocolate"},{"t":"la música","en":"the music"},{"t":"sí","en":"yes"},{"t":"no","en":"no"}],
+ "activities":[
+  {"type":"choice","q":"What does **me gusta** mean?","opts":["I like","I have","I am","I live"],"a":0,"why":"Me gusta means I like it."},
+  {"type":"match","q":"Match each Spanish phrase to its English meaning.","pairs":[["me gusta","I like"],["no me gusta","I do not like"],["me encanta","I love"],["¿te gusta?","do you like?"],["me gustan","I like (more than one thing)"]]},
+  {"type":"choice","q":"Complete: *Me ___ los perros.*","opts":["gustan","gusta","gustas","gusto"],"a":0,"why":"Los perros is plural, so me gustan."},
+  {"type":"type","q":"Complete: *Me ___ bailar.* (like)","a":["gusta"],"why":"With a verb (bailar) use the singular: me gusta."},
+  {"type":"type","q":"Write in Spanish: *I do not like milk.*","a":["no me gusta la leche"],"why":"No me gusta la leche. No goes before me, and leche takes la."},
+  {"type":"order","q":"Build the sentence: *I love horses.*","words":["Me","encantan","los","caballos"],"extra":["encanta"],"why":"Caballos is plural, so me encantan."},
+  {"type":"sort","q":"Does it go with me gusta or me gustan?","groups":["Me gusta","Me gustan"],"items":[["el chocolate",0],["los gatos",1],["la música",0],["las manzanas",1],["bailar",0],["los perros",1]],"why":"One thing or a verb uses gusta. More than one thing uses gustan."},
+  {"type":"read","passage":"**Ana:** ¿Te gusta el chocolate?\n**Luis:** Sí, me encanta. ¿Te gustan los gatos?\n**Ana:** No, no me gustan los gatos. Me gustan los perros.","items":[
+    {"type":"choice","q":"What does Luis think of chocolate?","opts":["He loves it","He does not like it","He has never tried it","He likes it a little"],"a":0,"why":"Luis says: Sí, me encanta."},
+    {"type":"choice","q":"Which animal does Ana like?","opts":["dogs","cats","horses","fish"],"a":0,"why":"Me gustan los perros."},
+    {"type":"type","q":"Complete Ana's sentence: *Me gustan los ___.* (dogs)","a":["perros"],"why":"Perros is the plural of perro."}]},
+  {"type":"type","q":"Write in Spanish: *I love dancing.*","a":["me encanta bailar"],"why":"Me encanta bailar. A verb after me encanta stays in its infinitive form."},
+  {"type":"type","q":"Write the question in Spanish: *Do you like cats?*","a":["te gustan los gatos","¿te gustan los gatos?"],"why":"Gatos is plural, so te gustan los gatos."},
+  {"type":"type","q":"Complete: *Me gustan los gatos ___.* (black)","a":["negros"],"why":"Gatos is masculine and plural, so negros."},
+  {"type":"type","q":"Write in Spanish: *I like reading.*","a":["me gusta leer"],"why":"Me gusta leer. Leer is an -er verb in its infinitive form."},
+  {"type":"write","q":"Write three sentences. Say one thing you like, one thing you love and one thing you do not like.","model":"Me gusta la música. Me encantan los perros. No me gusta la leche.","checks":["I wrote me gusta or me gustan correctly","I wrote me encanta or me encantan","I wrote no me gusta for the thing I do not like","I used el, la, los or las before the thing"]}
+ ],
+ "recap":"me gusta, me gustan, no me gusta, me encanta and ¿te gusta?"
+}

@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-29","title":"Mis aficiones: hobbies","icon":"⚽",
+ "goal":"talk about hobbies, using jugar al, nadar, dibujar and me gusta with a verb",
+ "intro":"Poppy loves flying, of course! What do you love to do? Today you will write about your hobbies in Spanish.",
+ "teach":[
+  {"heading":"Playing sports with jugar","text":"**Jugar** means to play. It changes its middle: u becomes ue in most forms. Sports use **jugar al**, because a + el = al. After **me gusta**, use the infinitive, like **nadar**.","table":{"head":["Who","jugar"],"rows":[["yo","**juego**"],["tú","**juegas**"],["él, ella","**juega**"],["nosotros","**jugamos**"],["vosotros","**jugáis**"],["ellos, ellas","**juegan**"]]},"tip":"Nosotros jugamos keeps the u. Only yo, tú, él and ellos change to ue."},
+  {"heading":"What do you like to do?","text":"After **me gusta**, **me encanta** (I love) or **no me gusta**, write the verb in its basic form. Remember, **me gustan** goes with plural things, like **me gustan los gatos**.","table":{"head":["Spanish","English"],"rows":[["**Me gusta jugar al fútbol.**","I like playing football."],["**Me encanta nadar.**","I love swimming."],["**No me gusta dibujar.**","I do not like drawing."],["**Mi hermano juega al tenis.**","My brother plays tennis."],["**Me gusta leer.**","I like reading."],["**Me gusta bailar y cantar.**","I like dancing and singing."]]}}
+ ],
+ "words":[{"t":"jugar","en":"to play"},{"t":"el fútbol","en":"football"},{"t":"el tenis","en":"tennis"},{"t":"el baloncesto","en":"basketball"},{"t":"nadar","en":"to swim"},{"t":"dibujar","en":"to draw"},{"t":"leer","en":"to read"},{"t":"bailar","en":"to dance"},{"t":"cantar","en":"to sing"},{"t":"correr","en":"to run"},{"t":"me encanta","en":"I love"}],
+ "activities":[
+  {"type":"match","q":"Match the hobby words.","pairs":[["nadar","to swim"],["dibujar","to draw"],["leer","to read"],["bailar","to dance"],["jugar","to play"]]},
+  {"type":"type","q":"Write in Spanish: *to swim*","a":["nadar"],"why":"Nadar is to swim."},
+  {"type":"choice","q":"What does **Me gusta jugar al fútbol** mean?","opts":["I like playing football","I play football today","I want football","I have a football"],"a":0,"why":"Me gusta means I like, and jugar al fútbol is to play football."},
+  {"type":"type","q":"Fill the gap: Me gusta jugar ___ tenis. (a + el)","a":["al"],"why":"A + el joins to make al."},
+  {"type":"type","q":"Fill the gap: Yo ___ al fútbol. (jugar)","a":["juego"],"why":"Yo juego. The u changes to ue."},
+  {"type":"type","q":"Fill the gap: Mi hermano ___ al tenis. (jugar)","a":["juega"],"why":"Él juega."},
+  {"type":"order","q":"Build the sentence: *I do not like swimming.*","words":["No","me","gusta","nadar"],"extra":["gustan"],"why":"No me gusta nadar."},
+  {"type":"sort","q":"Do you use **jugar al** with it, or is it a verb on its own?","groups":["jugar al ...","Verb on its own"],"items":[["el fútbol",0],["el tenis",0],["el baloncesto",0],["nadar",1],["dibujar",1],["leer",1]],"why":"Sports are things we play: jugar al fútbol. Nadar, dibujar and leer are verbs by themselves."},
+  {"type":"read","passage":"**Mis amigos**\nMe llamo Pablo. Me encanta jugar al fútbol. Mi hermana Sara juega al tenis y baila. Mi madre lee. No me gusta nadar.","items":[
+    {"type":"choice","q":"What does Pablo love?","opts":["Playing football","Swimming","Dancing","Reading"],"a":0,"why":"Me encanta jugar al fútbol."},
+    {"type":"choice","q":"Who plays tennis?","opts":["Sara","Pablo","His mother","Nobody"],"a":0,"why":"Mi hermana Sara juega al tenis."},
+    {"type":"type","q":"What does Pablo not like to do? Write the verb in Spanish.","a":["nadar"],"why":"No me gusta nadar."}]},
+  {"type":"type","q":"Write in Spanish: *I love to draw.*","a":["me encanta dibujar"],"why":"Me encanta dibujar."},
+  {"type":"choice","q":"Choose the right word: Me ___ los gatos.","opts":["gustan","gusta","gusto","gustas"],"a":0,"why":"Los gatos is plural, so me gustan. (Lesson 17)"},
+  {"type":"type","q":"Fill the gap: Yo ___ . (cantar, Lesson 15)","a":["canto"],"why":"Cantar is an -ar verb, so yo canto."},
+  {"type":"write","q":"Write two sentences about hobbies you like and one you do not like.","model":"Me gusta nadar. Me encanta dibujar. No me gusta correr.","checks":["I used me gusta or me encanta","I used a verb in its basic form after it","I used No me gusta for something I do not like","I wrote al with sports, if I used jugar"]}
+ ],
+ "recap":"jugar al fútbol and tenis, nadar, dibujar, leer, me gusta, me encanta and no me gusta"
+}

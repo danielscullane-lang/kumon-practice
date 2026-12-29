@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-21","title":"¿Qué hora es? Telling the time","icon":"🕐",
+ "goal":"read and write the time in Spanish, on the hour, half past, quarter past and quarter to",
+ "intro":"Tick tock! Poppy the owl loves watching the clock at night. Today you will learn to say and write what time it is in Spanish.",
+ "teach":[
+  {"heading":"On the hour","text":"To ask the time, write **¿Qué hora es?** For one o'clock use **Es la una** (one thing). For every other hour use **Son las** and the number. **En punto** means exactly, o'clock.","table":{"head":["Spanish","English"],"rows":[["**Es la una.**","It is one o'clock."],["**Son las dos.**","It is two o'clock."],["**Son las cinco.**","It is five o'clock."],["**Son las ocho en punto.**","It is exactly eight o'clock."],["**Son las doce.**","It is twelve o'clock."]]},"tip":"Only one o'clock is different: Es la una. Every other hour starts with Son las."},
+  {"heading":"Half past, quarter past and quarter to","text":"Say the hour first, then add the extra bit. **Y media** means and a half. **Y cuarto** means and a quarter. **Menos cuarto** means minus a quarter, so a quarter to the next hour.","table":{"head":["Spanish","English"],"rows":[["**Es la una y media.**","It is half past one."],["**Son las tres y media.**","It is half past three."],["**Son las cuatro y cuarto.**","It is quarter past four."],["**Son las seis menos cuarto.**","It is quarter to six (5:45)."],["**Son las siete y diez.**","It is ten past seven."]]},"tip":"Keep the accent on qué in ¿Qué hora es? and write the upside-down ¿ at the start."}
+ ],
+ "words":[{"t":"¿Qué hora es?","en":"What time is it?"},{"t":"la hora","en":"the time, the hour"},{"t":"Es la una","en":"It is one o'clock"},{"t":"Son las dos","en":"It is two o'clock"},{"t":"en punto","en":"exactly, o'clock"},{"t":"y media","en":"half past"},{"t":"y cuarto","en":"quarter past"},{"t":"menos cuarto","en":"quarter to"},{"t":"el reloj","en":"the clock, the watch"}],
+ "activities":[
+  {"type":"choice","q":"What time is it? **Es la una.**","opts":["1:00","2:00","12:00","1:30"],"a":0,"why":"Es la una means it is one o'clock."},
+  {"type":"match","q":"Match each time to the numbers.","pairs":[["Son las dos","2:00"],["Son las cinco","5:00"],["Son las siete y media","7:30"],["Son las tres y cuarto","3:15"],["Son las nueve menos cuarto","8:45"]]},
+  {"type":"type","q":"Write in Spanish: *What time is it?*","a":["¿qué hora es?","qué hora es"],"hint":"Three words. Remember the accent on qué.","why":"¿Qué hora es? Qué has an accent in questions."},
+  {"type":"order","q":"Build the sentence: *It is half past four.*","words":["Son","las","cuatro","y","media"],"extra":["Es"],"why":"Son las cuatro y media. Any hour except one uses Son las."},
+  {"type":"type","q":"Fill the gap: ___ la una en punto.","a":["es"],"why":"For one o'clock we use Es la una."},
+  {"type":"type","q":"Fill the gap: ___ las seis.","a":["son"],"why":"Six o'clock is plural, so Son las seis."},
+  {"type":"sort","q":"Does each time start with **Es la** or **Son las**?","groups":["Es la","Son las"],"items":[["una y media",0],["una en punto",0],["cuatro y cuarto",1],["diez en punto",1],["doce y media",1],["una y cuarto",0]],"why":"Only the hour one (una) uses Es la. All other hours use Son las."},
+  {"type":"read","passage":"**Poppy:** ¿Qué hora es?\n**Lía:** Son las tres y cuarto.\n**Poppy:** ¿Y ahora?\n**Lía:** Son las cuatro en punto. ¡Adiós!\n(¿Y ahora? = And now?)","items":[
+    {"type":"choice","q":"What time does Lía say first?","opts":["3:15","3:45","4:15","4:00"],"a":0,"why":"Son las tres y cuarto is quarter past three."},
+    {"type":"choice","q":"What time is it at the end?","opts":["4:00","3:15","5:00","4:30"],"a":0,"why":"Son las cuatro en punto is exactly four o'clock."}]},
+  {"type":"type","q":"Fill the gap with a number word: Son las ___ en punto. (5)","a":["cinco"],"why":"Cinco is 5. You learned the numbers in lesson 3."},
+  {"type":"type","q":"Write in Spanish: *It is half past one.*","a":["es la una y media"],"why":"Es la una y media. One o'clock uses Es la."},
+  {"type":"type","q":"Fill the gap: Son las seis ___ cuarto. (5:45)","a":["menos"],"why":"Menos cuarto means quarter to the next hour."},
+  {"type":"choice","q":"Which is the correct way to write 2:00?","opts":["Son las dos","Es la dos","Son la dos","Es las dos"],"a":0,"why":"Son las dos. Hours from two upwards use Son las."},
+  {"type":"choice","q":"It is ten at night and you say goodnight to Mum. What do you say? (Lesson 1)","opts":["Buenas noches","Buenos días","Buenas tardes","Hasta luego"],"a":0,"why":"Buenas noches is used at night."},
+  {"type":"write","q":"Write two times in Spanish: for example 3:30 and 6:00.","model":"Son las tres y media. Son las seis en punto.","checks":["I used Son las (or Es la for one o'clock)","I wrote the number words correctly","I used y media, y cuarto or en punto"]}
+ ],
+ "recap":"¿Qué hora es? Es la una, Son las dos, en punto, y media, y cuarto and menos cuarto"
+}

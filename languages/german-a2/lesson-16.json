@@ -1,0 +1,29 @@
+{
+ "id":"german-a2-16","title":"Kleidung: clothes","icon":"👗",
+ "goal":"name clothes and say what you wear",
+ "intro":"Hoo-hoo! I wear feathers every day, so I never choose. You do. Let us learn clothes and say what you wear.",
+ "teach":[
+  {"heading":"Clothes","text":"Learn each word with its article. **Schuhe** is a plural word, so it has no ein or eine.","table":{"head":["German","English"],"rows":[["**die Hose**","trousers"],["**die Jacke**","jacket"],["**das Kleid**","dress"],["**der Pullover**","jumper"],["**die Schuhe**","shoes"],["**die Mütze**","hat, cap"]]},"tip":"Mütze has an umlaut, like Küche."},
+  {"heading":"Ich trage ...","text":"**Tragen** means to wear. It changes for du and er: **ich trage, du trägst, er trägt**. After tragen you use the accusative, so only der words change: **einen Pullover**.","table":{"head":["German","English"],"rows":[["**Ich trage einen Pullover.**","I wear a jumper."],["**Ich trage eine Hose.**","I wear trousers."],["**Ich trage ein Kleid.**","I wear a dress."],["**Ich trage Schuhe.**","I wear shoes."],["**Du trägst eine Mütze.**","You wear a hat."],["**Mia trägt eine Jacke.**","Mia wears a jacket."]]}},
+  {"heading":"Colour and size","text":"Say the colour with **ist** or **sind**: **Die Hose ist blau. Die Schuhe sind schwarz.** For size use **groß** (big) and **klein** (small). **Zu groß** means too big.","table":{"head":["German","English"],"rows":[["**Der Pullover ist grün.**","The jumper is green."],["**Die Schuhe sind braun.**","The shoes are brown."],["**Das Kleid ist zu klein.**","The dress is too small."],["**Die Jacke ist zu groß.**","The jacket is too big."]]}}
+ ],
+ "words":[{"t":"die Hose","en":"trousers"},{"t":"die Jacke","en":"jacket"},{"t":"das Kleid","en":"dress"},{"t":"der Pullover","en":"jumper"},{"t":"die Schuhe","en":"shoes"},{"t":"die Mütze","en":"hat, cap"},{"t":"tragen","en":"to wear"},{"t":"groß","en":"big"},{"t":"klein","en":"small"},{"t":"zu groß","en":"too big"}],
+ "activities":[
+  {"type":"match","q":"Match the clothes to English.","pairs":[["die Hose","trousers"],["die Jacke","jacket"],["das Kleid","dress"],["der Pullover","jumper"],["die Schuhe","shoes"],["die Mütze","hat"]]},
+  {"type":"sort","q":"Is it a der, die or das word?","groups":["der","die","das"],"items":[["Pullover",0],["Rock",0],["Hose",1],["Mütze",1],["Kleid",2],["T-Shirt",2]],"why":"Pullover and Rock are der. Hose and Mütze are die. Kleid and T-Shirt are das."},
+  {"type":"type","q":"Fill the gap: **Ich trage ___ Pullover.** (ein, einen or eine)","a":["einen"],"why":"Pullover is a der word, so in the accusative it is einen."},
+  {"type":"type","q":"Fill the gap: **Ich trage ___ Kleid.** (ein, einen or eine)","a":["ein"],"why":"Kleid is a das word, so it stays ein."},
+  {"type":"type","q":"Fill the gap: **Du ___ eine Mütze.** (tragen)","a":["trägst"],"why":"With du: du trägst, with an umlaut."},
+  {"type":"order","q":"Build the sentence: *I wear a jumper.*","words":["Ich","trage","einen","Pullover"],"extra":["ein"],"why":"Ich trage einen Pullover."},
+  {"type":"order","q":"Build the sentence: *The jumper is too big.*","words":["Der","Pullover","ist","zu","groß"],"extra":["klein"],"why":"Der Pullover ist zu groß."},
+  {"type":"read","passage":"Hallo! Ich heiße Ben. Heute ist es kalt. Ich trage eine Jacke und eine Mütze. Mein Pullover ist grün. Meine Schuhe sind schwarz.\n(kalt = cold)","items":[
+    {"type":"choice","q":"What is the weather like?","opts":["cold","hot","sunny","windy"],"a":0,"why":"Heute ist es kalt."},
+    {"type":"type","q":"What colour is Ben's jumper? Write it in German.","a":["grün"],"why":"Mein Pullover ist grün."},
+    {"type":"choice","q":"What colour are his shoes?","opts":["black","brown","blue","white"],"a":0,"why":"Meine Schuhe sind schwarz."}]},
+  {"type":"type","q":"Write in German: *I wear a dress.*","a":["Ich trage ein Kleid"],"why":"Ich trage ein Kleid."},
+  {"type":"choice","q":"**Das Kleid ist zu klein.** What does it mean?","opts":["The dress is too small.","The dress is too big.","The dress is new.","The dress is green."],"a":0,"why":"Zu klein means too small."},
+  {"type":"type","q":"Fill the gap: **Die Schuhe ___ zwanzig Euro.** (kosten)","a":["kosten"],"why":"Die Schuhe is plural, so kosten."},
+  {"type":"write","q":"Write two sentences about what you wear today. Say one colour.","model":"Ich trage eine Hose und einen Pullover. Der Pullover ist blau.","checks":["I used Ich trage with the right ein, einen or eine","I wrote clothes words with capital letters","I used ist with a colour"]}
+ ],
+ "recap":"clothes, ich trage / du trägst, and der words change to einen"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-03","title":"Los números: 0 to 20","icon":"🔢",
+ "goal":"read and write the Spanish numbers from 0 to 20",
+ "intro":"Let us count like the owls do! Numbers are in games, ages, dates and prices, so they are worth learning well.",
+ "teach":[
+  {"heading":"Numbers 0 to 10","text":"Here are the first eleven numbers. Look at each spelling carefully. **Cuatro** and **cinco** both have a **c** at the start, and **nueve** has two vowels together.","table":{"head":["Spanish","Number"],"rows":[["**cero**","0"],["**uno**","1"],["**dos**","2"],["**tres**","3"],["**cuatro**","4"],["**cinco**","5"],["**seis**","6"],["**siete**","7"],["**ocho**","8"],["**nueve**","9"],["**diez**","10"]]},"tip":"Cover the table and try to write 1 to 10 from memory."},
+  {"heading":"Numbers 11 to 20","text":"11 to 15 have their own words. From 16 to 19 the number is built as **dieci** plus a number, written as one word. Look at the accent on **dieciséis**. Then 20 is **veinte**.","table":{"head":["Spanish","Number"],"rows":[["**once**","11"],["**doce**","12"],["**trece**","13"],["**catorce**","14"],["**quince**","15"],["**dieciséis**","16"],["**diecisiete**","17"],["**dieciocho**","18"],["**diecinueve**","19"],["**veinte**","20"]]},"tip":"Notice that 18 is dieciocho: the i is not written twice."}
+ ],
+ "words":[{"t":"cero","en":"0"},{"t":"cinco","en":"5"},{"t":"siete","en":"7"},{"t":"nueve","en":"9"},{"t":"diez","en":"10"},{"t":"doce","en":"12"},{"t":"quince","en":"15"},{"t":"dieciséis","en":"16"},{"t":"dieciocho","en":"18"},{"t":"veinte","en":"20"}],
+ "activities":[
+  {"type":"choice","q":"Which number is **siete**?","opts":["7","6","9","17"],"a":0,"why":"Siete is 7."},
+  {"type":"match","q":"Match the number word to the digit.","pairs":[["cuatro","4"],["ocho","8"],["once","11"],["catorce","14"],["veinte","20"]]},
+  {"type":"type","q":"Write **9** in Spanish.","a":["nueve"],"why":"Nueve is 9."},
+  {"type":"type","q":"Write **16** in Spanish. Careful with the accent!","a":["dieciséis"],"why":"Dieciséis has an accent on the e."},
+  {"type":"order","q":"Count from one to four. Put the numbers in order.","words":["uno","dos","tres","cuatro"],"why":"1, 2, 3, 4: uno, dos, tres, cuatro."},
+  {"type":"type","q":"Do the sum and write the answer in Spanish: **dos + tres = ?**","a":["cinco"],"why":"2 + 3 = 5, which is cinco."},
+  {"type":"type","q":"Do the sum and write the answer in Spanish: **diez + diez = ?**","a":["veinte"],"why":"10 + 10 = 20, which is veinte."},
+  {"type":"sort","q":"Is the number even or odd?","groups":["Even","Odd"],"items":[["dos",0],["cuatro",0],["seis",0],["tres",1],["cinco",1],["siete",1]],"why":"Dos, cuatro and seis are 2, 4 and 6 (even). Tres, cinco and siete are 3, 5 and 7 (odd)."},
+  {"type":"choice","q":"Which one is **13**?","opts":["trece","tres","once","doce"],"a":0,"why":"Trece is 13. Tres is only 3."},
+  {"type":"read","passage":"Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.\nOnce, doce, trece, catorce, quince.","items":[
+    {"type":"choice","q":"Which number comes straight after **diez**?","opts":["once","nueve","doce","veinte"],"a":0,"why":"After diez (10) comes once (11)."},
+    {"type":"choice","q":"Which number is the last one in the text?","opts":["quince","catorce","diez","veinte"],"a":0,"why":"The text ends with quince, which is 15."}]},
+  {"type":"type","q":"Write the Spanish for **hello**.","a":["hola"],"why":"Hola is the everyday hello."},
+  {"type":"type","q":"Fill the gap: Me ___ Lola.","a":["llamo"],"why":"Me llamo Lola means my name is Lola."},
+  {"type":"write","q":"Write the numbers from 1 to 10 in Spanish.","model":"uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez","checks":["I wrote ten numbers in the right order","I spelled cuatro and cinco with a c","I spelled nueve with two vowels","I wrote seis and siete with s"]}
+ ],
+ "recap":"cero to diez, once to quince, dieciséis to diecinueve and veinte"
+}

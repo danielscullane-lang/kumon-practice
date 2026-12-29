@@ -1,0 +1,783 @@
+{
+ "title": "German A2 Test",
+ "version": 1,
+ "mins": 40,
+ "pass": 50,
+ "sections": [
+  {
+   "title": "Part 1: Reading",
+   "note": "Read each question and choose, match or sort. Take your time.",
+   "items": [
+    {
+     "type": "choice",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "Ich habe einen Hund.",
+      "Ich habe ein Hund.",
+      "Ich habe eine Hund.",
+      "Ich habe einer Hund."
+     ],
+     "a": 0,
+     "why": "Hund is a der word, so after haben it becomes einen Hund.",
+     "topic": "Accusative and possessives",
+     "lesson": 2
+    },
+    {
+     "type": "sort",
+     "q": "Which word goes after *Ich sehe* for each noun: den, die or das?",
+     "groups": [
+      "den",
+      "die",
+      "das"
+     ],
+     "items": [
+      [
+       "Apfel",
+       0
+      ],
+      [
+       "Maus",
+       1
+      ],
+      [
+       "Auto",
+       2
+      ],
+      [
+       "Hund",
+       0
+      ],
+      [
+       "Tasche",
+       1
+      ],
+      [
+       "Buch",
+       2
+      ]
+     ],
+     "why": "Only der words change: der becomes den. Die stays die and das stays das.",
+     "topic": "Accusative and possessives",
+     "lesson": 3
+    },
+    {
+     "type": "choice",
+     "q": "Mia has a cat. Which word completes *Das ist ___ Katze.*?",
+     "opts": [
+      "ihre",
+      "seine",
+      "ihr",
+      "sein"
+     ],
+     "a": 0,
+     "why": "The owner is a girl, so use ihr. Katze is a die word, so add -e: ihre Katze.",
+     "topic": "Accusative and possessives",
+     "lesson": 5
+    },
+    {
+     "type": "match",
+     "q": "Match each verb to its meaning.",
+     "pairs": [
+      [
+       "frühstücken",
+       "to have breakfast"
+      ],
+      [
+       "aufstehen",
+       "to get up"
+      ],
+      [
+       "einkaufen",
+       "to shop"
+      ],
+      [
+       "anrufen",
+       "to phone"
+      ],
+      [
+       "aufräumen",
+       "to tidy up"
+      ]
+     ],
+     "why": "Auf, ein and an are the little words that jump to the end of the sentence.",
+     "topic": "Routine and separable verbs",
+     "lesson": 7
+    },
+    {
+     "type": "choice",
+     "q": "Which sentence means *I want to swim*?",
+     "opts": [
+      "Ich will schwimmen.",
+      "Ich muss schwimmen.",
+      "Ich darf nicht schwimmen.",
+      "Ich kann nicht schwimmen."
+     ],
+     "a": 0,
+     "why": "Wollen means to want. Ich will schwimmen means I want to swim.",
+     "topic": "Modal verbs",
+     "lesson": 9
+    },
+    {
+     "type": "sort",
+     "q": "Which shop sells each thing?",
+     "groups": [
+      "die Bäckerei",
+      "die Metzgerei"
+     ],
+     "items": [
+      [
+       "das Brot",
+       0
+      ],
+      [
+       "die Wurst",
+       1
+      ],
+      [
+       "der Kuchen",
+       0
+      ],
+      [
+       "das Fleisch",
+       1
+      ],
+      [
+       "das Brötchen",
+       0
+      ]
+     ],
+     "why": "You buy bread, cake and rolls at the bakery. You buy sausage and meat at the butcher's.",
+     "topic": "Shopping and prices",
+     "lesson": 13
+    },
+    {
+     "type": "choice",
+     "q": "How do you say 4,50 € in German?",
+     "opts": [
+      "vier Euro fünfzig",
+      "fünfzig Euro vier",
+      "vierzig Euro fünf",
+      "vier Cent fünfzig"
+     ],
+     "a": 0,
+     "why": "Say the Euros first, then the Cent number: vier Euro fünfzig.",
+     "topic": "Shopping and prices",
+     "lesson": 12
+    },
+    {
+     "type": "match",
+     "q": "Match each means of transport to its meaning.",
+     "pairs": [
+      [
+       "das Flugzeug",
+       "aeroplane"
+      ],
+      [
+       "das Schiff",
+       "ship"
+      ],
+      [
+       "das Fahrrad",
+       "bike"
+      ],
+      [
+       "der Zug",
+       "train"
+      ],
+      [
+       "zu Fuß",
+       "on foot"
+      ]
+     ],
+     "why": "Learn each transport word with its article. Zu Fuß is a fixed phrase.",
+     "topic": "Clothes and transport",
+     "lesson": 17
+    },
+    {
+     "type": "choice",
+     "q": "What does *Gehen Sie die erste Straße links.* mean?",
+     "opts": [
+      "Take the first street on the left.",
+      "Take the first street on the right.",
+      "Go straight on.",
+      "Go to the station."
+     ],
+     "a": 0,
+     "why": "Links means left and die erste Straße means the first street.",
+     "topic": "Directions and notices",
+     "lesson": 18
+    },
+    {
+     "type": "choice",
+     "q": "A shop sign says: *Montag bis Freitag geöffnet. Samstag geschlossen.* Can you shop on Saturday?",
+     "opts": [
+      "No, it is closed.",
+      "Yes, it is open.",
+      "Only in the morning.",
+      "Only on Monday."
+     ],
+     "a": 0,
+     "why": "Geschlossen means closed, so the shop is shut on Saturday.",
+     "topic": "Directions and notices",
+     "lesson": 19
+    },
+    {
+     "type": "choice",
+     "q": "Which job is *Sie ist Ärztin*?",
+     "opts": [
+      "A doctor",
+      "A teacher",
+      "A baker",
+      "A police officer"
+     ],
+     "a": 0,
+     "why": "Die Ärztin is a woman doctor. Add -in for a woman and the A gets an umlaut.",
+     "topic": "Health and jobs",
+     "lesson": 25
+    },
+    {
+     "type": "choice",
+     "q": "The dog is ten years old and the cat is four. Which sentence is correct?",
+     "opts": [
+      "Der Hund ist älter als die Katze.",
+      "Der Hund ist jünger als die Katze.",
+      "Die Katze ist älter als der Hund.",
+      "Der Hund ist am jüngsten."
+     ],
+     "a": 0,
+     "why": "Älter als means older than. Ten is older than four.",
+     "topic": "Holidays messages and comparatives",
+     "lesson": 29
+    },
+    {
+     "type": "read",
+     "passage": "Fahrplan\nZug nach Dublin: Abfahrt 09:00 Uhr, Gleis 3, Ankunft 11:00 Uhr\nZug nach Cork: Abfahrt 14:00 Uhr, Gleis 5, Ankunft 16:00 Uhr",
+     "topic": "Directions and notices",
+     "lesson": 19,
+     "items": [
+      {
+       "type": "choice",
+       "q": "Which platform does the train to Cork leave from?",
+       "opts": [
+        "Platform 5",
+        "Platform 3",
+        "Platform 9",
+        "Platform 14"
+       ],
+       "a": 0,
+       "why": "The timetable says Gleis 5 for the train to Cork.",
+       "topic": "Directions and notices",
+       "lesson": 19
+      },
+      {
+       "type": "choice",
+       "q": "Tim must arrive before midday. Which train should he take?",
+       "opts": [
+        "The train to Dublin",
+        "The train to Cork",
+        "Both trains",
+        "Neither train"
+       ],
+       "a": 0,
+       "why": "The Dublin train arrives (Ankunft) at 11:00 Uhr. The Cork train arrives at 16:00 Uhr.",
+       "topic": "Directions and notices",
+       "lesson": 19
+      },
+      {
+       "type": "choice",
+       "q": "When does the train to Cork leave?",
+       "opts": [
+        "14:00",
+        "09:00",
+        "16:00",
+        "11:00"
+       ],
+       "a": 0,
+       "why": "Abfahrt means departure. The Cork train has Abfahrt 14:00 Uhr.",
+       "topic": "Directions and notices",
+       "lesson": 19
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Speisekarte\nEssen: Suppe 3,50 € | Nudeln 6 € | Eis 2,50 €\nGetränke: Wasser 2 € | Apfelsaft 3 €",
+     "topic": "Food and restaurant",
+     "lesson": 15,
+     "items": [
+      {
+       "type": "choice",
+       "q": "Which food is the cheapest?",
+       "opts": [
+        "Das Eis",
+        "Die Suppe",
+        "Die Nudeln",
+        "Der Apfelsaft"
+       ],
+       "a": 0,
+       "why": "Eis costs 2,50 €, Suppe 3,50 € and Nudeln 6 €.",
+       "topic": "Food and restaurant",
+       "lesson": 15
+      },
+      {
+       "type": "choice",
+       "q": "Tim would like a soup and a water. What is the total?",
+       "opts": [
+        "5,50 €",
+        "5,00 €",
+        "6,00 €",
+        "8,50 €"
+       ],
+       "a": 0,
+       "why": "Suppe 3,50 € plus Wasser 2 € makes 5,50 €.",
+       "topic": "Shopping and prices",
+       "lesson": 12
+      },
+      {
+       "type": "type",
+       "q": "Wie viel kostet das Wasser? Write the price in words.",
+       "a": [
+        "zwei Euro"
+       ],
+       "why": "2 € is zwei Euro. Euro stays the same after a number.",
+       "topic": "Shopping and prices",
+       "lesson": 12
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Liebe Oma,\nich bin im Urlaub. Das Wetter ist sonnig und das Meer ist blau. Gestern bin ich zum Strand gegangen. Ich habe ein Eis gegessen.\nViele Grüße\nMia",
+     "topic": "Holidays messages and comparatives",
+     "lesson": 27,
+     "items": [
+      {
+       "type": "choice",
+       "q": "What did Mia do yesterday?",
+       "opts": [
+        "She went to the beach.",
+        "She went to school.",
+        "She phoned Oma.",
+        "She tidied her room."
+       ],
+       "a": 0,
+       "why": "Gestern bin ich zum Strand gegangen means Yesterday I went to the beach.",
+       "topic": "Perfekt",
+       "lesson": 22
+      },
+      {
+       "type": "choice",
+       "q": "What is the weather like?",
+       "opts": [
+        "Sunny",
+        "Rainy",
+        "Snowy",
+        "Windy"
+       ],
+       "a": 0,
+       "why": "Das Wetter ist sonnig means the weather is sunny.",
+       "topic": "Holidays messages and comparatives",
+       "lesson": 26
+      },
+      {
+       "type": "type",
+       "q": "Wie ist das Meer? Write one word.",
+       "a": [
+        "blau"
+       ],
+       "why": "Das Meer ist blau means the sea is blue.",
+       "topic": "Holidays messages and comparatives",
+       "lesson": 27
+      }
+     ]
+    },
+    {
+     "type": "read",
+     "passage": "Lieber Ben,\nich lade dich am Samstag zur Geburtstagsparty ein. Hast du Zeit? Die Party ist um 15:00 Uhr.\nViele Grüße\nMia\n\nLiebe Mia,\nleider nicht. Ich habe Bauchschmerzen und ich bin krank.\nViele Grüße\nBen",
+     "topic": "Holidays messages and comparatives",
+     "lesson": 28,
+     "items": [
+      {
+       "type": "choice",
+       "q": "When is the party?",
+       "opts": [
+        "On Saturday",
+        "On Sunday",
+        "On Friday",
+        "On Monday"
+       ],
+       "a": 0,
+       "why": "Am Samstag means on Saturday.",
+       "topic": "Holidays messages and comparatives",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "Can Ben come to the party?",
+       "opts": [
+        "No, he is ill.",
+        "Yes, gladly.",
+        "No, he has no money.",
+        "Yes, at 14:00."
+       ],
+       "a": 0,
+       "why": "Leider nicht means sadly not. Ben says Ich bin krank (I am ill).",
+       "topic": "Holidays messages and comparatives",
+       "lesson": 28
+      },
+      {
+       "type": "choice",
+       "q": "What is wrong with Ben?",
+       "opts": [
+        "Tummy ache",
+        "Headache",
+        "Toothache",
+        "Sore throat"
+       ],
+       "a": 0,
+       "why": "Bauchschmerzen means tummy ache.",
+       "topic": "Health and jobs",
+       "lesson": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Writing",
+   "note": "Type or build each answer. Remember capital letters on nouns and the dots on ä, ö, ü and ß.",
+   "items": [
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of ein: Ich habe ___ Bruder.",
+     "a": [
+      "einen"
+     ],
+     "why": "Bruder is a der word, so ein becomes einen after haben.",
+     "topic": "Accusative and possessives",
+     "lesson": 2
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of kein (not a): Ich habe ___ Schwester.",
+     "a": [
+      "keine"
+     ],
+     "why": "Schwester is a die word, so kein adds -e: keine.",
+     "topic": "Accusative and possessives",
+     "lesson": 4
+    },
+    {
+     "type": "type",
+     "q": "Tim has a dog. Fill the gap with the word for his: Das ist ___ Hund.",
+     "a": [
+      "sein"
+     ],
+     "why": "Tim is a boy, so use sein. Hund is a der word, so there is no ending.",
+     "topic": "Accusative and possessives",
+     "lesson": 5
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *You buy bread.*",
+     "words": [
+      "Du",
+      "kaufst",
+      "Brot",
+      "ein"
+     ],
+     "extra": [
+      "kaufen"
+     ],
+     "why": "Einkaufen is separable: kaufst stays second and ein jumps to the end.",
+     "topic": "Routine and separable verbs",
+     "lesson": 7,
+     "alt": [
+      [
+       "Brot",
+       "kaufst",
+       "du",
+       "ein"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of müssen: Du ___ lernen.",
+     "a": [
+      "musst"
+     ],
+     "why": "With du, müssen becomes musst. The other verb goes to the end.",
+     "topic": "Modal verbs",
+     "lesson": 8
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *May I eat cake?*",
+     "words": [
+      "Darf",
+      "ich",
+      "Kuchen",
+      "essen"
+     ],
+     "extra": [
+      "darfst"
+     ],
+     "why": "Darf ich comes first in a yes or no question. The second verb goes to the end.",
+     "topic": "Modal verbs",
+     "lesson": 9
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *On Monday I walk to school.*",
+     "words": [
+      "Am",
+      "Montag",
+      "gehe",
+      "ich",
+      "zu",
+      "Fuß",
+      "zur",
+      "Schule"
+     ],
+     "extra": [
+      "gehst"
+     ],
+     "why": "The verb is second. Then use the order when, how, where: am Montag, zu Fuß, zur Schule.",
+     "topic": "Word order",
+     "lesson": 11,
+     "alt": [
+      [
+       "Ich",
+       "gehe",
+       "am",
+       "Montag",
+       "zu",
+       "Fuß",
+       "zur",
+       "Schule"
+      ],
+      [
+       "Zu",
+       "Fuß",
+       "gehe",
+       "ich",
+       "am",
+       "Montag",
+       "zur",
+       "Schule"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of kosten: Wie viel ___ die Äpfel?",
+     "a": [
+      "kosten"
+     ],
+     "why": "Die Äpfel is plural, so use kosten. For one thing use kostet.",
+     "topic": "Shopping and prices",
+     "lesson": 12
+    },
+    {
+     "type": "type",
+     "q": "Write 5,20 € in words.",
+     "a": [
+      "fünf Euro zwanzig"
+     ],
+     "why": "Say the Euros first, then the Cent number: fünf Euro zwanzig.",
+     "topic": "Shopping and prices",
+     "lesson": 12
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *For dinner I eat soup.*",
+     "words": [
+      "Zum",
+      "Abendessen",
+      "esse",
+      "ich",
+      "Suppe"
+     ],
+     "extra": [
+      "isst"
+     ],
+     "why": "Zum Abendessen starts the sentence, so the verb is second and ich comes after it.",
+     "topic": "Food and restaurant",
+     "lesson": 14,
+     "alt": [
+      [
+       "Ich",
+       "esse",
+       "Suppe",
+       "zum",
+       "Abendessen"
+      ],
+      [
+       "Ich",
+       "esse",
+       "zum",
+       "Abendessen",
+       "Suppe"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the right form of tragen: Du ___ eine Mütze.",
+     "a": [
+      "trägst"
+     ],
+     "why": "Tragen takes an umlaut with du: du trägst.",
+     "topic": "Clothes and transport",
+     "lesson": 16
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *I go to school by bike.*",
+     "words": [
+      "Ich",
+      "fahre",
+      "mit",
+      "dem",
+      "Fahrrad",
+      "zur",
+      "Schule"
+     ],
+     "extra": [
+      "der"
+     ],
+     "why": "Fahrrad is a das word, so use mit dem. The how part comes before the place.",
+     "topic": "Clothes and transport",
+     "lesson": 17,
+     "alt": [
+      [
+       "Mit",
+       "dem",
+       "Fahrrad",
+       "fahre",
+       "ich",
+       "zur",
+       "Schule"
+      ],
+      [
+       "Ich",
+       "fahre",
+       "zur",
+       "Schule",
+       "mit",
+       "dem",
+       "Fahrrad"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with one word (zu + dem): Ich gehe ___ Bahnhof.",
+     "a": [
+      "zum"
+     ],
+     "why": "Bahnhof is a der word, so zu dem becomes zum.",
+     "topic": "Directions and notices",
+     "lesson": 18
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the participle of essen: Ich habe einen Apfel ___.",
+     "a": [
+      "gegessen"
+     ],
+     "why": "Essen has the participle gegessen. It goes at the end of the sentence.",
+     "topic": "Perfekt",
+     "lesson": 21
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *Yesterday I went to the station.*",
+     "words": [
+      "Gestern",
+      "bin",
+      "ich",
+      "zum",
+      "Bahnhof",
+      "gegangen"
+     ],
+     "extra": [
+      "habe"
+     ],
+     "why": "Gehen is a movement verb, so use sein: bin gegangen. The participle goes last.",
+     "topic": "Perfekt",
+     "lesson": 22,
+     "alt": [
+      [
+       "Ich",
+       "bin",
+       "gestern",
+       "zum",
+       "Bahnhof",
+       "gegangen"
+      ]
+     ]
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap with the past form of sein: Du ___ gestern müde.",
+     "a": [
+      "warst"
+     ],
+     "why": "The past of du bist is du warst.",
+     "topic": "War and hatte",
+     "lesson": 23
+    },
+    {
+     "type": "order",
+     "q": "Put the words in order: *My tooth hurts.*",
+     "words": [
+      "Mein",
+      "Zahn",
+      "tut",
+      "weh"
+     ],
+     "extra": [
+      "tun"
+     ],
+     "why": "Tut is second and weh goes to the end. Zahn is a der word, so mein stays mein.",
+     "topic": "Health and jobs",
+     "lesson": 24
+    },
+    {
+     "type": "type",
+     "q": "Write the word for a woman doctor: die ___",
+     "a": [
+      "Ärztin"
+     ],
+     "why": "Add -in for a woman and the A gets an umlaut: die Ärztin.",
+     "topic": "Health and jobs",
+     "lesson": 25,
+     "hint": "Capital letter and umlaut"
+    },
+    {
+     "type": "type",
+     "q": "Complete the start of a letter to your grandpa: ___ Opa,",
+     "a": [
+      "Lieber",
+      "Lieber Opa"
+     ],
+     "why": "Use Lieber for a boy or man and Liebe for a girl or woman.",
+     "topic": "Holidays messages and comparatives",
+     "lesson": 27
+    },
+    {
+     "type": "type",
+     "q": "Fill the gap: Der Hund ist ___ als die Katze. (schnell)",
+     "a": [
+      "schneller"
+     ],
+     "why": "Add -er to compare, then use als: schneller als.",
+     "topic": "Holidays messages and comparatives",
+     "lesson": 29
+    }
+   ]
+  }
+ ]
+}

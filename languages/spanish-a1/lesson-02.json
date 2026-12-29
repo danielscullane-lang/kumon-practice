@@ -1,0 +1,27 @@
+{
+ "id":"spanish-a1-02","title":"Me llamo: saying who you are","icon":"🙋",
+ "goal":"say and write your name, ask someone's name and ask how they are",
+ "intro":"Now you can say hello. Next, let us say who we are! These sentences start almost every Spanish conversation.",
+ "teach":[
+  {"heading":"My name is... What is your name?","text":"To say your name, write **Me llamo** and then your name. It really means 'I call myself'. To ask a friend, write **¿Cómo te llamas?** In Spanish a question starts with an upside-down **¿** and ends with **?**. **Mucho gusto** means pleased to meet you.","table":{"head":["Spanish","English"],"rows":[["**Me llamo Lola.**","My name is Lola."],["**¿Cómo te llamas?**","What is your name?"],["**Mucho gusto.**","Pleased to meet you."],["**¿Y tú?**","And you?"]]},"tip":"Cómo has an accent on the o. Me llamo has two l letters: ll."},
+  {"heading":"How are you?","text":"To ask a friend how they are, write **¿Cómo estás?** You can answer **Muy bien, gracias** (very well, thank you) or **Así así** (so so). Then ask back with **¿Y tú?**","table":{"head":["Spanish","English"],"rows":[["**¿Cómo estás?**","How are you?"],["**Muy bien, gracias.**","Very well, thank you."],["**Así así.**","So so."],["**bien**","well, fine"],["**mal**","bad, badly"]]}}
+ ],
+ "words":[{"t":"me llamo","en":"my name is"},{"t":"¿Cómo te llamas?","en":"What is your name?"},{"t":"mucho gusto","en":"pleased to meet you"},{"t":"¿Y tú?","en":"And you?"},{"t":"¿Cómo estás?","en":"How are you?"},{"t":"muy bien","en":"very well"},{"t":"así así","en":"so so"},{"t":"bien","en":"well, fine"},{"t":"mal","en":"bad, badly"}],
+ "activities":[
+  {"type":"choice","q":"What does **Me llamo Sam** mean?","opts":["My name is Sam","I like Sam","Hello, Sam","Goodbye, Sam"],"a":0,"why":"Me llamo means my name is."},
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["me llamo","my name is"],["¿Cómo te llamas?","What is your name?"],["¿Cómo estás?","How are you?"],["muy bien","very well"],["mucho gusto","pleased to meet you"]]},
+  {"type":"order","q":"Build the question: *What is your name?*","words":["¿Cómo","te","llamas?"],"extra":["llamo"],"why":"¿Cómo te llamas? Llamas goes with te (you)."},
+  {"type":"type","q":"Write in Spanish: *My name is Lola.*","a":["me llamo lola"],"why":"Me llamo Lola."},
+  {"type":"type","q":"Fill the gap: Hola, ___ llamo Pablo.","a":["me"],"why":"Me llamo means my name is."},
+  {"type":"choice","q":"Someone asks you **¿Cómo te llamas?** What is the best reply?","opts":["Me llamo Marta.","Muy bien, gracias.","Adiós.","De nada."],"a":0,"why":"The question asks your name, so you answer Me llamo..."},
+  {"type":"type","q":"Reply to **¿Cómo estás?** Say you are very well and thank them.","a":["muy bien, gracias","muy bien gracias","estoy muy bien, gracias","estoy muy bien gracias","estoy bien, gracias","bien, gracias","bien gracias"],"hint":"Start with Muy bien...","why":"Muy bien, gracias."},
+  {"type":"sort","q":"Which phrases answer a question about your name, and which about how you are?","groups":["Name","How I am"],"items":[["Me llamo Ana",0],["Me llamo Pablo",0],["Muy bien",1],["Así así",1],["Mal",1]],"why":"Me llamo... gives a name. Muy bien, así así and mal tell how you feel."},
+  {"type":"read","passage":"**Lola:** ¡Hola! Me llamo Lola. ¿Cómo te llamas?\n**Pablo:** Me llamo Pablo. Mucho gusto.\n**Lola:** Mucho gusto. ¿Cómo estás?\n**Pablo:** Muy bien, gracias. ¿Y tú?\n**Lola:** Así así.","items":[
+    {"type":"choice","q":"What is the boy's name?","opts":["Pablo","Lola","Sam","Ana"],"a":0,"why":"He says: Me llamo Pablo."},
+    {"type":"choice","q":"How is Lola?","opts":["So so","Very well","Bad","Hungry"],"a":0,"why":"Lola says: Así así, which means so so."}]},
+  {"type":"type","q":"Write the Spanish for **goodbye**.","a":["adiós","hasta luego"],"why":"Adiós or hasta luego both say goodbye."},
+  {"type":"choice","q":"Someone says **Gracias**. What do you reply?","opts":["De nada","Me llamo","Buenas noches","Muy bien"],"a":0,"why":"De nada means you're welcome."},
+  {"type":"write","q":"Write a short chat. Say hello, say your name and ask your friend's name.","model":"¡Hola! Me llamo Alannah. ¿Cómo te llamas?","checks":["I said hello","I wrote Me llamo and my name","I asked ¿Cómo te llamas?","I used ¿ at the start and ? at the end of the question","I wrote cómo with an accent"]}
+ ],
+ "recap":"me llamo, ¿Cómo te llamas?, mucho gusto, ¿Cómo estás?, muy bien, así así and ¿Y tú?"
+}

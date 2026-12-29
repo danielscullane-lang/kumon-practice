@@ -1,0 +1,29 @@
+{
+ "id":"german-a2-17","title":"Verkehrsmittel: transport","icon":"🚌",
+ "goal":"say how you travel using mit dem and zu Fuß",
+ "intro":"Hoo-hoo! I travel by wing, which is quiet but tiring. How do you travel? Let us learn the German words.",
+ "teach":[
+  {"heading":"Ways to travel","text":"Learn each word with its article. Walking is not a vehicle, so it has its own phrase: **zu Fuß** (on foot).","table":{"head":["German","English"],"rows":[["**der Bus**","bus"],["**der Zug**","train"],["**das Auto**","car"],["**das Fahrrad**","bike"],["**das Flugzeug**","aeroplane"],["**das Schiff**","ship"],["**zu Fuß**","on foot"]]}},
+  {"heading":"Mit dem ...","text":"For travelling by something, use **mit dem** with der and das words. Learn it as a fixed phrase: **mit dem Bus, mit dem Zug, mit dem Auto, mit dem Fahrrad, mit dem Schiff**. Use **fahren** (to travel) with most of them.","table":{"head":["German","English"],"rows":[["**Ich fahre mit dem Bus.**","I go by bus."],["**Ich fahre mit dem Zug.**","I go by train."],["**Ich fliege mit dem Flugzeug.**","I fly by aeroplane."],["**Ich gehe zu Fuß.**","I go on foot."]]},"tip":"Fahren has an umlaut for du and er: du fährst, er fährt."},
+  {"heading":"How do you get to school?","text":"Ask **Wie kommst du zur Schule?** and answer with the how part before the place. Remember wann, wie, wo.","table":{"head":["German","English"],"rows":[["**Ich fahre mit dem Bus zur Schule.**","I go to school by bus."],["**Ich gehe zu Fuß zur Schule.**","I walk to school."],["**Ben fährt mit dem Fahrrad.**","Ben goes by bike."],["**Am Samstag fahren wir mit dem Auto nach Dublin.**","On Saturday we go to Dublin by car."]]}}
+ ],
+ "words":[{"t":"der Bus","en":"bus"},{"t":"der Zug","en":"train"},{"t":"das Auto","en":"car"},{"t":"das Fahrrad","en":"bike"},{"t":"das Flugzeug","en":"aeroplane"},{"t":"das Schiff","en":"ship"},{"t":"zu Fuß","en":"on foot"},{"t":"mit dem Bus","en":"by bus"},{"t":"fahren","en":"to travel, to drive"},{"t":"du fährst","en":"you travel"}],
+ "activities":[
+  {"type":"match","q":"Match the transport words to English.","pairs":[["der Bus","bus"],["der Zug","train"],["das Auto","car"],["das Fahrrad","bike"],["das Flugzeug","aeroplane"],["das Schiff","ship"]]},
+  {"type":"choice","q":"Which one goes through the sky?","opts":["mit dem Flugzeug","mit dem Zug","mit dem Bus","zu Fuß"],"a":0,"why":"Das Flugzeug is the aeroplane."},
+  {"type":"type","q":"Fill the gap: **Ich fahre ___ Bus.** (mit dem or mit der)","a":["mit dem"],"why":"Bus is a der word: mit dem Bus."},
+  {"type":"type","q":"Fill the gap: **Ich gehe ___ Fuß.**","a":["zu"],"why":"Zu Fuß is a fixed phrase."},
+  {"type":"type","q":"Fill the gap: **Du ___ mit dem Fahrrad.** (fahren)","a":["fährst"],"why":"With du: du fährst, with an umlaut."},
+  {"type":"sort","q":"Is it a der or a das word?","groups":["der","das"],"items":[["Bus",0],["Zug",0],["Auto",1],["Fahrrad",1],["Schiff",1],["Flugzeug",1]],"why":"Bus and Zug are der. Auto, Fahrrad, Schiff and Flugzeug are das."},
+  {"type":"order","q":"Build the sentence: *I go to school by bus.*","words":["Ich","fahre","mit","dem","Bus","zur","Schule"],"alt":[["Mit", "dem", "Bus", "fahre", "ich", "zur", "Schule"]],"extra":["zu"],"why":"Ich fahre mit dem Bus zur Schule: how, then where."},
+  {"type":"order","q":"Build the sentence: *On Monday I go by train.*","words":["Am","Montag","fahre","ich","mit","dem","Zug"],"alt":[["Ich","fahre","am","Montag","mit","dem","Zug"]],"why":"Am Montag fahre ich mit dem Zug. The verb is second."},
+  {"type":"read","passage":"Mia fährt mit dem Bus zur Schule. Ben fährt mit dem Fahrrad. Ich gehe zu Fuß. Am Samstag fahren wir mit dem Auto nach Dublin.","items":[
+    {"type":"choice","q":"How does Ben go to school?","opts":["by bike","by bus","on foot","by car"],"a":0,"why":"Ben fährt mit dem Fahrrad."},
+    {"type":"type","q":"Mia fährt mit dem ___ zur Schule. Write the missing word.","a":["Bus"],"why":"Mia fährt mit dem Bus zur Schule."},
+    {"type":"choice","q":"How do they go to Dublin on Saturday?","opts":["by car","by train","by bike","by ship"],"a":0,"why":"Am Samstag fahren wir mit dem Auto nach Dublin."}]},
+  {"type":"type","q":"Write in German: *I go by train.*","a":["Ich fahre mit dem Zug"],"why":"Ich fahre mit dem Zug. Zug is a der word, so mit dem."},
+  {"type":"type","q":"Write the German for *on foot*.","a":["zu Fuß"],"why":"Zu Fuß, with a capital F and ß."},
+  {"type":"write","q":"Write two sentences: how you get to school, and how you travel on Saturday.","model":"Ich fahre mit dem Bus zur Schule. Am Samstag fahre ich mit dem Auto nach Dublin.","checks":["I used mit dem with Bus, Zug, Auto or Fahrrad","I put how before where","The verb fahre is second after Am Samstag"]}
+ ],
+ "recap":"transport words, mit dem Bus, zu Fuß, and du fährst, er fährt"
+}

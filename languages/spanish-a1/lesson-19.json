@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a1-19","title":"Números del 21 al 100: bigger numbers","icon":"💯",
+ "goal":"read and write the numbers from 21 to 100",
+ "intro":"¡Hola! Poppy here. You can already count to twenty. Today you will count all the way to one hundred, and I will show you the pattern.",
+ "teach":[
+  {"heading":"Twenty-one to twenty-nine","text":"These are written as **one word**: veinte plus the number. Some have accents, so look carefully at **veintidós**, **veintitrés** and **veintiséis**.","table":{"head":["Number","Spanish"],"rows":[["21","**veintiuno**"],["22","**veintidós**"],["23","**veintitrés**"],["24","**veinticuatro**"],["25","**veinticinco**"],["26","**veintiséis**"],["27","**veintisiete**"],["28","**veintiocho**"],["29","**veintinueve**"]]},"tip":"Veinte (20) becomes veinti- in all these words."},
+  {"heading":"The tens and the numbers between","text":"After 30 you write **the tens**, then **y** (and), then the unit, as three words: **treinta y uno** (31), **cuarenta y cinco** (45). One hundred is **cien**.","table":{"head":["Number","Spanish"],"rows":[["30","**treinta**"],["40","**cuarenta**"],["50","**cincuenta**"],["60","**sesenta**"],["70","**setenta**"],["80","**ochenta**"],["90","**noventa**"],["100","**cien**"],["31","**treinta y uno**"],["45","**cuarenta y cinco**"]]}}
+ ],
+ "words":[{"t":"veintiuno","en":"21"},{"t":"veinticinco","en":"25"},{"t":"treinta","en":"30"},{"t":"cuarenta","en":"40"},{"t":"cincuenta","en":"50"},{"t":"sesenta","en":"60"},{"t":"setenta","en":"70"},{"t":"ochenta","en":"80"},{"t":"noventa","en":"90"},{"t":"cien","en":"100"},{"t":"treinta y uno","en":"31"},{"t":"cuarenta y cinco","en":"45"}],
+ "activities":[
+  {"type":"choice","q":"Which number is **treinta**?","opts":["30","13","3","33"],"a":0,"why":"Treinta is 30."},
+  {"type":"match","q":"Match each number word to its digits.","pairs":[["veinticinco","25"],["cuarenta","40"],["sesenta","60"],["ochenta","80"],["cien","100"]]},
+  {"type":"type","q":"Write **50** in Spanish.","a":["cincuenta"],"why":"Cincuenta. Cinco is the start of the word."},
+  {"type":"type","q":"Write **45** in Spanish.","a":["cuarenta y cinco"],"why":"Cuarenta y cinco. Three separate words after 30."},
+  {"type":"order","q":"Build the number: *63*","words":["sesenta","y","tres"],"extra":["seis"],"why":"Sesenta y tres is 60 plus 3."},
+  {"type":"choice","q":"Which word is **90**?","opts":["noventa","ochenta","setenta","cincuenta"],"a":0,"why":"Noventa is 90."},
+  {"type":"type","q":"Write **22** in Spanish. It has an accent.","a":["veintidós"],"why":"Veintidós has an accent on the o."},
+  {"type":"sort","q":"Is the number less than 50 or more than 50?","groups":["Less than 50","More than 50"],"items":[["treinta",0],["cuarenta y dos",0],["veintisiete",0],["sesenta",1],["ochenta y uno",1],["noventa",1]],"why":"Treinta, cuarenta y dos and veintisiete are below 50. Sesenta, ochenta y uno and noventa are above 50."},
+  {"type":"read","passage":"**La tienda**\nUn cuaderno: cuatro euros.\nUna mochila: treinta y cinco euros.\nUn libro: doce euros.\n(la tienda = the shop, un cuaderno = a notebook)","items":[
+    {"type":"choice","q":"How much is the school bag?","opts":["35 euros","15 euros","30 euros","53 euros"],"a":0,"why":"Una mochila: treinta y cinco euros."},
+    {"type":"type","q":"Write the price of the book as a number word.","a":["doce euros","doce"],"why":"Un libro: doce euros."},
+    {"type":"choice","q":"Which costs the least?","opts":["the notebook","the school bag","the book","they cost the same"],"a":0,"why":"Cuatro euros is the smallest price."}]},
+  {"type":"type","q":"Write in Spanish: *My grandmother is seventy years old.*","a":["mi abuela tiene setenta años"],"why":"Mi abuela tiene setenta años. Tiene is she has."},
+  {"type":"type","q":"Complete the sum: *treinta + veinte = ___*","a":["cincuenta"],"why":"30 plus 20 is 50, cincuenta."},
+  {"type":"choice","q":"Which number word is spelled correctly?","opts":["veintitrés","veintitres","veinte tres","veintitrez"],"a":0,"why":"Veintitrés is one word with an accent on the e."},
+  {"type":"type","q":"Write the date in Spanish: *the 31st of December*","a":["el treinta y uno de diciembre"],"why":"El treinta y uno de diciembre. Months have a small letter."},
+  {"type":"write","q":"Write two sentences about ages. Say how old you are and how old someone in your family is (you can make it up).","model":"Tengo ocho años. Mi abuela tiene setenta años.","checks":["I used tengo for me","I used tiene for another person","I wrote the number as a word","I wrote años with the ñ"]}
+ ],
+ "recap":"numbers from 21 to 100 (veintiuno, treinta, cuarenta y cinco, cien)"
+}

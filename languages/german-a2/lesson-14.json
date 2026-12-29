@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-14","title":"Essen und Trinken: meals","icon":"🍝",
+ "goal":"name the meals of the day and say what you eat and drink for each",
+ "intro":"Hoo-hoo! Poppy is hungry. Mice are my favourite dinner, but you will want something different. Let us learn meals and foods.",
+ "teach":[
+  {"heading":"Meals","text":"There are three main meals. To say for breakfast, use **zum**: **zum Frühstück**. The verb stays second, so the subject comes after it.","table":{"head":["German","English"],"rows":[["**das Frühstück**","breakfast"],["**das Mittagessen**","lunch"],["**das Abendessen**","dinner, evening meal"],["**Zum Frühstück esse ich Brot.**","For breakfast I eat bread."],["**Zum Abendessen esse ich Nudeln.**","For dinner I eat pasta."]]}},
+  {"heading":"More foods","text":"**Nudeln** is always plural. **Obst** (fruit) and **Gemüse** (vegetables) are used without an article when you say you like them.","table":{"head":["German","English"],"rows":[["**die Suppe**","soup"],["**die Nudeln**","pasta, noodles"],["**der Reis**","rice"],["**das Gemüse**","vegetables"],["**das Obst**","fruit"]]},"tip":"Ich esse gern Obst. Ich esse kein Gemüse."},
+  {"heading":"Essen and trinken","text":"**Essen** (to eat) changes for du and er: **ich esse, du isst, er isst**. **Trinken** (to drink) is regular: **ich trinke, du trinkst, er trinkt**. To ask: **Was isst du zum Frühstück?**","table":{"head":["Who","essen","trinken"],"rows":[["ich","**esse**","**trinke**"],["du","**isst**","**trinkst**"],["er, sie","**isst**","**trinkt**"],["wir","**essen**","**trinken**"]]}}
+ ],
+ "words":[{"t":"das Frühstück","en":"breakfast"},{"t":"das Mittagessen","en":"lunch"},{"t":"das Abendessen","en":"dinner"},{"t":"die Suppe","en":"soup"},{"t":"die Nudeln","en":"pasta, noodles"},{"t":"der Reis","en":"rice"},{"t":"das Gemüse","en":"vegetables"},{"t":"das Obst","en":"fruit"},{"t":"zum Frühstück","en":"for breakfast"},{"t":"du isst","en":"you eat"}],
+ "activities":[
+  {"type":"match","q":"Match the foods and meals to English.","pairs":[["die Suppe","soup"],["die Nudeln","pasta"],["der Reis","rice"],["das Gemüse","vegetables"],["das Obst","fruit"],["das Frühstück","breakfast"]]},
+  {"type":"sort","q":"In German do you essen (eat) or trinken (drink) it?","groups":["essen","trinken"],"items":[["Suppe",0],["Milch",1],["Nudeln",0],["Saft",1],["Reis",0],["Wasser",1]],"why":"In German you eat Suppe. You drink Milch, Saft and Wasser."},
+  {"type":"type","q":"Fill the gap: **Zum Frühstück ___ ich Brot.** (essen)","a":["esse"],"why":"Ich esse. The verb is second after Zum Frühstück."},
+  {"type":"type","q":"Fill the gap: **Du ___ Nudeln.** (essen)","a":["isst"],"why":"With du: du isst."},
+  {"type":"type","q":"Fill the gap: **Er ___ Milch.** (trinken)","a":["trinkt"],"why":"With er: er trinkt."},
+  {"type":"choice","q":"Which meal do you eat in the evening?","opts":["das Abendessen","das Frühstück","das Mittagessen","das Obst"],"a":0,"why":"Abend means evening, so Abendessen is the evening meal."},
+  {"type":"order","q":"Build the sentence: *For breakfast I eat bread.*","words":["Zum","Frühstück","esse","ich","Brot"],"alt":[["Ich","esse","zum","Frühstück","Brot"]],"extra":["isst"],"why":"Zum Frühstück esse ich Brot. Esse is the second idea."},
+  {"type":"order","q":"Build the question: *What do you eat for lunch?*","words":["Was","isst","du","zum","Mittagessen"],"extra":["esse"],"why":"Was isst du zum Mittagessen?"},
+  {"type":"read","passage":"Ben sagt: Zum Frühstück esse ich Brot und trinke Milch. Zum Mittagessen esse ich Suppe. Ich esse gern Nudeln, aber ich esse kein Gemüse. Zum Abendessen esse ich Reis.\n(sagt = says, aber = but)","items":[
+    {"type":"choice","q":"What does Ben drink for breakfast?","opts":["milk","juice","water","tea"],"a":0,"why":"Zum Frühstück esse ich Brot und trinke Milch."},
+    {"type":"type","q":"What does Ben eat for lunch? Write it in German.","a":["Suppe"],"why":"Zum Mittagessen esse ich Suppe."},
+    {"type":"choice","q":"What does Ben not eat?","opts":["vegetables","pasta","rice","soup"],"a":0,"why":"Ich esse kein Gemüse."},
+    {"type":"type","q":"What does Ben eat for dinner? Write it in German.","a":["Reis"],"why":"Zum Abendessen esse ich Reis."}]},
+  {"type":"type","q":"Write in German: *I like to eat fruit.*","a":["Ich esse gern Obst"],"why":"Ich esse gern Obst. Obst has a capital letter."},
+  {"type":"type","q":"Write the German word for *dinner, the evening meal*.","a":["das Abendessen","Abendessen"],"why":"Das Abendessen, with a capital letter."},
+  {"type":"write","q":"Write two sentences: what you eat for breakfast and for dinner.","model":"Zum Frühstück esse ich Brot. Zum Abendessen esse ich Nudeln.","checks":["I started with Zum Frühstück or Zum Abendessen","The verb esse comes before ich","I wrote the food words with capital letters"]}
+ ],
+ "recap":"meals (zum Frühstück), foods, and essen: ich esse, du isst"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-11","title":"Wortstellung: word order","icon":"🧩",
+ "goal":"build German sentences with the verb in second place and time, how, where in order",
+ "intro":"Hoo-hoo! Welcome back. German sentences are like a tidy nest: every piece has its place. Today we learn where the verb sits and in what order the extra bits go.",
+ "teach":[
+  {"heading":"The verb is second","text":"In a German statement the verb is always the **second idea**. If you start with a time word like **heute**, the subject (ich) jumps behind the verb. The meaning stays the same.","table":{"head":["German","English"],"rows":[["**Ich spiele heute Fußball.**","I play football today."],["**Heute spiele ich Fußball.**","Today I play football."],["**Am Montag spiele ich Fußball.**","On Monday I play football."],["**Im Sommer schwimme ich gern.**","In summer I like swimming."]]},"tip":"Count ideas, not words. Am Montag is one idea, so spiele is still second."},
+  {"heading":"Time, how, where","text":"When you add more information, use this order: **when** (time), **how** (manner), **where** (place). Remember it as: **wann, wie, wo**.","table":{"head":["When","How","Where"],"rows":[["am Montag","mit dem Bus","nach Hause"],["heute","zu Fuß","zur Schule"],["morgen","mit dem Zug","nach Dublin"]]},"tip":"Ich fahre am Montag mit dem Bus nach Hause. Ich gehe heute zu Fuß zur Schule."},
+  {"heading":"Modal and separable verbs too","text":"The verb is still in second place when you start with a time word. The second verb or the separable part stays at the end.","table":{"head":["German","English"],"rows":[["**Heute kann ich schwimmen.**","Today I can swim."],["**Morgen muss ich lernen.**","Tomorrow I must study."],["**Heute stehe ich um sieben Uhr auf.**","Today I get up at seven o'clock."]]}}
+ ],
+ "words":[{"t":"heute","en":"today"},{"t":"morgen","en":"tomorrow"},{"t":"am Montag","en":"on Monday"},{"t":"im Sommer","en":"in summer"},{"t":"dann","en":"then"},{"t":"mit dem Bus","en":"by bus"},{"t":"zu Fuß","en":"on foot"},{"t":"nach Hause","en":"home (going)"},{"t":"zur Schule","en":"to school"},{"t":"nach der Schule","en":"after school"}],
+ "activities":[
+  {"type":"choice","q":"Which sentence is correct?","opts":["Heute spiele ich Fußball.","Heute ich spiele Fußball.","Ich heute spiele Fußball.","Spiele heute ich Fußball."],"a":0,"why":"The verb must be the second idea: Heute spiele ich Fußball."},
+  {"type":"order","q":"Build the sentence: *On Monday I go by bus.*","words":["Am","Montag","fahre","ich","mit","dem","Bus"],"alt":[["Ich","fahre","am","Montag","mit","dem","Bus"]],"extra":["fährt"],"why":"Am Montag fahre ich mit dem Bus. The verb fahre is second."},
+  {"type":"order","q":"Build the sentence: *Today I learn German.*","words":["Heute","lerne","ich","Deutsch"],"alt":[["Ich","lerne","heute","Deutsch"]],"why":"Heute lerne ich Deutsch. After heute the verb comes before ich."},
+  {"type":"type","q":"Fill the gap: **Im Sommer schwimme ___ gern.**","a":["ich"],"why":"Schwimme goes with ich, and the verb is second: Im Sommer schwimme ich gern."},
+  {"type":"type","q":"Fill the gap: **Am Samstag ___ ich Hausaufgaben.** (machen)","a":["mache"],"why":"Ich mache. The verb stays second after Am Samstag."},
+  {"type":"sort","q":"Is it when, how or where?","groups":["When","How","Where"],"items":[["am Montag",0],["heute",0],["mit dem Bus",1],["zu Fuß",1],["nach Hause",2],["zur Schule",2]],"why":"The order is time, how, place: wann, wie, wo."},
+  {"type":"order","q":"Build the sentence: *I go home by bus on Monday.*","words":["Ich","fahre","am","Montag","mit","dem","Bus","nach","Hause"],"alt":[["Am","Montag","fahre","ich","mit","dem","Bus","nach","Hause"]],"extra":["zu"],"why":"Ich fahre am Montag mit dem Bus nach Hause: when, how, where."},
+  {"type":"read","passage":"Hallo! Ich bin Mia. Heute ist Montag. Um sieben Uhr stehe ich auf. Dann gehe ich zu Fuß zur Schule. Nach der Schule spiele ich Fußball.\n(nach der Schule = after school)","items":[
+    {"type":"choice","q":"Which day is it?","opts":["Monday","Tuesday","Saturday","Sunday"],"a":0,"why":"Heute ist Montag."},
+    {"type":"choice","q":"How does Mia go to school?","opts":["on foot","by bus","by car","by bike"],"a":0,"why":"Dann gehe ich zu Fuß zur Schule."},
+    {"type":"type","q":"What does Mia play after school? Write it in German.","a":["Fußball"],"why":"Nach der Schule spiele ich Fußball."}]},
+  {"type":"type","q":"Write in German: *Today I play football.*","a":["Heute spiele ich Fußball","Ich spiele heute Fußball"],"why":"Heute spiele ich Fußball. Both orders are fine, but with Heute first the verb comes next."},
+  {"type":"match","q":"Match the time words.","pairs":[["heute","today"],["morgen","tomorrow"],["am Montag","on Monday"],["im Sommer","in summer"],["dann","then"]]},
+  {"type":"write","q":"Write two sentences. Start one with Heute and one with Am Samstag. Say what you do.","model":"Heute spiele ich Fußball. Am Samstag fahre ich mit dem Bus nach Hause.","checks":["The verb is the second idea in each sentence","I wrote ich after the verb when I started with a time word","I used capital letters for the first word and for nouns like Fußball"]}
+ ],
+ "recap":"verb second (Heute spiele ich ...) and the order when, how, where"
+}

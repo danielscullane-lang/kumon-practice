@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-26","title":"Mi casa: house and rooms","icon":"🏠",
+ "goal":"name rooms and furniture and use hay and está to say what is there and where things are",
+ "intro":"Poppy lives in a tree, but you live in a house! Let us learn the rooms of the house and use two small words, hay and está.",
+ "teach":[
+  {"heading":"Rooms and things","text":"A house is **una casa**. Learn these rooms with their articles. The accent in **jardín** and **salón** is important!","table":{"head":["Spanish","English"],"rows":[["**la cocina**","kitchen"],["**el dormitorio**","bedroom"],["**el baño**","bathroom"],["**el salón**","living room"],["**el jardín**","garden"],["**la cama**","bed"],["**la mesa**","table"],["**el sofá**","sofa"]]},"tip":"Notice ñ in baño. Without the squiggle it is a different word!"},
+  {"heading":"Hay or está?","text":"**Hay** means there is or there are. It never changes and goes with **un**, **una** or numbers. **Está** (or **están**) says where a particular thing is, and goes with el, la or mi.","table":{"head":["Spanish","English"],"rows":[["**Hay una cama en el dormitorio.**","There is a bed in the bedroom."],["**La cama está en el dormitorio.**","The bed is in the bedroom."],["**En mi casa hay dos baños.**","In my house there are two bathrooms."],["**El sofá está en el salón.**","The sofa is in the living room."]]}}
+ ],
+ "words":[{"t":"la casa","en":"house"},{"t":"la cocina","en":"kitchen"},{"t":"el dormitorio","en":"bedroom"},{"t":"el baño","en":"bathroom"},{"t":"el salón","en":"living room"},{"t":"el jardín","en":"garden"},{"t":"la cama","en":"bed"},{"t":"la mesa","en":"table"},{"t":"el sofá","en":"sofa"},{"t":"hay","en":"there is, there are"}],
+ "activities":[
+  {"type":"match","q":"Match the rooms.","pairs":[["la cocina","kitchen"],["el dormitorio","bedroom"],["el baño","bathroom"],["el salón","living room"],["el jardín","garden"]]},
+  {"type":"type","q":"Write in Spanish: *the kitchen*","a":["la cocina"],"why":"Cocina ends in -a, so la cocina."},
+  {"type":"choice","q":"In which room do you sleep?","opts":["El dormitorio","La cocina","El baño","El jardín"],"a":0,"why":"El dormitorio is the bedroom."},
+  {"type":"type","q":"Fill the gap: ___ un jardín. (There is)","a":["hay"],"why":"Hay means there is, with un or una."},
+  {"type":"type","q":"Fill the gap: El sofá ___ en el salón.","a":["está"],"why":"El sofá is a particular thing, so está."},
+  {"type":"sort","q":"Is it el or la?","groups":["el","la"],"items":[["cocina",1],["dormitorio",0],["baño",0],["casa",1],["salón",0],["mesa",1]],"why":"Dormitorio, baño and salón are masculine. Cocina, casa and mesa are feminine. (Lesson 5)"},
+  {"type":"order","q":"Build the sentence: *There is a table in the kitchen.*","words":["Hay","una","mesa","en","la","cocina"],"extra":["está"],"why":"Hay una mesa en la cocina."},
+  {"type":"read","passage":"**Mi casa**\nMi casa es blanca. En mi casa hay tres dormitorios y dos baños. Hay un jardín. El gato está en el salón.\n(tres = three)","items":[
+    {"type":"choice","q":"How many bathrooms are there?","opts":["2","3","1","4"],"a":0,"why":"Hay dos baños."},
+    {"type":"type","q":"Where is the cat? Write the room in Spanish with its article.","a":["el salón","en el salón"],"why":"El gato está en el salón."}]},
+  {"type":"choice","q":"Choose the best word: ___ un libro en la mesa.","opts":["Hay","Está","Soy","Son"],"a":0,"why":"Un libro is a new thing, so hay."},
+  {"type":"type","q":"Write in Spanish: *There is a garden.*","a":["hay un jardín"],"why":"Hay un jardín. Jardín has an accent."},
+  {"type":"type","q":"Fill the gap with a number word: Hay ___ baños. (2, Lesson 3)","a":["dos"],"why":"Dos is 2."},
+  {"type":"type","q":"Write the plural: el baño becomes ___ ___ (Lesson 7)","a":["los baños"],"why":"Baño ends in a vowel, so add -s: los baños."},
+  {"type":"type","q":"Write in Spanish: *the white house* (Lesson 11)","a":["la casa blanca"],"why":"The colour goes after the noun and agrees: la casa blanca."},
+  {"type":"write","q":"Write two sentences about your own house: where you live, and one room or thing in it.","model":"Vivo en una casa. Hay un jardín y dos baños.","checks":["I used vivo or hay correctly","I used a room word with its article","I started with a capital letter"]}
+ ],
+ "recap":"rooms of the house, furniture, and hay (there is) or está (is) for places"
+}

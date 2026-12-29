@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-15","title":"Verbos en -ar: hablar, cantar, bailar","icon":"💃",
+ "goal":"use regular -ar verbs to say what you and other people do",
+ "intro":"¡Hola! Poppy here. Now we make sentences with action words. One pattern unlocks hundreds of Spanish verbs, so look carefully.",
+ "teach":[
+  {"heading":"Verbs ending in -ar","text":"A verb in a dictionary is in its **infinitive** form, like **hablar** (to speak). To use it, remove **-ar** and add the ending for the person. The endings are **-o, -as, -a, -amos, -áis, -an**. You can often leave out the pronoun: **Hablo español** means I speak Spanish.","table":{"head":["Person","hablar"],"rows":[["yo (I)","**hablo**"],["tú (you)","**hablas**"],["él / ella (he / she)","**habla**"],["nosotros (we)","**hablamos**"],["vosotros (you, plural)","**habláis**"],["ellos / ellas (they)","**hablan**"]]},"tip":"Habláis has an accent on the a. The other five forms have no accent."},
+  {"heading":"More -ar verbs","text":"The same pattern works for all of these. Change **cantar** to **canto**, **cantas**, **canta**, **cantamos**, **cantáis**, **cantan**. Language names start with a small letter: **español**, **inglés**.","table":{"head":["Spanish","English"],"rows":[["**hablar**","to speak"],["**estudiar**","to study"],["**bailar**","to dance"],["**cantar**","to sing"],["**trabajar**","to work"],["**Bailo y canto.**","I dance and I sing."],["**Mi madre trabaja.**","My mother works."]]}}
+ ],
+ "words":[{"t":"hablar","en":"to speak"},{"t":"estudiar","en":"to study"},{"t":"bailar","en":"to dance"},{"t":"cantar","en":"to sing"},{"t":"trabajar","en":"to work"},{"t":"yo","en":"I"},{"t":"tú","en":"you"},{"t":"él / ella","en":"he / she"},{"t":"nosotros","en":"we"},{"t":"ellos","en":"they"},{"t":"español","en":"Spanish (language)"},{"t":"inglés","en":"English (language)"}],
+ "activities":[
+  {"type":"choice","q":"What does **bailar** mean?","opts":["to dance","to sing","to work","to study"],"a":0,"why":"Bailar is to dance."},
+  {"type":"match","q":"Match each verb to its English meaning.","pairs":[["hablar","to speak"],["estudiar","to study"],["bailar","to dance"],["cantar","to sing"],["trabajar","to work"]]},
+  {"type":"choice","q":"Complete: *Yo ___ en el colegio.* (cantar)","opts":["canto","cantas","canta","cantan"],"a":0,"why":"With yo the ending is -o: canto."},
+  {"type":"type","q":"Write the **tú** form of **hablar**.","a":["hablas","tú hablas"],"why":"Hablas. The tú ending is -as."},
+  {"type":"type","q":"Complete: *Ella ___ muy bien.* (bailar)","a":["baila","ella baila"],"why":"Ella uses the -a ending: baila."},
+  {"type":"order","q":"Build the sentence: *We study Spanish.*","words":["Nosotros","estudiamos","español"],"extra":["estudio"],"why":"Estudiamos español. The nosotros ending is -amos."},
+  {"type":"sort","q":"Which person does each verb form match?","groups":["yo (I)","ellos (they)"],"items":[["canto",0],["bailo",0],["estudio",0],["cantan",1],["trabajan",1],["hablan",1]],"why":"The -o ending goes with yo. The -an ending goes with ellos."},
+  {"type":"read","passage":"Me llamo Carmen. Tengo ocho años. Mi madre trabaja en un colegio. Mi padre canta y baila. Yo estudio y hablo inglés y español.\n(en un colegio = in a school)","items":[
+    {"type":"choice","q":"Who works in a school?","opts":["Carmen's mother","Carmen's father","Carmen","Carmen's sister"],"a":0,"why":"Mi madre trabaja en un colegio."},
+    {"type":"choice","q":"What does Carmen's father do?","opts":["He sings and dances","He studies","He works in a school","He speaks Spanish"],"a":0,"why":"Mi padre canta y baila."},
+    {"type":"type","q":"Which verb form does Carmen use to say she studies?","a":["estudio"],"why":"Yo estudio. The yo ending is -o."}]},
+  {"type":"type","q":"Write in Spanish: *We sing.* (one word is enough)","a":["cantamos","nosotros cantamos"],"why":"Cantamos. The nosotros ending is -amos."},
+  {"type":"type","q":"Complete: *Mis padres ___.* (trabajar)","a":["trabajan","mis padres trabajan"],"why":"Mis padres means they, so the ending is -an."},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Tengo un perro negro.","Tengo una perro negro.","Tengo un perro negra.","Tengo un perros negro."],"a":0,"why":"Perro is masculine: un perro negro."},
+  {"type":"type","q":"Complete: *Mi hermana ___ muy bien.* (cantar)","a":["canta"],"why":"Mi hermana is she, so canta."},
+  {"type":"write","q":"Write two sentences about what you do. Use two different -ar verbs. For example: Hablo inglés. Bailo mucho.","model":"Hablo inglés y español. Bailo y canto.","checks":["I used at least two -ar verbs","My verbs end in -o because I wrote about me","I used y to join two things","I wrote español and inglés with small letters"]}
+ ],
+ "recap":"-ar verbs (hablar, estudiar, bailar, cantar, trabajar) with the endings -o, -as, -a, -amos, -áis, -an"
+}

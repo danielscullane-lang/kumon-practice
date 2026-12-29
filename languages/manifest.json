@@ -979,6 +979,202 @@
     "mins": 35,
     "pass": 50
    }
+  },
+  {
+   "id": "german-a2",
+   "lang": "german",
+   "level": "A2",
+   "title": "German A2: Weiter geht's",
+   "blurb": "Daily routine, shopping, food, travel, holidays, emails and the past in German. 30 short lessons, then the A2 test.",
+   "lessons": [
+    {
+     "id": "german-a2-01",
+     "title": "Willkommen zurück: sein, haben and you",
+     "icon": "👋",
+     "file": "lesson-01.json"
+    },
+    {
+     "id": "german-a2-02",
+     "title": "Ich habe einen Hund: ein, einen, eine",
+     "icon": "🐕",
+     "file": "lesson-02.json"
+    },
+    {
+     "id": "german-a2-03",
+     "title": "Ich sehe den Hund: den, die, das",
+     "icon": "👀",
+     "file": "lesson-03.json"
+    },
+    {
+     "id": "german-a2-04",
+     "title": "Kein und mein: keinen, meinen",
+     "icon": "🚫",
+     "file": "lesson-04.json"
+    },
+    {
+     "id": "german-a2-05",
+     "title": "Mein, dein, sein, ihr, unser",
+     "icon": "👨‍👩‍👧",
+     "file": "lesson-05.json"
+    },
+    {
+     "id": "german-a2-06",
+     "title": "Mein Tag: daily routine",
+     "icon": "⏰",
+     "file": "lesson-06.json"
+    },
+    {
+     "id": "german-a2-07",
+     "title": "Trennbare Verben: aufstehen and friends",
+     "icon": "🧩",
+     "file": "lesson-07.json"
+    },
+    {
+     "id": "german-a2-08",
+     "title": "Ich kann, ich muss: können and müssen",
+     "icon": "💪",
+     "file": "lesson-08.json"
+    },
+    {
+     "id": "german-a2-09",
+     "title": "Ich möchte, ich will, ich darf",
+     "icon": "🍦",
+     "file": "lesson-09.json"
+    },
+    {
+     "id": "german-a2-10",
+     "title": "Revision 1: Wiederholung",
+     "icon": "⭐",
+     "file": "lesson-10.json"
+    },
+    {
+     "id": "german-a2-11",
+     "title": "Wortstellung: word order",
+     "icon": "🧩",
+     "file": "lesson-11.json"
+    },
+    {
+     "id": "german-a2-12",
+     "title": "Einkaufen: prices in Euro and Cent",
+     "icon": "💶",
+     "file": "lesson-12.json"
+    },
+    {
+     "id": "german-a2-13",
+     "title": "Im Geschäft: in the shop",
+     "icon": "🛒",
+     "file": "lesson-13.json"
+    },
+    {
+     "id": "german-a2-14",
+     "title": "Essen und Trinken: meals",
+     "icon": "🍝",
+     "file": "lesson-14.json"
+    },
+    {
+     "id": "german-a2-15",
+     "title": "Im Restaurant: at the restaurant",
+     "icon": "🍽️",
+     "file": "lesson-15.json"
+    },
+    {
+     "id": "german-a2-16",
+     "title": "Kleidung: clothes",
+     "icon": "👗",
+     "file": "lesson-16.json"
+    },
+    {
+     "id": "german-a2-17",
+     "title": "Verkehrsmittel: transport",
+     "icon": "🚌",
+     "file": "lesson-17.json"
+    },
+    {
+     "id": "german-a2-18",
+     "title": "Wo ist der Bahnhof? Directions",
+     "icon": "🧭",
+     "file": "lesson-18.json"
+    },
+    {
+     "id": "german-a2-19",
+     "title": "Fahrplan und Schilder: timetables and signs",
+     "icon": "🚉",
+     "file": "lesson-19.json"
+    },
+    {
+     "id": "german-a2-20",
+     "title": "Wiederholung 2: revision of lessons 11 to 19",
+     "icon": "⭐",
+     "file": "lesson-20.json"
+    },
+    {
+     "id": "german-a2-21",
+     "title": "Gestern: the Perfekt with haben",
+     "icon": "⏪",
+     "file": "lesson-21.json"
+    },
+    {
+     "id": "german-a2-22",
+     "title": "Gestern bin ich gegangen: the Perfekt with sein",
+     "icon": "🚌",
+     "file": "lesson-22.json"
+    },
+    {
+     "id": "german-a2-23",
+     "title": "Ich war, ich hatte: war and hatte",
+     "icon": "🕰️",
+     "file": "lesson-23.json"
+    },
+    {
+     "id": "german-a2-24",
+     "title": "Mein Kopf tut weh: health",
+     "icon": "🤒",
+     "file": "lesson-24.json"
+    },
+    {
+     "id": "german-a2-25",
+     "title": "Berufe: jobs",
+     "icon": "👩‍⚕️",
+     "file": "lesson-25.json"
+    },
+    {
+     "id": "german-a2-26",
+     "title": "Wie ist das Wetter?",
+     "icon": "🌦️",
+     "file": "lesson-26.json"
+    },
+    {
+     "id": "german-a2-27",
+     "title": "Urlaub und Postkarten: holidays",
+     "icon": "🏖️",
+     "file": "lesson-27.json"
+    },
+    {
+     "id": "german-a2-28",
+     "title": "Einladungen: invitations",
+     "icon": "🎉",
+     "file": "lesson-28.json"
+    },
+    {
+     "id": "german-a2-29",
+     "title": "Größer, schneller, älter: comparing",
+     "icon": "📏",
+     "file": "lesson-29.json"
+    },
+    {
+     "id": "german-a2-30",
+     "title": "Alles zusammen: course review and an email",
+     "icon": "🏆",
+     "file": "lesson-30.json"
+    }
+   ],
+   "exam": {
+    "title": "German A2 Test",
+    "questions": 44,
+    "marks": 44,
+    "mins": 40,
+    "pass": 50
+   }
   }
  ]
 }

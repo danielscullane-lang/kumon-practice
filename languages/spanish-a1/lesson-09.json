@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-09","title":"Tener: I have, and my age","icon":"🎂",
+ "goal":"use the verb tener (tengo, tienes, tiene) and say how old you are",
+ "intro":"Another very useful verb! Tener means to have. In Spanish you also use it to say your age, so let us write about birthdays.",
+ "teach":[
+  {"heading":"The verb tener","text":"**Tener** means **to have**. The yo form is **tengo**. The tú and él forms change the e to ie: **tienes** and **tiene**. Just like with ser, the little words yo and tú are often left out: **Tengo un gato** means I have a cat.","table":{"head":["Spanish","English"],"rows":[["**(yo) tengo**","I have"],["**(tú) tienes**","you have"],["**(él, ella) tiene**","he, she has"],["**(nosotros) tenemos**","we have"],["**(vosotros) tenéis**","you have (more than one friend)"],["**(ellos, ellas) tienen**","they have"]]},"tip":"Tenemos and tenéis keep the e. The change to ie happens only in tienes, tiene and tienen."},
+  {"heading":"How old are you?","text":"In Spanish you do not say 'I am eight'. You say 'I have eight years'. Write **Tengo ocho años**. To ask a friend, write **¿Cuántos años tienes?** Remember the ñ in **años**.","table":{"head":["Spanish","English"],"rows":[["**Tengo ocho años.**","I am eight years old."],["**¿Cuántos años tienes?**","How old are you?"],["**Lola tiene nueve años.**","Lola is nine years old."],["**Tengo un gato.**","I have a cat."],["**Tenemos una casa.**","We have a house."]]}}
+ ],
+ "words":[{"t":"tengo","en":"I have"},{"t":"tienes","en":"you have"},{"t":"tiene","en":"he, she has"},{"t":"tenemos","en":"we have"},{"t":"tenéis","en":"you have (more than one friend)"},{"t":"tienen","en":"they have"},{"t":"el año","en":"the year"},{"t":"tengo ocho años","en":"I am eight years old"},{"t":"¿Cuántos años tienes?","en":"How old are you?"}],
+ "activities":[
+  {"type":"choice","q":"What does **tengo** mean?","opts":["I have","I am","you have","he has"],"a":0,"why":"Tengo is I have."},
+  {"type":"match","q":"Match each person to the right form of tener.","pairs":[["yo","tengo"],["tú","tienes"],["ella","tiene"],["nosotros","tenemos"],["ellos","tienen"]]},
+  {"type":"type","q":"Fill the gap: Yo ___ un gato.","a":["tengo"],"why":"Yo goes with tengo."},
+  {"type":"type","q":"Fill the gap: Tú ___ una casa.","a":["tienes"],"why":"Tú goes with tienes."},
+  {"type":"type","q":"Fill the gap: Lola ___ nueve años.","a":["tiene"],"why":"Lola is she, so tiene."},
+  {"type":"type","q":"Write in Spanish: *I am eight years old.*","a":["tengo ocho años","yo tengo ocho años"],"hint":"Use tener, not ser.","why":"Spanish says I have eight years: Tengo ocho años."},
+  {"type":"order","q":"Build the question: *How old are you?*","words":["¿Cuántos","años","tienes?"],"extra":["tengo"],"why":"¿Cuántos años tienes? Tienes goes with tú."},
+  {"type":"choice","q":"Which sentence correctly says **I am nine years old**?","opts":["Tengo nueve años.","Soy nueve años.","Tienes nueve años.","Tengo nueve año."],"a":0,"why":"Use tener for age: Tengo nueve años."},
+  {"type":"read","passage":"**Lola:** ¡Hola! Me llamo Lola. Tengo ocho años. Tengo un gato.\n**Pablo:** Me llamo Pablo. Tengo diez años. Tengo un libro.","items":[
+    {"type":"choice","q":"How old is Lola?","opts":["Eight","Ten","Nine","Twelve"],"a":0,"why":"Lola says: Tengo ocho años."},
+    {"type":"choice","q":"Who has a cat?","opts":["Lola","Pablo","Both of them","Nobody"],"a":0,"why":"Lola says: Tengo un gato."},
+    {"type":"choice","q":"What does Pablo have?","opts":["A book","A cat","A house","A chair"],"a":0,"why":"Pablo says: Tengo un libro."}]},
+  {"type":"type","q":"Fill the gap: Yo ___ de Irlanda. (use ser)","a":["soy"],"why":"Soy is the yo form of ser."},
+  {"type":"type","q":"Write **11** in Spanish.","a":["once"],"why":"Once is 11."},
+  {"type":"type","q":"Write in Spanish: *a table*","a":["una mesa"],"why":"Mesa is feminine, so una mesa."},
+  {"type":"write","q":"Write two sentences. Say how old you are and that you have a pet or a book.","model":"Tengo ocho años. Tengo un libro.","checks":["I used Tengo to say my age","I wrote años with the ñ","I wrote Tengo and un or una with the right noun","I started each sentence with a capital letter"]}
+ ],
+ "recap":"tengo, tienes, tiene, tenemos, tenéis, tienen, Tengo ocho años and ¿Cuántos años tienes?"
+}

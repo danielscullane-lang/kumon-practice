@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-29","title":"Größer, schneller, älter: comparing","icon":"📏",
+ "goal":"compare people and animals with -er, als and am ...-sten",
+ "intro":"Hoo-hoo! Who is bigger, an owl or a mouse? Let us learn to compare in German.",
+ "teach":[
+  {"heading":"Comparing two things: -er ... als","text":"Add **-er** to the describing word to say more. Use **als** (than) to compare. Short words with a, o or u often get an **umlaut**: groß becomes **größer**, alt becomes **älter**, jung becomes **jünger**. **Der Hund ist schneller als die Katze.**","table":{"head":["Basic","Bigger / more"],"rows":[["groß","**größer**"],["klein","**kleiner**"],["schnell","**schneller**"],["alt","**älter**"],["jung","**jünger**"]]},"tip":"Mia ist älter als Ben. = Mia is older than Ben."},
+  {"heading":"The most: am ...-sten","text":"For the biggest, fastest or oldest, use **am** and add **-sten** (or **-ten**). Learn them as pairs.","table":{"head":["Basic","The most"],"rows":[["groß","**am größten**"],["klein","**am kleinsten**"],["schnell","**am schnellsten**"],["alt","**am ältesten**"],["jung","**am jüngsten**"]]},"tip":"Das Pferd ist am schnellsten. = The horse is the fastest. Gut (good) is special: besser, am besten."}
+ ],
+ "words":[{"t":"größer","en":"bigger"},{"t":"kleiner","en":"smaller"},{"t":"schneller","en":"faster"},{"t":"älter","en":"older"},{"t":"jünger","en":"younger"},{"t":"als","en":"than"},{"t":"am größten","en":"the biggest"},{"t":"am schnellsten","en":"the fastest"},{"t":"am ältesten","en":"the oldest"},{"t":"besser","en":"better"}],
+ "activities":[
+  {"type":"match","q":"Match each word to its bigger form.","pairs":[["groß","größer"],["klein","kleiner"],["schnell","schneller"],["alt","älter"],["jung","jünger"]]},
+  {"type":"choice","q":"Which is right? **Der Elefant ist ___ als die Maus.**","opts":["größer","am größten","groß","großer"],"a":0,"why":"Use -er with als: größer als."},
+  {"type":"type","q":"Fill the gap: **Die Maus ist ___ als der Hund.** (klein)","a":["kleiner"],"why":"Klein becomes kleiner."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ als mein Bruder.** (alt, with an umlaut)","a":["älter"],"why":"Alt becomes älter, with an umlaut."},
+  {"type":"type","q":"Fill the gap: **Das Pferd ist am ___.** (schnell)","a":["schnellsten"],"why":"Am schnellsten = the fastest."},
+  {"type":"sort","q":"Is it the -er form (more) or the am ...-sten form (the most)?","groups":["-er","am ...-sten"],"items":[["größer",0],["am größten",1],["kleiner",0],["am kleinsten",1],["schneller",0],["am schnellsten",1]],"why":"The -er form compares two things. The am ...-sten form says the most."},
+  {"type":"order","q":"Build the sentence: *The dog is faster than the cat.*","words":["Der","Hund","ist","schneller","als","die","Katze"],"extra":["am"],"why":"Der Hund ist schneller als die Katze."},
+  {"type":"order","q":"Build the sentence: *Mia is older than Ben.*","words":["Mia","ist","älter","als","Ben"],"extra":["alt"],"why":"Mia ist älter als Ben."},
+  {"type":"read","passage":"Ben ist acht Jahre alt. Mia ist zehn Jahre alt. Oma ist siebzig. Mia ist älter als Ben. Ben ist jünger als Mia. Oma ist am ältesten. Der Hund ist schneller als die Katze. Das Pferd ist am schnellsten.","items":[
+    {"type":"choice","q":"Who is older, Mia or Ben?","opts":["Mia","Ben","they are the same age","we do not know"],"a":0,"why":"Mia ist älter als Ben."},
+    {"type":"choice","q":"Who is the oldest?","opts":["Oma","Mia","Ben","the dog"],"a":0,"why":"Oma ist am ältesten."},
+    {"type":"type","q":"Which animal is the fastest? Write it in German, with a capital letter.","a":["Pferd","das Pferd"],"why":"Das Pferd ist am schnellsten."}]},
+  {"type":"choice","q":"What does **Ich bin jünger als meine Schwester** mean?","opts":["I am younger than my sister.","I am older than my sister.","I am as old as my sister.","I am bigger than my sister."],"a":0,"why":"Jünger = younger."},
+  {"type":"type","q":"Write in German: *The elephant is the biggest.*","a":["Der Elefant ist am größten"],"why":"Der Elefant ist am größten. Remember ö and ß."},
+  {"type":"write","q":"Write two sentences comparing two animals or two people. Use -er and als.","model":"Der Hund ist größer als die Katze. Mein Bruder ist älter als ich.","checks":["I used an -er word and als","I used an umlaut where needed, like größer or älter","I wrote the nouns with capital letters"]}
+ ],
+ "recap":"comparing: größer, kleiner, schneller, älter, jünger with als; am größten, am schnellsten, am ältesten"
+}

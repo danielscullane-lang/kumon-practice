@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-11","title":"Los colores: colours","icon":"🎨",
+ "goal":"read and write the colours in Spanish and make them agree with the noun",
+ "intro":"¡Hola! Poppy here. Today we paint with words. You will learn the colours, and a clever trick: in Spanish the colour word usually comes after the thing it describes.",
+ "teach":[
+  {"heading":"The colours","text":"Here are ten colours. Most colour words go **after** the noun: **el gato negro** (the black cat), not 'the black cat' the English way round.","table":{"head":["Spanish","English"],"rows":[["**rojo / roja**","red"],["**azul**","blue"],["**verde**","green"],["**amarillo / amarilla**","yellow"],["**negro / negra**","black"],["**blanco / blanca**","white"],["**naranja**","orange"],["**rosa**","pink"],["**gris**","grey"],["**marrón**","brown"]]},"tip":"Marrón has an accent on the o. Look at it, cover it, then write it from memory."},
+  {"heading":"Making the colour agree","text":"A colour that ends in **-o** changes to **-a** with a feminine noun: **el libro rojo**, **la casa roja**. Colours like **azul**, **verde**, **gris**, **naranja** and **rosa** do not change between masculine and feminine. For more than one thing, add **-s**: **los libros rojos**, **las casas rojas**. After a consonant add **-es**: **azules**.","table":{"head":["Spanish","English"],"rows":[["**el gato negro**","the black cat"],["**la casa negra**","the black house"],["**el libro rojo**","the red book"],["**la mochila roja**","the red school bag"],["**el gato azul**","the blue cat"],["**la casa azul**","the blue house"]]},"tip":"Ask yourself: is the noun el or la? If the colour ends in -o, match it."}
+ ],
+ "words":[{"t":"rojo","en":"red"},{"t":"azul","en":"blue"},{"t":"verde","en":"green"},{"t":"amarillo","en":"yellow"},{"t":"negro","en":"black"},{"t":"blanco","en":"white"},{"t":"naranja","en":"orange"},{"t":"rosa","en":"pink"},{"t":"gris","en":"grey"},{"t":"marrón","en":"brown"}],
+ "activities":[
+  {"type":"choice","q":"What does **rojo** mean?","opts":["red","green","pink","brown"],"a":0,"why":"Rojo is red."},
+  {"type":"match","q":"Match each Spanish colour to its English meaning.","pairs":[["verde","green"],["azul","blue"],["negro","black"],["amarillo","yellow"],["gris","grey"]]},
+  {"type":"type","q":"Write the Spanish for **green**.","a":["verde"],"why":"Verde. It ends in -e, so it is the same for el and la."},
+  {"type":"choice","q":"Which is correct? *the white house*","opts":["la casa blanca","la casa blanco","el casa blanca","la casa blancas"],"a":0,"why":"Casa is feminine (la), so blanco becomes blanca. The colour comes after the noun."},
+  {"type":"type","q":"Complete the phrase: *el gato ___* (black)","a":["negro","el gato negro"],"why":"Gato is masculine, so the colour ends in -o: negro."},
+  {"type":"order","q":"Build the phrase: *the red book*","words":["El","libro","rojo"],"extra":["roja"],"why":"El libro rojo. Libro is masculine and the colour goes after it."},
+  {"type":"sort","q":"Does the colour change for masculine and feminine, or stay the same?","groups":["Changes (-o / -a)","Stays the same"],"items":[["rojo",0],["amarillo",0],["blanco",0],["azul",1],["verde",1],["gris",1]],"why":"Colours ending in -o have an -a form. Azul, verde and gris stay the same."},
+  {"type":"type","q":"Complete the phrase: *la mochila ___* (yellow)","a":["amarilla","la mochila amarilla"],"why":"Mochila is feminine, so amarillo becomes amarilla."},
+  {"type":"read","passage":"Hola. Me llamo Lucía. Tengo ocho años. Tengo un gato negro y una mochila verde. ¡Adiós!\n(un gato = a cat, una mochila = a school bag)","items":[
+    {"type":"choice","q":"What colour is Lucía's cat?","opts":["black","white","green","red"],"a":0,"why":"Tengo un gato negro."},
+    {"type":"type","q":"What colour is her school bag? Write it in Spanish.","a":["verde"],"why":"Una mochila verde."},
+    {"type":"choice","q":"How old is Lucía?","opts":["eight","seven","nine","ten"],"a":0,"why":"Tengo ocho años means I am eight years old."}]},
+  {"type":"type","q":"Write in Spanish: *I have a white cat.*","a":["tengo un gato blanco","yo tengo un gato blanco"],"why":"Tengo un gato blanco. Gato is masculine, so blanco."},
+  {"type":"order","q":"Build the sentence: *It is a white house.*","words":["Es","una","casa","blanca"],"extra":["blanco"],"why":"Es una casa blanca. Casa is feminine, so the colour ends in -a."},
+  {"type":"write","q":"Write one sentence about something you have, and say its colour. Start with Tengo.","model":"Tengo una mochila azul.","checks":["I started with Tengo","I used un or una correctly","I put the colour after the noun","If my colour ends in -o, I matched it to the noun"]}
+ ],
+ "recap":"colours (rojo, azul, verde, amarillo, negro, blanco...), colour after the noun, and -o becomes -a for feminine"
+}

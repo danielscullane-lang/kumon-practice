@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-30","title":"Sobre mí: revision and writing about me","icon":"🌟",
+ "goal":"revise lessons 21 to 29 and write a short text about yourself in Spanish",
+ "intro":"You have reached the last lesson! Poppy is so proud of you. First we will practise what you learned, then you will write about yourself in Spanish.",
+ "teach":[
+  {"heading":"Remember: how Spanish sentences work","text":"Time uses **Son las** (and **Es la una**). Feelings and places use **estar**. Things that are there use **hay**. Likes use **me gusta** or **me gustan**. Put these together and you can say a lot!","table":{"head":["Spanish","English"],"rows":[["**Son las tres y media.**","It is half past three."],["**Estoy contenta.**","I am happy."],["**Hay un jardín.**","There is a garden."],["**Me gusta nadar.**","I like swimming."],["**Hace frío y llevo un abrigo.**","It is cold and I wear a coat."]]}},
+  {"heading":"Sobre mí: about me","text":"Now you can write about yourself! Use sentences you already know. Here is a model you can follow with your own details. Check that every word has its accent and that adjectives agree.","table":{"head":["Spanish","English"],"rows":[["**Me llamo Lía.**","My name is Lía."],["**Tengo nueve años.**","I am nine years old."],["**Soy de Irlanda.**","I am from Ireland."],["**Vivo en una casa.**","I live in a house."],["**Tengo el pelo largo.**","I have long hair."],["**Me gusta dibujar.**","I like drawing."]]},"tip":"Start each sentence with a capital letter and end it with a full stop."}
+ ],
+ "words":[{"t":"sobre mí","en":"about me"},{"t":"me llamo","en":"my name is"},{"t":"tengo ... años","en":"I am ... years old"},{"t":"soy de","en":"I am from"},{"t":"vivo en","en":"I live in"},{"t":"me gusta","en":"I like"},{"t":"me encanta","en":"I love"},{"t":"estoy","en":"I am (feeling, place)"}],
+ "activities":[
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["hace sol","it is sunny"],["la cocina","the kitchen"],["cerca de","near to"],["tengo sed","I am thirsty"],["los ojos","the eyes"]]},
+  {"type":"type","q":"Fill the gap with a number word: Son las ___ y media. (4)","a":["cuatro"],"why":"Cuatro is 4. Son las cuatro y media is half past four."},
+  {"type":"type","q":"Fill the gap with a food word: Quiero una ___ . (apple)","a":["manzana"],"why":"La manzana is feminine, so una manzana."},
+  {"type":"choice","q":"Choose the right verb: Mi padre ___ alto.","opts":["es","está","soy","estoy"],"a":0,"why":"What someone is like uses ser: él es alto."},
+  {"type":"type","q":"Fill the gap with a question word: ¿___ vives?","a":["dónde"],"why":"Dónde vives? means where do you live?"},
+  {"type":"order","q":"Build the sentence: *The book is in the bag.*","words":["El","libro","está","en","la","mochila"],"extra":["hay"],"why":"El libro está en la mochila. The book is a particular thing, so está."},
+  {"type":"sort","q":"Is it about the weather or about clothes?","groups":["Weather","Clothes"],"items":[["llueve",0],["hace calor",0],["nieva",0],["el abrigo",1],["la falda",1],["la camiseta",1]],"why":"Llueve, hace calor and nieva describe the weather. Abrigo, falda and camiseta are clothes."},
+  {"type":"read","passage":"**Sobre mí**\nHola, me llamo Lía. Tengo nueve años y soy de Irlanda. Vivo en una casa cerca del parque. Tengo el pelo largo y los ojos marrones. Me gusta nadar y me encanta dibujar.","items":[
+    {"type":"choice","q":"How old is Lía?","opts":["9","7","8","10"],"a":0,"why":"Tengo nueve años."},
+    {"type":"choice","q":"Where is her house?","opts":["Near the park","Far from the park","Next to the school","In the garden"],"a":0,"why":"Vivo en una casa cerca del parque."},
+    {"type":"type","q":"What does Lía love to do? Write the verb in Spanish.","a":["dibujar"],"why":"Me encanta dibujar."}]},
+  {"type":"type","q":"Write in Spanish: *I live in Ireland.*","a":["vivo en irlanda"],"why":"Vivo en Irlanda. Vivir is an -ir verb, so yo vivo."},
+  {"type":"type","q":"Fill the gap: Mi casa está ___ del colegio. (near)","a":["cerca"],"why":"Cerca del colegio means near the school."},
+  {"type":"type","q":"Fill the gap with a number word: Tengo ___ años. (10, Lesson 3)","a":["diez"],"why":"Diez is 10."},
+  {"type":"type","q":"Fill the gap: Me ___ jugar al fútbol. (I like)","a":["gusta"],"why":"Me gusta is followed by a verb in its basic form."},
+  {"type":"write","q":"Now write about yourself! Write 4 to 5 short sentences in Spanish: your name, your age, where you are from, where you live, and something you like.","model":"Me llamo Alannah. Tengo ocho años. Soy de Irlanda. Vivo en una casa. Me gusta dibujar.","checks":["I wrote my name with Me llamo","I wrote my age with Tengo ... años","I said where I am from or where I live","I wrote something I like with Me gusta","I used capital letters and full stops"]}
+ ],
+ "recap":"revision of lessons 21 to 29, and writing a short text about yourself"
+}

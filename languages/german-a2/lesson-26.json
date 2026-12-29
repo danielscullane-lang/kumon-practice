@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-26","title":"Wie ist das Wetter?","icon":"🌦️",
+ "goal":"describe the weather and say what the weather is like in each season",
+ "intro":"Hoo-hoo! Owls always check the sky before flying. Let us talk about the weather in German.",
+ "teach":[
+  {"heading":"What is the weather like?","text":"Ask **Wie ist das Wetter?** Answer with **Es ist ...** and a describing word, or use a verb: **Es regnet.** **Es schneit.**","table":{"head":["German","English"],"rows":[["**Es regnet.**","It is raining."],["**Es schneit.**","It is snowing."],["**Es ist sonnig.**","It is sunny."],["**Es ist windig.**","It is windy."],["**Es ist warm.**","It is warm."],["**Es ist kalt.**","It is cold."],["**Es ist heiß.**","It is hot."]]},"tip":"Heiß has the letter ß, just like groß."},
+  {"heading":"Seasons","text":"Use **im** with the seasons: **im Frühling, im Sommer, im Herbst, im Winter**. In a sentence the verb stays second: **Im Sommer ist es warm.** Yesterday: **Gestern war es kalt.**","table":{"head":["German","English"],"rows":[["**der Frühling**","spring"],["**der Sommer**","summer"],["**der Herbst**","autumn"],["**der Winter**","winter"],["**Im Sommer ist es heiß.**","In summer it is hot."],["**Im Winter schneit es.**","In winter it snows."]]},"tip":"Frühling has an umlaut: ü."}
+ ],
+ "words":[{"t":"das Wetter","en":"weather"},{"t":"Es regnet.","en":"It is raining."},{"t":"Es schneit.","en":"It is snowing."},{"t":"sonnig","en":"sunny"},{"t":"windig","en":"windy"},{"t":"heiß","en":"hot"},{"t":"der Frühling","en":"spring"},{"t":"der Sommer","en":"summer"},{"t":"der Herbst","en":"autumn"},{"t":"der Winter","en":"winter"}],
+ "activities":[
+  {"type":"match","q":"Match the weather to English.","pairs":[["Es regnet.","It is raining."],["Es schneit.","It is snowing."],["Es ist sonnig.","It is sunny."],["Es ist windig.","It is windy."],["Es ist heiß.","It is hot."]]},
+  {"type":"choice","q":"It is snowing. What do you say?","opts":["Es schneit.","Es regnet.","Es ist sonnig.","Es ist heiß."],"a":0,"why":"Es schneit = it is snowing."},
+  {"type":"type","q":"Fill the gap: **Im ___ ist es heiß.** (summer)","a":["Sommer"],"why":"Im Sommer ist es heiß. Sommer has a capital S."},
+  {"type":"type","q":"Fill the gap: **Im ___ schneit es.** (winter)","a":["Winter"],"why":"Im Winter schneit es."},
+  {"type":"type","q":"Fill the gap: **Gestern ___ es windig.** (past of sein)","a":["war"],"why":"Gestern war es windig. War = was."},
+  {"type":"sort","q":"Which season fits best?","groups":["Sommer","Winter"],"items":[["Es schneit.",1],["Es ist heiß.",0],["Es ist sonnig.",0],["Es ist kalt.",1]],"why":"Snow and cold go with Winter. Hot and sunny go with Sommer."},
+  {"type":"order","q":"Build the sentence: *In summer it is warm.*","words":["Im","Sommer","ist","es","warm"],"alt":[["Es", "ist", "im", "Sommer", "warm"]],"extra":["Winter"],"why":"Im Sommer ist es warm. The verb ist stays second."},
+  {"type":"order","q":"Build the sentence: *In winter it snows.*","words":["Im","Winter","schneit","es"],"extra":["regnet"],"alt":[["Es","schneit","im","Winter"]],"why":"Im Winter schneit es. After Im Winter the verb comes second."},
+  {"type":"read","passage":"Heute ist Montag. Es ist windig und es regnet. Ich bin nicht im Garten. Ich bin zu Hause. Gestern war es sonnig. Da habe ich Fußball gespielt.\n(da = then)","items":[
+    {"type":"choice","q":"What is the weather like today?","opts":["windy and rainy","sunny and hot","cold and snowy","warm and sunny"],"a":0,"why":"Es ist windig und es regnet."},
+    {"type":"choice","q":"What was the weather yesterday?","opts":["sunny","rainy","snowy","windy"],"a":0,"why":"Gestern war es sonnig."},
+    {"type":"type","q":"What did she play yesterday? Write it in German.","a":["Fußball"],"why":"Ich habe Fußball gespielt."}]},
+  {"type":"choice","q":"What does **Wie ist das Wetter?** mean?","opts":["What is the weather like?","What time is it?","How are you?","Where is the garden?"],"a":0,"why":"Das Wetter = the weather."},
+  {"type":"type","q":"Write in German: *It is cold.*","a":["Es ist kalt"],"why":"Es ist kalt."},
+  {"type":"write","q":"Write two sentences about the weather. Say what it is like today and what it is like in your favourite season.","model":"Heute ist es windig. Im Sommer ist es warm.","checks":["I used Es ist or Es regnet or Es schneit","I used im with a season and wrote the season with a capital letter","I kept the verb second after Im Sommer"]}
+ ],
+ "recap":"weather and seasons: Es schneit, Es ist windig, Es ist sonnig, Wie ist das Wetter? Im Sommer ist es warm"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-06","title":"Un, una: a and some","icon":"🎁",
+ "goal":"write a, an and some (un, una, unos, unas) with Spanish nouns",
+ "intro":"Last time we learned the. Now let us say a book, an owl or some cats. It is the same idea, with new little words.",
+ "teach":[
+  {"heading":"Un and una","text":"Use **un** for a masculine noun and **una** for a feminine noun. It means **a** or **an**: **un libro** (a book), **una casa** (a house). Do not mix up the little word **un** with the number **uno**: you count uno, dos, tres, but you say un libro.","table":{"head":["Spanish","English"],"rows":[["**un libro**","a book"],["**un gato**","a cat"],["**un amigo**","a friend (boy)"],["**una casa**","a house"],["**una mesa**","a table"],["**una amiga**","a friend (girl)"]]},"tip":"Remember: el goes with un, and la goes with una."},
+  {"heading":"Unos and unas","text":"For more than one, use **unos** (masculine) or **unas** (feminine). It means **some**: **unos libros** (some books), **unas casas** (some houses). Compare the two sets of articles below.","table":{"head":["The","A or some"],"rows":[["**el**","**un**"],["**la**","**una**"],["**los**","**unos**"],["**las**","**unas**"]]}}
+ ],
+ "words":[{"t":"un","en":"a, an (masculine)"},{"t":"una","en":"a, an (feminine)"},{"t":"unos","en":"some (masculine)"},{"t":"unas","en":"some (feminine)"},{"t":"un libro","en":"a book"},{"t":"una casa","en":"a house"},{"t":"un gato","en":"a cat"},{"t":"una silla","en":"a chair"},{"t":"unos amigos","en":"some friends"},{"t":"unas niñas","en":"some girls"}],
+ "activities":[
+  {"type":"choice","q":"Which word completes **___ casa**? (a house)","opts":["una","un","unos","el"],"a":0,"why":"Casa is feminine and there is one, so una casa."},
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["un libro","a book"],["una mesa","a table"],["unos gatos","some cats"],["unas casas","some houses"],["una amiga","a friend (girl)"]]},
+  {"type":"type","q":"Fill the gap: ___ gato (a cat)","a":["un"],"why":"Gato is masculine, so un gato."},
+  {"type":"type","q":"Fill the gap: ___ silla (a chair)","a":["una"],"why":"Silla is feminine, so una silla."},
+  {"type":"sort","q":"Does it mean the or a/some?","groups":["the (el, la, los, las)","a or some (un, una, unos, unas)"],"items":[["el gato",0],["la casa",0],["los libros",0],["un libro",1],["una mesa",1],["unas niñas",1]],"why":"El, la, los and las mean the. Un, una, unos and unas mean a or some."},
+  {"type":"order","q":"Build: *a girl and a boy*","words":["una","niña","y","un","niño"],"extra":["unas"],"why":"Una niña (feminine) y un niño (masculine)."},
+  {"type":"type","q":"Write in Spanish: *some books*","a":["unos libros"],"why":"Libro is masculine, so unos libros."},
+  {"type":"type","q":"Write in Spanish: *some girls*","a":["unas niñas"],"why":"Niña is feminine, so unas niñas."},
+  {"type":"read","passage":"**Pablo:** ¿Qué es? (What is it?)\n**Lola:** Es un gato. (es = it is)\n**Pablo:** ¿Y esto? (and this?)\n**Lola:** Es una casa.","items":[
+    {"type":"choice","q":"What is the first thing Lola names?","opts":["A cat","A house","A book","A table"],"a":0,"why":"Lola says: Es un gato."},
+    {"type":"choice","q":"Why does Lola say **una** with casa?","opts":["Casa is feminine","Casa is masculine","Casa is plural","Casa is a name"],"a":0,"why":"Casa is feminine, so una casa."}]},
+  {"type":"choice","q":"Which one is correct?","opts":["el libro","la libro","los libro","una libro"],"a":0,"why":"Libro is masculine, so el libro."},
+  {"type":"type","q":"Write the Spanish for **thank you**.","a":["gracias"],"why":"Gracias."},
+  {"type":"type","q":"Write **12** in Spanish.","a":["doce"],"why":"Doce is 12."},
+  {"type":"write","q":"Write three things you can see in a classroom or a house. Use un or una each time.","model":"un libro, una silla, una mesa","checks":["I used un with masculine nouns","I used una with feminine nouns","I did not mix up un and una","I spelled each noun correctly"]}
+ ],
+ "recap":"un and una for a, unos and unas for some, and how they match el, la, los and las"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-01","title":"Hola! Hello and goodbye","icon":"👋",
+ "goal":"say hello and goodbye in Spanish and write thank you and please",
+ "intro":"¡Hola! I am Poppy an Ulchabhán, and I will be your guide. Let us begin with the words Spanish speakers use every single day.",
+ "teach":[
+  {"heading":"Hello and goodbye","text":"**Hola** is hello, and you can use it any time. In the morning say **Buenos días**. In the afternoon say **Buenas tardes**. At night say **Buenas noches**. To say goodbye, write **Adiós** or **Hasta luego** (see you later). Spelling note: the **h** in hola is silent, but you still write it!","table":{"head":["Spanish","English"],"rows":[["**hola**","hello"],["**buenos días**","good morning"],["**buenas tardes**","good afternoon"],["**buenas noches**","good evening, good night"],["**adiós**","goodbye"],["**hasta luego**","see you later"]]},"tip":"Look at the accents: días and adiós. Cover the word and try to write it from memory."},
+  {"heading":"Thank you and please","text":"**Gracias** means thank you and **por favor** means please. If someone says gracias to you, reply **de nada** (you're welcome). The little words for yes and no are **sí** and **no**. Notice the accent on **sí** (yes).","table":{"head":["Spanish","English"],"rows":[["**gracias**","thank you"],["**por favor**","please"],["**de nada**","you're welcome"],["**sí**","yes"],["**no**","no"]]}}
+ ],
+ "words":[{"t":"hola","en":"hello"},{"t":"buenos días","en":"good morning"},{"t":"buenas tardes","en":"good afternoon"},{"t":"buenas noches","en":"good evening, good night"},{"t":"adiós","en":"goodbye"},{"t":"hasta luego","en":"see you later"},{"t":"gracias","en":"thank you"},{"t":"por favor","en":"please"},{"t":"de nada","en":"you're welcome"},{"t":"sí","en":"yes"},{"t":"no","en":"no"}],
+ "activities":[
+  {"type":"choice","q":"What does **hola** mean?","opts":["hello","goodbye","thank you","please"],"a":0,"why":"Hola is the everyday hello."},
+  {"type":"match","q":"Match each Spanish word to its English meaning.","pairs":[["hola","hello"],["adiós","goodbye"],["gracias","thank you"],["por favor","please"],["sí","yes"]]},
+  {"type":"choice","q":"You have just woken up and it is breakfast time. What do you say to your family?","opts":["Buenos días","Buenas noches","Adiós","De nada"],"a":0,"why":"Buenos días means good morning."},
+  {"type":"type","q":"Write the Spanish for **thank you**.","a":["gracias"],"why":"Gracias. It ends in -s and has no accent."},
+  {"type":"order","q":"Build the greeting: *Hello, good afternoon*","words":["Hola","buenas","tardes"],"extra":["días"],"why":"Tardes is feminine plural, so it goes with buenas."},
+  {"type":"choice","q":"Someone says **Gracias!** to you. What do you reply?","opts":["De nada","Buenas noches","Hasta luego","Sí"],"a":0,"why":"De nada means you're welcome."},
+  {"type":"sort","q":"Is it a hello or a goodbye?","groups":["Hello","Goodbye"],"items":[["hola",0],["buenos días",0],["buenas tardes",0],["adiós",1],["hasta luego",1]],"why":"Hola, buenos días and buenas tardes greet people. Adiós and hasta luego say goodbye."},
+  {"type":"type","q":"Write the Spanish for **please**.","a":["por favor"],"hint":"Two words.","why":"Por favor is two words."},
+  {"type":"read","passage":"**Ana:** ¡Hola, Pablo!\n**Pablo:** ¡Hola, Ana! Buenas tardes.\n**Ana:** Adiós, Pablo.\n**Pablo:** Hasta luego, Ana.","items":[
+    {"type":"choice","q":"Who says **Hasta luego**?","opts":["Pablo","Ana","Both of them","Nobody"],"a":0,"why":"Pablo says: Hasta luego, Ana."},
+    {"type":"choice","q":"What time of day is it?","opts":["The afternoon","The morning","The night","It does not say"],"a":0,"why":"Pablo says buenas tardes, which is good afternoon."}]},
+  {"type":"type","q":"Write the Spanish for **yes**. Remember the accent!","a":["sí"],"why":"Sí with an accent means yes. Without the accent, si means if."},
+  {"type":"type","q":"Write the Spanish for **good night**.","a":["buenas noches"],"why":"Buenas noches. Noches is feminine, so it is buenas."},
+  {"type":"write","q":"Write a short message to a Spanish friend. Say hello and say thank you.","model":"¡Hola! Gracias.","checks":["I said hello (hola or buenos días)","I wrote gracias","I started with a capital letter","I put ¡ at the start if I used an exclamation"]},
+  {"type":"choice","q":"Which phrase means **see you later**?","opts":["Hasta luego","Buenos días","Por favor","De nada"],"a":0,"why":"Hasta luego says see you later."}
+ ],
+ "recap":"hola, buenos días, buenas tardes, buenas noches, adiós, hasta luego, gracias, por favor, de nada, sí and no"
+}

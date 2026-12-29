@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-25","title":"Berufe: jobs","icon":"👩‍⚕️",
+ "goal":"name jobs and say what job someone does or wants to do",
+ "intro":"Hoo-hoo! What do you want to be when you grow up? Owls know many jobs. Let us learn them in German.",
+ "teach":[
+  {"heading":"Jobs: man and woman","text":"Many jobs have two forms. For a woman add **-in**. Some jobs get an umlaut: Arzt becomes Ärztin. In German you say **Er ist Bäcker** with no ein and no a. Jobs are nouns, so they start with a capital letter.","table":{"head":["Man","Woman"],"rows":[["**der Lehrer**","**die Lehrerin**"],["**der Arzt**","**die Ärztin**"],["**der Bäcker**","**die Bäckerin**"],["**der Polizist**","**die Polizistin**"],["**der Feuerwehrmann**","**die Feuerwehrfrau**"],["**der Verkäufer**","**die Verkäuferin**"]]},"tip":"Er ist Bäcker. Sie ist Ärztin. Mein Vater ist Lehrer."},
+  {"heading":"What do you want to be?","text":"Ask **Was möchtest du werden?** (What would you like to be?) Answer with **Ich möchte ... werden.** The word **werden** goes at the end, like other verbs after möchte.","table":{"head":["German","English"],"rows":[["**Was möchtest du werden?**","What would you like to be?"],["**Ich möchte Ärztin werden.**","I would like to be a doctor."],["**Er möchte Polizist werden.**","He would like to be a police officer."]]},"tip":"Möchte is second, werden is last."}
+ ],
+ "words":[{"t":"der Lehrer","en":"teacher (man)"},{"t":"die Lehrerin","en":"teacher (woman)"},{"t":"der Arzt","en":"doctor (man)"},{"t":"die Ärztin","en":"doctor (woman)"},{"t":"der Bäcker","en":"baker (man)"},{"t":"der Polizist","en":"police officer (man)"},{"t":"der Feuerwehrmann","en":"fire fighter (man)"},{"t":"die Verkäuferin","en":"shop assistant (woman)"},{"t":"werden","en":"to become"},{"t":"Er ist Bäcker.","en":"He is a baker."}],
+ "activities":[
+  {"type":"match","q":"Match the jobs to English.","pairs":[["der Lehrer","teacher"],["der Arzt","doctor"],["der Bäcker","baker"],["der Polizist","police officer"],["der Feuerwehrmann","fire fighter"],["die Verkäuferin","shop assistant"]]},
+  {"type":"choice","q":"Who works in a bakery?","opts":["der Bäcker","der Arzt","der Polizist","der Lehrer"],"a":0,"why":"Der Bäcker bakes bread and cakes."},
+  {"type":"type","q":"Fill the gap: **Er ist Bäcker. Sie ist ___.** (woman baker)","a":["Bäckerin"],"why":"Add -in for a woman: Bäckerin, with the umlaut Bä."},
+  {"type":"type","q":"Fill the gap: **Meine Mutter ist ___.** (woman doctor)","a":["Ärztin"],"why":"Ärztin, with the umlaut Ä and a capital letter."},
+  {"type":"type","q":"Fill the gap: **Mein Vater ist ___.** (man teacher)","a":["Lehrer"],"why":"Mein Vater ist Lehrer."},
+  {"type":"sort","q":"Is the job for a man or a woman?","groups":["man","woman"],"items":[["Lehrer",0],["Lehrerin",1],["Bäcker",0],["Ärztin",1],["Polizist",0],["Verkäuferin",1]],"why":"Words with -in at the end are for a woman."},
+  {"type":"order","q":"Build the sentence: *He is a police officer.*","words":["Er","ist","Polizist"],"extra":["ein"],"why":"Er ist Polizist. We do not use ein with a job."},
+  {"type":"order","q":"Build the sentence: *I would like to be a teacher.* (a woman speaking)","words":["Ich","möchte","Lehrerin","werden"],"extra":["Lehrer"],"why":"Ich möchte Lehrerin werden. Werden goes at the end."},
+  {"type":"read","passage":"Das ist meine Familie. Mein Vater ist Bäcker. Meine Mutter ist Lehrerin. Meine Oma war Ärztin. Mein Bruder möchte Polizist werden. Ich möchte Feuerwehrfrau werden.\n(Familie = family)","items":[
+    {"type":"type","q":"What is the mother's job? Write it in German.","a":["Lehrerin"],"why":"Meine Mutter ist Lehrerin."},
+    {"type":"choice","q":"Who was a doctor?","opts":["the grandma","the father","the brother","the mother"],"a":0,"why":"Meine Oma war Ärztin."},
+    {"type":"choice","q":"What does the brother want to be?","opts":["police officer","baker","teacher","fire fighter"],"a":0,"why":"Mein Bruder möchte Polizist werden."}]},
+  {"type":"choice","q":"What does **Was möchtest du werden?** mean?","opts":["What would you like to be?","Where do you live?","What are you called?","How old are you?"],"a":0,"why":"Was möchtest du werden? = What would you like to be?"},
+  {"type":"type","q":"Write in German: *She is a doctor.* (a woman)","a":["Sie ist Ärztin"],"why":"Sie ist Ärztin."},
+  {"type":"write","q":"Write two sentences. Say what job you would like to do, and what job one of your family does.","model":"Ich möchte Ärztin werden. Mein Vater ist Bäcker.","checks":["I used Ich möchte ... werden with werden at the end","I did not write ein before the job","I wrote the job with a capital letter"]}
+ ],
+ "recap":"jobs: Er ist Bäcker, Sie ist Ärztin, Was möchtest du werden? Ich möchte Lehrerin werden"
+}

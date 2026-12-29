@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-25","title":"El cuerpo: body and describing people","icon":"🧑",
+ "goal":"name parts of the body and describe how a person looks",
+ "intro":"Poppy has big round eyes and soft feathers! Today you will learn the Spanish for parts of the body and how to describe people.",
+ "teach":[
+  {"heading":"Parts of the body","text":"Watch out! **la mano** (hand) ends in -o but it is feminine. Say **las manos** for hands. **El pie** is foot, and **los pies** is feet.","table":{"head":["Spanish","English"],"rows":[["**la cabeza**","head"],["**la cara**","face"],["**el pelo**","hair"],["**los ojos**","eyes"],["**la nariz**","nose"],["**la boca**","mouth"],["**la mano / las manos**","hand / hands"],["**el pie / los pies**","foot / feet"]]},"tip":"La mano is a famous exception. Learn it as la mano, not el mano."},
+  {"heading":"Describing people","text":"Use **ser** for what someone is like and **tener** for hair and eyes. Adjectives agree: a girl is **alta**, a boy is **alto**. Plural adjectives add -s or -es, like **ojos azules**.","table":{"head":["Spanish","English"],"rows":[["**Soy alta.**","I am tall (a girl)."],["**Mi hermano es bajo.**","My brother is short."],["**Es rubia.**","She is blonde."],["**Es moreno.**","He is dark-haired."],["**Tiene el pelo largo.**","She or he has long hair."],["**Tengo los ojos verdes.**","I have green eyes."],["**Tiene el pelo corto.**","She or he has short hair."]]}}
+ ],
+ "words":[{"t":"la cabeza","en":"head"},{"t":"los ojos","en":"eyes"},{"t":"el pelo","en":"hair"},{"t":"la mano","en":"hand"},{"t":"la boca","en":"mouth"},{"t":"la nariz","en":"nose"},{"t":"alto / alta","en":"tall"},{"t":"bajo / baja","en":"short"},{"t":"rubio / rubia","en":"blond"},{"t":"moreno / morena","en":"dark-haired"},{"t":"largo","en":"long"},{"t":"corto","en":"short (hair)"}],
+ "activities":[
+  {"type":"match","q":"Match the body parts.","pairs":[["la cabeza","head"],["los ojos","eyes"],["la boca","mouth"],["la nariz","nose"],["el pelo","hair"]]},
+  {"type":"type","q":"Write in Spanish: *the eyes*","a":["los ojos"],"why":"Ojos is plural, so los ojos."},
+  {"type":"choice","q":"Which is correct for **the hand**?","opts":["la mano","el mano","los mano","las mano"],"a":0,"why":"Mano is a feminine exception, so la mano."},
+  {"type":"order","q":"Build the sentence: *I have long hair.*","words":["Tengo","el","pelo","largo"],"extra":["Soy"],"why":"Tengo el pelo largo. Hair uses tener."},
+  {"type":"type","q":"Fill the gap: Mi hermana es ___ . (tall, a girl)","a":["alta"],"why":"Hermana is feminine, so alta."},
+  {"type":"type","q":"Fill the gap: Mi padre es ___ . (blond, a man)","a":["rubio"],"why":"Padre is masculine, so rubio."},
+  {"type":"sort","q":"Is it a part of the body or a description?","groups":["Part of the body","Describes a person"],"items":[["la cabeza",0],["alto",1],["la nariz",0],["rubia",1],["las manos",0],["baja",1]],"why":"Cabeza, nariz and manos are body parts. Alto, rubia and baja describe people."},
+  {"type":"read","passage":"**Mi amiga Lola**\nLola es alta y morena. Tiene el pelo largo y los ojos verdes. Tiene un conejo blanco.\n(amiga = friend (a girl), conejo = rabbit)","items":[
+    {"type":"choice","q":"What is Lola's hair like?","opts":["Long","Short","Blonde and short","Red"],"a":0,"why":"Tiene el pelo largo."},
+    {"type":"type","q":"What colour are her eyes? Write it in Spanish.","a":["verdes","los ojos verdes","verde"],"why":"Tiene los ojos verdes."}]},
+  {"type":"choice","q":"Which is correct? Tiene los ojos ___ .","opts":["azules","azul","azula","azulos"],"a":0,"why":"Azul is plural after ojos, so azules."},
+  {"type":"type","q":"Write in Spanish: *short hair*","a":["el pelo corto","pelo corto"],"why":"El pelo corto. The adjective comes after the noun."},
+  {"type":"type","q":"Fill the gap with tener: Tú ___ los ojos azules. (Lesson 9)","a":["tienes"],"why":"Tú tienes. The tú form of tener is tienes."},
+  {"type":"type","q":"Write in Spanish: *the green eyes* (Lesson 11)","a":["los ojos verdes"],"why":"Colour words go after the noun and agree: los ojos verdes."},
+  {"type":"write","q":"Describe yourself in two sentences: how tall you are, and your hair or eyes.","model":"Soy baja. Tengo el pelo largo y los ojos marrones.","checks":["I used soy or tengo","I used a body word with its article","My adjective agrees (alta or baja for a girl)"]}
+ ],
+ "recap":"parts of the body, la mano, alto, bajo, rubio, moreno, and tiene el pelo largo"
+}

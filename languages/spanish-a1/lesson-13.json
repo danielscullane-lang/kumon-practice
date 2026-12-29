@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-13","title":"Los animales: animals","icon":"🐶",
+ "goal":"name common animals and describe them with a word after the noun",
+ "intro":"¡Hola! Poppy here. I am a bird, so I am very happy to teach you about animals. You will describe them using words that come after the animal.",
+ "teach":[
+  {"heading":"Animals and pets","text":"Learn each animal with its **el** or **la**. Notice **el pez** (fish): the plural is **los peces**, because **z** becomes **c** before **-es**, just like **lápiz** and **lápices**.","table":{"head":["Spanish","English"],"rows":[["**el perro**","the dog"],["**el gato**","the cat"],["**el pájaro**","the bird"],["**el pez**","the fish"],["**el caballo**","the horse"],["**el conejo**","the rabbit"],["**la tortuga**","the tortoise or turtle"],["**la mascota**","the pet"]]},"tip":"Pájaro has an accent on the first a. Say its syllables as you write: pá-ja-ro."},
+  {"heading":"Describing animals","text":"The describing word goes **after** the animal and agrees with it. **Grande** (big) stays the same for el and la. **Pequeño** (small) and **negro** change: **un perro pequeño**, **una tortuga pequeña**. For two or more, add **-s**: **dos gatos negros**, **perros grandes**. With **es** you can say **El perro es grande.**","table":{"head":["Spanish","English"],"rows":[["**un perro grande**","a big dog"],["**una tortuga pequeña**","a small tortoise"],["**dos gatos negros**","two black cats"],["**El conejo es blanco.**","The rabbit is white."]]}}
+ ],
+ "words":[{"t":"el perro","en":"the dog"},{"t":"el gato","en":"the cat"},{"t":"el pájaro","en":"the bird"},{"t":"el pez","en":"the fish"},{"t":"los peces","en":"the fish (plural)"},{"t":"el caballo","en":"the horse"},{"t":"el conejo","en":"the rabbit"},{"t":"la tortuga","en":"the tortoise"},{"t":"la mascota","en":"the pet"},{"t":"grande","en":"big"},{"t":"pequeño","en":"small"}],
+ "activities":[
+  {"type":"choice","q":"What does **el perro** mean?","opts":["the dog","the cat","the horse","the rabbit"],"a":0,"why":"El perro is the dog."},
+  {"type":"match","q":"Match each animal to its English name.","pairs":[["perro","dog"],["gato","cat"],["pájaro","bird"],["pez","fish"],["caballo","horse"],["conejo","rabbit"]]},
+  {"type":"type","q":"Write the plural of **el pez** (the fish, more than one). Start with los.","a":["los peces"],"hint":"z changes to c.","why":"Los peces. The z becomes c before -es."},
+  {"type":"choice","q":"Which is correct? *a small dog*","opts":["un perro pequeño","una perro pequeño","un perro pequeña","un perro pequeños"],"a":0,"why":"Perro is masculine, so un and pequeño. The describing word goes after the noun."},
+  {"type":"order","q":"Build the sentence: *The cat is black.*","words":["El","gato","es","negro"],"extra":["negra"],"why":"El gato es negro. Gato is masculine, so negro."},
+  {"type":"type","q":"Complete the phrase: *una tortuga ___* (small)","a":["pequeña","una tortuga pequeña"],"why":"Tortuga is feminine, so pequeño becomes pequeña."},
+  {"type":"sort","q":"Does the animal use el or la?","groups":["el","la"],"items":[["perro",0],["tortuga",1],["caballo",0],["mascota",1],["pájaro",0],["conejo",0]],"why":"Perro, caballo, pájaro and conejo are masculine. Tortuga and mascota are feminine."},
+  {"type":"read","passage":"Hola, me llamo Daniel. Tengo una mascota. Es un conejo blanco. Se llama Max. Mi hermana tiene un pájaro azul.\n(es = it is, se llama = is called)","items":[
+    {"type":"choice","q":"What pet does Daniel have?","opts":["a rabbit","a dog","a bird","a cat"],"a":0,"why":"Es un conejo blanco."},
+    {"type":"type","q":"What colour is Daniel's pet? Write it in Spanish.","a":["blanco"],"why":"Un conejo blanco."},
+    {"type":"choice","q":"What colour is his sister's bird?","opts":["blue","white","black","green"],"a":0,"why":"Un pájaro azul. Azul means blue."}]},
+  {"type":"type","q":"Write in Spanish: *I have a big dog.*","a":["tengo un perro grande","yo tengo un perro grande"],"why":"Tengo un perro grande. Grande stays the same."},
+  {"type":"choice","q":"Complete: *Tengo dos gatos ___.*","opts":["negros","negro","negra","negras"],"a":0,"why":"Gatos is masculine and plural, so negros."},
+  {"type":"type","q":"Complete with the right form of **tener**: *Mi hermana ___ un perro.*","a":["tiene"],"why":"Mi hermana is she, so tiene."},
+  {"type":"write","q":"Write two sentences about a pet you have, or one you would like. Say what it is and its colour or size.","model":"Tengo un perro pequeño. Es negro.","checks":["I named an animal with un or una","I put the describing word after the animal","I matched the ending (o or a) to the animal","I started with a capital letter"]}
+ ],
+ "recap":"animals (perro, gato, pájaro, pez, caballo, conejo), los peces, and describing words after the noun"
+}

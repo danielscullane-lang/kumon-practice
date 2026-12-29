@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-03","title":"Ich sehe den Hund: den, die, das","icon":"👀",
+ "goal":"use den, die and das for the thing you see, eat or read",
+ "intro":"Hoo-hoo! Yesterday ein became einen. Today the little word der does the same trick: it becomes den. Only masculine again!",
+ "teach":[
+  {"heading":"The thing you see","text":"The thing that something happens to is the accusative. Only der changes: **der** becomes **den**. **Die** and **das** stay the same.","table":{"head":["Subject (who does it)","Object (what it happens to)"],"rows":[["**der** Hund","Ich sehe **den** Hund."],["**die** Katze","Ich sehe **die** Katze."],["**das** Buch","Ich sehe **das** Buch."]]},"tip":"Der, die, das is the dictionary form. After a verb like sehen, der turns into den."},
+  {"heading":"More examples","text":"Try these useful sentences. Ich esse den Apfel. Ich lese das Buch. Ich trinke die Milch. Ich mag den Ball. For many (plural) things, die stays die: **Ich sehe die Hunde.**","table":{"head":["German","English"],"rows":[["**Ich esse den Apfel.**","I eat the apple."],["**Ich esse das Eis.**","I eat the ice cream."],["**Ich trinke die Milch.**","I drink the milk."],["**Ich lese das Buch.**","I read the book."]]}},
+  {"heading":"Who does it?","text":"Look at **Der Hund sieht den Ball.** The dog is the one who sees, so it stays **der**. The ball is the thing that is seen, so it becomes **den**. Notice the verb: ich sehe, but er sieht.","tip":"Der Hund sieht den Ball. The dog sees the ball."}
+ ],
+ "words":[{"t":"den Hund","en":"the dog"},{"t":"die Katze","en":"the cat"},{"t":"das Buch","en":"the book"},{"t":"den Apfel","en":"the apple"},{"t":"den Kuchen","en":"the cake"},{"t":"ich sehe","en":"I see"},{"t":"ich lese","en":"I read"},{"t":"ich esse","en":"I eat"},{"t":"ich trinke","en":"I drink"},{"t":"den Ball","en":"the ball"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? **Ich sehe ___ Hund.**","opts":["den","der","die","das"],"a":0,"why":"Hund is a der word, so after sehe it becomes den."},
+  {"type":"choice","q":"Which is correct? **Ich sehe ___ Katze.**","opts":["die","den","der","dem"],"a":0,"why":"Katze is a die word and die never changes here."},
+  {"type":"type","q":"Fill the gap: **Ich lese ___ Buch.**","a":["das"],"why":"Das Buch stays das."},
+  {"type":"type","q":"Fill the gap: **Ich esse ___ Kuchen.**","a":["den"],"why":"Der Kuchen is masculine, so den Kuchen."},
+  {"type":"type","q":"Fill the gap: **Ich trinke ___ Milch.**","a":["die"],"why":"Die Milch is feminine and stays die."},
+  {"type":"sort","q":"What happens to the article of each word when it is the thing you see or eat?","groups":["stays die or das","der becomes den"],"items":[["Ball",1],["Apfel",1],["Kuchen",1],["Saft",1],["Katze",0],["Maus",0],["Buch",0],["Eis",0]],"why":"Ball, Apfel, Kuchen and Saft are der words, so den. Katze and Maus are die words. Buch and Eis are das words."},
+  {"type":"match","q":"Match the English to the German.","pairs":[["I see the dog.","Ich sehe den Hund."],["I eat the apple.","Ich esse den Apfel."],["I read the book.","Ich lese das Buch."],["I see the cat.","Ich sehe die Katze."]]},
+  {"type":"order","q":"Build the sentence: *I eat the cake.*","words":["Ich","esse","den","Kuchen"],"extra":["der"],"why":"Ich esse den Kuchen."},
+  {"type":"order","q":"Build the sentence: *I see the mouse.*","words":["Ich","sehe","die","Maus"],"extra":["den"],"why":"Ich sehe die Maus. Die Maus is feminine."},
+  {"type":"order","q":"Build the sentence: *The dog sees the ball.*","words":["Der","Hund","sieht","den","Ball"],"extra":["die"],"why":"Der Hund sieht den Ball. The dog does the seeing, so der. The ball is seen, so den."},
+  {"type":"read","passage":"Das ist mein Zimmer. Ich sehe den Tisch und den Stuhl. Ich sehe auch die Tasche und das Heft. Ich lese das Buch. Ich trinke den Saft.\n(auch = also, und = and)","items":[
+    {"type":"choice","q":"What does the girl drink?","opts":["the juice","the milk","the water","the tea"],"a":0,"why":"Ich trinke den Saft."},
+    {"type":"choice","q":"What does the girl read?","opts":["the book","the exercise book","the bag","the menu"],"a":0,"why":"Ich lese das Buch."},
+    {"type":"type","q":"Fill the gap from the text: **Ich sehe auch ___ Tasche.**","a":["die"],"why":"Die Tasche is feminine."}]},
+  {"type":"type","q":"Write in German: *I see the book.*","a":["Ich sehe das Buch"],"why":"Ich sehe das Buch. Das stays das."},
+  {"type":"type","q":"Write in German: *I eat the apple.*","a":["Ich esse den Apfel"],"why":"Ich esse den Apfel. Der Apfel is masculine."},
+  {"type":"write","q":"Write two sentences about what you see, eat or read. Use den, die or das.","model":"Ich sehe den Hund. Ich esse das Eis.","checks":["I used den only with a der word","I wrote the nouns with capital letters","I started each sentence with a capital letter"]}
+ ],
+ "recap":"the thing you see or eat: der becomes den; die and das stay the same"
+}

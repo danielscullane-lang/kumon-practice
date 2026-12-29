@@ -1,0 +1,29 @@
+{
+ "id":"german-a2-30","title":"Alles zusammen: course review and an email","icon":"🏆",
+ "goal":"use everything from German A2 and write a short email to a friend",
+ "intro":"Hoo-hoo! You did it, Alannah! Poppy is proud. Let us review what you know and then write a real email in German.",
+ "teach":[
+  {"heading":"Your A2 toolbox","text":"You can now talk about the past and the present. Check these patterns: **Ich habe einen Hund.** (accusative). **Ich stehe um sieben Uhr auf.** (separable verb). **Ich kann schwimmen.** (modal verb, infinitive at the end). **Ich habe Fußball gespielt.** / **Ich bin zur Schule gegangen.** (Perfekt). **Gestern war ich müde.** (war).","table":{"head":["German","English"],"rows":[["**Das kostet zwei Euro.**","That costs two euros."],["**Ich fahre mit dem Bus.**","I go by bus."],["**Mein Kopf tut weh.**","My head hurts."],["**Der Hund ist schneller als die Katze.**","The dog is faster than the cat."]]},"tip":"The verb is second in a main clause. Participles and separable parts go to the end."},
+  {"heading":"Writing an email","text":"Begin with **Liebe** (for a girl) or **Lieber** (for a boy), then the name and a comma. Write some short sentences. End with **Viele Grüße** and your name. You can say what you did yesterday, what the weather is like, and ask a question such as **Hast du Zeit?**","table":{"head":["Part","German"],"rows":[["Start","**Liebe Mia,**"],["Yesterday","**Gestern habe ich Fußball gespielt.**"],["Weather","**Heute ist es sonnig.**"],["Question","**Hast du Zeit?**"],["End","**Viele Grüße**"]]},"tip":"Nouns have a capital letter. After the comma the next line starts with a small letter, unless it is a noun."}
+ ],
+ "words":[{"t":"Liebe ...,","en":"Dear ... (girl)"},{"t":"Lieber ...,","en":"Dear ... (boy)"},{"t":"Viele Grüße","en":"Best wishes"},{"t":"gestern","en":"yesterday"},{"t":"heute","en":"today"},{"t":"ich habe gespielt","en":"I played"},{"t":"ich bin gegangen","en":"I went"},{"t":"ich war","en":"I was"},{"t":"Hast du Zeit?","en":"Do you have time?"},{"t":"Es schneit.","en":"It is snowing."}],
+ "activities":[
+  {"type":"choice","q":"Which is right? **Ich habe ___ Hund.**","opts":["einen","ein","eine","einem"],"a":0,"why":"Hund is a der word. In the accusative der becomes einen."},
+  {"type":"type","q":"Fill the gap: **Ich stehe um sieben Uhr ___.** (aufstehen)","a":["auf"],"why":"Aufstehen splits: Ich stehe ... auf. Auf goes to the end."},
+  {"type":"type","q":"Fill the gap: **Ich ___ gut schwimmen.** (können)","a":["kann"],"why":"Ich kann schwimmen. Kann is second, the infinitive goes at the end."},
+  {"type":"match","q":"Match the German to English.","pairs":[["Mein Kopf tut weh.","My head hurts."],["Das kostet zwei Euro.","That costs two euros."],["Viele Grüße","Best wishes"],["Er ist Bäcker.","He is a baker."],["Es schneit.","It is snowing."]]},
+  {"type":"order","q":"Build the sentence: *Yesterday I played football.*","words":["Gestern","habe","ich","Fußball","gespielt"],"extra":["bin"],"alt":[["Ich","habe","gestern","Fußball","gespielt"]],"why":"Gestern habe ich Fußball gespielt."},
+  {"type":"order","q":"Build the sentence: *I go home by bus.*","words":["Ich","fahre","mit","dem","Bus","nach","Hause"],"alt":[["Mit", "dem", "Bus", "fahre", "ich", "nach", "Hause"]],"extra":["ist"],"why":"Ich fahre mit dem Bus nach Hause."},
+  {"type":"sort","q":"Which helper goes with each participle?","groups":["haben","sein"],"items":[["gespielt",0],["gegessen",0],["gemacht",0],["gefahren",1],["gekommen",1],["gegangen",1]],"why":"Moving verbs (gefahren, gekommen, gegangen) use sein."},
+  {"type":"type","q":"Fill the gap: **Gestern ___ ich krank.** (past of sein)","a":["war"],"why":"Gestern war ich krank."},
+  {"type":"choice","q":"Which is right? **Der Hund ist ___ als die Katze.**","opts":["schneller","am schnellsten","schnell","schnellster"],"a":0,"why":"Use -er with als: schneller als."},
+  {"type":"read","passage":"Lieber Ben,\ngestern war ich im Park. Es war sonnig. Ich habe Fußball gespielt und einen Apfel gegessen. Heute regnet es. Hast du Zeit? Ich lade dich ein!\nViele Grüße\nMia\n(Apfel = apple)","items":[
+    {"type":"choice","q":"Who is the email to?","opts":["Ben","Mia","Oma","Ella"],"a":0,"why":"It begins Lieber Ben, because Ben is a boy."},
+    {"type":"choice","q":"What was the weather yesterday?","opts":["sunny","rainy","snowy","windy"],"a":0,"why":"Es war sonnig."},
+    {"type":"type","q":"What did Mia eat? Write one German word.","a":["Apfel","einen Apfel"],"why":"Ich habe einen Apfel gegessen."}]},
+  {"type":"type","q":"Write in German: *She is a doctor.* (a woman)","a":["Sie ist Ärztin"],"why":"Sie ist Ärztin. Remember the Ä."},
+  {"type":"choice","q":"How do you start an email to your grandpa Opa?","opts":["Lieber Opa,","Liebe Opa,","Viele Grüße Opa,","Gute Nacht Opa,"],"a":0,"why":"Opa is a man, so Lieber Opa,"},
+  {"type":"write","q":"Write an email to a friend. Write 4 to 5 lines. Begin with Liebe or Lieber and the name. Say what you did yesterday, what the weather is like, and ask a question. End with Viele Grüße and your name.","model":"Liebe Mia,\ngestern habe ich Fußball gespielt. Heute ist es windig und es regnet. Hast du Zeit?\nViele Grüße\nAlannah","checks":["I began with Liebe or Lieber, the name and a comma","I used a Perfekt sentence with the participle at the end (like gespielt or gegangen)","I wrote about the weather","I asked a question","I ended with Viele Grüße and my name","I used capital letters for all the nouns"]}
+ ],
+ "recap":"A2 review: accusative, separable and modal verbs, Perfekt, war, jobs, health, weather, comparing, and writing an email"
+}

@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-27","title":"Urlaub und Postkarten: holidays","icon":"🏖️",
+ "goal":"talk about a holiday and write a short postcard",
+ "intro":"Hoo-hoo! Poppy is flying to the beach. Let us learn holiday words and write a postcard in German.",
+ "teach":[
+  {"heading":"Holiday words","text":"Learn each word with its article. **Ferien** is only used in the plural (school holidays). **Urlaub** is a holiday from work, or a family trip. **Ich war im Urlaub.** = I was on holiday.","table":{"head":["German","English"],"rows":[["**der Urlaub**","holiday, trip"],["**die Ferien** (plural)","school holidays"],["**der Strand**","beach"],["**das Meer**","sea"],["**das Hotel**","hotel"],["**die Postkarte**","postcard"]]},"tip":"Wir waren am Strand. = We were at the beach. Am Strand is a fixed phrase."},
+  {"heading":"Writing a postcard","text":"Start with **Liebe** and the name of a girl or woman (**Liebe Oma,**). For a boy or man, use **Lieber** (**Lieber Opa,**). Put a comma after the name. End with **Viele Grüße** (many greetings) and your name.","table":{"head":["German","English"],"rows":[["**Liebe Oma,**","Dear Grandma,"],["**Lieber Opa,**","Dear Grandpa,"],["**Viele Grüße**","Best wishes, kind regards"],["**Das Wetter ist sonnig.**","The weather is sunny."],["**Das Meer ist blau.**","The sea is blue."]]},"tip":"Grüße has ü and ß. Liebe for girls, Lieber for boys: lieb-e and lieb-er."}
+ ],
+ "words":[{"t":"der Urlaub","en":"holiday"},{"t":"die Ferien","en":"school holidays"},{"t":"der Strand","en":"beach"},{"t":"das Meer","en":"sea"},{"t":"das Hotel","en":"hotel"},{"t":"die Postkarte","en":"postcard"},{"t":"Liebe Oma,","en":"Dear Grandma,"},{"t":"Lieber Opa,","en":"Dear Grandpa,"},{"t":"Viele Grüße","en":"Best wishes"},{"t":"Ich war im Urlaub.","en":"I was on holiday."}],
+ "activities":[
+  {"type":"match","q":"Match the words to English.","pairs":[["der Strand","beach"],["das Meer","sea"],["das Hotel","hotel"],["die Postkarte","postcard"],["der Urlaub","holiday"]]},
+  {"type":"choice","q":"You write to your grandma. How do you start?","opts":["Liebe Oma,","Lieber Oma,","Viele Grüße Oma,","Hallo Oma Liebe"],"a":0,"why":"Oma is a woman, so Liebe Oma,"},
+  {"type":"choice","q":"You write to your grandpa. How do you start?","opts":["Lieber Opa,","Liebe Opa,","Viele Grüße Opa","Gute Nacht Opa"],"a":0,"why":"Opa is a man, so Lieber Opa,"},
+  {"type":"type","q":"Fill the gap: **Viele ___** (the end of a card)","a":["Grüße"],"why":"Viele Grüße, with ü and ß."},
+  {"type":"type","q":"Fill the gap: **Gestern ___ wir am Strand.** (past of sein)","a":["waren"],"why":"Wir waren = we were."},
+  {"type":"sort","q":"Is it a der, die or das word?","groups":["der","die","das"],"items":[["Strand",0],["Urlaub",0],["Postkarte",1],["Meer",2],["Hotel",2]],"why":"Strand and Urlaub are der. Postkarte is die. Meer and Hotel are das."},
+  {"type":"order","q":"Build the sentence: *We were at the beach.*","words":["Wir","waren","am","Strand"],"alt":[["Am", "Strand", "waren", "wir"]],"extra":["bin"],"why":"Wir waren am Strand."},
+  {"type":"order","q":"Build the sentence: *I was on holiday.*","words":["Ich","war","im","Urlaub"],"alt":[["Im", "Urlaub", "war", "ich"]],"extra":["bin"],"why":"Ich war im Urlaub."},
+  {"type":"read","passage":"Liebe Oma,\nwir sind im Urlaub! Das Wetter ist sonnig und das Meer ist blau. Wir sind am Strand. Ich habe ein Eis gegessen.\nViele Grüße\nMia\n(ein Eis = an ice cream)","items":[
+    {"type":"choice","q":"Who is the postcard to?","opts":["Grandma","Grandpa","a friend","her teacher"],"a":0,"why":"It begins Liebe Oma."},
+    {"type":"choice","q":"What colour is the sea?","opts":["blue","green","grey","black"],"a":0,"why":"Das Meer ist blau."},
+    {"type":"type","q":"What did Mia eat? Write the German word (one word).","a":["Eis","ein Eis"],"why":"Ich habe ein Eis gegessen."}]},
+  {"type":"type","q":"Write in German: *Dear Grandpa,*","a":["Lieber Opa"],"why":"Lieber Opa, because Opa is a man."},
+  {"type":"choice","q":"Which is right? **Wir ___ im Hotel.** (We are at a hotel now.)","opts":["sind","bin","ist","seid"],"a":0,"why":"Wir sind = we are."},
+  {"type":"write","q":"Write a short postcard to Oma or Opa with three lines: Liebe Oma, one sentence about the weather, and Viele Grüße and your name.","model":"Liebe Oma,\nwir sind am Strand. Das Wetter ist sonnig.\nViele Grüße\nMia","checks":["I began with Liebe (or Lieber) and a comma","I wrote one sentence about the beach or weather","I ended with Viele Grüße and my name"]}
+ ],
+ "recap":"holidays and postcards: der Urlaub, der Strand, das Meer, Liebe Oma, Viele Grüße"
+}

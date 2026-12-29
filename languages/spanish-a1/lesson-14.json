@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-14","title":"En el colegio: school things","icon":"🎒",
+ "goal":"name things in the classroom and say what there is using hay",
+ "intro":"¡Hola! Poppy here. Let us look inside your classroom and your school bag. Today you will name school things and say what there is.",
+ "teach":[
+  {"heading":"In the classroom","text":"These are the things you see at school. Remember the article: **el libro**, **la mochila**. The plural of **lápiz** is **lápices**.","table":{"head":["Spanish","English"],"rows":[["**el libro**","the book"],["**el lápiz**","the pencil"],["**el cuaderno**","the notebook"],["**la mochila**","the school bag"],["**la profesora / el profesor**","the teacher (female / male)"],["**la pizarra**","the board"],["**la mesa / la silla**","the table / the chair"],["**el colegio**","the school"]]},"tip":"A teacher who is a woman is la profesora. A teacher who is a man is el profesor."},
+  {"heading":"Hay: there is, there are","text":"**Hay** means there is or there are. It does not change, even for plurals. Use **no hay** to say there is not. **En** means in or on. **Y** means and. To ask what is there, write **¿Qué hay?**","table":{"head":["Spanish","English"],"rows":[["**Hay un libro.**","There is a book."],["**Hay tres lápices.**","There are three pencils."],["**No hay una silla.**","There is not a chair."],["**Hay un libro en la mesa.**","There is a book on the table."],["**¿Qué hay en la mochila?**","What is in the bag?"]]}}
+ ],
+ "words":[{"t":"el libro","en":"the book"},{"t":"el lápiz","en":"the pencil"},{"t":"el cuaderno","en":"the notebook"},{"t":"la mochila","en":"the school bag"},{"t":"la profesora","en":"the teacher (female)"},{"t":"el profesor","en":"the teacher (male)"},{"t":"la pizarra","en":"the board"},{"t":"la mesa","en":"the table"},{"t":"la silla","en":"the chair"},{"t":"el colegio","en":"the school"},{"t":"hay","en":"there is, there are"},{"t":"en","en":"in, on"}],
+ "activities":[
+  {"type":"choice","q":"What does **el lápiz** mean?","opts":["the pencil","the book","the notebook","the chair"],"a":0,"why":"El lápiz is the pencil."},
+  {"type":"match","q":"Match each school word to its English meaning.","pairs":[["libro","book"],["cuaderno","notebook"],["mochila","school bag"],["profesora","teacher (female)"],["pizarra","board"],["silla","chair"]]},
+  {"type":"type","q":"Write the plural of **el lápiz** (two or more pencils): los ___","a":["lápices","los lápices"],"hint":"z becomes c.","why":"Lápices. Z becomes c before -es."},
+  {"type":"choice","q":"How do you write: *There is a book.*","opts":["Hay un libro.","Es un libro hay.","Tengo hay libro.","Hay libro un."],"a":0,"why":"Hay un libro. Hay comes first."},
+  {"type":"order","q":"Build the sentence: *There is a notebook in the bag.*","words":["Hay","un","cuaderno","en","la","mochila"],"extra":["el"],"why":"Hay un cuaderno en la mochila. Mochila is feminine, so la."},
+  {"type":"type","q":"Write in Spanish: *the teacher* (a woman)","a":["la profesora","profesora"],"why":"La profesora. A woman teacher ends in -a."},
+  {"type":"sort","q":"Does the word use el or la?","groups":["el","la"],"items":[["libro",0],["lápiz",0],["cuaderno",0],["mochila",1],["pizarra",1],["silla",1]],"why":"Libro, lápiz and cuaderno are masculine. Mochila, pizarra and silla are feminine."},
+  {"type":"read","passage":"En mi mochila hay un libro, un cuaderno azul y dos lápices rojos. La profesora se llama Elena.\n(en = in, y = and)","items":[
+    {"type":"choice","q":"How many pencils are in the bag?","opts":["two","one","three","four"],"a":0,"why":"Hay dos lápices rojos."},
+    {"type":"choice","q":"What colour is the notebook?","opts":["blue","red","green","yellow"],"a":0,"why":"Un cuaderno azul."},
+    {"type":"type","q":"What is the teacher called? Write her name.","a":["elena"],"why":"La profesora se llama Elena."}]},
+  {"type":"type","q":"Complete: *___ un lápiz en la mesa.* (There is)","a":["hay"],"why":"Hay means there is or there are."},
+  {"type":"type","q":"Write in Spanish: *There are three books.*","a":["hay tres libros"],"why":"Hay tres libros. Hay stays the same for plurals."},
+  {"type":"choice","q":"Which is the plural of **la silla**?","opts":["las sillas","los sillas","las silla","la sillas"],"a":0,"why":"Silla is feminine, so las, and sillas has an -s."},
+  {"type":"type","q":"Complete: *La pizarra es ___.* (green)","a":["verde"],"why":"Verde stays the same for el and la."},
+  {"type":"write","q":"Write what is in your school bag. Start with En mi mochila hay ...","model":"En mi mochila hay un libro y un cuaderno.","checks":["I wrote hay","I used un or una correctly","I used y between two things","I spelled my school words correctly"]}
+ ],
+ "recap":"school words (libro, lápiz, cuaderno, mochila, profesora), hay for there is and there are, and en"
+}

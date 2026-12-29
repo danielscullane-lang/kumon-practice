@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-19","title":"Fahrplan und Schilder: timetables and signs","icon":"🚉",
+ "goal":"read a simple train timetable and shop signs",
+ "intro":"Hoo-hoo! Real life is full of little notices. Today you become a reader of timetables and signs.",
+ "teach":[
+  {"heading":"Timetable words","text":"A timetable is a **Fahrplan**. The train leaves at the **Abfahrt** and arrives at the **Ankunft**. The train stands at a **Gleis** (platform).","table":{"head":["German","English"],"rows":[["**der Fahrplan**","timetable"],["**die Abfahrt**","departure"],["**die Ankunft**","arrival"],["**das Gleis**","platform"],["**der Zug**","train"]]},"tip":"Fahrplan is a der word: der Fahrplan."},
+  {"heading":"The 24-hour clock","text":"Timetables use the 24-hour clock. After 12 o'clock the numbers keep going: **13:00 Uhr** is **dreizehn Uhr**, **14:00 Uhr** is **vierzehn Uhr**, **15:00 Uhr** is **fünfzehn Uhr**. Before 12 it looks the same as you know it: **09:30 Uhr**.","table":{"head":["On the timetable","In words"],"rows":[["09:00 Uhr","**neun Uhr**"],["12:00 Uhr","**zwölf Uhr**"],["14:00 Uhr","**vierzehn Uhr**"],["15:00 Uhr","**fünfzehn Uhr**"]]}},
+  {"heading":"Shop signs","text":"Shops tell you when they are open. **Geöffnet** means open. **Geschlossen** means closed. **Montag bis Freitag** means Monday to Friday.","table":{"head":["German","English"],"rows":[["**geöffnet**","open"],["**geschlossen**","closed"],["**Montag bis Freitag**","Monday to Friday"],["**von 08:00 bis 17:00 Uhr**","from 8 o'clock to 5 o'clock"]]},"tip":"Geöffnet has an umlaut. It comes from öffnen, to open."}
+ ],
+ "words":[{"t":"der Fahrplan","en":"timetable"},{"t":"die Abfahrt","en":"departure"},{"t":"die Ankunft","en":"arrival"},{"t":"das Gleis","en":"platform"},{"t":"geöffnet","en":"open"},{"t":"geschlossen","en":"closed"},{"t":"Montag bis Freitag","en":"Monday to Friday"},{"t":"von ... bis","en":"from ... to"},{"t":"vierzehn Uhr","en":"14:00, two o'clock pm"}],
+ "activities":[
+  {"type":"match","q":"Match the timetable and sign words to English.","pairs":[["die Abfahrt","departure"],["die Ankunft","arrival"],["das Gleis","platform"],["geöffnet","open"],["geschlossen","closed"],["der Fahrplan","timetable"]]},
+  {"type":"read","passage":"**Fahrplan: Zug nach Dublin**\nAbfahrt 09:30 Uhr, Gleis 2, Ankunft 11:00 Uhr\nAbfahrt 12:30 Uhr, Gleis 4, Ankunft 14:00 Uhr\n(nach Dublin = to Dublin)","items":[
+    {"type":"choice","q":"When does the first train leave?","opts":["09:30 Uhr","11:00 Uhr","12:30 Uhr","14:00 Uhr"],"a":0,"why":"Abfahrt 09:30 Uhr is the first departure."},
+    {"type":"type","q":"Which Gleis does the second train leave from? Write the number as a digit.","a":["4","vier"],"why":"The second train leaves from Gleis 4."},
+    {"type":"choice","q":"When does the second train arrive?","opts":["14:00 Uhr","12:30 Uhr","11:00 Uhr","09:30 Uhr"],"a":0,"why":"Ankunft 14:00 Uhr."}]},
+  {"type":"read","passage":"**Bäckerei Müller**\nGeöffnet: Montag bis Freitag, 07:00 bis 17:00 Uhr\nSamstag: 07:00 bis 12:00 Uhr\nSonntag: geschlossen","items":[
+    {"type":"choice","q":"Is the bakery open on Sunday?","opts":["No, it is closed.","Yes, all day.","Yes, until 12:00 Uhr.","Yes, until 17:00 Uhr."],"a":0,"why":"Sonntag: geschlossen."},
+    {"type":"choice","q":"When does it close on Saturday?","opts":["12:00 Uhr","07:00 Uhr","17:00 Uhr","18:00 Uhr"],"a":0,"why":"Samstag: 07:00 bis 12:00 Uhr."},
+    {"type":"type","q":"On the sign, which word means *open*?","a":["geöffnet","Geöffnet"],"why":"Geöffnet means open."}]},
+  {"type":"order","q":"Build the sentence: *The departure is at nine o'clock.*","words":["Die","Abfahrt","ist","um","neun","Uhr"],"alt":[["Um", "neun", "Uhr", "ist", "die", "Abfahrt"]],"extra":["Ankunft"],"why":"Die Abfahrt ist um neun Uhr."},
+  {"type":"order","q":"Build the sentence: *The supermarket is closed on Sunday.*","words":["Der","Supermarkt","ist","am","Sonntag","geschlossen"],"alt":[["Am","Sonntag","ist","der","Supermarkt","geschlossen"]],"extra":["geöffnet"],"why":"Der Supermarkt ist am Sonntag geschlossen. With Am Sonntag first, the verb ist is still second."},
+  {"type":"sort","q":"Where do you see it?","groups":["At the station","On a shop door"],"items":[["Abfahrt",0],["Gleis",0],["Ankunft",0],["geöffnet",1],["geschlossen",1],["Fahrplan",0]],"why":"Abfahrt, Gleis, Ankunft and Fahrplan are for trains. Geöffnet and geschlossen are on shop doors."},
+  {"type":"choice","q":"How do you say 14:00 Uhr on a timetable?","opts":["vierzehn Uhr","vier Uhr","zwölf Uhr","vierzig Uhr"],"a":0,"why":"14 is vierzehn."},
+  {"type":"type","q":"Fill the gap: **15:00 Uhr is ___ Uhr.** (write the number word)","a":["fünfzehn"],"why":"15 is fünfzehn."},
+  {"type":"type","q":"Fill the gap: **Ich fahre ___ dem Zug nach Dublin.**","a":["mit"],"why":"Mit dem Zug is the fixed phrase for by train."},
+  {"type":"write","q":"Write a notice for a shop: open Monday to Friday, closed on Sunday.","model":"Geöffnet: Montag bis Freitag. Sonntag: geschlossen.","checks":["I used geöffnet and geschlossen","I wrote the days with capital letters","I used bis for to"]}
+ ],
+ "recap":"timetable words, the 24-hour clock, geöffnet and geschlossen on signs"
+}

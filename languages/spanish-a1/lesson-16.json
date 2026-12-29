@@ -1,0 +1,30 @@
+{
+ "id":"spanish-a1-16","title":"Verbos en -er e -ir: comer, vivir","icon":"🍎",
+ "goal":"use regular -er and -ir verbs to say what you and other people do",
+ "intro":"¡Hola! Poppy here. Last time we met verbs ending in -ar. Today there are two more families, and they are very friendly.",
+ "teach":[
+  {"heading":"Verbs ending in -er","text":"Remove **-er** and add **-o, -es, -e, -emos, -éis, -en**. The yo form always ends in **-o**. **Leer** (to read) works the same: **leo, lees, lee, leemos, leéis, leen**.","table":{"head":["Person","comer (to eat)"],"rows":[["yo","**como**"],["tú","**comes**"],["él / ella","**come**"],["nosotros","**comemos**"],["vosotros","**coméis**"],["ellos / ellas","**comen**"]]},"tip":"Beber (to drink) follows the same pattern: bebo, bebes, bebe, bebemos, bebéis, beben."},
+  {"heading":"Verbs ending in -ir","text":"Remove **-ir** and add **-o, -es, -e, -imos, -ís, -en**. Only two endings are different from -er verbs: **nosotros** and **vosotros**. **Vivir** means to live and **escribir** means to write. To say where you live use **en**: **Vivo en Irlanda.**","table":{"head":["Person","vivir (to live)"],"rows":[["yo","**vivo**"],["tú","**vives**"],["él / ella","**vive**"],["nosotros","**vivimos**"],["vosotros","**vivís**"],["ellos / ellas","**viven**"]]}}
+ ],
+ "words":[{"t":"comer","en":"to eat"},{"t":"beber","en":"to drink"},{"t":"leer","en":"to read"},{"t":"vivir","en":"to live"},{"t":"escribir","en":"to write"},{"t":"el pan","en":"the bread"},{"t":"la leche","en":"the milk"},{"t":"la manzana","en":"the apple"},{"t":"vivo en","en":"I live in"},{"t":"como","en":"I eat"}],
+ "activities":[
+  {"type":"choice","q":"What does **beber** mean?","opts":["to drink","to eat","to read","to write"],"a":0,"why":"Beber is to drink."},
+  {"type":"match","q":"Match each verb to its English meaning.","pairs":[["comer","to eat"],["beber","to drink"],["leer","to read"],["vivir","to live"],["escribir","to write"]]},
+  {"type":"choice","q":"Complete: *Yo ___ pan.* (comer)","opts":["como","comes","come","comen"],"a":0,"why":"With yo the ending is -o: como."},
+  {"type":"type","q":"Write the **tú** form of **beber**.","a":["bebes","tú bebes"],"why":"Bebes. The tú ending is -es."},
+  {"type":"type","q":"Complete: *Ella ___ en su cuaderno.* (escribir)","a":["escribe","ella escribe"],"why":"Ella uses -e: escribe."},
+  {"type":"order","q":"Build the sentence: *I live in Ireland.*","words":["Vivo","en","Irlanda"],"extra":["Vive"],"why":"Vivo en Irlanda. The yo ending is -o."},
+  {"type":"sort","q":"Is it an -er verb or an -ir verb?","groups":["-er verb","-ir verb"],"items":[["comer",0],["beber",0],["leer",0],["vivir",1],["escribir",1]],"why":"Comer, beber and leer end in -er. Vivir and escribir end in -ir."},
+  {"type":"read","passage":"Hola, soy Javier. Vivo en Madrid. Mi hermana come una manzana y bebe leche. Mi padre lee. Yo escribo en mi cuaderno.\n(Madrid is a city in Spain)","items":[
+    {"type":"choice","q":"Where does Javier live?","opts":["in Madrid","in Ireland","in a school","in a book"],"a":0,"why":"Vivo en Madrid."},
+    {"type":"choice","q":"What does his sister eat?","opts":["an apple","bread","a book","milk"],"a":0,"why":"Mi hermana come una manzana."},
+    {"type":"type","q":"Write the verb to finish: *Mi padre ___.* (leer)","a":["lee","mi padre lee"],"why":"Mi padre is he, so lee."}]},
+  {"type":"type","q":"Write in Spanish: *We eat.* (one word is enough)","a":["comemos","nosotros comemos"],"why":"Comemos. The nosotros ending for -er verbs is -emos."},
+  {"type":"type","q":"Complete: *Mis hermanos ___ en Irlanda.* (vivir)","a":["viven","mis hermanos viven"],"why":"Mis hermanos means they, so -en."},
+  {"type":"choice","q":"Complete: *Nosotros ___.* (escribir)","opts":["escribimos","escribemos","escribo","escriben"],"a":0,"why":"Escribir is an -ir verb, so nosotros ends in -imos."},
+  {"type":"type","q":"Complete: *Yo ___ español.* (hablar)","a":["hablo","yo hablo"],"why":"Hablar is an -ar verb. With yo it ends in -o."},
+  {"type":"order","q":"Build the sentence: *I have a black dog.*","words":["Tengo","un","perro","negro"],"extra":["una"],"why":"Tengo un perro negro. Perro is masculine."},
+  {"type":"write","q":"Write two sentences about you. Use two different -er or -ir verbs. For example: Vivo en ... Como ...","model":"Vivo en Irlanda. Como pan y bebo leche.","checks":["I used two -er or -ir verbs","My verbs end in -o because I wrote about me","I used en to say where I live","I started with a capital letter"]}
+ ],
+ "recap":"-er and -ir verbs (comer, beber, leer, vivir, escribir) and their endings"
+}

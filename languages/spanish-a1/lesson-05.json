@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-05","title":"El, la, los, las: the","icon":"📘",
+ "goal":"write the word for the (el, la, los, las) with masculine and feminine nouns",
+ "intro":"In Spanish every noun is masculine or feminine, even a table! Let us learn the little word for the.",
+ "teach":[
+  {"heading":"El and la","text":"Spanish has two words for **the** with one thing. Use **el** for masculine nouns and **la** for feminine nouns. Most nouns ending in **-o** are masculine and most ending in **-a** are feminine. Boys and men: **el niño**, **el amigo**. Girls and women: **la niña**, **la amiga**.","table":{"head":["Spanish","English"],"rows":[["**el libro**","the book"],["**el gato**","the cat"],["**el niño**","the boy"],["**el amigo**","the friend (boy)"],["**la casa**","the house"],["**la mesa**","the table"],["**la niña**","the girl"],["**la amiga**","the friend (girl)"]]},"tip":"Always learn a noun with its el or la. Think of el gato as one word."},
+  {"heading":"Los and las, and some exceptions","text":"For more than one thing, use **los** with masculine nouns and **las** with feminine nouns: **los libros** (the books), **las casas** (the houses). Watch out! A few words break the -o and -a pattern. **El día** (the day) is masculine and **la mano** (the hand) is feminine.","table":{"head":["Spanish","English"],"rows":[["**los libros**","the books"],["**los gatos**","the cats"],["**las casas**","the houses"],["**las mesas**","the tables"],["**el día**","the day"],["**la mano**","the hand"]]}}
+ ],
+ "words":[{"t":"el libro","en":"the book"},{"t":"el gato","en":"the cat"},{"t":"el niño","en":"the boy"},{"t":"el amigo","en":"the friend (boy)"},{"t":"la casa","en":"the house"},{"t":"la mesa","en":"the table"},{"t":"la niña","en":"the girl"},{"t":"la amiga","en":"the friend (girl)"},{"t":"la silla","en":"the chair"},{"t":"el día","en":"the day"},{"t":"la mano","en":"the hand"}],
+ "activities":[
+  {"type":"choice","q":"Which word goes with **mesa**?","opts":["la","el","los","un"],"a":0,"why":"Mesa ends in -a and is feminine, so it is la mesa."},
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["el gato","the cat"],["la casa","the house"],["el libro","the book"],["la niña","the girl"],["la silla","the chair"]]},
+  {"type":"type","q":"Fill the gap: ___ gato","a":["el"],"why":"Gato is masculine, so el gato."},
+  {"type":"type","q":"Fill the gap: ___ niña","a":["la"],"why":"Niña is feminine, so la niña."},
+  {"type":"sort","q":"Is the noun masculine (el) or feminine (la)?","groups":["el (masculine)","la (feminine)"],"items":[["libro",0],["gato",0],["niño",0],["día",0],["casa",1],["mesa",1],["silla",1],["mano",1]],"why":"Libro, gato and niño are masculine. Día is a masculine exception. Casa, mesa, silla and mano are feminine."},
+  {"type":"order","q":"Build: *the girl and the boy*","words":["La","niña","y","el","niño"],"extra":["los"],"why":"La niña (feminine) y el niño (masculine)."},
+  {"type":"choice","q":"What does **los gatos** mean?","opts":["the cats","the cat","the houses","the books"],"a":0,"why":"Los means the (more than one), so los gatos is the cats."},
+  {"type":"type","q":"Write in Spanish: *the houses*","a":["las casas"],"why":"Casa is feminine, so las casas."},
+  {"type":"type","q":"Write in Spanish: *the books*","a":["los libros"],"why":"Libro is masculine, so los libros."},
+  {"type":"read","passage":"¡Hola! Mira (look): el gato, la casa, el libro y la mesa.","items":[
+    {"type":"choice","q":"Which noun is used with **la** in the text?","opts":["casa","gato","libro","amigo"],"a":0,"why":"The text says la casa and la mesa."},
+    {"type":"choice","q":"What does **el gato** mean?","opts":["the cat","the house","the book","the table"],"a":0,"why":"El gato is the cat."}]},
+  {"type":"type","q":"Write **8** in Spanish.","a":["ocho"],"why":"Ocho is 8."},
+  {"type":"type","q":"Write the Spanish for **See you later**.","a":["hasta luego"],"why":"Hasta luego says see you later."},
+  {"type":"write","q":"Write four nouns with the right word for the. Use el or la each time.","model":"el libro, la casa, el gato, la mesa","checks":["I wrote el or la before each noun","I used el with masculine nouns like libro or gato","I used la with feminine nouns like casa or mesa","I spelled each noun correctly"]}
+ ],
+ "recap":"el and la for the, los and las for more than one, with masculine -o and feminine -a nouns"
+}

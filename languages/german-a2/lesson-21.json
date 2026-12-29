@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-21","title":"Gestern: the Perfekt with haben","icon":"⏪",
+ "goal":"say what you did yesterday using haben and a participle at the end",
+ "intro":"Hoo-hoo! Poppy here. Owls love talking about last night. Let us learn how to say what you did in German.",
+ "teach":[
+  {"heading":"Two parts: haben + participle","text":"To talk about the past, German often uses the **Perfekt**. It has two parts: a form of **haben** and a **participle** (the past form of the verb). The participle goes at the very **end** of the sentence. **Ich habe Fußball gespielt.** = I played football.","table":{"head":["German","English"],"rows":[["**Ich habe Fußball gespielt.**","I played football."],["**Du hast Deutsch gelernt.**","You learned German."],["**Er hat Hausaufgaben gemacht.**","He did homework."],["**Wir haben Kuchen gegessen.**","We ate cake."]]},"tip":"Haben changes: ich habe, du hast, er hat, wir haben. The participle never changes."},
+  {"heading":"The participles","text":"Most participles start with **ge-**. Regular verbs end in **-t**: spielen becomes gespielt. Some verbs end in **-en**: essen becomes gegessen, sehen becomes gesehen. Learn each one as a pair.","table":{"head":["Verb","Participle"],"rows":[["spielen","**gespielt**"],["machen","**gemacht**"],["lernen","**gelernt**"],["sehen (to see)","**gesehen**"],["essen (to eat)","**gegessen**"]]},"tip":"Start with Gestern (yesterday) and the verb stays second: Gestern habe ich Fußball gespielt."}
+ ],
+ "words":[{"t":"gestern","en":"yesterday"},{"t":"gespielt","en":"played"},{"t":"gemacht","en":"done, made"},{"t":"gelernt","en":"learned"},{"t":"gesehen","en":"seen"},{"t":"gegessen","en":"eaten"},{"t":"ich habe gespielt","en":"I played"},{"t":"er hat gemacht","en":"he did"},{"t":"der Film","en":"film"},{"t":"der Kuchen","en":"cake"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its participle.","pairs":[["spielen","gespielt"],["machen","gemacht"],["lernen","gelernt"],["sehen","gesehen"],["essen","gegessen"]]},
+  {"type":"choice","q":"Which helper word is right? **Ich ___ Fußball gespielt.**","opts":["habe","hast","hat","haben"],"a":0,"why":"With ich we use habe: Ich habe Fußball gespielt."},
+  {"type":"type","q":"Fill the gap: **Er ___ Hausaufgaben gemacht.**","a":["hat"],"why":"With er we use hat: Er hat Hausaufgaben gemacht."},
+  {"type":"type","q":"Fill the gap with the participle: **Ich habe Deutsch ___.** (lernen)","a":["gelernt"],"why":"Lernen becomes gelernt, and it goes at the end."},
+  {"type":"type","q":"Fill the gap with the participle: **Wir haben einen Film ___.** (sehen)","a":["gesehen"],"why":"Sehen becomes gesehen."},
+  {"type":"sort","q":"Is it now (present) or in the past (Perfekt)?","groups":["now","past"],"items":[["ich spiele",0],["ich habe gespielt",1],["du lernst",0],["du hast gelernt",1],["er macht",0],["er hat gemacht",1]],"why":"The Perfekt has haben plus a participle (ge...t). The present has just one verb."},
+  {"type":"order","q":"Build the sentence: *Yesterday I played football.*","words":["Gestern","habe","ich","Fußball","gespielt"],"extra":["spiele"],"alt":[["Ich","habe","gestern","Fußball","gespielt"]],"why":"Gestern habe ich Fußball gespielt. The participle goes at the end."},
+  {"type":"order","q":"Build the sentence: *She has eaten an apple.*","words":["Sie","hat","einen","Apfel","gegessen"],"extra":["habe"],"why":"Sie hat einen Apfel gegessen. Apfel is a der word, so einen."},
+  {"type":"read","passage":"Gestern habe ich viel gemacht. Ich habe Hausaufgaben gemacht. Dann habe ich Fußball gespielt. Mein Bruder hat einen Film gesehen. Wir haben Kuchen gegessen.\n(viel = a lot, dann = then)","items":[
+    {"type":"choice","q":"What did the girl play?","opts":["football","tennis","the piano","chess"],"a":0,"why":"Dann habe ich Fußball gespielt."},
+    {"type":"choice","q":"What did her brother see?","opts":["a film","a dog","a book","a cake"],"a":0,"why":"Mein Bruder hat einen Film gesehen."},
+    {"type":"type","q":"What did they eat? Write one German word.","a":["Kuchen"],"why":"Wir haben Kuchen gegessen."}]},
+  {"type":"choice","q":"Which is the participle of **lernen**?","opts":["gelernt","gelernen","gelernd","lernt"],"a":0,"why":"Regular verbs: ge- + stem + -t, so gelernt."},
+  {"type":"type","q":"Write in German: *We played football.* (use haben)","a":["Wir haben Fußball gespielt"],"why":"Wir haben Fußball gespielt. Fußball has a capital F and the participle is last."},
+  {"type":"write","q":"Write two sentences about yesterday. Use ich habe and a participle. For example, say what you played or ate.","model":"Gestern habe ich Fußball gespielt. Ich habe einen Apfel gegessen.","checks":["I used habe with ich","I put the participle at the end","I wrote nouns like Fußball and Apfel with capital letters"]}
+ ],
+ "recap":"the Perfekt with haben: ich habe gespielt, gemacht, gelernt, gesehen, gegessen, with the participle at the end"
+}

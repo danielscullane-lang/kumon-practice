@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-01","title":"Willkommen zurück: sein, haben and you","icon":"👋",
+ "goal":"remember sein, haben, regular verbs and question words, and introduce yourself",
+ "intro":"Hoo-hoo, welcome back! You finished A1, so now we fly higher. First let us wake up the German you already know.",
+ "teach":[
+  {"heading":"Sein and haben","text":"These two verbs are the most important in German. They change a lot, so learn them well.","table":{"head":["Who","sein (to be)","haben (to have)"],"rows":[["ich","**bin**","**habe**"],["du","**bist**","**hast**"],["er, sie, es","**ist**","**hat**"],["wir","**sind**","**haben**"],["ihr","**seid**","**habt**"],["sie (they)","**sind**","**haben**"]]},"tip":"Ich bin acht Jahre alt. Ich habe eine Katze."},
+  {"heading":"Say who you are","text":"Use these sentences to introduce yourself. Names, places and nouns always start with a capital letter.","table":{"head":["German","English"],"rows":[["**Ich heiße Mia.**","My name is Mia."],["**Ich bin neun Jahre alt.**","I am nine years old."],["**Ich wohne in Irland.**","I live in Ireland."],["**Wie heißt du?**","What are you called?"],["**Wie alt bist du?**","How old are you?"],["**Wo wohnst du?**","Where do you live?"]]}},
+  {"heading":"Question words and articles","text":"Question words start the question and the verb comes second: **Wo wohnst du?** Remember the three little words for the: **der** (masculine), **die** (feminine), **das** (neuter). For a: **ein** or **eine**.","table":{"head":["German","English"],"rows":[["**Wer?**","Who?"],["**Was?**","What?"],["**Wo?**","Where?"],["**Wann?**","When?"],["**Wie?**","How?"],["**Warum?**","Why?"]]},"tip":"der Hund, die Katze, das Buch."}
+ ],
+ "words":[{"t":"ich bin","en":"I am"},{"t":"du bist","en":"you are"},{"t":"ich habe","en":"I have"},{"t":"du hast","en":"you have"},{"t":"Ich heiße ...","en":"My name is ..."},{"t":"Jahre alt","en":"years old"},{"t":"Ich wohne in ...","en":"I live in ..."},{"t":"Wie heißt du?","en":"What are you called?"},{"t":"Wo?","en":"Where?"},{"t":"Warum?","en":"Why?"}],
+ "activities":[
+  {"type":"match","q":"Match each person to the right form of sein.","pairs":[["ich","bin"],["du","bist"],["er","ist"],["wir","sind"],["ihr","seid"]]},
+  {"type":"choice","q":"Which is correct? **Mia ___ neun Jahre alt.**","opts":["ist","bin","bist","sind"],"a":0,"why":"With er, sie, es we use ist: Mia ist neun Jahre alt."},
+  {"type":"type","q":"Fill the gap: **Er ___ ein Pferd.** (haben)","a":["hat"],"why":"With er the verb haben is hat."},
+  {"type":"type","q":"Fill the gap: **Du ___ eine Katze.** (haben)","a":["hast"],"why":"With du the verb haben is hast."},
+  {"type":"sort","q":"Is it a form of sein or of haben?","groups":["sein","haben"],"items":[["bin",0],["bist",0],["ist",0],["habe",1],["hast",1],["hat",1]],"why":"Bin, bist, ist belong to sein. Habe, hast, hat belong to haben."},
+  {"type":"order","q":"Build the sentence: *My name is Mia.*","words":["Ich","heiße","Mia"],"extra":["bin"],"why":"Ich heiße Mia."},
+  {"type":"order","q":"Build the sentence: *I am eight years old.*","words":["Ich","bin","acht","Jahre","alt"],"extra":["habe"],"why":"Ich bin acht Jahre alt. In German we use sein for age, not haben."},
+  {"type":"match","q":"Match the question words.","pairs":[["Wer?","Who?"],["Was?","What?"],["Wo?","Where?"],["Wann?","When?"],["Wie?","How?"],["Warum?","Why?"]]},
+  {"type":"read","passage":"Hallo! Ich heiße Lena. Ich bin neun Jahre alt. Ich wohne in Cork. Ich habe eine Katze. Sie heißt Mimi. Wir spielen gern im Garten.\n(gern = happily, with pleasure)","items":[
+    {"type":"choice","q":"How old is Lena?","opts":["nine","eight","ten","seven"],"a":0,"why":"Ich bin neun Jahre alt."},
+    {"type":"choice","q":"Where does Lena live?","opts":["in Cork","in Dublin","in Berlin","in Galway"],"a":0,"why":"Ich wohne in Cork."},
+    {"type":"type","q":"What is the cat called? Write the name.","a":["Mimi"],"why":"Sie heißt Mimi."}]},
+  {"type":"type","q":"Write in German: *I live in Ireland.*","a":["Ich wohne in Irland"],"why":"Ich wohne in Irland. Irland has a capital letter."},
+  {"type":"type","q":"Fill the gap: **Wir ___ in Dublin.** (wohnen)","a":["wohnen"],"why":"With wir the verb ends in -en: wir wohnen."},
+  {"type":"choice","q":"Which word fits? **___ Katze ist klein.**","opts":["Die","Der","Das","Den"],"a":0,"why":"Katze is a die word: die Katze."},
+  {"type":"write","q":"Write three short sentences about yourself: your name, your age and where you live.","model":"Ich heiße Alannah. Ich bin acht Jahre alt. Ich wohne in Irland.","checks":["I used Ich heiße, Ich bin and Ich wohne","I wrote Jahre alt after my age","I used capital letters for names and places"]}
+ ],
+ "recap":"sein and haben, introducing yourself, question words and der, die, das"
+}

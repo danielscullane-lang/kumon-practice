@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-22","title":"La comida: food and drink","icon":"🍎",
+ "goal":"name common foods and drinks, say what you want, and say you are hungry or thirsty",
+ "intro":"Poppy is hungry! Owls love snacks. Let us learn the Spanish words for food and drink so you can ask for what you want.",
+ "teach":[
+  {"heading":"Food and drink","text":"Remember to learn each word with its article. Most -o words are masculine and most -a words are feminine. One special word: **el agua** (water) is feminine, but it uses el because it begins with a stressed a.","table":{"head":["Spanish","English"],"rows":[["**el pan**","bread"],["**la leche**","milk"],["**el agua**","water"],["**la manzana**","apple"],["**el queso**","cheese"],["**el pollo**","chicken"],["**el huevo**","egg"],["**la naranja**","orange"],["**el zumo**","juice"]]},"tip":"In Spanish the h in huevo is silent, but you must still write it!"},
+  {"heading":"I want, I am hungry, I am thirsty","text":"**Quiero** means I want. Ask politely with **por favor**. To say you are hungry or thirsty, Spanish uses **tener**: **Tengo hambre** (I have hunger) and **Tengo sed** (I have thirst). To ask a friend what they want, write **¿Qué quieres?**","table":{"head":["Spanish","English"],"rows":[["**Quiero pan, por favor.**","I want bread, please."],["**¿Qué quieres?**","What do you want?"],["**Tengo hambre.**","I am hungry."],["**Tengo sed.**","I am thirsty."],["**Quiero una manzana.**","I want an apple."]]}}
+ ],
+ "words":[{"t":"el pan","en":"bread"},{"t":"la leche","en":"milk"},{"t":"el agua","en":"water"},{"t":"la manzana","en":"apple"},{"t":"el queso","en":"cheese"},{"t":"el pollo","en":"chicken"},{"t":"el huevo","en":"egg"},{"t":"quiero","en":"I want"},{"t":"tengo hambre","en":"I am hungry"},{"t":"tengo sed","en":"I am thirsty"}],
+ "activities":[
+  {"type":"choice","q":"What does **la leche** mean?","opts":["milk","cheese","bread","water"],"a":0,"why":"La leche is milk."},
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["el pan","bread"],["el queso","cheese"],["el pollo","chicken"],["la manzana","apple"],["el agua","water"]]},
+  {"type":"type","q":"Write in Spanish: *the apple*","a":["la manzana"],"why":"Manzana ends in -a, so it is la manzana."},
+  {"type":"type","q":"Write in Spanish: *I am thirsty.*","a":["tengo sed"],"why":"Spanish says I have thirst: Tengo sed."},
+  {"type":"order","q":"Build the sentence: *I want bread, please.*","words":["Quiero","pan","por","favor"],"extra":["Tengo"],"why":"Quiero pan, por favor."},
+  {"type":"sort","q":"Is it food or a drink?","groups":["Food","Drink"],"items":[["el pan",0],["el queso",0],["el pollo",0],["la leche",1],["el agua",1],["el zumo",1]],"why":"Pan, queso and pollo are food. Leche, agua and zumo (juice) are drinks."},
+  {"type":"choice","q":"You are thirsty. What do you say?","opts":["Tengo sed","Tengo hambre","Tengo ocho años","Tengo un gato"],"a":0,"why":"Tengo sed means I am thirsty."},
+  {"type":"read","passage":"**Lía:** Tengo hambre. ¿Qué hay en la cocina?\n**Papá:** Hay pan y queso. Hay una manzana.\n**Lía:** Quiero pan con queso, por favor.\n(la cocina = the kitchen, con = with)","items":[
+    {"type":"choice","q":"What does Lía want?","opts":["Bread with cheese","An apple","Milk","Chicken"],"a":0,"why":"Lía says: Quiero pan con queso."},
+    {"type":"type","q":"Which fruit is there? Write it in Spanish (one word).","a":["manzana","una manzana","la manzana"],"why":"Hay una manzana."}]},
+  {"type":"type","q":"Fill the gap with un or una: Quiero ___ manzana.","a":["una"],"why":"Manzana is feminine, so una. (Lesson 6)"},
+  {"type":"type","q":"Write the plural: la manzana becomes ___ manzanas","a":["las"],"why":"The plural of la is las. (Lesson 7)"},
+  {"type":"type","q":"Fill the gap: ___ agua (the water). It is a special word.","a":["el"],"why":"El agua, even though agua is feminine."},
+  {"type":"choice","q":"What does **quiero** mean?","opts":["I want","I have","I am","I like"],"a":0,"why":"Quiero means I want."},
+  {"type":"write","q":"Write two sentences. Say you are hungry and say what you want.","model":"Tengo hambre. Quiero pan y queso, por favor.","checks":["I wrote Tengo hambre","I wrote Quiero and a food word","I used por favor","I started with a capital letter"]}
+ ],
+ "recap":"el pan, la leche, el agua, la manzana, el queso, el pollo, quiero, tengo hambre and tengo sed"
+}

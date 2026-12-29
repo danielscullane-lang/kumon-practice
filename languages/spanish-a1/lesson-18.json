@@ -1,0 +1,31 @@
+{
+ "id":"spanish-a1-18","title":"Los días y los meses: days and months","icon":"📅",
+ "goal":"read and write the days of the week and the months, and say when your birthday is",
+ "intro":"¡Hola! Poppy here. Owls like to know when the night comes. Today you will learn the days and months, and a Spanish secret about capital letters.",
+ "teach":[
+  {"heading":"Days of the week","text":"The week starts on Monday in Spanish. Here is a big difference from English: days and months are written with a **small letter**, unless they begin a sentence. So we write **lunes**, not Lunes. Notice the accents in **miércoles** and **sábado**.","table":{"head":["Spanish","English"],"rows":[["**lunes**","Monday"],["**martes**","Tuesday"],["**miércoles**","Wednesday"],["**jueves**","Thursday"],["**viernes**","Friday"],["**sábado**","Saturday"],["**domingo**","Sunday"]]},"tip":"Hoy es lunes means today is Monday. Mañana es martes means tomorrow is Tuesday."},
+  {"heading":"The months","text":"The months are also written with a small letter.","table":{"head":["Spanish","English"],"rows":[["**enero, febrero, marzo**","January, February, March"],["**abril, mayo, junio**","April, May, June"],["**julio, agosto, septiembre**","July, August, September"],["**octubre, noviembre, diciembre**","October, November, December"]]}},
+  {"heading":"My birthday","text":"To say a date write **el**, the number, **de** and the month. **Mi cumpleaños es el diez de mayo.** means My birthday is on the tenth of May. To ask when, write **¿Cuándo es tu cumpleaños?** You can also say **en** a month: **en diciembre**.","table":{"head":["Spanish","English"],"rows":[["**el cinco de junio**","the fifth of June"],["**el doce de abril**","the twelfth of April"],["**el cumpleaños**","the birthday"],["**hoy / mañana**","today / tomorrow"]]}}
+ ],
+ "words":[{"t":"lunes","en":"Monday"},{"t":"miércoles","en":"Wednesday"},{"t":"sábado","en":"Saturday"},{"t":"domingo","en":"Sunday"},{"t":"enero","en":"January"},{"t":"marzo","en":"March"},{"t":"mayo","en":"May"},{"t":"septiembre","en":"September"},{"t":"diciembre","en":"December"},{"t":"el cumpleaños","en":"the birthday"},{"t":"hoy","en":"today"},{"t":"mañana","en":"tomorrow"}],
+ "activities":[
+  {"type":"choice","q":"What does **sábado** mean?","opts":["Saturday","Sunday","Friday","Tuesday"],"a":0,"why":"Sábado is Saturday."},
+  {"type":"match","q":"Match each day to its English name.","pairs":[["lunes","Monday"],["martes","Tuesday"],["miércoles","Wednesday"],["jueves","Thursday"],["viernes","Friday"]]},
+  {"type":"type","q":"Write **Sunday** in Spanish. Remember the small letter.","a":["domingo"],"why":"Domingo, with a small d."},
+  {"type":"type","q":"Write **March** in Spanish.","a":["marzo"],"why":"Marzo, with a small m."},
+  {"type":"sort","q":"Is it a day or a month?","groups":["Day","Month"],"items":[["lunes",0],["mayo",1],["viernes",0],["abril",1],["domingo",0],["octubre",1]],"why":"Lunes, viernes and domingo are days. Mayo, abril and octubre are months."},
+  {"type":"order","q":"Build the sentence: *My birthday is on the tenth of May.*","words":["Mi","cumpleaños","es","el","diez","de","mayo"],"extra":["la"],"why":"Mi cumpleaños es el diez de mayo."},
+  {"type":"choice","q":"Which month comes after **julio**?","opts":["agosto","junio","septiembre","mayo"],"a":0,"why":"Julio is July, so the next month is agosto (August)."},
+  {"type":"read","passage":"Hola, me llamo Pablo. Mi cumpleaños es el doce de abril. Tengo ocho años. Hoy es miércoles. Mañana es jueves.\n(hoy = today, mañana = tomorrow)","items":[
+    {"type":"choice","q":"In which month is Pablo's birthday?","opts":["April","May","March","June"],"a":0,"why":"El doce de abril. Abril is April."},
+    {"type":"type","q":"What day is it today? Write it in Spanish.","a":["miércoles"],"why":"Hoy es miércoles."},
+    {"type":"choice","q":"What day is it tomorrow?","opts":["Thursday","Tuesday","Friday","Wednesday"],"a":0,"why":"Mañana es jueves."}]},
+  {"type":"type","q":"Write the day after **lunes**.","a":["martes"],"why":"After lunes (Monday) comes martes (Tuesday)."},
+  {"type":"type","q":"Write in Spanish: *Today is Friday.*","a":["hoy es viernes"],"why":"Hoy es viernes. Viernes has a small letter."},
+  {"type":"choice","q":"Which is the date *the 14th of February*?","opts":["el catorce de febrero","el cuatro de febrero","el catorce de enero","el cuarenta de febrero"],"a":0,"why":"Catorce is 14 and febrero is February."},
+  {"type":"type","q":"Complete: *Yo ___ ocho años.* (tener)","a":["tengo","yo tengo"],"why":"Yo tengo. The yo form of tener is tengo."},
+  {"type":"choice","q":"Which sentence is written the Spanish way?","opts":["Hoy es jueves.","Hoy es Jueves.","Hoy Es Jueves.","hoy es jueves."],"a":0,"why":"Days have a small letter. Only the first word of a sentence has a capital."},
+  {"type":"write","q":"Write when your birthday is. Start with Mi cumpleaños es el ...","model":"Mi cumpleaños es el cuatro de julio.","checks":["I wrote el, a number and de","I wrote the month with a small letter","I spelled the number word correctly","I started with a capital letter"]}
+ ],
+ "recap":"days and months (small letters), hoy and mañana, and Mi cumpleaños es el ... de ..."
+}

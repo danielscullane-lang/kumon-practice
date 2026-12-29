@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-28","title":"Einladungen: invitations","icon":"🎉",
+ "goal":"read an invitation and answer it politely",
+ "intro":"Hoo-hoo! A party! Poppy loves a party. Let us learn to invite someone and to say yes or no in German.",
+ "teach":[
+  {"heading":"Inviting someone","text":"To invite use **einladen**. It is a separable verb, so **ein** goes to the end: **Ich lade dich ein.** (I invite you.) Ask **Hast du Zeit?** (Do you have time?) A party invitation is **die Einladung**. A birthday party is **die Geburtstagsparty**.","table":{"head":["German","English"],"rows":[["**Ich lade dich ein.**","I invite you."],["**Hast du Zeit?**","Do you have time?"],["**die Einladung**","invitation"],["**die Geburtstagsparty**","birthday party"],["**Die Party ist am Samstag.**","The party is on Saturday."]]},"tip":"Ich habe am Samstag Geburtstag. = My birthday is on Saturday."},
+  {"heading":"Saying yes or no","text":"Say yes with **Ja, gern!** (Yes, gladly!). Say no kindly with **Leider nicht.** (Sadly not.). Thank someone with **Danke für die Einladung!**","table":{"head":["German","English"],"rows":[["**Ja, gern!**","Yes, gladly!"],["**Ich komme gern.**","I will gladly come."],["**Leider nicht.**","Sadly not."],["**Leider habe ich keine Zeit.**","Sadly I have no time."],["**Danke für die Einladung!**","Thank you for the invitation!"]]},"tip":"Leider = sadly. It is a polite way to say no."}
+ ],
+ "words":[{"t":"die Einladung","en":"invitation"},{"t":"die Geburtstagsparty","en":"birthday party"},{"t":"Ich lade dich ein.","en":"I invite you."},{"t":"Hast du Zeit?","en":"Do you have time?"},{"t":"Ja, gern!","en":"Yes, gladly!"},{"t":"Leider nicht.","en":"Sadly not."},{"t":"leider","en":"sadly, unfortunately"},{"t":"Ich komme gern.","en":"I will gladly come."},{"t":"die Zeit","en":"time"},{"t":"Danke für die Einladung!","en":"Thank you for the invitation!"}],
+ "activities":[
+  {"type":"match","q":"Match the German to English.","pairs":[["Ich lade dich ein.","I invite you."],["Hast du Zeit?","Do you have time?"],["Ja, gern!","Yes, gladly!"],["Leider nicht.","Sadly not."],["die Einladung","invitation"]]},
+  {"type":"choice","q":"A friend invites you and you would love to go. What do you say?","opts":["Ja, gern!","Leider nicht.","Gute Nacht.","Auf Wiedersehen."],"a":0,"why":"Ja, gern! means yes, gladly."},
+  {"type":"choice","q":"You cannot go to the party. What is a polite answer?","opts":["Leider habe ich keine Zeit.","Ja, gern!","Ich komme gern.","Hallo!"],"a":0,"why":"Leider habe ich keine Zeit = Sadly I have no time."},
+  {"type":"type","q":"Fill the gap: **Hast du ___?** (Do you have time?)","a":["Zeit"],"why":"Hast du Zeit? Zeit is a noun with a capital letter."},
+  {"type":"type","q":"Fill the gap: **Ich lade ___ ein.** (I invite you.)","a":["dich"],"why":"Ich lade dich ein."},
+  {"type":"sort","q":"Is it a yes or a no?","groups":["yes","no"],"items":[["Ja, gern!",0],["Leider nicht.",1],["Ich komme gern.",0],["Leider habe ich keine Zeit.",1]],"why":"Gern means gladly (yes). Leider means sadly (no)."},
+  {"type":"order","q":"Build the sentence: *I invite you.*","words":["Ich","lade","dich","ein"],"extra":["bin"],"why":"Ich lade dich ein. Ein goes to the end."},
+  {"type":"order","q":"Build the sentence: *I will come at three o'clock.*","words":["Ich","komme","um","drei","Uhr"],"alt":[["Um", "drei", "Uhr", "komme", "ich"]],"extra":["kommst"],"why":"Ich komme um drei Uhr."},
+  {"type":"read","passage":"Liebe Mia,\nich habe am Samstag Geburtstag. Ich lade dich ein! Die Party ist um drei Uhr. Hast du Zeit?\nViele Grüße\nElla\n(Geburtstag = birthday)","items":[
+    {"type":"choice","q":"Who is the invitation to?","opts":["Mia","Ella","Oma","Ben"],"a":0,"why":"It begins Liebe Mia."},
+    {"type":"type","q":"On which day is the party? Write the German day.","a":["Samstag","am Samstag"],"why":"Ich habe am Samstag Geburtstag."},
+    {"type":"choice","q":"What time is the party?","opts":["3 o'clock","2 o'clock","4 o'clock","6 o'clock"],"a":0,"why":"Die Party ist um drei Uhr."}]},
+  {"type":"read","passage":"Liebe Ella,\ndanke für die Einladung! Ja, gern. Ich komme um drei Uhr.\nViele Grüße\nMia","items":[
+    {"type":"choice","q":"Does Mia say yes or no?","opts":["yes","no","maybe","she does not answer"],"a":0,"why":"Ja, gern. Ich komme."},
+    {"type":"type","q":"How do you start a letter to Ella? Write it in German.","a":["Liebe Ella"],"why":"Ella is a girl, so Liebe Ella,"}]},
+  {"type":"type","q":"Write in German: *Thank you for the invitation!*","a":["Danke für die Einladung"],"why":"Danke für die Einladung! Einladung has a capital E."},
+  {"type":"write","q":"Reply to a friend who invites you to a birthday party. Write three short lines: Liebe ..., a yes or no with a reason, and Viele Grüße.","model":"Liebe Ella,\ndanke für die Einladung! Ja, gern.\nViele Grüße\nMia","checks":["I began with Liebe and a comma","I said thank you and answered yes or no","I ended with Viele Grüße and my name"]}
+ ],
+ "recap":"invitations: Ich lade dich ein, Hast du Zeit? Ja, gern! Leider nicht, Danke für die Einladung"
+}

@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-08","title":"Ich kann, ich muss: können and müssen","icon":"💪",
+ "goal":"say what you can do and what you must do",
+ "intro":"Hoo-hoo! I can fly and I must hunt at night. What can you do? What must you do? Helper verbs will tell us.",
+ "teach":[
+  {"heading":"Können and müssen","text":"**Können** means can, to be able to. **Müssen** means must, to have to. They are helper verbs (modal verbs). Notice that ich and er use the same form.","table":{"head":["Who","können (can)","müssen (must)"],"rows":[["ich","**kann**","**muss**"],["du","**kannst**","**musst**"],["er, sie, es","**kann**","**muss**"],["wir","**können**","**müssen**"],["ihr","**könnt**","**müsst**"],["sie (they)","**können**","**müssen**"]]},"tip":"Watch the umlauts: können and müssen have them, but kann and muss do not."},
+  {"heading":"The second verb goes to the end","text":"The helper verb stays in second place. The other verb is in its dictionary form (the infinitive) and goes to the end.","table":{"head":["German","English"],"rows":[["**Ich kann schwimmen.**","I can swim."],["**Du musst lernen.**","You must learn."],["**Ich kann Fahrrad fahren.**","I can ride a bike."],["**Ich muss meine Hausaufgaben machen.**","I must do my homework."],["**Ich muss aufräumen.**","I must tidy up."]]},"tip":"A verb that splits stays in one piece at the end: Ich muss aufräumen."},
+  {"heading":"Questions and not","text":"For a yes or no question, put the helper verb first: **Kannst du schwimmen?** To say you cannot, put **nicht** before the last verb: **Ich kann nicht schwimmen.**","tip":"Ja, ich kann schwimmen. Nein, ich kann nicht schwimmen."}
+ ],
+ "words":[{"t":"können","en":"can, to be able to"},{"t":"müssen","en":"must, to have to"},{"t":"ich kann","en":"I can"},{"t":"du kannst","en":"you can"},{"t":"ich muss","en":"I must"},{"t":"du musst","en":"you must"},{"t":"schwimmen","en":"to swim"},{"t":"Fahrrad fahren","en":"to ride a bike"},{"t":"die Hausaufgaben","en":"homework"},{"t":"nicht","en":"not"}],
+ "activities":[
+  {"type":"match","q":"Match the person to the form of können.","pairs":[["ich","kann"],["du","kannst"],["wir","können"],["ihr","könnt"]]},
+  {"type":"choice","q":"Which is correct? **Ich ___ schwimmen.** (können)","opts":["kann","kannst","können","könnt"],"a":0,"why":"With ich we say kann."},
+  {"type":"choice","q":"Which is correct? **Du ___ lernen.** (müssen)","opts":["musst","muss","müssen","müsst"],"a":0,"why":"With du we say musst."},
+  {"type":"type","q":"Fill the gap: **Er ___ Fahrrad fahren.** (können)","a":["kann"],"why":"With er we use kann, the same as ich."},
+  {"type":"type","q":"Fill the gap: **Wir ___ Hausaufgaben machen.** (müssen)","a":["müssen"],"why":"With wir we say müssen, with an umlaut."},
+  {"type":"type","q":"Fill the gap: **Ich kann Deutsch ___.** (lesen)","a":["lesen"],"why":"The second verb stays in the dictionary form and goes to the end."},
+  {"type":"order","q":"Build the sentence: *I can swim.*","words":["Ich","kann","schwimmen"],"extra":["schwimme"],"why":"Ich kann schwimmen. The second verb is the infinitive."},
+  {"type":"order","q":"Build the sentence: *You must learn.*","words":["Du","musst","lernen"],"extra":["müssen"],"why":"Du musst lernen."},
+  {"type":"order","q":"Build the sentence: *I must tidy up.*","words":["Ich","muss","aufräumen"],"extra":["räume"],"why":"Ich muss aufräumen. With a helper verb, aufräumen stays together at the end."},
+  {"type":"order","q":"Build the question: *Can you swim?*","words":["Kannst","du","schwimmen"],"extra":["kann"],"why":"Kannst du schwimmen? In a yes or no question the verb comes first."},
+  {"type":"sort","q":"Is the form from können or from müssen?","groups":["können (can)","müssen (must)"],"items":[["kann",0],["kannst",0],["könnt",0],["muss",1],["musst",1],["müssen",1]],"why":"Kann, kannst and könnt are from können. Muss, musst and müssen are from müssen."},
+  {"type":"read","passage":"Ich bin Lena. Ich kann gut schwimmen. Ich kann auch Fahrrad fahren. Ich kann nicht Klavier spielen. Ich muss um sieben Uhr aufstehen. Ich muss meine Hausaufgaben machen.\n(gut = well, Klavier = piano)","items":[
+    {"type":"choice","q":"What can Lena do?","opts":["swim and ride a bike","play the piano and swim","ride a bike and play the piano","swim and tidy up"],"a":0,"why":"Ich kann gut schwimmen. Ich kann auch Fahrrad fahren."},
+    {"type":"choice","q":"What can Lena not do?","opts":["play the piano","swim","ride a bike","get up"],"a":0,"why":"Ich kann nicht Klavier spielen."},
+    {"type":"type","q":"Fill the gap from the text: **Ich muss um sieben Uhr ___.** (get up)","a":["aufstehen"],"why":"Ich muss um sieben Uhr aufstehen."}]},
+  {"type":"type","q":"Write in German: *I cannot swim.*","a":["Ich kann nicht schwimmen"],"why":"Ich kann nicht schwimmen. Nicht goes before the last verb."},
+  {"type":"write","q":"Write two sentences. Say one thing you can do and one thing you must do.","model":"Ich kann schwimmen. Ich muss lernen.","checks":["I used kann or kannst and muss or musst","The second verb is at the end","I started each sentence with a capital letter"]}
+ ],
+ "recap":"ich kann, ich muss: the helper verb is second and the other verb goes to the end"
+}

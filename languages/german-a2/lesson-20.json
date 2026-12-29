@@ -1,0 +1,29 @@
+{
+ "id":"german-a2-20","title":"Wiederholung 2: revision of lessons 11 to 19","icon":"⭐",
+ "goal":"practise word order, shopping, food, clothes, transport, directions and notices",
+ "intro":"Hoo-hoo! You have flown far since lesson 11. Let us mix everything together and see how much you remember.",
+ "teach":[
+  {"heading":"Words and order","text":"Verb second: **Heute fahre ich mit dem Bus.** Order: when, how, where. Prices: **2,50 € = zwei Euro fünfzig**. **Das Eis kostet** (one thing), **die Äpfel kosten** (more than one).","table":{"head":["Topic","Example"],"rows":[["Word order","**Am Montag fahre ich mit dem Bus nach Hause.**"],["Price","**Das Brot kostet zwei Euro.**"],["Shop","**Ich möchte einen Kuchen, bitte.**"],["Meals","**Zum Frühstück esse ich Brot.**"]]}},
+  {"heading":"Places and phrases","text":"Fixed phrases to remember: **in der Stadt, im Park, am Bahnhof, zur Schule, zum Bahnhof, mit dem Zug, zu Fuß**. Notices say **geöffnet** (open) or **geschlossen** (closed).","table":{"head":["Topic","Example"],"rows":[["Clothes","**Ich trage einen Pullover.**"],["Transport","**Ich fahre mit dem Zug.**"],["Directions","**Gehen Sie geradeaus. Dann links.**"],["Restaurant","**Die Rechnung, bitte.**"]]},"tip":"Der words change to einen after ich trage, ich möchte and ich nehme."}
+ ],
+ "words":[{"t":"heute","en":"today"},{"t":"kostet","en":"costs"},{"t":"Sonst noch etwas?","en":"Anything else?"},{"t":"die Bäckerei","en":"bakery"},{"t":"zum Frühstück","en":"for breakfast"},{"t":"die Rechnung","en":"bill"},{"t":"der Pullover","en":"jumper"},{"t":"mit dem Zug","en":"by train"},{"t":"zu Fuß","en":"on foot"},{"t":"geradeaus","en":"straight on"},{"t":"geöffnet","en":"open"},{"t":"geschlossen","en":"closed"}],
+ "activities":[
+  {"type":"choice","q":"Which sentence is correct?","opts":["Morgen fahre ich mit dem Zug.","Morgen ich fahre mit dem Zug.","Morgen fahre mit dem Zug ich.","Ich morgen fahre mit dem Zug."],"a":0,"why":"The verb is the second idea: Morgen fahre ich mit dem Zug."},
+  {"type":"type","q":"Fill the gap: **Das Eis ___ zwei Euro fünfzig.** (kosten)","a":["kostet"],"why":"One thing: kostet."},
+  {"type":"match","q":"Match the prices to the words.","pairs":[["1,20 €","ein Euro zwanzig"],["4,50 €","vier Euro fünfzig"],["0,80 €","achtzig Cent"],["3 €","drei Euro"]]},
+  {"type":"sort","q":"Which shop sells it?","groups":["die Bäckerei","die Metzgerei"],"items":[["Brötchen",0],["Wurst",1],["Kuchen",0],["Fleisch",1]],"why":"Rolls and cake are from the bakery. Sausage and meat are from the butcher."},
+  {"type":"type","q":"Fill the gap: **Ich trage ___ Pullover.** (ein, einen or eine)","a":["einen"],"why":"Pullover is a der word, so einen after ich trage."},
+  {"type":"type","q":"Fill the gap: **Du ___ Suppe.** (essen)","a":["isst"],"why":"With du: du isst."},
+  {"type":"order","q":"Build the sentence: *Take the first street on the left.*","words":["Gehen","Sie","die","erste","Straße","links"],"extra":["rechts"],"why":"Gehen Sie die erste Straße links."},
+  {"type":"order","q":"Build the sentence: *Today I walk to school.*","words":["Heute","gehe","ich","zu","Fuß","zur","Schule"],"alt":[["Ich","gehe","heute","zu","Fuß","zur","Schule"]],"extra":["zum"],"why":"Heute gehe ich zu Fuß zur Schule: when, how, where."},
+  {"type":"read","passage":"Am Samstag fährt Mia mit dem Bus nach Dublin. Dann geht sie zur Bäckerei. Sie möchte ein Brot. Das Brot kostet zwei Euro fünfzig. Die Metzgerei ist geschlossen.","items":[
+    {"type":"choice","q":"How does Mia travel to Dublin?","opts":["by bus","by train","on foot","by car"],"a":0,"why":"Mia fährt mit dem Bus."},
+    {"type":"type","q":"What does Mia want to buy? Write it in German.","a":["ein Brot","Brot"],"why":"Sie möchte ein Brot."},
+    {"type":"choice","q":"How much is the bread?","opts":["2,50 euro","2 euro","5 euro","1,50 euro"],"a":0,"why":"Zwei Euro fünfzig is 2,50 €."},
+    {"type":"choice","q":"Which shop is closed?","opts":["the butcher's","the bakery","the supermarket","the kiosk"],"a":0,"why":"Die Metzgerei ist geschlossen."}]},
+  {"type":"type","q":"Write in German: *The bill, please.*","a":["Die Rechnung, bitte"],"why":"Die Rechnung, bitte."},
+  {"type":"choice","q":"What does **geschlossen** mean on a shop door?","opts":["closed","open","cheap","expensive"],"a":0,"why":"Geschlossen means closed."},
+  {"type":"write","q":"Write three sentences about a Saturday: how you travel, what you would like to buy and what it costs.","model":"Am Samstag fahre ich mit dem Bus nach Dublin. Ich möchte ein Brot. Das Brot kostet zwei Euro.","checks":["The verb is second in the first sentence","I used mit dem for the transport","I used Ich möchte and kostet correctly"]}
+ ],
+ "recap":"revision of word order, prices, shops, meals, clothes, transport, directions and signs"
+}

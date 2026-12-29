@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-24","title":"Mein Kopf tut weh: health","icon":"🤒",
+ "goal":"say what hurts and that you are ill",
+ "intro":"Hoo-hoo! Even owls feel poorly sometimes. Let us learn how to say what hurts in German.",
+ "teach":[
+  {"heading":"What hurts?","text":"Use the body part with **tut weh** (hurts). The two words **tut** and **weh** go apart: **tut** is second and **weh** is at the end. **Mein Kopf tut weh.** = My head hurts.","table":{"head":["German","English"],"rows":[["**der Kopf**","head"],["**der Bauch**","tummy"],["**der Zahn**","tooth"],["**der Hals**","throat, neck"],["**Mein Kopf tut weh.**","My head hurts."],["**Mein Bauch tut weh.**","My tummy hurts."]]},"tip":"For more than one thing use tun: Meine Füße tun weh. (My feet hurt.)"},
+  {"heading":"Schmerzen and being ill","text":"Another way to say it: **Ich habe Kopfschmerzen.** (I have a headache.) Schmerzen means pains. Put the body part in front and write it as one word. Then say how you are: **krank** (ill) or **gesund** (healthy). The doctor is **der Arzt** (a woman is **die Ärztin**).","table":{"head":["German","English"],"rows":[["**Ich habe Kopfschmerzen.**","I have a headache."],["**Ich habe Bauchschmerzen.**","I have tummy ache."],["**Ich habe Zahnschmerzen.**","I have toothache."],["**Ich habe Halsschmerzen.**","I have a sore throat."],["**Ich bin krank.**","I am ill."],["**Ich bin gesund.**","I am healthy."]]},"tip":"Say Gute Besserung! to wish someone to get well soon."}
+ ],
+ "words":[{"t":"der Kopf","en":"head"},{"t":"der Bauch","en":"tummy"},{"t":"der Zahn","en":"tooth"},{"t":"der Hals","en":"throat, neck"},{"t":"weh tun","en":"to hurt"},{"t":"krank","en":"ill"},{"t":"gesund","en":"healthy"},{"t":"der Arzt","en":"doctor (man)"},{"t":"die Ärztin","en":"doctor (woman)"},{"t":"Gute Besserung!","en":"Get well soon!"}],
+ "activities":[
+  {"type":"match","q":"Match the words to English.","pairs":[["der Kopf","head"],["der Bauch","tummy"],["der Zahn","tooth"],["der Hals","throat"],["krank","ill"],["gesund","healthy"]]},
+  {"type":"choice","q":"How do you say *My head hurts*?","opts":["Mein Kopf tut weh.","Mein Kopf ist weh.","Ich Kopf tut weh.","Mein Bauch tut weh."],"a":0,"why":"Mein Kopf tut weh. Tut is second and weh goes at the end."},
+  {"type":"type","q":"Fill the gap: **Mein Bauch tut ___.**","a":["weh"],"why":"Mein Bauch tut weh."},
+  {"type":"type","q":"Fill the gap: **Ich habe Zahn___.** (one word)","a":["schmerzen"],"why":"Zahnschmerzen = toothache."},
+  {"type":"sort","q":"Is it a der word or a die word?","groups":["der","die"],"items":[["Kopf",0],["Bauch",0],["Zahn",0],["Hals",0],["Ärztin",1],["Katze",1]],"why":"Kopf, Bauch, Zahn and Hals are der words. Ärztin and Katze are die words."},
+  {"type":"order","q":"Build the sentence: *My throat hurts.*","words":["Mein","Hals","tut","weh"],"extra":["Bauch"],"why":"Mein Hals tut weh."},
+  {"type":"order","q":"Build the sentence: *I have a headache.*","words":["Ich","habe","Kopfschmerzen"],"extra":["bin"],"why":"Ich habe Kopfschmerzen."},
+  {"type":"read","passage":"Heute bin ich krank. Mein Kopf tut weh und mein Hals tut weh. Ich habe auch Bauchschmerzen. Ich bin nicht in der Schule. Ich gehe zur Ärztin. Gestern war ich gesund.\n(heute = today, auch = also, zur Ärztin = to the doctor)","items":[
+    {"type":"choice","q":"How is the girl today?","opts":["ill","healthy","hungry","tired"],"a":0,"why":"Heute bin ich krank."},
+    {"type":"choice","q":"What else hurts, besides her head and throat?","opts":["her tummy","her tooth","her foot","her hand"],"a":0,"why":"Ich habe auch Bauchschmerzen."},
+    {"type":"type","q":"How was she yesterday? Write one German word.","a":["gesund"],"why":"Gestern war ich gesund."}]},
+  {"type":"type","q":"Write in German: *My tooth hurts.*","a":["Mein Zahn tut weh"],"why":"Mein Zahn tut weh. Zahn is a der word, so mein."},
+  {"type":"type","q":"Fill the gap: **Gestern ___ ich krank.** (past of sein)","a":["war"],"why":"Gestern war ich krank. Ich war = I was."},
+  {"type":"choice","q":"Which is a woman doctor?","opts":["die Ärztin","der Arzt","der Bäcker","die Lehrerin"],"a":0,"why":"Die Ärztin is a woman doctor. Arzt (with a der) is a man."},
+  {"type":"write","q":"Pretend you are not well. Write two sentences. Say what hurts and that you are ill.","model":"Ich bin krank. Mein Kopf tut weh.","checks":["I used tut weh with tut second and weh at the end, or Ich habe ...schmerzen","I used a capital letter for the body part","I wrote Ich bin krank or Ich habe ... correctly"]}
+ ],
+ "recap":"health: Mein Kopf tut weh, Ich habe Kopfschmerzen, krank, gesund, der Arzt, die Ärztin"
+}

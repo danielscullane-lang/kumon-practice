@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-13","title":"Im Geschäft: in the shop","icon":"🛒",
+ "goal":"name shops, say where you are and buy something politely",
+ "intro":"Hoo-hoo! Poppy wants a snack. Let us visit the shops and ask for things politely in German.",
+ "teach":[
+  {"heading":"Shops","text":"Learn the shops with their articles. To say where you are, use these fixed phrases: **in der Bäckerei**, **in der Metzgerei**, **im Supermarkt**, **am Kiosk**.","table":{"head":["German","English"],"rows":[["**die Bäckerei**","bakery"],["**die Metzgerei**","butcher's shop"],["**der Supermarkt**","supermarket"],["**der Kiosk**","kiosk"]]},"tip":"In der Bäckerei kaufst du Brot, Brötchen und Kuchen. In der Metzgerei gibt es Wurst und Fleisch."},
+  {"heading":"What do you buy?","text":"Some useful things to buy. **Brötchen** looks the same in singular and plural: das Brötchen, die Brötchen.","table":{"head":["German","English"],"rows":[["**das Brötchen**","bread roll"],["**das Brot**","bread"],["**der Kuchen**","cake"],["**die Wurst**","sausage"],["**das Fleisch**","meat"]]}},
+  {"heading":"Asking politely","text":"Use **Ich möchte ..., bitte.** The thing you want is in the accusative: **einen** Kuchen, **ein** Brot, **eine** Wurst.","table":{"head":["Who","German"],"rows":[["Shop","**Guten Tag! Was möchten Sie?**"],["You","**Ich möchte ein Brot, bitte.**"],["Shop","**Sonst noch etwas?**"],["You","**Nein, danke.**"],["You","**Bitte schön.** (when you pay)"]]},"tip":"Sonst noch etwas? means Anything else?"}
+ ],
+ "words":[{"t":"die Bäckerei","en":"bakery"},{"t":"die Metzgerei","en":"butcher's shop"},{"t":"der Supermarkt","en":"supermarket"},{"t":"der Kiosk","en":"kiosk"},{"t":"das Brötchen","en":"bread roll"},{"t":"die Wurst","en":"sausage"},{"t":"das Fleisch","en":"meat"},{"t":"Sonst noch etwas?","en":"Anything else?"},{"t":"Bitte schön","en":"Here you are"},{"t":"Ich möchte ...","en":"I would like ..."}],
+ "activities":[
+  {"type":"match","q":"Match the shops to English.","pairs":[["die Bäckerei","bakery"],["die Metzgerei","butcher's shop"],["der Supermarkt","supermarket"],["der Kiosk","kiosk"]]},
+  {"type":"sort","q":"Which shop is best for it?","groups":["die Bäckerei","die Metzgerei"],"items":[["das Brötchen",0],["der Kuchen",0],["die Wurst",1],["das Fleisch",1],["das Brot",0]],"why":"Bread, rolls and cake come from the bakery. Sausage and meat come from the butcher."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ Bäckerei.**","a":["in der"],"why":"Bäckerei is a die word: in der Bäckerei."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ Supermarkt.**","a":["im"],"why":"Supermarkt is a der word: im Supermarkt."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ Kiosk.**","a":["am"],"why":"Am Kiosk is a fixed phrase."},
+  {"type":"type","q":"Fill the gap: **Ich möchte ___ Kuchen, bitte.** (ein, einen or eine)","a":["einen"],"why":"Kuchen is a der word, so in the accusative it is einen Kuchen."},
+  {"type":"order","q":"Build the sentence: *I would like a bread, please.*","words":["Ich","möchte","ein","Brot","bitte"],"alt":[["Ich","möchte","bitte","ein","Brot"]],"extra":["einen"],"why":"Ich möchte ein Brot, bitte. Brot is a das word, so it stays ein."},
+  {"type":"order","q":"Build the sentence: *I would like two bread rolls, please.*","words":["Ich","möchte","zwei","Brötchen","bitte"],"alt":[["Ich","möchte","bitte","zwei","Brötchen"]],"extra":["ein"],"why":"Ich möchte zwei Brötchen, bitte."},
+  {"type":"read","passage":"**In der Bäckerei**\nVerkäuferin: Guten Tag! Was möchten Sie?\nMia: Ich möchte zwei Brötchen, bitte.\nVerkäuferin: Sonst noch etwas?\nMia: Ja, einen Kuchen, bitte.\nVerkäuferin: Das kostet vier Euro.\nMia: Bitte schön. Danke!\n(die Verkäuferin = shop assistant)","items":[
+    {"type":"choice","q":"Where is Mia?","opts":["in the bakery","in the butcher's shop","in the supermarket","at the kiosk"],"a":0,"why":"The title says In der Bäckerei."},
+    {"type":"type","q":"How many bread rolls does Mia buy? Write the number word.","a":["zwei"],"why":"Ich möchte zwei Brötchen."},
+    {"type":"choice","q":"What else does Mia buy?","opts":["a cake","a sausage","some meat","a bread"],"a":0,"why":"Ja, einen Kuchen, bitte."},
+    {"type":"type","q":"How much does it cost? Write the number word before Euro.","a":["vier"],"why":"Das kostet vier Euro."}]},
+  {"type":"choice","q":"Which sentence means *Anything else?*","opts":["Sonst noch etwas?","Was möchten Sie?","Bitte schön.","Auf Wiedersehen."],"a":0,"why":"Sonst noch etwas? means Anything else?"},
+  {"type":"type","q":"Write in German: *I would like a bread, please.*","a":["Ich möchte ein Brot, bitte","Ich möchte bitte ein Brot"],"why":"Ich möchte ein Brot, bitte. Bitte can also come before ein."},
+  {"type":"write","q":"You are in the bakery. Write what you would like. Use Ich möchte and bitte.","model":"Guten Tag! Ich möchte ein Brot und einen Kuchen, bitte.","checks":["I wrote Ich möchte and bitte","I used einen with Kuchen and ein with Brot","I wrote shop words with capital letters"]}
+ ],
+ "recap":"shops, in der Bäckerei, im Supermarkt, am Kiosk, and Ich möchte ..., bitte"
+}

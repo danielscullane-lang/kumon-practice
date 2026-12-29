@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-10","title":"Revision 1: lessons 1 to 9","icon":"⭐",
+ "goal":"practise greetings, names, numbers, el and la, un and una, plurals, ser and tener together",
+ "intro":"Well done, you have come a long way! Today we mix up everything from lessons 1 to 9. Take your time and write carefully.",
+ "teach":[
+  {"heading":"Quick reminders","text":"Greetings: **hola**, **buenos días**, **buenas tardes**, **buenas noches**, **adiós**, **hasta luego**, **gracias**, **por favor**. Names: **Me llamo...** and **¿Cómo te llamas?** Feelings: **¿Cómo estás?** and **Muy bien, gracias.** Remember ¿ and ¡ at the start, and the accents.","table":{"head":["Spanish","English"],"rows":[["**Me llamo Ana.**","My name is Ana."],["**¿Cómo estás?**","How are you?"],["**Mucho gusto.**","Pleased to meet you."],["**siete, doce, dieciséis**","7, 12, 16"]]}},
+  {"heading":"Nouns and verbs","text":"**el**, **la**, **los**, **las** mean the. **un**, **una**, **unos**, **unas** mean a or some. Plurals add **-s** after a vowel and **-es** after a consonant (z becomes c: lápiz, lápices). **Ser** is soy, eres, es, somos, sois, son. **Tener** is tengo, tienes, tiene, tenemos, tenéis, tienen.","table":{"head":["Spanish","English"],"rows":[["**el gato, los gatos**","the cat, the cats"],["**una casa, unas casas**","a house, some houses"],["**Soy de Irlanda.**","I am from Ireland."],["**Tengo ocho años.**","I am eight years old."]]},"tip":"Age uses tener, not ser: Tengo ocho años."}
+ ],
+ "words":[{"t":"buenos días","en":"good morning"},{"t":"hasta luego","en":"see you later"},{"t":"me llamo","en":"my name is"},{"t":"¿Cómo estás?","en":"How are you?"},{"t":"soy","en":"I am"},{"t":"tengo","en":"I have"},{"t":"el, la","en":"the (one thing)"},{"t":"un, una","en":"a, an"},{"t":"los lápices","en":"the pencils"},{"t":"dieciséis","en":"16"}],
+ "activities":[
+  {"type":"choice","q":"It is bedtime. What do you say?","opts":["Buenas noches","Buenos días","Hasta luego","De nada"],"a":0,"why":"Buenas noches is good night."},
+  {"type":"match","q":"Match the Spanish to the English.","pairs":[["¿Cómo te llamas?","What is your name?"],["mucho gusto","pleased to meet you"],["hasta luego","see you later"],["por favor","please"],["así así","so so"],["muy bien","very well"]]},
+  {"type":"type","q":"Write **13** in Spanish.","a":["trece"],"why":"Trece is 13."},
+  {"type":"type","q":"Write **16** in Spanish.","a":["dieciséis"],"why":"Dieciséis has an accent on the e."},
+  {"type":"type","q":"Fill the gap: ___ niña (the girl)","a":["la"],"why":"Niña is feminine, so la niña."},
+  {"type":"type","q":"Fill the gap: ___ libro (a book)","a":["un"],"why":"Libro is masculine, so un libro."},
+  {"type":"type","q":"Write the plural of **flor**.","a":["flores"],"why":"Flor ends in a consonant, so add -es."},
+  {"type":"type","q":"Write the plural of **lápiz**.","a":["lápices"],"why":"Z changes to c: lápices."},
+  {"type":"sort","q":"Is the noun masculine or feminine?","groups":["Masculine (el)","Feminine (la)"],"items":[["gato",0],["lápiz",0],["amigo",0],["casa",1],["mesa",1],["flor",1]],"why":"Gato, lápiz and amigo are masculine. Casa, mesa and flor are feminine."},
+  {"type":"order","q":"Build: *My name is Lola and I am from Ireland.*","words":["Me","llamo","Lola","y","soy","de","Irlanda"],"extra":["tengo"],"why":"Me llamo Lola y soy de Irlanda."},
+  {"type":"type","q":"Fill the gap: Tú ___ de España. (ser)","a":["eres"],"why":"Eres is the tú form of ser."},
+  {"type":"type","q":"Fill the gap: Lola ___ nueve años. (tener)","a":["tiene"],"why":"Tiene is the él, ella form of tener."},
+  {"type":"read","passage":"**Pablo:** Buenas tardes. Me llamo Pablo. ¿Cómo te llamas?\n**Lola:** Me llamo Lola. Soy de Irlanda. ¿Y tú?\n**Pablo:** Soy de España. Tengo diez años. ¿Cuántos años tienes?\n**Lola:** Tengo ocho años. ¡Hasta luego!","items":[
+    {"type":"choice","q":"How old is Pablo?","opts":["Ten","Eight","Nine","Twelve"],"a":0,"why":"Pablo says: Tengo diez años."},
+    {"type":"choice","q":"Where is Lola from?","opts":["Ireland","Spain","Madrid","France"],"a":0,"why":"Lola says: Soy de Irlanda."}]},
+  {"type":"write","q":"Write three sentences about yourself: your name, where you are from and how old you are.","model":"Me llamo Alannah. Soy de Irlanda. Tengo ocho años.","checks":["I wrote Me llamo and my name","I wrote Soy de Irlanda","I used Tengo and años with the ñ","I started each sentence with a capital letter"]}
+ ],
+ "recap":"greetings, names, numbers to 20, el and la, un and una, plurals, ser and tener"
+}

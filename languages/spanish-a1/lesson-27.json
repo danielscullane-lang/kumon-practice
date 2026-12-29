@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-27","title":"En la ciudad: town places and where they are","icon":"🏙️",
+ "goal":"name places in town and say where they are using cerca de, al lado de and delante de",
+ "intro":"Poppy flies over the town every night and sees everything! Today you will name places in town and say where they are.",
+ "teach":[
+  {"heading":"Places in town","text":"These places are all in a town (**el pueblo**) or city (**la ciudad**). Learn each with its article.","table":{"head":["Spanish","English"],"rows":[["**el colegio**","school"],["**la tienda**","shop"],["**el parque**","park"],["**la biblioteca**","library"],["**el supermercado**","supermarket"],["**la calle**","street"]]},"tip":"A biblioteca is a library, not a bookshop! It is a famous false friend."},
+  {"heading":"Where is it?","text":"Use **está** and a place word. After **de**, el becomes **del**: de + el = **del**. Before el, **a** becomes **al**: a + el = **al**. You will see **al lado de** (next to).","table":{"head":["Spanish","English"],"rows":[["**cerca de**","near to"],["**lejos de**","far from"],["**al lado de**","next to"],["**delante de**","in front of"],["**detrás de**","behind"],["**El parque está cerca del colegio.**","The park is near the school."],["**La tienda está al lado de la biblioteca.**","The shop is next to the library."]]}}
+ ],
+ "words":[{"t":"el colegio","en":"school"},{"t":"la tienda","en":"shop"},{"t":"el parque","en":"park"},{"t":"la biblioteca","en":"library"},{"t":"el supermercado","en":"supermarket"},{"t":"cerca de","en":"near to"},{"t":"lejos de","en":"far from"},{"t":"al lado de","en":"next to"},{"t":"delante de","en":"in front of"},{"t":"detrás de","en":"behind"}],
+ "activities":[
+  {"type":"match","q":"Match the places.","pairs":[["el colegio","school"],["la tienda","shop"],["el parque","park"],["la biblioteca","library"],["el supermercado","supermarket"]]},
+  {"type":"type","q":"Write in Spanish: *the park*","a":["el parque"],"why":"Parque ends in -e and is masculine: el parque."},
+  {"type":"choice","q":"What does **al lado de** mean?","opts":["next to","far from","behind","in front of"],"a":0,"why":"Al lado de means next to."},
+  {"type":"order","q":"Build the sentence: *The park is near the school.*","words":["El","parque","está","cerca","del","colegio"],"extra":["al"],"why":"De + el becomes del: cerca del colegio."},
+  {"type":"type","q":"Fill the gap: La tienda está ___ lado de la biblioteca. (next to, one word)","a":["al"],"why":"Al lado de means next to."},
+  {"type":"type","q":"Fill the gap: El colegio está cerca ___ parque. (de + el)","a":["del"],"why":"De + el joins to make del."},
+  {"type":"sort","q":"Where do you do it?","groups":["Buy things","Read or learn"],"items":[["la tienda",0],["el supermercado",0],["la biblioteca",1],["el colegio",1]],"why":"You buy things in a tienda or supermercado. You read or learn in a biblioteca or colegio."},
+  {"type":"read","passage":"**Mi calle**\nMi casa está cerca del parque. La biblioteca está al lado de la tienda. El supermercado está lejos de mi casa.","items":[
+    {"type":"choice","q":"What is next to the shop?","opts":["The library","The park","The school","The supermarket"],"a":0,"why":"La biblioteca está al lado de la tienda."},
+    {"type":"choice","q":"What is far from the house?","opts":["The supermarket","The park","The library","The shop"],"a":0,"why":"El supermercado está lejos de mi casa."}]},
+  {"type":"choice","q":"What does **detrás de** mean?","opts":["behind","near to","next to","far from"],"a":0,"why":"Detrás de means behind. It has an accent on the a."},
+  {"type":"type","q":"Write in Spanish: *The library is near the school.*","a":["la biblioteca está cerca del colegio"],"why":"La biblioteca está cerca del colegio."},
+  {"type":"type","q":"Fill the gap with a question word: ¿___ está el parque? (Where, Lesson 23)","a":["dónde"],"why":"Dónde means where, with an accent."},
+  {"type":"type","q":"Write the plural: el supermercado becomes ___ ___ (Lesson 7)","a":["los supermercados"],"why":"Add -s after a vowel: los supermercados."},
+  {"type":"write","q":"Write one sentence saying where your home or school is. Use cerca de, lejos de or al lado de.","model":"Mi casa está cerca del parque.","checks":["I used está","I used cerca de, lejos de or al lado de","I used del if the next word was el"]}
+ ],
+ "recap":"town places, and cerca de, lejos de, al lado de, delante de, detrás de, al and del"
+}

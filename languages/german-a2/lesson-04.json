@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-04","title":"Kein und mein: keinen, meinen","icon":"🚫",
+ "goal":"say what you do not have and who you like, using keinen, keine, kein, meinen, meine and mein",
+ "intro":"Hoo-hoo! Kein and mein work just like ein. Only masculine words grow an -en. Let us practise with family and pets.",
+ "teach":[
+  {"heading":"Kein means no","text":"**Kein** means not a or no. It follows the same pattern as ein: only masculine words change. Plural words use **keine**.","table":{"head":["Word","German","English"],"rows":[["der Bruder","Ich habe **keinen** Bruder.","I have no brother."],["die Schwester","Ich habe **keine** Schwester.","I have no sister."],["das Pferd","Ich habe **kein** Pferd.","I have no horse."],["die Hunde (plural)","Ich habe **keine** Hunde.","I have no dogs."]]},"tip":"Ich habe keinen Bruder, but ich habe eine Katze."},
+  {"heading":"Mein, dein and the same trick","text":"**Mein** (my) and **dein** (your) work the same way. Masculine gets **-en**, feminine gets **-e**, neuter gets nothing.","table":{"head":["Word","German","English"],"rows":[["der Opa","Ich mag **meinen** Opa.","I like my grandpa."],["die Oma","Ich mag **meine** Oma.","I like my gran."],["das Pferd","Ich mag **mein** Pferd.","I like my horse."],["der Hund","Ich sehe **deinen** Hund.","I see your dog."]]}},
+  {"heading":"The ein-club","text":"Four little words belong to one club: **ein, kein, mein, dein**. They all behave alike: masculine **-en**, feminine **-e**, neuter nothing. So if you know einen, you know keinen, meinen and deinen too!","tip":"Spot the der word, add -en."}
+ ],
+ "words":[{"t":"keinen Bruder","en":"no brother"},{"t":"keine Schwester","en":"no sister"},{"t":"kein Pferd","en":"no horse"},{"t":"meinen Opa","en":"my grandpa"},{"t":"meine Oma","en":"my gran"},{"t":"mein Pferd","en":"my horse"},{"t":"deinen Hund","en":"your dog"},{"t":"ich mag","en":"I like"},{"t":"keine Hunde","en":"no dogs"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? *I have no brother.* **Ich habe ___ Bruder.**","opts":["keinen","keine","kein","einen"],"a":0,"why":"Bruder is a der word, so keinen."},
+  {"type":"choice","q":"Which is correct? *I have no sister.* **Ich habe ___ Schwester.**","opts":["keine","keinen","kein","eine"],"a":0,"why":"Schwester is a die word, so keine."},
+  {"type":"type","q":"Fill the gap: *I have no horse.* **Ich habe ___ Pferd.**","a":["kein"],"why":"Pferd is a das word. Neuter stays kein."},
+  {"type":"type","q":"Fill the gap: *I like my grandpa.* **Ich mag ___ Opa.**","a":["meinen"],"why":"Der Opa is masculine, so meinen Opa."},
+  {"type":"type","q":"Fill the gap: *I like my gran.* **Ich mag ___ Oma.**","a":["meine"],"why":"Die Oma is feminine, so meine Oma."},
+  {"type":"type","q":"Fill the gap: *I like my horse.* **Ich mag ___ Pferd.**","a":["mein"],"why":"Das Pferd is neuter, so mein Pferd."},
+  {"type":"sort","q":"Which kind of noun goes with each word when it is the thing you have or like?","groups":["Masculine (der)","Feminine (die)","Neuter (das)"],"items":[["keinen",0],["meinen",0],["keine",1],["meine",1],["kein",2],["mein",2]],"why":"Keinen and meinen go with der words. Keine and meine go with die words. Kein and mein go with das words."},
+  {"type":"match","q":"Match the English to the German.","pairs":[["no brother","keinen Bruder"],["no sister","keine Schwester"],["no horse","kein Pferd"],["my grandpa","meinen Opa"],["my gran","meine Oma"]]},
+  {"type":"order","q":"Build the sentence: *I have no dog.*","words":["Ich","habe","keinen","Hund"],"extra":["kein"],"why":"Ich habe keinen Hund. Der Hund is masculine."},
+  {"type":"order","q":"Build the sentence: *I like my gran.*","words":["Ich","mag","meine","Oma"],"extra":["meinen"],"why":"Ich mag meine Oma. Die Oma is feminine."},
+  {"type":"read","passage":"Hallo! Ich heiße Tim. Ich habe keinen Bruder und keine Schwester. Ich habe einen Hund und ein Pferd. Ich habe keine Katze. Ich mag meinen Opa und meine Oma.\n(und = and)","items":[
+    {"type":"choice","q":"Does Tim have a brother?","opts":["No, he has no brother","Yes, he has one brother","Yes, he has two brothers","We do not know"],"a":0,"why":"Ich habe keinen Bruder."},
+    {"type":"choice","q":"Which animals does Tim have?","opts":["a dog and a horse","a cat and a horse","a dog and a cat","a horse and a bird"],"a":0,"why":"Ich habe einen Hund und ein Pferd."},
+    {"type":"type","q":"Fill the gap from the text: **Ich habe ___ Katze.**","a":["keine"],"why":"Ich habe keine Katze."}]},
+  {"type":"type","q":"Write in German: *I have no cat.*","a":["Ich habe keine Katze"],"why":"Ich habe keine Katze. Katze is feminine, so keine."},
+  {"type":"type","q":"Write in German: *I like my grandpa.*","a":["Ich mag meinen Opa"],"why":"Ich mag meinen Opa. Opa is masculine, so meinen."},
+  {"type":"write","q":"Write two sentences. Say one thing you do not have and one person you like. Use keinen, keine or kein, and meinen, meine or mein.","model":"Ich habe keinen Hund. Ich mag meine Oma.","checks":["I used keinen only with a der word","I used meinen, meine or mein correctly","I wrote nouns with capital letters"]}
+ ],
+ "recap":"keinen Bruder, keine Schwester, kein Pferd; meinen Opa, meine Oma, mein Pferd"
+}

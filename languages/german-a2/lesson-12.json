@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-12","title":"Einkaufen: prices in Euro and Cent","icon":"💶",
+ "goal":"read and say prices, ask how much something costs and say what you take",
+ "intro":"Hoo-hoo! Time to go shopping. In Germany they pay with Euro and Cent, just like in Ireland. Let us learn to read prices.",
+ "teach":[
+  {"heading":"Euro and Cent","text":"Prices have a comma where we use a dot: **2,50 €**. Say the Euros first, then the Cent number. You do not say Cent after it. The words **Euro** and **Cent** stay the same after a number.","table":{"head":["Price","German"],"rows":[["1 €","**ein Euro**"],["2 €","**zwei Euro**"],["5 €","**fünf Euro**"],["2,50 €","**zwei Euro fünfzig**"],["3,20 €","**drei Euro zwanzig**"],["0,50 €","**fünfzig Cent**"]]},"tip":"Only the amount under one Euro uses the word Cent: fünfzig Cent."},
+  {"heading":"Wie viel kostet das?","text":"**Kosten** means to cost. For one thing use **kostet**. For more than one thing use **kosten**.","table":{"head":["German","English"],"rows":[["**Wie viel kostet das Eis?**","How much is the ice cream?"],["**Das Eis kostet zwei Euro.**","The ice cream costs two euro."],["**Wie viel kosten die Äpfel?**","How much are the apples?"],["**Die Äpfel kosten drei Euro.**","The apples cost three euro."]]},"tip":"Singular: kostet. Plural: kosten."},
+  {"heading":"Ich nehme ...","text":"To say what you choose, use **nehmen** (to take). It changes for du and er: **ich nehme, du nimmst, er nimmt**. After nehmen, der words change to den (accusative).","table":{"head":["German","English"],"rows":[["**Ich nehme das Brot.**","I take the bread."],["**Ich nehme den Saft.**","I take the juice."],["**Du nimmst die Äpfel.**","You take the apples."],["**teuer**","expensive"],["**billig**","cheap"]]}}
+ ],
+ "words":[{"t":"der Euro","en":"euro"},{"t":"der Cent","en":"cent"},{"t":"kosten","en":"to cost"},{"t":"Wie viel kostet das?","en":"How much is that?"},{"t":"ich nehme","en":"I take"},{"t":"du nimmst","en":"you take"},{"t":"teuer","en":"expensive"},{"t":"billig","en":"cheap"},{"t":"fünfzig","en":"fifty"}],
+ "activities":[
+  {"type":"match","q":"Match each price to the words.","pairs":[["2,50 €","zwei Euro fünfzig"],["1 €","ein Euro"],["0,50 €","fünfzig Cent"],["3,20 €","drei Euro zwanzig"],["5 €","fünf Euro"]]},
+  {"type":"choice","q":"The bread costs 4,00 €. How do you say it?","opts":["vier Euro","vierzig Cent","vierzehn Euro","vier Cent"],"a":0,"why":"4,00 € is vier Euro."},
+  {"type":"type","q":"Fill the gap: **Wie viel ___ das Eis?** (kosten, one thing)","a":["kostet"],"why":"One thing: kostet."},
+  {"type":"type","q":"Fill the gap: **Die Äpfel ___ drei Euro.** (kosten, more than one thing)","a":["kosten"],"why":"The apples are plural, so kosten."},
+  {"type":"type","q":"Write 1,50 € in words. Do not use the word Cent.","a":["ein Euro fünfzig"],"why":"1,50 € is ein Euro fünfzig."},
+  {"type":"order","q":"Build the question: *How much is the ice cream?*","words":["Wie","viel","kostet","das","Eis"],"extra":["kosten"],"why":"Wie viel kostet das Eis? Eis is one thing, so kostet."},
+  {"type":"order","q":"Build the sentence: *The bread costs two euro fifty.*","words":["Das","Brot","kostet","zwei","Euro","fünfzig"],"extra":["Cent"],"why":"Das Brot kostet zwei Euro fünfzig."},
+  {"type":"sort","q":"Which verb goes with it: kostet or kosten?","groups":["kostet","kosten"],"items":[["das Eis",0],["der Apfel",0],["die Äpfel",1],["die Bücher",1],["das Brot",0],["die Hefte",1]],"why":"One thing uses kostet. More than one thing uses kosten."},
+  {"type":"read","passage":"Mia ist am Kiosk. Das Eis kostet 2 €. Der Saft kostet 1,50 €. Das Heft kostet 3 €. Mia sagt: Ich nehme das Eis und den Saft.\n(der Kiosk = kiosk, sagt = says)","items":[
+    {"type":"choice","q":"How much is the ice cream?","opts":["2 euro","3 euro","1,50 euro","50 cent"],"a":0,"why":"Das Eis kostet 2 €."},
+    {"type":"type","q":"How much is the juice? Write it in German words, without Cent.","a":["ein Euro fünfzig"],"why":"1,50 € is ein Euro fünfzig."},
+    {"type":"choice","q":"What does Mia take?","opts":["the ice cream and the juice","the exercise book and the juice","the ice cream and the exercise book","only the juice"],"a":0,"why":"Ich nehme das Eis und den Saft."}]},
+  {"type":"type","q":"Write in German: *I take the bread.*","a":["Ich nehme das Brot"],"why":"Ich nehme das Brot."},
+  {"type":"type","q":"Fill the gap: **Du ___ den Saft.** (nehmen)","a":["nimmst"],"why":"With du: du nimmst."},
+  {"type":"choice","q":"Which price is the highest?","opts":["fünf Euro","fünfzig Cent","ein Euro","zwei Euro"],"a":0,"why":"Five Euro is more than two Euro, one Euro or fifty Cent."},
+  {"type":"write","q":"Write two sentences: say what the ice cream costs and what you take.","model":"Das Eis kostet zwei Euro. Ich nehme das Eis.","checks":["I used kostet with one thing","I wrote the price with Euro","I used ich nehme and the right word for the thing"]}
+ ],
+ "recap":"prices (zwei Euro fünfzig), kostet and kosten, and ich nehme"
+}

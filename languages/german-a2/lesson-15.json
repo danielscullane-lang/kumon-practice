@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-15","title":"Im Restaurant: at the restaurant","icon":"🍽️",
+ "goal":"read a short menu, order food and drink and ask for the bill",
+ "intro":"Hoo-hoo! Today we go to a restaurant. You will read the menu, order politely and ask for the bill, all in German.",
+ "teach":[
+  {"heading":"At the table","text":"Learn these words for a restaurant. The waiter brings the menu. At the end you ask for the bill.","table":{"head":["German","English"],"rows":[["**die Speisekarte**","menu"],["**der Kellner**","waiter"],["**die Kellnerin**","waitress"],["**die Rechnung**","bill"],["**das Essen**","food"],["**die Getränke**","drinks"],["**Guten Appetit!**","Enjoy your meal!"]]}},
+  {"heading":"Ordering","text":"Order with **Ich möchte bitte ...**. Remember the accusative: der words become **einen**. Die and das words stay **eine** and **ein**. To ask for the bill say **Die Rechnung, bitte.**","table":{"head":["German","English"],"rows":[["**Ich möchte bitte eine Suppe.**","I would like a soup, please."],["**Ich möchte bitte einen Apfelsaft.**","I would like an apple juice, please."],["**Ich möchte bitte ein Wasser.**","I would like a water, please."],["**Die Rechnung, bitte.**","The bill, please."]]},"tip":"Ich möchte is polite. Ich will is too pushy in a restaurant."},
+  {"heading":"Reading a menu","text":"Menus have two parts: **Essen** and **Getränke**. Prices are written like **3,50 €**, which you say **drei Euro fünfzig**.","table":{"head":["Item","Price"],"rows":[["Suppe","3,50 €"],["Nudeln","6 €"],["Eis","2,50 €"],["Wasser","2 €"]]}}
+ ],
+ "words":[{"t":"die Speisekarte","en":"menu"},{"t":"der Kellner","en":"waiter"},{"t":"die Kellnerin","en":"waitress"},{"t":"die Rechnung","en":"bill"},{"t":"das Essen","en":"food"},{"t":"die Getränke","en":"drinks"},{"t":"der Apfelsaft","en":"apple juice"},{"t":"Guten Appetit!","en":"Enjoy your meal!"},{"t":"Ich möchte bitte ...","en":"I would like ..., please"}],
+ "activities":[
+  {"type":"match","q":"Match the restaurant words to English.","pairs":[["die Speisekarte","menu"],["der Kellner","waiter"],["die Rechnung","bill"],["die Getränke","drinks"],["das Essen","food"]]},
+  {"type":"choice","q":"You have finished eating. What do you say?","opts":["Die Rechnung, bitte.","Guten Appetit!","Ich möchte eine Suppe.","Wo ist der Bahnhof?"],"a":0,"why":"Die Rechnung, bitte. means The bill, please."},
+  {"type":"type","q":"Fill the gap: **Die ___, bitte.** (the bill)","a":["Rechnung"],"why":"Die Rechnung is the bill."},
+  {"type":"order","q":"Build the sentence: *I would like a soup, please.*","words":["Ich","möchte","bitte","eine","Suppe"],"alt":[["Ich","möchte","eine","Suppe","bitte"]],"extra":["einen"],"why":"Ich möchte bitte eine Suppe. Suppe is a die word."},
+  {"type":"order","q":"Build the sentence: *The bill, please.*","words":["Die","Rechnung","bitte"],"why":"Die Rechnung, bitte."},
+  {"type":"type","q":"Fill the gap: **Ich möchte bitte ___ Apfelsaft.** (ein, einen or eine)","a":["einen"],"why":"Apfelsaft is a der word, so einen."},
+  {"type":"type","q":"Fill the gap: **Ich möchte bitte ___ Wasser.** (ein, einen or eine)","a":["ein"],"why":"Wasser is a das word, so ein."},
+  {"type":"read","passage":"**Speisekarte**\nEssen\nSuppe 3,50 €\nNudeln 6 €\nKuchen 3 €\nEis 2,50 €\nGetränke\nWasser 2 €\nApfelsaft 2,50 €\nMilch 2 €\n(die Getränke = drinks)","items":[
+    {"type":"choice","q":"How much is the soup?","opts":["3,50 euro","3 euro","6 euro","2,50 euro"],"a":0,"why":"Suppe 3,50 € is drei Euro fünfzig."},
+    {"type":"type","q":"Wie viel kostet das Eis? Write the price in German words, without Cent.","a":["zwei Euro fünfzig"],"why":"2,50 € is zwei Euro fünfzig."},
+    {"type":"choice","q":"Which drink costs 2,50 €?","opts":["Apfelsaft","Wasser","Milch","Suppe"],"a":0,"why":"Apfelsaft 2,50 €."},
+    {"type":"choice","q":"Which food costs the most?","opts":["Nudeln","Suppe","Kuchen","Eis"],"a":0,"why":"Nudeln cost 6 €, the highest price in the food list."}]},
+  {"type":"choice","q":"Which sentence is the most polite way to order?","opts":["Ich möchte bitte eine Suppe.","Ich will Suppe.","Gib mir Suppe.","Suppe!"],"a":0,"why":"Ich möchte bitte ... is polite."},
+  {"type":"sort","q":"Is it Essen (food) or Getränke (drinks)?","groups":["Essen","Getränke"],"items":[["Suppe",0],["Wasser",1],["Nudeln",0],["Apfelsaft",1],["Kuchen",0],["Milch",1]],"why":"Suppe, Nudeln and Kuchen are food. Wasser, Apfelsaft and Milch are drinks."},
+  {"type":"type","q":"Write the German word for *menu*.","a":["die Speisekarte","Speisekarte"],"why":"Die Speisekarte, with a capital letter."},
+  {"type":"write","q":"Order a meal. Write what you would like to eat and drink, then ask for the bill.","model":"Ich möchte bitte eine Suppe und ein Wasser. Die Rechnung, bitte.","checks":["I used Ich möchte bitte","I used eine, ein or einen correctly","I wrote Die Rechnung, bitte"]}
+ ],
+ "recap":"restaurant words, ordering with Ich möchte bitte ..., and Die Rechnung, bitte"
+}

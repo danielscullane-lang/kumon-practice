@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-07","title":"Plurals: more than one","icon":"📚",
+ "goal":"make Spanish nouns plural with -s or -es and change z to c",
+ "intro":"One book, two books! Spanish plurals are easy once you know three little rules.",
+ "teach":[
+  {"heading":"Rule 1 and rule 2","text":"If a noun ends in a **vowel** (a, e, i, o, u), add **-s**: **libro** becomes **libros**, **casa** becomes **casas**. If it ends in a **consonant**, add **-es**: **flor** (flower) becomes **flores**, **profesor** (teacher, man) becomes **profesores**, **ciudad** (city) becomes **ciudades**.","table":{"head":["One","More than one"],"rows":[["**libro**","**libros**"],["**casa**","**casas**"],["**gato**","**gatos**"],["**flor**","**flores**"],["**profesor**","**profesores**"],["**ciudad**","**ciudades**"]]},"tip":"The el or la changes too: el gato becomes los gatos."},
+  {"heading":"Rule 3: z becomes c","text":"If a noun ends in **z**, change the z to **c** and add **-es**. So **lápiz** (pencil) becomes **lápices** and **pez** (fish) becomes **peces**. Notice that **lápiz** has an accent and **lápices** keeps it.","table":{"head":["One","More than one"],"rows":[["**el lápiz**","**los lápices**"],["**el pez**","**los peces**"],["**la luz**","**las luces**"]]},"tip":"Spanish does not write zes before e or i. It uses ces."}
+ ],
+ "words":[{"t":"los libros","en":"the books"},{"t":"las casas","en":"the houses"},{"t":"las flores","en":"the flowers"},{"t":"los profesores","en":"the teachers"},{"t":"las ciudades","en":"the cities"},{"t":"los lápices","en":"the pencils"},{"t":"los peces","en":"the fish (more than one)"},{"t":"la flor","en":"the flower"},{"t":"el lápiz","en":"the pencil"},{"t":"el pez","en":"the fish"}],
+ "activities":[
+  {"type":"choice","q":"What is the plural of **casa**?","opts":["casas","casaes","cases","casa"],"a":0,"why":"Casa ends in a vowel, so add -s: casas."},
+  {"type":"type","q":"Write the plural of **libro**.","a":["libros"],"why":"Libro ends in -o, so add -s."},
+  {"type":"type","q":"Write the plural of **flor**.","a":["flores"],"why":"Flor ends in a consonant, so add -es."},
+  {"type":"type","q":"Write the plural of **lápiz**. Remember the accent!","a":["lápices"],"why":"Z changes to c: lápices."},
+  {"type":"match","q":"Match each noun to its plural.","pairs":[["gato","gatos"],["flor","flores"],["ciudad","ciudades"],["pez","peces"],["lápiz","lápices"]]},
+  {"type":"sort","q":"Does the plural add -s or -es?","groups":["Add -s","Add -es"],"items":[["libro",0],["casa",0],["silla",0],["flor",1],["profesor",1],["ciudad",1]],"why":"Libro, casa and silla end in vowels (-s). Flor, profesor and ciudad end in consonants (-es)."},
+  {"type":"order","q":"Build: *the cats and the houses*","words":["Los","gatos","y","las","casas"],"extra":["la"],"why":"Gato is masculine, so los gatos. Casa is feminine, so las casas."},
+  {"type":"type","q":"Write in Spanish: *the pencils*","a":["los lápices"],"why":"El lápiz is masculine, so los lápices."},
+  {"type":"type","q":"Write in Spanish: *some flowers*","a":["unas flores"],"why":"Flor is feminine, so unas flores."},
+  {"type":"read","passage":"**Pablo:** ¿Qué son? (What are they? son = they are)\n**Lola:** Son unos lápices y unas flores.","items":[
+    {"type":"choice","q":"What does Lola say they are?","opts":["Some pencils and some flowers","A pencil and a flower","Some books and some houses","Some cats and some fish"],"a":0,"why":"Unos lápices y unas flores: some pencils and some flowers."},
+    {"type":"choice","q":"Which word in the text is the plural of **lápiz**?","opts":["lápices","lápiz","flores","unos"],"a":0,"why":"Lápiz becomes lápices."}]},
+  {"type":"choice","q":"Which plural is correct?","opts":["los peces","los pezes","los pez","las peces"],"a":0,"why":"Pez is masculine and z changes to c: los peces."},
+  {"type":"type","q":"Write the Spanish for **a girl**.","a":["una niña"],"why":"Niña is feminine, so una niña."},
+  {"type":"type","q":"Write **14** in Spanish.","a":["catorce"],"why":"Catorce is 14."},
+  {"type":"write","q":"Write the plural for each: la casa, el gato, la flor, el lápiz.","model":"las casas, los gatos, las flores, los lápices","checks":["I changed el and la to los and las","I added -s to casa and gato","I added -es to flor","I changed z to c in lápices"]}
+ ],
+ "recap":"plurals: add -s after a vowel, add -es after a consonant, and change z to c"
+}

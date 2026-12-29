@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-10","title":"Revision 1: Wiederholung","icon":"⭐",
+ "goal":"revise the accusative, possessives, routine, separable verbs and helper verbs from lessons 1 to 9",
+ "intro":"Hoo-hoo! You have learned lots of German. Today we polish it all up. Take your time and be proud of every answer.",
+ "teach":[
+  {"heading":"Objects and owners","text":"Only masculine words change: **einen, keinen, meinen, den**. Possessives add **-e** for die words: **meine, seine, ihre, unsere**.","table":{"head":["Word","Example"],"rows":[["der Hund","Ich habe **einen** Hund. Ich sehe **den** Hund."],["die Katze","Ich habe **keine** Katze. Ich sehe **die** Katze."],["das Pferd","Ich habe **kein** Pferd. Ich sehe **das** Pferd."],["Opa, Oma","Ich mag **meinen** Opa und **meine** Oma."],["Tim, Mia","Das ist **sein** Hund. Das ist **ihre** Katze."]]}},
+  {"heading":"Routine and separable verbs","text":"Use **um ... Uhr** for the time. The little word of a separable verb goes to the end.","table":{"head":["German","English"],"rows":[["**Ich frühstücke um sieben Uhr.**","I have breakfast at seven."],["**Ich gehe um acht Uhr zur Schule.**","I go to school at eight."],["**Ich stehe um sieben Uhr auf.**","I get up at seven."],["**Ich rufe meinen Opa an.**","I phone my grandpa."]]}},
+  {"heading":"Helper verbs","text":"The helper verb is in second place and the other verb goes to the end: **Ich kann schwimmen. Du musst lernen. Ich möchte ein Eis. Ich will spielen. Darf ich spielen?**","tip":"Kann, muss, will, möchte and darf: ich and er use the same form."}
+ ],
+ "words":[{"t":"einen Hund","en":"a dog"},{"t":"keine Katze","en":"no cat"},{"t":"meinen Opa","en":"my grandpa"},{"t":"ihre Katze","en":"her cat"},{"t":"um sieben Uhr","en":"at seven o'clock"},{"t":"ich stehe auf","en":"I get up"},{"t":"ich rufe an","en":"I phone"},{"t":"ich kann","en":"I can"},{"t":"ich muss","en":"I must"},{"t":"ich möchte","en":"I would like"},{"t":"Darf ich ...?","en":"May I ...?"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? **Ich habe ___ Hund.**","opts":["einen","ein","eine","kein"],"a":0,"why":"Hund is a der word, so einen."},
+  {"type":"choice","q":"Which is correct? **Ich sehe ___ Katze.**","opts":["die","den","der","das"],"a":0,"why":"Katze is a die word and stays die."},
+  {"type":"type","q":"Fill the gap: *I have no sister.* **Ich habe ___ Schwester.**","a":["keine"],"why":"Schwester is a die word, so keine."},
+  {"type":"type","q":"Fill the gap: *I like my grandpa.* **Ich mag ___ Opa.**","a":["meinen"],"why":"Opa is masculine, so meinen."},
+  {"type":"type","q":"Fill the gap: **Mia hat einen Hund. Das ist ___ Hund.** (her)","a":["ihr"],"why":"Mia is a girl, so ihr. Hund is a der word, so no -e."},
+  {"type":"match","q":"Match the verb to the sentence.","pairs":[["aufstehen","Ich stehe auf."],["einkaufen","Ich kaufe ein."],["anrufen","Ich rufe an."],["aufräumen","Ich räume auf."]]},
+  {"type":"order","q":"Build the sentence: *I get up at seven o'clock.*","words":["Ich","stehe","um","sieben","Uhr","auf"],"alt":[["Um","sieben","Uhr","stehe","ich","auf"]],"extra":["steht"],"why":"Ich stehe um sieben Uhr auf."},
+  {"type":"order","q":"Build the sentence: *I must do my homework.*","words":["Ich","muss","meine","Hausaufgaben","machen"],"extra":["meinen"],"why":"Ich muss meine Hausaufgaben machen. Hausaufgaben is plural, so meine."},
+  {"type":"sort","q":"After Ich habe, which article goes with each word?","groups":["einen","eine","ein"],"items":[["Fisch",0],["Stift",0],["Maus",1],["Tasche",1],["Buch",2],["Heft",2]],"why":"Fisch and Stift are der words. Maus and Tasche are die words. Buch and Heft are das words."},
+  {"type":"type","q":"Fill the gap: **Er ___ um acht Uhr zur Schule.** (gehen)","a":["geht"],"why":"With er the ending is -t: er geht."},
+  {"type":"order","q":"Build the question: *May I eat an ice cream?*","words":["Darf","ich","ein","Eis","essen"],"extra":["einen"],"why":"Darf ich ein Eis essen? Das Eis is neuter, so ein."},
+  {"type":"read","passage":"Ich heiße Lena und ich bin neun Jahre alt. Ich habe einen Bruder, aber keine Schwester. Mein Bruder heißt Ben. Sein Hund heißt Max. Ich stehe um sieben Uhr auf. Ich gehe um acht Uhr zur Schule. Ich kann gut schwimmen. Ich möchte ein Pferd!\n(aber = but, gut = well)","items":[
+    {"type":"choice","q":"What family does Lena have?","opts":["a brother but no sister","a sister but no brother","a brother and a sister","no brother and no sister"],"a":0,"why":"Ich habe einen Bruder, aber keine Schwester."},
+    {"type":"type","q":"What is Ben's dog called? Write the name.","a":["Max"],"why":"Sein Hund heißt Max."},
+    {"type":"choice","q":"What can Lena do well?","opts":["swim","ride a bike","play the piano","tidy up"],"a":0,"why":"Ich kann gut schwimmen."}]},
+  {"type":"type","q":"Write in German: *I have no brother.*","a":["Ich habe keinen Bruder"],"why":"Ich habe keinen Bruder. Bruder is masculine, so keinen."},
+  {"type":"write","q":"Write three sentences. Say what you have, what you can do and what you would like.","model":"Ich habe einen Hund. Ich kann schwimmen. Ich möchte ein Eis.","checks":["I used einen, eine or ein correctly","I used kann or muss with a second verb at the end","I used möchte for what I would like"]}
+ ],
+ "recap":"revision of lessons 1 to 9: accusative, possessives, routine, separable verbs and helper verbs"
+}

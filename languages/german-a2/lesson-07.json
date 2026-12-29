@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-07","title":"Trennbare Verben: aufstehen and friends","icon":"🧩",
+ "goal":"use separable verbs and put the little prefix at the end of the sentence",
+ "intro":"Hoo-hoo! Some German verbs break in two like a puzzle. The little front part jumps to the end of the sentence. Let us build the puzzle together.",
+ "teach":[
+  {"heading":"Verbs that split","text":"Some verbs have a little word at the front: **auf**, **ein**, **an**. In a normal sentence this little word jumps to the end.","table":{"head":["Verb","Sentence","English"],"rows":[["**aufstehen**","Ich stehe um sieben Uhr **auf**.","to get up"],["**einkaufen**","Ich kaufe Brot **ein**.","to shop"],["**anrufen**","Ich rufe meinen Opa **an**.","to phone"],["**aufräumen**","Ich räume mein Zimmer **auf**.","to tidy up"]]},"tip":"The verb stays in second place. The little word waits at the end."},
+  {"heading":"All the persons","text":"Take off the little word, change the ending as usual, and put the little word at the end.","table":{"head":["Who","aufstehen","einkaufen"],"rows":[["ich","stehe ... **auf**","kaufe ... **ein**"],["du","stehst ... **auf**","kaufst ... **ein**"],["er, sie, es","steht ... **auf**","kauft ... **ein**"],["wir","stehen ... **auf**","kaufen ... **ein**"]]},"tip":"Du rufst an. Er räumt auf. Wir rufen an."},
+  {"heading":"With an object","text":"If there is something after the verb, it goes in the middle. Remember the accusative: **Ich rufe meinen Opa an.** (der Opa is masculine). **Ich rufe meine Oma an.** **Ich räume mein Zimmer auf.**","tip":"Squeeze the middle part between the verb and the little word."}
+ ],
+ "words":[{"t":"aufstehen","en":"to get up"},{"t":"einkaufen","en":"to shop"},{"t":"anrufen","en":"to phone"},{"t":"aufräumen","en":"to tidy up"},{"t":"ich stehe auf","en":"I get up"},{"t":"ich kaufe ein","en":"I shop"},{"t":"ich rufe an","en":"I phone"},{"t":"ich räume auf","en":"I tidy up"},{"t":"das Zimmer","en":"room"}],
+ "activities":[
+  {"type":"match","q":"Match the verb to its English meaning.","pairs":[["aufstehen","to get up"],["einkaufen","to shop"],["anrufen","to phone"],["aufräumen","to tidy up"]]},
+  {"type":"choice","q":"Which is correct? **Ich ___ um sieben Uhr auf.**","opts":["stehe","stehst","steht","stehen"],"a":0,"why":"With ich the verb is stehe: ich stehe auf."},
+  {"type":"choice","q":"Which sentence is correct? *I shop for bread.*","opts":["Ich kaufe Brot ein.","Ich einkaufe Brot.","Ich ein Brot kaufe.","Ich Brot kaufe ein."],"a":0,"why":"The verb is in second place and the little word ein goes to the end."},
+  {"type":"type","q":"Fill the gap: **Er ___ um acht Uhr auf.** (aufstehen)","a":["steht"],"why":"With er the ending is -t: er steht auf."},
+  {"type":"type","q":"Fill the gap: **Du ___ deine Oma an.** (anrufen)","a":["rufst"],"why":"With du the ending is -st: du rufst an."},
+  {"type":"type","q":"Fill the gap: **Wir ___ das Zimmer auf.** (aufräumen)","a":["räumen"],"why":"With wir the ending is -en: wir räumen auf."},
+  {"type":"type","q":"Fill the gap: **Ich rufe meinen Opa ___.**","a":["an"],"why":"The little word an waits at the end: ich rufe an."},
+  {"type":"order","q":"Build the sentence: *I get up at seven o'clock.*","words":["Ich","stehe","um","sieben","Uhr","auf"],"alt":[["Um","sieben","Uhr","stehe","ich","auf"]],"extra":["steht"],"why":"Ich stehe um sieben Uhr auf."},
+  {"type":"order","q":"Build the sentence: *I tidy my room.*","words":["Ich","räume","mein","Zimmer","auf"],"extra":["meinen"],"why":"Ich räume mein Zimmer auf. Zimmer is a das word, so mein."},
+  {"type":"order","q":"Build the sentence: *I phone my grandpa.*","words":["Ich","rufe","meinen","Opa","an"],"extra":["mein"],"why":"Ich rufe meinen Opa an. Opa is masculine, so meinen."},
+  {"type":"sort","q":"Which little word goes to the end with each verb?","groups":["auf","ein","an"],"items":[["stehe",0],["räume",0],["kaufe",1],["kauft",1],["rufe",2],["rufst",2]],"why":"Stehen and räumen go with auf. Kaufen goes with ein. Rufen goes with an."},
+  {"type":"read","passage":"Heute ist Samstag. Ich stehe um acht Uhr auf. Ich räume mein Zimmer auf. Ich rufe meine Oma an. Papa kauft Brot und Käse ein.\n(heute = today)","items":[
+    {"type":"type","q":"What time does she get up? Write the number word.","a":["acht"],"why":"Ich stehe um acht Uhr auf."},
+    {"type":"choice","q":"Who does she phone?","opts":["her gran","her grandpa","her mother","her sister"],"a":0,"why":"Ich rufe meine Oma an."},
+    {"type":"choice","q":"What does Dad buy?","opts":["bread and cheese","milk and cake","apples and juice","bread and milk"],"a":0,"why":"Papa kauft Brot und Käse ein."}]},
+  {"type":"type","q":"Write in German: *I tidy up.*","a":["Ich räume auf"],"why":"Ich räume auf. Räume has an umlaut."},
+  {"type":"write","q":"Write two sentences with separable verbs. For example, say when you get up and what you tidy.","model":"Ich stehe um sieben Uhr auf. Ich räume mein Zimmer auf.","checks":["The little word auf, ein or an is at the end","The verb is in second place","I wrote Uhr and Zimmer with capital letters"]}
+ ],
+ "recap":"separable verbs: Ich stehe um sieben Uhr auf; the little word goes to the end"
+}

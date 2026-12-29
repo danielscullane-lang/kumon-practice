@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-02","title":"Ich habe einen Hund: ein, einen, eine","icon":"🐕",
+ "goal":"use ein, einen and eine correctly for the thing you have or see",
+ "intro":"Hoo-hoo! A little secret: when a masculine word is the thing you have, it changes a bit. Only masculine words change, so it is easy to remember!",
+ "teach":[
+  {"heading":"The thing you have","text":"In **Ich habe einen Hund**, the dog is the thing that I have. German calls this the accusative. Only masculine words (der words) change: **ein** becomes **einen**. Feminine and neuter stay the same.","table":{"head":["Word","What you write","Example"],"rows":[["der Hund (masculine)","**einen** Hund","Ich habe einen Hund."],["die Katze (feminine)","**eine** Katze","Ich habe eine Katze."],["das Pferd (neuter)","**ein** Pferd","Ich habe ein Pferd."]]},"tip":"Ask yourself: is it a der word? Then use einen."},
+  {"heading":"Masculine, feminine, neuter","text":"Here are words you know. Check the gender, then choose the article.","table":{"head":["Masculine (einen)","Feminine (eine)","Neuter (ein)"],"rows":[["der Bruder","die Schwester","das Pferd"],["der Vogel","die Maus","das Buch"],["der Fisch","die Kuh","das Heft"],["der Ball","die Tasche","das Auto"],["der Stift","die Katze","das Haus"]]},"tip":"Ich habe einen Bruder. Ich habe eine Schwester. Ich habe ein Heft."},
+  {"heading":"Other verbs work too","text":"Not only haben! The same change happens after many verbs. **Ich sehe einen Vogel.** (I see a bird.) **Hast du einen Stift?** (Do you have a pen?) **Ich esse einen Apfel.** (I eat an apple.)"}
+ ],
+ "words":[{"t":"einen Hund","en":"a dog"},{"t":"eine Katze","en":"a cat"},{"t":"ein Pferd","en":"a horse"},{"t":"einen Bruder","en":"a brother"},{"t":"eine Schwester","en":"a sister"},{"t":"einen Ball","en":"a ball"},{"t":"einen Stift","en":"a pen"},{"t":"einen Apfel","en":"an apple"},{"t":"einen Vogel","en":"a bird"},{"t":"ein Heft","en":"an exercise book"}],
+ "activities":[
+  {"type":"choice","q":"Which is correct? **Ich habe ___ Hund.**","opts":["einen","ein","eine"],"a":0,"why":"Hund is a der word, so we use einen."},
+  {"type":"choice","q":"Which is correct? **Ich habe ___ Katze.**","opts":["eine","einen","ein"],"a":0,"why":"Katze is a die word. Feminine words stay eine."},
+  {"type":"choice","q":"Which is correct? **Ich habe ___ Pferd.**","opts":["ein","einen","eine"],"a":0,"why":"Pferd is a das word. Neuter words stay ein."},
+  {"type":"sort","q":"After Ich habe, which article goes with each word?","groups":["ein","einen","eine"],"items":[["Pferd",0],["Buch",0],["Hund",1],["Bruder",1],["Katze",2],["Schwester",2]],"why":"Pferd and Buch are das words (ein). Hund and Bruder are der words (einen). Katze and Schwester are die words (eine)."},
+  {"type":"type","q":"Fill the gap: **Ich habe ___ Bruder.**","a":["einen"],"why":"Der Bruder is masculine, so einen Bruder."},
+  {"type":"type","q":"Fill the gap: **Ich habe ___ Schwester.**","a":["eine"],"why":"Die Schwester is feminine, so eine Schwester."},
+  {"type":"type","q":"Fill the gap: **Hast du ___ Stift?**","a":["einen"],"why":"Der Stift is masculine, so einen Stift."},
+  {"type":"order","q":"Build the sentence: *I have a fish.*","words":["Ich","habe","einen","Fisch"],"extra":["ein"],"why":"Ich habe einen Fisch. Der Fisch is masculine."},
+  {"type":"order","q":"Build the sentence: *I see a bird.*","words":["Ich","sehe","einen","Vogel"],"extra":["eine"],"why":"Ich sehe einen Vogel. Der Vogel is masculine."},
+  {"type":"match","q":"Match each word to what it looks like after Ich habe.","pairs":[["der Ball","einen Ball"],["die Maus","eine Maus"],["das Heft","ein Heft"],["der Apfel","einen Apfel"]]},
+  {"type":"read","passage":"Hallo! Ich heiße Ben. Ich habe einen Hund und eine Katze. Der Hund heißt Max. Meine Schwester hat ein Pferd und einen Vogel.\n(und = and)","items":[
+    {"type":"choice","q":"What does Ben have?","opts":["a dog and a cat","a horse and a bird","a fish and a mouse","a cat and a horse"],"a":0,"why":"Ich habe einen Hund und eine Katze."},
+    {"type":"choice","q":"What does Ben's sister have?","opts":["a horse and a bird","a dog and a cat","a fish and a bird","a horse and a cat"],"a":0,"why":"Meine Schwester hat ein Pferd und einen Vogel."}]},
+  {"type":"type","q":"Write in German: *I have a dog.*","a":["Ich habe einen Hund"],"why":"Ich habe einen Hund. Hund is masculine and has a capital letter."},
+  {"type":"type","q":"Write in German: *I have a cat.*","a":["Ich habe eine Katze"],"why":"Ich habe eine Katze. Katze is feminine, so eine."},
+  {"type":"write","q":"Write two sentences about animals or things you have. Use einen, eine or ein.","model":"Ich habe einen Bruder. Ich habe eine Katze.","checks":["I used einen with a der word","I used eine with a die word or ein with a das word","I wrote the nouns with capital letters"]}
+ ],
+ "recap":"after ich habe, only masculine changes: einen Hund, but eine Katze and ein Pferd"
+}

@@ -1,0 +1,30 @@
+{
+ "id":"german-a2-18","title":"Wo ist der Bahnhof? Directions","icon":"🧭",
+ "goal":"ask where a place is, give simple directions and say where you are going",
+ "intro":"Hoo-hoo! I fly over the town and I always know the way. Now you will too. Let us learn directions in German.",
+ "teach":[
+  {"heading":"Where is it?","text":"Ask **Wo ist ...?** To say where a place or you are, use these fixed phrases: **in der Stadt, im Park, am Bahnhof, in der Bibliothek, bei der Schule** (near the school).","table":{"head":["German","English"],"rows":[["**Wo ist der Bahnhof?**","Where is the station?"],["**Der Bahnhof ist in der Stadt.**","The station is in the town."],["**Ich bin im Park.**","I am in the park."],["**Ich bin am Bahnhof.**","I am at the station."],["**Die Bibliothek ist bei der Schule.**","The library is near the school."]]}},
+  {"heading":"Giving directions","text":"Politely ask a grown-up with **Entschuldigung, wo ist ...?** Grown-ups answer with **Gehen Sie ...** (Sie is the polite you).","table":{"head":["German","English"],"rows":[["**geradeaus**","straight on"],["**links**","left"],["**rechts**","right"],["**die erste Straße**","the first street"],["**Gehen Sie geradeaus.**","Go straight on."],["**Gehen Sie die erste Straße links.**","Take the first street on the left."]]},"tip":"Entschuldigung means excuse me."},
+  {"heading":"Going to a place","text":"To say you are going to a place, use **zur** with die words and **zum** with der and das words. Learn them as fixed phrases.","table":{"head":["German","English"],"rows":[["**Ich gehe zur Schule.**","I go to school."],["**Ich gehe zur Bibliothek.**","I go to the library."],["**Ich gehe zum Bahnhof.**","I go to the station."],["**Ich gehe zum Park.**","I go to the park."]]}}
+ ],
+ "words":[{"t":"geradeaus","en":"straight on"},{"t":"links","en":"left"},{"t":"rechts","en":"right"},{"t":"die erste Straße","en":"the first street"},{"t":"der Bahnhof","en":"station"},{"t":"die Stadt","en":"town, city"},{"t":"der Park","en":"park"},{"t":"zur Schule","en":"to school"},{"t":"zum Bahnhof","en":"to the station"},{"t":"Entschuldigung","en":"excuse me"}],
+ "activities":[
+  {"type":"match","q":"Match the direction words to English.","pairs":[["geradeaus","straight on"],["links","left"],["rechts","right"],["die erste Straße","the first street"]]},
+  {"type":"type","q":"Fill the gap: **Der Bahnhof ist ___ Stadt.** (in der or im)","a":["in der"],"why":"Stadt is a die word: in der Stadt."},
+  {"type":"type","q":"Fill the gap: **Ich bin ___ Park.** (in der or im)","a":["im"],"why":"Park is a der word: im Park."},
+  {"type":"type","q":"Fill the gap: **Ich gehe ___ Schule.** (zur or zum)","a":["zur"],"why":"Schule is a die word: zur Schule."},
+  {"type":"type","q":"Fill the gap: **Ich gehe ___ Bahnhof.** (zur or zum)","a":["zum"],"why":"Bahnhof is a der word: zum Bahnhof."},
+  {"type":"sort","q":"Does it use zur or zum?","groups":["zur","zum"],"items":[["Schule",0],["Bibliothek",0],["Bahnhof",1],["Park",1],["Supermarkt",1],["Kirche",0]],"why":"Die words use zur. Der words use zum."},
+  {"type":"order","q":"Build the sentence: *Go straight on.*","words":["Gehen","Sie","geradeaus"],"extra":["links"],"why":"Gehen Sie geradeaus."},
+  {"type":"order","q":"Build the question: *Where is the station?*","words":["Wo","ist","der","Bahnhof"],"extra":["die"],"why":"Wo ist der Bahnhof? Bahnhof is a der word."},
+  {"type":"read","passage":"Mia: Entschuldigung, wo ist der Bahnhof?\nFrau Braun: Gehen Sie geradeaus. Dann gehen Sie die erste Straße links. Der Bahnhof ist rechts.\nMia: Danke schön!\n(dann = then, Frau = Mrs)","items":[
+    {"type":"choice","q":"What is Mia looking for?","opts":["the station","the school","the park","the library"],"a":0,"why":"Wo ist der Bahnhof?"},
+    {"type":"choice","q":"What is the first thing she must do?","opts":["go straight on","turn left","turn right","take the bus"],"a":0,"why":"Gehen Sie geradeaus."},
+    {"type":"type","q":"Complete: Gehen Sie die ___ Straße links. (first)","a":["erste"],"why":"Die erste Straße is the first street."},
+    {"type":"choice","q":"On which side is the station at the end?","opts":["on the right","on the left","straight ahead","behind her"],"a":0,"why":"Der Bahnhof ist rechts."}]},
+  {"type":"type","q":"Write in German: *The park is on the left.*","a":["Der Park ist links"],"why":"Der Park ist links."},
+  {"type":"choice","q":"Which word do you say first to ask a stranger politely?","opts":["Entschuldigung","Tschüss","Gute Nacht","Bitte schön"],"a":0,"why":"Entschuldigung means excuse me."},
+  {"type":"write","q":"Give directions to the park in two sentences. Use Gehen Sie and links or rechts.","model":"Gehen Sie geradeaus. Der Park ist links.","checks":["I used Gehen Sie","I used geradeaus, links or rechts","I wrote Park with a capital letter"]}
+ ],
+ "recap":"directions (geradeaus, links, rechts), in der Stadt, im Park, zur Schule, zum Bahnhof"
+}

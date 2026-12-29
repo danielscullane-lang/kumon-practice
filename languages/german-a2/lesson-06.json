@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-06","title":"Mein Tag: daily routine","icon":"⏰",
+ "goal":"describe your day and say what time things happen",
+ "intro":"Hoo-hoo! I sleep all day and fly all night. You do the opposite. Let us talk about your day in German.",
+ "teach":[
+  {"heading":"Your day","text":"These phrases tell the story of a day. Learn each one as a little block. **zur Schule** and **nach Hause** are fixed phrases, so just remember them together.","table":{"head":["German","English"],"rows":[["**aufstehen**","to get up"],["**frühstücken**","to have breakfast"],["**zur Schule gehen**","to go to school"],["**nach Hause kommen**","to come home"],["**schlafen gehen**","to go to bed"]]},"tip":"Ich frühstücke. Ich gehe zur Schule. Ich komme nach Hause. Ich gehe schlafen."},
+  {"heading":"At what time?","text":"Use **um** and **Uhr** to say when. **Um sieben Uhr** is at seven o'clock. **Um halb acht** is at half past seven (halb eight means half way to eight).","table":{"head":["German","English"],"rows":[["**Ich frühstücke um sieben Uhr.**","I have breakfast at seven o'clock."],["**Ich gehe um acht Uhr zur Schule.**","I go to school at eight o'clock."],["**Ich komme um drei Uhr nach Hause.**","I come home at three o'clock."],["**Ich gehe um halb neun schlafen.**","I go to bed at half past eight."]]}},
+  {"heading":"A tiny peek ahead","text":"One verb is a bit special: **Ich stehe um sieben Uhr auf.** The little word **auf** jumps to the end of the sentence. We will explore this in the next lesson. For now, learn this sentence as it is.","tip":"aufstehen = to get up, but ich stehe auf."}
+ ],
+ "words":[{"t":"aufstehen","en":"to get up"},{"t":"frühstücken","en":"to have breakfast"},{"t":"zur Schule gehen","en":"to go to school"},{"t":"nach Hause kommen","en":"to come home"},{"t":"schlafen gehen","en":"to go to bed"},{"t":"um sieben Uhr","en":"at seven o'clock"},{"t":"um halb acht","en":"at half past seven"},{"t":"Ich stehe auf.","en":"I get up."},{"t":"der Tag","en":"day"}],
+ "activities":[
+  {"type":"match","q":"Match the German to the English.","pairs":[["aufstehen","to get up"],["frühstücken","to have breakfast"],["zur Schule gehen","to go to school"],["nach Hause kommen","to come home"],["schlafen gehen","to go to bed"]]},
+  {"type":"choice","q":"Which is correct? **Ich ___ um sieben Uhr.** (to have breakfast)","opts":["frühstücke","frühstückst","frühstückt","frühstücken"],"a":0,"why":"With ich the ending is -e: ich frühstücke."},
+  {"type":"type","q":"Fill the gap: **Ich gehe um acht Uhr ___ Schule.**","a":["zur"],"why":"Zur Schule is a fixed phrase."},
+  {"type":"type","q":"Fill the gap: **Ich komme um drei Uhr nach ___.**","a":["Hause"],"why":"Nach Hause is a fixed phrase meaning home, as in coming home."},
+  {"type":"type","q":"Fill the gap: **Er frühstückt um sieben ___.**","a":["Uhr"],"why":"Um sieben Uhr means at seven o'clock."},
+  {"type":"type","q":"Fill the gap: **Wir ___ um vier Uhr nach Hause.** (kommen)","a":["kommen"],"why":"With wir the verb ends in -en: wir kommen."},
+  {"type":"order","q":"Build the sentence: *I have breakfast at seven o'clock.*","words":["Ich","frühstücke","um","sieben","Uhr"],"alt":[["Um","sieben","Uhr","frühstücke","ich"]],"extra":["frühstückst"],"why":"Ich frühstücke um sieben Uhr."},
+  {"type":"order","q":"Build the sentence: *I go to school at eight o'clock.*","words":["Ich","gehe","um","acht","Uhr","zur","Schule"],"alt":[["Um","acht","Uhr","gehe","ich","zur","Schule"]],"extra":["nach"],"why":"Ich gehe um acht Uhr zur Schule."},
+  {"type":"order","q":"Build the sentence: *I come home at four o'clock.*","words":["Ich","komme","um","vier","Uhr","nach","Hause"],"alt":[["Um","vier","Uhr","komme","ich","nach","Hause"]],"extra":["zur"],"why":"Ich komme um vier Uhr nach Hause."},
+  {"type":"sort","q":"Is it usually in the morning, or later in the day?","groups":["Morning","Later in the day"],"items":[["aufstehen",0],["frühstücken",0],["zur Schule gehen",0],["nach Hause kommen",1],["schlafen gehen",1]],"why":"We get up, have breakfast and go to school in the morning. We come home and go to bed later."},
+  {"type":"read","passage":"**Mein Tag**\nIch stehe um sieben Uhr auf. Ich frühstücke um halb acht. Ich gehe um acht Uhr zur Schule. Ich komme um drei Uhr nach Hause. Ich gehe um halb neun schlafen.\n(auf = up)","items":[
+    {"type":"choice","q":"When does she have breakfast?","opts":["at half past seven","at seven o'clock","at eight o'clock","at half past eight"],"a":0,"why":"Ich frühstücke um halb acht."},
+    {"type":"type","q":"What time does she come home? Write the number word.","a":["drei"],"why":"Ich komme um drei Uhr nach Hause."},
+    {"type":"choice","q":"When does she go to bed?","opts":["at half past eight","at eight o'clock","at nine o'clock","at half past seven"],"a":0,"why":"Ich gehe um halb neun schlafen."}]},
+  {"type":"type","q":"Write in German: *I come home.*","a":["Ich komme nach Hause"],"why":"Ich komme nach Hause."},
+  {"type":"type","q":"Write in German: *I have breakfast.*","a":["Ich frühstücke"],"why":"Ich frühstücke. Remember the umlaut: fr-ü-hstücke."},
+  {"type":"write","q":"Write two sentences about your day. Say what you do and at what time.","model":"Ich frühstücke um sieben Uhr. Ich gehe um acht Uhr zur Schule.","checks":["I used um and Uhr to give a time","I used ich with a verb ending in -e","I wrote Schule and Uhr with capital letters"]}
+ ],
+ "recap":"daily routine verbs and um ... Uhr: Ich frühstücke um sieben Uhr"
+}

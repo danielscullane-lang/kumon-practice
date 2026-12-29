@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-09","title":"Ich möchte, ich will, ich darf","icon":"🍦",
+ "goal":"say what you want, what you would like and what you may do",
+ "intro":"Hoo-hoo! Three more helper verbs today. Politely asking for something is a very good skill, and you will use it for the rest of your German.",
+ "teach":[
+  {"heading":"Three more helper verbs","text":"**Wollen** means to want. **Möchten** means would like and is more polite. **Dürfen** means may, to be allowed to. They work like können and müssen: the second verb goes to the end.","table":{"head":["Who","wollen","möchten","dürfen"],"rows":[["ich","**will**","**möchte**","**darf**"],["du","**willst**","**möchtest**","**darfst**"],["er, sie, es","**will**","**möchte**","**darf**"],["wir","**wollen**","**möchten**","**dürfen**"]]},"tip":"Ich and er use the same form, as with kann and muss."},
+  {"heading":"Would like and want","text":"Use **möchte** to ask politely, and **will** to say what you want to do. Möchte can stand alone with a noun: **Ich möchte ein Eis. Ich möchte einen Apfel. Ich möchte einen Saft.** Remember einen for der words! With wollen the second verb goes to the end: **Ich will spielen.**","tip":"Ich möchte ein Eis is polite. Ich will ein Eis can sound rude."},
+  {"heading":"May I?","text":"**Darf ich ...?** means May I ...? The other verb goes to the end. **Darf ich ein Eis essen?** **Darf ich bitte Wasser trinken?** Answer: **Ja, du darfst.** or **Nein, du darfst nicht.**","tip":"Always add bitte to be extra polite."}
+ ],
+ "words":[{"t":"wollen","en":"to want"},{"t":"möchten","en":"would like"},{"t":"dürfen","en":"may, to be allowed to"},{"t":"ich will","en":"I want"},{"t":"ich möchte","en":"I would like"},{"t":"ich darf","en":"I may"},{"t":"Darf ich ...?","en":"May I ...?"},{"t":"ein Eis","en":"an ice cream"},{"t":"einen Saft","en":"a juice"},{"t":"bitte","en":"please"}],
+ "activities":[
+  {"type":"match","q":"Match the German to the English.","pairs":[["wollen","to want"],["möchten","would like"],["dürfen","may, to be allowed to"],["können","can"],["müssen","must"]]},
+  {"type":"choice","q":"Which is correct? **___ ich ein Eis essen?** (May I ...?)","opts":["Darf","Darfst","Dürfen","Möchte"],"a":0,"why":"With ich we say darf: Darf ich ...?"},
+  {"type":"choice","q":"Which is correct? **Ich ___ einen Apfel.** (would like)","opts":["möchte","möchtest","möchten","möchtet"],"a":0,"why":"With ich we say möchte."},
+  {"type":"type","q":"Fill the gap: **Du ___ spielen.** (wollen)","a":["willst"],"why":"With du the form is willst."},
+  {"type":"type","q":"Fill the gap: **Wir ___ ein Eis.** (möchten)","a":["möchten"],"why":"With wir the form is möchten."},
+  {"type":"type","q":"Fill the gap: **Er ___ nicht schlafen.** (wollen)","a":["will"],"why":"With er the form is will, the same as ich."},
+  {"type":"type","q":"Fill the gap: **Ja, du ___ Fußball spielen.** (dürfen)","a":["darfst"],"why":"With du the form is darfst."},
+  {"type":"order","q":"Build the sentence: *I would like an ice cream.*","words":["Ich","möchte","ein","Eis"],"extra":["einen"],"why":"Ich möchte ein Eis. Das Eis is neuter, so ein."},
+  {"type":"order","q":"Build the sentence: *I would like a juice.*","words":["Ich","möchte","einen","Saft"],"extra":["ein"],"why":"Ich möchte einen Saft. Der Saft is masculine, so einen."},
+  {"type":"order","q":"Build the question: *May I play?*","words":["Darf","ich","spielen"],"extra":["will"],"why":"Darf ich spielen? The question starts with the verb."},
+  {"type":"order","q":"Build the sentence: *I want to play football.*","words":["Ich","will","Fußball","spielen"],"extra":["wollen"],"why":"Ich will Fußball spielen. The second verb goes to the end."},
+  {"type":"sort","q":"Which helper verb does the form belong to?","groups":["wollen","möchten","dürfen"],"items":[["will",0],["willst",0],["möchte",1],["möchtest",1],["darf",2],["darfst",2]],"why":"Will and willst are from wollen. Möchte and möchtest are from möchten. Darf and darfst are from dürfen."},
+  {"type":"read","passage":"Tim: Mama, ich habe Hunger. Ich möchte einen Apfel.\nMama: Ja, du darfst einen Apfel essen.\nTim: Darf ich auch ein Eis essen?\nMama: Nein, du darfst kein Eis essen.\n(Hunger haben = to be hungry, auch = also)","items":[
+    {"type":"choice","q":"What does Tim ask for first?","opts":["an apple","an ice cream","a juice","a cake"],"a":0,"why":"Ich möchte einen Apfel."},
+    {"type":"choice","q":"May Tim have an ice cream?","opts":["No, he may not","Yes, he may","Yes, but only a small one","We do not know"],"a":0,"why":"Nein, du darfst kein Eis essen."},
+    {"type":"type","q":"Fill the gap from the text: **Du darfst ___ Eis essen.** (no)","a":["kein"],"why":"Das Eis is neuter, so kein Eis."}]},
+  {"type":"write","q":"Write two sentences. Say what you would like and what you want to do.","model":"Ich möchte einen Apfel. Ich will spielen.","checks":["I used möchte or will correctly","The second verb is at the end if there is one","I used einen with a der word"]}
+ ],
+ "recap":"wollen, möchten, dürfen: Ich möchte ein Eis. Darf ich spielen? Ich will spielen."
+}

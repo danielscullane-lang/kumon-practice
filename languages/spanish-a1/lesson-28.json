@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-28","title":"El tiempo y la ropa: weather and clothes","icon":"🌦️",
+ "goal":"talk about the weather and say what clothes you wear",
+ "intro":"Brrr, or phew! Poppy checks the weather before every night flight. Today you will say what the weather is like and what you wear.",
+ "teach":[
+  {"heading":"The weather","text":"To ask about the weather write **¿Qué tiempo hace?** Many answers use **hace** (it makes) and a word. Rain and snow are single verbs: **llueve** and **nieva**.","table":{"head":["Spanish","English"],"rows":[["**¿Qué tiempo hace?**","What is the weather like?"],["**Hace sol.**","It is sunny."],["**Hace calor.**","It is hot."],["**Hace frío.**","It is cold."],["**Hace viento.**","It is windy."],["**Llueve.**","It is raining."],["**Nieva.**","It is snowing."]]},"tip":"Frío has an accent on the i. Do not forget it!"},
+  {"heading":"Clothes","text":"**Llevo** means I wear or I am wearing. **Los pantalones** is always plural in Spanish. Colours go after the noun and agree: **zapatos negros**.","table":{"head":["Spanish","English"],"rows":[["**la camiseta**","T-shirt"],["**la falda**","skirt"],["**los zapatos**","shoes"],["**el abrigo**","coat"],["**los pantalones**","trousers"],["**el vestido**","dress"],["**Llevo un abrigo.**","I am wearing a coat."],["**Hace frío y llevo un abrigo.**","It is cold and I wear a coat."]]}}
+ ],
+ "words":[{"t":"¿Qué tiempo hace?","en":"What is the weather like?"},{"t":"hace sol","en":"it is sunny"},{"t":"hace calor","en":"it is hot"},{"t":"hace frío","en":"it is cold"},{"t":"llueve","en":"it rains"},{"t":"la camiseta","en":"T-shirt"},{"t":"la falda","en":"skirt"},{"t":"los zapatos","en":"shoes"},{"t":"el abrigo","en":"coat"},{"t":"llevo","en":"I wear"}],
+ "activities":[
+  {"type":"match","q":"Match the weather phrases.","pairs":[["hace sol","it is sunny"],["hace frío","it is cold"],["hace calor","it is hot"],["llueve","it is raining"],["nieva","it is snowing"]]},
+  {"type":"choice","q":"What does **¿Qué tiempo hace?** mean?","opts":["What is the weather like?","What time is it?","What do you want?","Where is it?"],"a":0,"why":"Tiempo here means weather. ¿Qué hora es? is what time is it."},
+  {"type":"type","q":"Write in Spanish: *It is sunny.*","a":["hace sol"],"why":"Hace sol."},
+  {"type":"type","q":"Write in Spanish: *It is cold.* Use the accent.","a":["hace frío"],"why":"Hace frío has an accent on the i."},
+  {"type":"type","q":"Fill the gap: Hace frío. Llevo un ___ . (coat)","a":["abrigo"],"why":"El abrigo is a coat."},
+  {"type":"order","q":"Build the sentence: *Today it is hot and I wear a T-shirt.*","words":["Hoy","hace","calor","y","llevo","una","camiseta"],"extra":["abrigo"],"why":"Hoy hace calor y llevo una camiseta."},
+  {"type":"sort","q":"Is it for warm or for cold weather?","groups":["Warm weather","Cold weather"],"items":[["una camiseta",0],["un abrigo",1],["hace calor",0],["hace frío",1],["nieva",1]],"why":"A camiseta and hace calor are warm. An abrigo, hace frío and nieva are cold."},
+  {"type":"read","passage":"**Hoy**\nHoy hace frío y llueve. Llevo un abrigo y zapatos negros. Mi hermana lleva una falda azul.\n(lleva = wears, hermana = sister)","items":[
+    {"type":"choice","q":"What is the weather like today?","opts":["Cold and rainy","Hot and sunny","Windy and sunny","Snowy"],"a":0,"why":"Hace frío y llueve."},
+    {"type":"type","q":"What colour is the sister's skirt? Write it in Spanish.","a":["azul","una falda azul"],"why":"Mi hermana lleva una falda azul."}]},
+  {"type":"choice","q":"Which is correct for **black shoes**?","opts":["los zapatos negros","los zapatos negro","las zapatos negros","los negros zapatos"],"a":0,"why":"Zapatos is masculine plural, and the colour goes after it and agrees."},
+  {"type":"type","q":"Write in Spanish: *I am wearing a skirt.*","a":["llevo una falda"],"why":"Llevo una falda. Falda is feminine, so una."},
+  {"type":"type","q":"Write in Spanish: *the red skirt* (Lesson 11)","a":["la falda roja"],"why":"Falda is feminine, so roja ends in -a."},
+  {"type":"type","q":"Fill the gap with a month, lower case: Hace frío en ___ . (December, Lesson 18)","a":["diciembre"],"why":"Months in Spanish have no capital letter: diciembre."},
+  {"type":"type","q":"Write in Spanish: *I like the coat.* (Lesson 17)","a":["me gusta el abrigo"],"why":"Me gusta goes with one thing: el abrigo."},
+  {"type":"write","q":"Write two sentences: what the weather is like today and what you are wearing.","model":"Hoy hace frío. Llevo un abrigo y zapatos.","checks":["I used hace or llueve for the weather","I used llevo and a clothes word","I put frío with its accent if I used it"]}
+ ],
+ "recap":"weather with hace, llueve and nieva, clothes words, and llevo"
+}

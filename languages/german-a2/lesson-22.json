@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-22","title":"Gestern bin ich gegangen: the Perfekt with sein","icon":"🚌",
+ "goal":"say where you went or travelled using sein and a participle",
+ "intro":"Hoo-hoo! Verbs of moving, like going and travelling, use a different helper. Let us meet it.",
+ "teach":[
+  {"heading":"Moving verbs use sein","text":"Verbs that show movement from one place to another use **sein** (not haben) in the Perfekt. The participle is still at the end. **Ich bin nach Hause gegangen.** = I went home.","table":{"head":["Verb","Participle"],"rows":[["gehen (to go, walk)","**gegangen**"],["fahren (to travel, drive)","**gefahren**"],["kommen (to come)","**gekommen**"]]},"tip":"Sein changes: ich bin, du bist, er ist, wir sind. Haben verbs: gespielt, gemacht. Sein verbs: gegangen, gefahren, gekommen."},
+  {"heading":"Sentences","text":"Put it together. Remember the participle goes last, and after Gestern the helper comes second.","table":{"head":["German","English"],"rows":[["**Ich bin zur Schule gegangen.**","I went to school."],["**Er ist mit dem Bus gefahren.**","He went by bus."],["**Wir sind nach Hause gekommen.**","We came home."],["**Gestern bin ich nach Hause gegangen.**","Yesterday I went home."]]},"tip":"Zur Schule, nach Hause and mit dem Bus are fixed phrases. Just copy them."}
+ ],
+ "words":[{"t":"gegangen","en":"gone, walked"},{"t":"gefahren","en":"travelled, driven"},{"t":"gekommen","en":"come"},{"t":"ich bin gegangen","en":"I went"},{"t":"er ist gefahren","en":"he travelled"},{"t":"wir sind gekommen","en":"we came"},{"t":"nach Hause","en":"home (going home)"},{"t":"zur Schule","en":"to school"},{"t":"mit dem Bus","en":"by bus"},{"t":"gestern","en":"yesterday"}],
+ "activities":[
+  {"type":"match","q":"Match each verb to its participle.","pairs":[["gehen","gegangen"],["fahren","gefahren"],["kommen","gekommen"],["spielen","gespielt"],["essen","gegessen"]]},
+  {"type":"choice","q":"Which helper word is right? **Ich ___ nach Hause gegangen.**","opts":["bin","habe","hat","hast"],"a":0,"why":"Gehen is a moving verb, so we use sein: Ich bin nach Hause gegangen."},
+  {"type":"type","q":"Fill the gap: **Er ___ mit dem Bus gefahren.**","a":["ist"],"why":"With er we use ist: Er ist mit dem Bus gefahren."},
+  {"type":"type","q":"Fill the gap with the participle: **Wir sind nach Hause ___.** (kommen)","a":["gekommen"],"why":"Kommen becomes gekommen."},
+  {"type":"type","q":"Fill the gap with the participle: **Du bist zur Schule ___.** (gehen)","a":["gegangen"],"why":"Gehen becomes gegangen."},
+  {"type":"sort","q":"Which helper goes with each participle?","groups":["haben","sein"],"items":[["gespielt",0],["gemacht",0],["gegessen",0],["gegangen",1],["gefahren",1],["gekommen",1]],"why":"Moving verbs (gegangen, gefahren, gekommen) use sein. The others use haben."},
+  {"type":"order","q":"Build the sentence: *Yesterday I went to school.*","words":["Gestern","bin","ich","zur","Schule","gegangen"],"extra":["habe"],"alt":[["Ich","bin","gestern","zur","Schule","gegangen"]],"why":"Gestern bin ich zur Schule gegangen."},
+  {"type":"order","q":"Build the sentence: *She went by bus.*","words":["Sie","ist","mit","dem","Bus","gefahren"],"alt":[["Mit", "dem", "Bus", "ist", "sie", "gefahren"]],"extra":["hat"],"why":"Sie ist mit dem Bus gefahren."},
+  {"type":"read","passage":"Gestern habe ich viel gemacht. Ich bin mit dem Bus zur Schule gefahren. Dann habe ich Deutsch gelernt. Mein Bruder ist nach Hause gegangen. Wir sind um vier Uhr nach Hause gekommen.\n(viel = a lot, dann = then, um vier Uhr = at four o'clock)","items":[
+    {"type":"choice","q":"How did the girl get to school?","opts":["by bus","on foot","by car","by train"],"a":0,"why":"Ich bin mit dem Bus zur Schule gefahren."},
+    {"type":"choice","q":"What did she learn?","opts":["German","French","Latin","Irish"],"a":0,"why":"Dann habe ich Deutsch gelernt."},
+    {"type":"type","q":"What time did they come home? Write the time in German words, like um ... Uhr.","a":["um vier Uhr","vier Uhr","vier"],"why":"Wir sind um vier Uhr nach Hause gekommen."}]},
+  {"type":"choice","q":"Which sentence is correct?","opts":["Ich habe Fußball gespielt.","Ich bin Fußball gespielt.","Ich habe nach Hause gegangen.","Ich bin Kuchen gegessen."],"a":0,"why":"Spielen uses haben. Gehen uses sein."},
+  {"type":"type","q":"Write in German: *We walked home.*","a":["Wir sind nach Hause gegangen"],"hint":"Use sein and gegangen.","why":"Wir sind nach Hause gegangen. Moving verbs use sein."},
+  {"type":"write","q":"Write two sentences about yesterday. Use ich bin and a participle: gegangen, gefahren or gekommen.","model":"Gestern bin ich zur Schule gegangen. Ich bin um vier Uhr nach Hause gekommen.","checks":["I used bin with ich","I put the participle at the end","I started the sentence with a capital letter"]}
+ ],
+ "recap":"the Perfekt with sein: ich bin gegangen, gefahren, gekommen, with the participle at the end"
+}

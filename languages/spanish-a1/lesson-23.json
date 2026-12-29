@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-23","title":"¿Quién? ¿Qué? ¿Dónde? Asking questions","icon":"❓",
+ "goal":"ask and understand simple questions with question words, and answer with porque",
+ "intro":"Poppy the owl is curious about everything! Question words help you find out who, what, where and why. They all have accents.",
+ "teach":[
+  {"heading":"Question words","text":"Spanish questions start with an upside-down **¿** and end with **?**. Every question word has an accent mark. Watch out: **cuántos** changes to **cuántas** with feminine nouns.","table":{"head":["Spanish","English"],"rows":[["**¿Quién?**","Who?"],["**¿Qué?**","What?"],["**¿Dónde?**","Where?"],["**¿Cuándo?**","When?"],["**¿Cómo?**","How?"],["**¿Por qué?**","Why?"],["**¿Cuántos?**","How many?"]]},"tip":"Question words always keep their accent: qué, quién, dónde, cuándo, cómo, cuántos."},
+  {"heading":"Asking and answering","text":"Here are some questions you can already use. To answer a **¿Por qué?** question, use **porque**. It is one word with no accent and means because.","table":{"head":["Spanish","English"],"rows":[["**¿Cómo te llamas?**","What are you called?"],["**¿Cuántos años tienes?**","How old are you?"],["**¿Dónde vives?**","Where do you live?"],["**¿De dónde eres?**","Where are you from?"],["**¿Cuándo es tu cumpleaños?**","When is your birthday?"],["**Porque me gusta.**","Because I like it."]]}}
+ ],
+ "words":[{"t":"¿quién?","en":"who?"},{"t":"¿qué?","en":"what?"},{"t":"¿dónde?","en":"where?"},{"t":"¿cuándo?","en":"when?"},{"t":"¿cómo?","en":"how?"},{"t":"¿por qué?","en":"why?"},{"t":"¿cuántos?","en":"how many?"},{"t":"porque","en":"because"}],
+ "activities":[
+  {"type":"match","q":"Match each question word to its meaning.","pairs":[["¿Quién?","Who?"],["¿Dónde?","Where?"],["¿Cuándo?","When?"],["¿Por qué?","Why?"],["¿Cómo?","How?"]]},
+  {"type":"choice","q":"Which question asks about a **place**?","opts":["¿Dónde vives?","¿Cuándo vives?","¿Quién vives?","¿Cuántos vives?"],"a":0,"why":"Dónde means where."},
+  {"type":"type","q":"Fill the gap: ¿___ te llamas?","a":["cómo"],"why":"¿Cómo te llamas? Remember the accent on cómo."},
+  {"type":"type","q":"Fill the gap: ¿___ años tienes?","a":["cuántos"],"why":"¿Cuántos años tienes? asks how old you are."},
+  {"type":"order","q":"Build the question: *What are you called?*","words":["Cómo","te","llamas"],"extra":["Quién"],"why":"¿Cómo te llamas? (Lesson 2)"},
+  {"type":"choice","q":"Which word means **because**, written as one word with no accent?","opts":["porque","por qué","quién","cuándo"],"a":0,"why":"Porque means because. Por qué (two words, accent) means why."},
+  {"type":"sort","q":"Does the question ask about a person or thing, or about a place or time?","groups":["Person or thing","Place or time"],"items":[["¿Quién?",0],["¿Qué?",0],["¿Dónde?",1],["¿Cuándo?",1]],"why":"Quién is who and qué is what. Dónde is where and cuándo is when."},
+  {"type":"read","passage":"**Poppy:** ¿Cómo te llamas?\n**Lía:** Me llamo Lía.\n**Poppy:** ¿Cuántos años tienes?\n**Lía:** Tengo nueve años.\n**Poppy:** ¿De dónde eres?\n**Lía:** Soy de Irlanda.","items":[
+    {"type":"choice","q":"How old is Lía?","opts":["9","7","10","8"],"a":0,"why":"Tengo nueve años."},
+    {"type":"type","q":"Where is Lía from? Write the country in Spanish.","a":["irlanda"],"why":"Soy de Irlanda."}]},
+  {"type":"type","q":"Write in Spanish: *Where do you live?*","a":["¿dónde vives?","dónde vives"],"why":"¿Dónde vives? uses the accent on dónde."},
+  {"type":"type","q":"Write in Spanish: *Why?* (two words)","a":["¿por qué?","por qué"],"why":"Por qué is two words with an accent on qué."},
+  {"type":"choice","q":"Which answer fits **¿Cuándo es tu cumpleaños?** (Lesson 18)","opts":["Es el cinco de mayo","Es mi madre","Vivo en Cork","Tengo hambre"],"a":0,"why":"Cuándo asks about time, so the answer is a date."},
+  {"type":"type","q":"Answer **¿Cómo estás?** in two words: you are very well. (Lesson 2)","a":["muy bien"],"why":"Muy bien means very well."},
+  {"type":"write","q":"Write two questions you could ask a new friend, using question words.","model":"¿Cómo te llamas? ¿Dónde vives?","checks":["I started each question with ¿ and ended with ?","I used a question word with its accent","I used a capital letter at the start"]}
+ ],
+ "recap":"quién, qué, dónde, cuándo, cómo, por qué, cuántos and porque"
+}

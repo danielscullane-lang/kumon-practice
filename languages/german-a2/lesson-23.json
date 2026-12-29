@@ -1,0 +1,28 @@
+{
+ "id":"german-a2-23","title":"Ich war, ich hatte: war and hatte","icon":"🕰️",
+ "goal":"say what was and what you had in the past with war and hatte",
+ "intro":"Hoo-hoo! Poppy here. Sein and haben have short past forms that Germans use all the time. They are easy to learn.",
+ "teach":[
+  {"heading":"War: the past of sein","text":"**Ich war** means I was. It is used a lot, instead of the Perfekt. Note: er, sie and es all use **war**, with no ending.","table":{"head":["Present","Past"],"rows":[["ich bin","**ich war**"],["du bist","**du warst**"],["er, sie, es ist","**er war**"],["wir sind","**wir waren**"]]},"tip":"Gestern war ich müde. = Yesterday I was tired."},
+  {"heading":"Hatte: the past of haben","text":"**Ich hatte** means I had. Er, sie and es use **hatte**.","table":{"head":["Present","Past"],"rows":[["ich habe","**ich hatte**"],["du hast","**du hattest**"],["er, sie, es hat","**er hatte**"],["wir haben","**wir hatten**"]]},"tip":"Ich hatte Hunger. = I was hungry (I had hunger). Du hattest einen Hund. = You had a dog."}
+ ],
+ "words":[{"t":"ich war","en":"I was"},{"t":"du warst","en":"you were"},{"t":"er war","en":"he was"},{"t":"wir waren","en":"we were"},{"t":"ich hatte","en":"I had"},{"t":"du hattest","en":"you had"},{"t":"wir hatten","en":"we had"},{"t":"der Hunger","en":"hunger"},{"t":"müde","en":"tired"},{"t":"krank","en":"ill"}],
+ "activities":[
+  {"type":"match","q":"Match the present to the past.","pairs":[["ich bin","ich war"],["du bist","du warst"],["er ist","er war"],["wir sind","wir waren"],["ich habe","ich hatte"]]},
+  {"type":"choice","q":"Which is right? **Gestern ___ ich müde.**","opts":["war","bin","warst","waren"],"a":0,"why":"Ich war = I was. Gestern war ich müde."},
+  {"type":"type","q":"Fill the gap: **Du ___ krank.** (past of sein)","a":["warst"],"why":"Du warst = you were."},
+  {"type":"type","q":"Fill the gap: **Wir ___ im Garten.** (past of sein)","a":["waren"],"why":"Wir waren = we were."},
+  {"type":"type","q":"Fill the gap: **Ich ___ Hunger.** (past of haben)","a":["hatte"],"why":"Ich hatte = I had. Ich hatte Hunger."},
+  {"type":"sort","q":"Which verb does each past form come from?","groups":["sein","haben"],"items":[["ich war",0],["du hattest",1],["er war",0],["wir hatten",1],["du warst",0],["ich hatte",1]],"why":"War, warst, waren come from sein. Hatte, hattest, hatten come from haben."},
+  {"type":"order","q":"Build the sentence: *Yesterday I was tired.*","words":["Gestern","war","ich","müde"],"extra":["bin"],"alt":[["Ich","war","gestern","müde"]],"why":"Gestern war ich müde."},
+  {"type":"order","q":"Build the sentence: *You were hungry.* (You had hunger.)","words":["Du","hattest","Hunger"],"extra":["warst"],"why":"Du hattest Hunger."},
+  {"type":"read","passage":"Gestern war Sonntag. Ich war im Garten. Meine Katze war auch im Garten. Mein Bruder war müde. Er war im Haus. Wir hatten Kuchen.\n(auch = also)","items":[
+    {"type":"type","q":"What day was it? Write it in German.","a":["Sonntag"],"why":"Gestern war Sonntag."},
+    {"type":"choice","q":"Where was the cat?","opts":["in the garden","in the house","at school","in the kitchen"],"a":0,"why":"Meine Katze war auch im Garten."},
+    {"type":"choice","q":"How was the brother?","opts":["tired","ill","hungry","happy"],"a":0,"why":"Mein Bruder war müde."}]},
+  {"type":"choice","q":"Which sentence means *I went to school yesterday*?","opts":["Gestern bin ich zur Schule gegangen.","Gestern habe ich zur Schule gegangen.","Gestern war ich zur Schule gegangen habe.","Gestern ich bin zur Schule gegangen."],"a":0,"why":"Gehen uses sein, and the participle gegangen goes at the end."},
+  {"type":"type","q":"Write in German: *We had cake.*","a":["Wir hatten Kuchen"],"why":"Wir hatten Kuchen. Kuchen has a capital K."},
+  {"type":"write","q":"Write two sentences about yesterday. Use ich war and ich hatte.","model":"Gestern war ich müde. Ich hatte Hunger.","checks":["I used war with ich","I used hatte with ich","I started each sentence with a capital letter"]}
+ ],
+ "recap":"war and hatte: ich war, du warst, er war, wir waren; ich hatte, du hattest, wir hatten"
+}

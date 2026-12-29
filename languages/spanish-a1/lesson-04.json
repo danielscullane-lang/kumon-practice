@@ -1,0 +1,29 @@
+{
+ "id":"spanish-a1-04","title":"El alfabeto, ñ and accents","icon":"🔤",
+ "goal":"spell Spanish words with ñ, accents, ü, ¿ and ¡ and write your name",
+ "intro":"Spanish uses the same letters as English, plus a few special marks. Learn them now and your spelling will be super!",
+ "teach":[
+  {"heading":"A special letter and little marks","text":"The Spanish alphabet has 27 letters. It has one extra: **ñ**, which has a wavy line on top. It is in **año** (year), **niña** (girl) and **mañana** (tomorrow). The letter **h** is silent, but you must still write it. The letter **ü** has two dots and appears in only a few words, like **pingüino** (penguin).","table":{"head":["Spanish","English"],"rows":[["**año**","year"],["**niña**","girl"],["**mañana**","tomorrow, morning"],["**pingüino**","penguin"]]},"tip":"The ñ is a letter of its own. Do not write n instead of ñ, because año and ano are different words."},
+  {"heading":"Accents","text":"The accent mark on a, e, i, o, u (**á é í ó ú**) is part of the spelling. Sometimes it changes the meaning: **sí** means yes but **si** means if. **Tú** means you but **tu** means your. Question words always have an accent: **¿Cómo?**","table":{"head":["Spanish","English"],"rows":[["**sí**","yes"],["**tú**","you"],["**tu**","your"],["**adiós**","goodbye"],["**días**","days"]]}},
+  {"heading":"¿ and ¡","text":"Spanish questions start with an upside-down question mark **¿** and end with **?**. Exclamations start with **¡** and end with **!**. Example: **¿Cómo te llamas?** and **¡Hola!** To write your name, use a capital letter: **Alannah**.","tip":"When you write by hand, make the ¿ like a backwards question mark."}
+ ],
+ "words":[{"t":"año","en":"year"},{"t":"niña","en":"girl"},{"t":"mañana","en":"tomorrow, morning"},{"t":"pingüino","en":"penguin"},{"t":"sí","en":"yes"},{"t":"tú","en":"you"},{"t":"tu","en":"your"},{"t":"adiós","en":"goodbye"}],
+ "activities":[
+  {"type":"choice","q":"Which letter is in the Spanish alphabet but not in the English one?","opts":["ñ","k","w","z"],"a":0,"why":"Ñ is the extra Spanish letter."},
+  {"type":"choice","q":"Where does the **¿** go?","opts":["At the start of a question","At the end of a question","At the start of a name","In the middle of a word"],"a":0,"why":"A question starts with ¿ and ends with ?."},
+  {"type":"type","q":"Write the Spanish for **girl**. It has a ñ!","a":["niña"],"hint":"n, i, ñ, a","why":"Niña has a ñ."},
+  {"type":"type","q":"Write the Spanish for **year**.","a":["año"],"why":"Año has a ñ."},
+  {"type":"type","q":"Write the Spanish for **penguin**. It has a ü.","a":["pingüino"],"hint":"ping, then ü, then ino","why":"Pingüino has two dots on the u."},
+  {"type":"choice","q":"Which word means **you**?","opts":["tú","tu","si","sí"],"a":0,"why":"Tú with an accent means you. Tu without an accent means your."},
+  {"type":"sort","q":"Does the word have an accent?","groups":["Has an accent","No accent"],"items":[["adiós",0],["días",0],["sí",0],["cómo",0],["hola",1],["gracias",1],["noches",1],["luego",1]],"why":"Adiós, días, sí and cómo have an accent. Hola, gracias, noches and luego do not."},
+  {"type":"order","q":"Build the greeting: *Hello! My name is Ana.*","words":["¡Hola!","Me","llamo","Ana"],"why":"¡Hola! starts with ¡. Me llamo means my name is."},
+  {"type":"type","q":"Write **goodbye** with its accent.","a":["adiós"],"why":"Adiós has an accent on the ó."},
+  {"type":"read","passage":"**Lola:** ¡Hola! ¿Cómo te llamas?\n**Mario:** Me llamo Mario. ¿Y tú?\n**Lola:** Me llamo Lola. ¡Mucho gusto!","items":[
+    {"type":"choice","q":"Who asks **¿Cómo te llamas?**","opts":["Lola","Mario","Both of them","Nobody"],"a":0,"why":"Lola asks: ¿Cómo te llamas?"},
+    {"type":"choice","q":"What does Mario ask at the end of his line?","opts":["And you?","How are you?","Goodbye","What is your name?"],"a":0,"why":"¿Y tú? means and you?"}]},
+  {"type":"type","q":"Write **15** in Spanish.","a":["quince"],"why":"Quince is 15."},
+  {"type":"type","q":"Write the Spanish for **thank you**.","a":["gracias"],"why":"Gracias."},
+  {"type":"write","q":"Write a greeting and your name. Use ¡ and an accent if you can.","model":"¡Hola! Me llamo Alannah. ¿Cómo estás?","checks":["I started the exclamation with ¡","I wrote Me llamo and my name with a capital letter","If I asked a question, I used ¿ and ?","I wrote cómo with an accent"]}
+ ],
+ "recap":"the letter ñ, the accents á é í ó ú, the dots on ü, and the marks ¿ and ¡"
+}

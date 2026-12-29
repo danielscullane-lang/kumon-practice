@@ -1,0 +1,31 @@
+{
+ "id":"german-a2-05","title":"Mein, dein, sein, ihr, unser","icon":"👨‍👩‍👧",
+ "goal":"say whose things and family members they are using mein, dein, sein, ihr and unser",
+ "intro":"Hoo-hoo! Whose nest is this? Mine! In German, small words like mein, dein and sein show who owns something.",
+ "teach":[
+  {"heading":"Whose is it?","text":"These words go in front of a noun. For a feminine word (die) or a plural word, add an **-e**. For der and das words, add nothing.","table":{"head":["Who","der Hund","die Katze","English"],"rows":[["ich","**mein** Hund","**meine** Katze","my"],["du","**dein** Hund","**deine** Katze","your"],["er","**sein** Hund","**seine** Katze","his"],["sie (she)","**ihr** Hund","**ihre** Katze","her"],["wir","**unser** Hund","**unsere** Katze","our"]]},"tip":"Sein is for a boy, ihr is for a girl."},
+  {"heading":"He or she?","text":"Tim has a dog. **Das ist sein Hund.** Mia has a cat. **Das ist ihre Katze.** Say sein when the owner is a boy or a man, and ihr when the owner is a girl or a woman.","tip":"The ending depends on the thing owned: ihre Katze (die), ihr Hund (der)."},
+  {"heading":"Family","text":"Use the family words you know. **Das ist meine Mutter.** **Das ist mein Vater.** **Das ist unser Opa.** **Das ist unsere Oma.**","table":{"head":["German","English"],"rows":[["**die Mutter**","mother"],["**der Vater**","father"],["**der Bruder**","brother"],["**die Schwester**","sister"],["**die Oma**","gran"],["**der Opa**","grandpa"]]}}
+ ],
+ "words":[{"t":"mein, meine","en":"my"},{"t":"dein, deine","en":"your"},{"t":"sein, seine","en":"his"},{"t":"ihr, ihre","en":"her"},{"t":"unser, unsere","en":"our"},{"t":"die Mutter","en":"mother"},{"t":"der Vater","en":"father"},{"t":"die Familie","en":"family"},{"t":"Das ist ...","en":"That is ..."}],
+ "activities":[
+  {"type":"choice","q":"Tim has a dog. **Das ist ___ Hund.**","opts":["sein","ihr","mein","dein"],"a":0,"why":"Tim is a boy, so sein Hund."},
+  {"type":"choice","q":"Mia has a cat. **Das ist ___ Katze.**","opts":["ihre","ihr","seine","sein"],"a":0,"why":"Mia is a girl, so ihr. Katze is a die word, so add -e: ihre Katze."},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Mutter.** (my)","a":["meine"],"why":"Mutter is a die word, so meine Mutter."},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Vater.** (Tim's father, so his)","a":["sein"],"why":"Der Vater is masculine, and Tim is a boy: sein Vater."},
+  {"type":"type","q":"Fill the gap: **Wir haben ein Haus. Das ist ___ Haus.** (our)","a":["unser"],"why":"Das Haus is neuter, so unser Haus."},
+  {"type":"type","q":"Fill the gap: **Das ist ___ Schwester.** (our)","a":["unsere"],"why":"Die Schwester is feminine, so unsere Schwester."},
+  {"type":"match","q":"Match the person to the word for my, your, his, her, our.","pairs":[["ich","mein"],["du","dein"],["er","sein"],["sie (she)","ihr"],["wir","unser"]]},
+  {"type":"sort","q":"Whose things are these? Tim's things or Mia's things?","groups":["Tim (he)","Mia (she)"],"items":[["sein Hund",0],["ihre Katze",1],["seine Katze",0],["ihr Pferd",1],["seine Mutter",0],["ihr Vater",1]],"why":"Sein and seine belong to a boy. Ihr and ihre belong to a girl."},
+  {"type":"order","q":"Build the sentence: *That is my sister.*","words":["Das","ist","meine","Schwester"],"extra":["mein"],"why":"Das ist meine Schwester. Schwester is a die word."},
+  {"type":"order","q":"Build the sentence: *That is his dog.*","words":["Das","ist","sein","Hund"],"extra":["ihr"],"why":"Das ist sein Hund."},
+  {"type":"order","q":"Build the sentence: *That is her cat.*","words":["Das","ist","ihre","Katze"],"extra":["seine"],"why":"Das ist ihre Katze. Her is ihr, plus -e for the die word."},
+  {"type":"read","passage":"Das ist Mia. Das ist ihre Familie. Ihr Vater heißt Paul. Ihre Mutter heißt Anna. Ihr Bruder heißt Ben. Er ist zehn Jahre alt. Sein Hund heißt Max.\n(Familie = family)","items":[
+    {"type":"choice","q":"What is Mia's father called?","opts":["Paul","Ben","Max","Anna"],"a":0,"why":"Ihr Vater heißt Paul."},
+    {"type":"type","q":"What is Ben's dog called? Write the name.","a":["Max"],"why":"Sein Hund heißt Max."},
+    {"type":"choice","q":"How old is Ben?","opts":["ten","nine","eight","twelve"],"a":0,"why":"Er ist zehn Jahre alt."}]},
+  {"type":"type","q":"Write in German: *That is her mother.*","a":["Das ist ihre Mutter"],"why":"Das ist ihre Mutter. Mutter is a die word, so ihre."},
+  {"type":"write","q":"Write two sentences about your family. Use mein or meine.","model":"Das ist meine Mutter. Das ist mein Vater.","checks":["I used meine with a die word","I used mein with a der word","I wrote family words with capital letters"]}
+ ],
+ "recap":"mein, dein, sein, ihr, unser: add -e for die words, nothing for der and das words"
+}

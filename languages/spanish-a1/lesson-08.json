@@ -1,0 +1,28 @@
+{
+ "id":"spanish-a1-08","title":"Ser: I am, you are","icon":"🌍",
+ "goal":"use the verb ser (soy, eres, es, somos, sois, son) and say where you are from",
+ "intro":"Time for your first verb! Ser means to be, and it helps you say who you are and where you are from.",
+ "teach":[
+  {"heading":"The verb ser","text":"**Ser** means **to be**. Here are its six forms. Spanish often leaves out the little words **yo**, **tú** and so on, because the verb already tells you who. So you can write **Soy Ana** or **Yo soy Ana**. Notice the accents on **tú** and **él**.","table":{"head":["Spanish","English"],"rows":[["**(yo) soy**","I am"],["**(tú) eres**","you are"],["**(él, ella) es**","he, she, it is"],["**(nosotros) somos**","we are"],["**(vosotros) sois**","you are (more than one friend)"],["**(ellos, ellas) son**","they are"]]},"tip":"Es also means is: Lola es de Irlanda."},
+  {"heading":"Where are you from?","text":"Use **ser de** to say where someone is from. **Soy de Irlanda** means I am from Ireland. **Somos de España** means we are from Spain. A girl from Ireland is **irlandesa** and a boy is **irlandés**. Careful: a country starts with a capital letter (**Irlanda**), but a nationality word starts with a small letter (**irlandesa**).","table":{"head":["Spanish","English"],"rows":[["**Soy de Irlanda.**","I am from Ireland."],["**Eres de España.**","You are from Spain."],["**Lola es de Madrid.**","Lola is from Madrid."],["**Somos amigos.**","We are friends."],["**Son de Irlanda.**","They are from Ireland."]]}}
+ ],
+ "words":[{"t":"soy","en":"I am"},{"t":"eres","en":"you are"},{"t":"es","en":"he, she, it is"},{"t":"somos","en":"we are"},{"t":"sois","en":"you are (more than one friend)"},{"t":"son","en":"they are"},{"t":"de","en":"of, from"},{"t":"Irlanda","en":"Ireland"},{"t":"España","en":"Spain"},{"t":"irlandesa","en":"Irish (girl)"},{"t":"irlandés","en":"Irish (boy)"}],
+ "activities":[
+  {"type":"choice","q":"What does **soy** mean?","opts":["I am","you are","we are","they are"],"a":0,"why":"Soy is I am."},
+  {"type":"match","q":"Match each person to the right form of ser.","pairs":[["yo","soy"],["tú","eres"],["ella","es"],["nosotros","somos"],["ellos","son"]]},
+  {"type":"type","q":"Fill the gap: Yo ___ de Irlanda.","a":["soy"],"why":"Yo goes with soy."},
+  {"type":"type","q":"Fill the gap: Tú ___ de Madrid.","a":["eres"],"why":"Tú goes with eres."},
+  {"type":"type","q":"Fill the gap: Lola ___ de España.","a":["es"],"why":"Lola is she, so es."},
+  {"type":"type","q":"Fill the gap: Nosotros ___ amigos.","a":["somos"],"why":"Nosotros (we) goes with somos."},
+  {"type":"type","q":"Write in Spanish: *I am from Ireland.*","a":["soy de irlanda","yo soy de irlanda"],"why":"Soy de Irlanda. Yo is optional."},
+  {"type":"order","q":"Build: *We are from Spain.*","words":["Somos","de","España"],"extra":["Son"],"why":"Somos means we are."},
+  {"type":"read","passage":"**Lola:** ¡Hola! Me llamo Lola. Soy de Irlanda. ¿Y tú?\n**Pablo:** Me llamo Pablo. Soy de España. ¡Mucho gusto!","items":[
+    {"type":"choice","q":"Where is Pablo from?","opts":["Spain","Ireland","France","Madrid"],"a":0,"why":"Pablo says: Soy de España."},
+    {"type":"choice","q":"Who is from Ireland?","opts":["Lola","Pablo","Both of them","Nobody"],"a":0,"why":"Lola says: Soy de Irlanda."}]},
+  {"type":"type","q":"Fill the gap with el or la: ___ niña es de Irlanda.","a":["la"],"why":"Niña is feminine, so la niña."},
+  {"type":"type","q":"Write **7** in Spanish.","a":["siete"],"why":"Siete is 7."},
+  {"type":"choice","q":"Which one means **they are**?","opts":["son","somos","sois","es"],"a":0,"why":"Son is they are."},
+  {"type":"write","q":"Write two sentences. Say your name and say that you are from Ireland.","model":"Me llamo Alannah. Soy de Irlanda.","checks":["I wrote Me llamo and my name","I wrote Soy de Irlanda","I started each sentence with a capital letter","I spelled Irlanda with a capital I"]}
+ ],
+ "recap":"soy, eres, es, somos, sois, son, and Soy de Irlanda"
+}

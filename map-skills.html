@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Map Skills: Stoke Orchard</title>
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--a:#0f766e;--b:#2563eb;--ink:#1e1b4b;--muted:#6b7280;--bg:#f0fdfa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Nunito","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:17px;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:980px;margin:0 auto;padding:12px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.top h1{font-size:22px;margin:0;font-weight:800;flex:1;color:var(--a)}
+button{font-family:inherit;cursor:pointer}
+.btn{border:none;border-radius:999px;padding:11px 20px;font-size:16px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--a),var(--b));margin:4px 4px 4px 0}
+.btn.alt{background:#fff;color:var(--a);border:2px solid var(--a);padding:9px 18px}
+.btn:disabled{opacity:.4}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:12px}
+.card h2{margin:0 0 8px;font-size:22px;color:var(--a)}
+.card h3{margin:12px 0 4px;font-size:18px}
+.stages{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.stage{background:#fff;border:2px solid #ccfbf1;border-radius:14px;padding:14px;text-align:left;font-size:16px;color:var(--ink);display:flex;gap:10px;align-items:center}
+.stage b{display:block;font-size:17px}.stage small{color:var(--muted);font-weight:700}
+.stage .n{width:34px;height:34px;border-radius:50%;background:var(--a);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.stage.done{border-color:#16a34a}.stage.done .n{background:#16a34a}
+.sym{display:flex;align-items:center;gap:12px;border:2px solid #e2e8f0;border-radius:12px;padding:8px 12px;margin:8px 0;background:#fff;width:100%;text-align:left;font-size:16px;color:var(--ink)}
+.sym svg{flex:none;background:#fafaf9;border-radius:8px}
+.sym b{display:block}.tag{display:inline-block;background:#fee2e2;color:#991b1b;border-radius:999px;font-size:12px;font-weight:800;padding:1px 10px;margin-left:6px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.choices button{border:2px solid var(--a);background:#fff;color:var(--a);border-radius:12px;padding:12px;font-size:16px;font-weight:800}
+.choices button.good{background:#dcfce7;border-color:#16a34a;color:#166534}.choices button.bad{background:#fee2e2;border-color:#dc2626;color:#991b1b}
+.fb{font-weight:800;min-height:26px;margin-top:8px}
+.note{background:#fef3c7;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:700;color:#92400e;margin:8px 0}
+.bigq{display:flex;justify-content:center;padding:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border:1px solid #e2e8f0;padding:6px 8px;text-align:left}th{background:#f0fdfa}
+.mapbox{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.08);padding:8px;margin-bottom:10px}
+.builder{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:820px){.builder{grid-template-columns:1fr 310px;align-items:start}.builder .side{max-height:86vh;overflow-y:auto;position:sticky;top:8px}.mapbox svg{height:calc(100vh - 190px)!important}}
+.side .card{margin-bottom:0}
+.wrap{-webkit-user-select:none;user-select:none}input{-webkit-user-select:text;user-select:text}
+.mapbox svg{width:100%;height:60vh;touch-action:none;background:#fffef7;border-radius:10px;display:block;user-select:none;-webkit-user-select:none}
+.palette{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pal{border:2px solid #cbd5e1;background:#fff;border-radius:12px;padding:4px 8px 2px;font-size:12px;font-weight:800;color:var(--ink);display:flex;flex-direction:column;align-items:center;min-width:64px}
+.pal.on{border-color:var(--a);background:#ccfbf1}
+.grp{font-size:13px;font-weight:800;color:var(--muted);margin:6px 0 0;text-transform:uppercase;letter-spacing:.04em}
+.readout{font-weight:800;font-size:16px;background:#ecfeff;border-radius:10px;padding:6px 12px;display:inline-block;margin:4px 0}
+.gridpick{display:grid;gap:2px;max-width:420px;margin:8px auto}
+.gridpick button{aspect-ratio:1;border:1px solid #93c5fd;background:#eff6ff;font-size:11px;font-weight:800;color:#1d4ed8;padding:0;border-radius:4px}
+.gridpick button.good{background:#bbf7d0}.gridpick button.bad{background:#fecaca}
+input[type=text]{font-family:inherit;font-size:18px;padding:8px 12px;border:2px solid #cbd5e1;border-radius:10px;width:200px}
+.refimg{max-width:100%;border-radius:10px;border:1px solid #e2e8f0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><button class="btn alt" id="back">&#8592; Back</button><h1 id="title">Map Skills: Stoke Orchard</h1></div>
+ <div id="app"></div>
+</div>
+<script>
+// ---------------------------------------------------------------- data
+var AREAS = {
+  circle: { name: 'The 50 m circle', E0: 392340, NT: 228256, w: 120, h: 120, cx: 60, cy: 60, r: 50, grid: 10, label: 50, size: 12,
+            outline: null },
+  village: { name: 'The village rectangle', E0: 391373, NT: 228737, w: 1335, h: 1048, grid: 100, label: 200, size: 38, lab: 30,
+             outline: [[14,4],[1335,0],[1316,1048],[0,1045]] }
+};
+var CENTRE = { E: 392400, N: 228196 };
+
+var SYMS = {
+  footpath:  { g:'Paths and roads', name:'Footpath', k:'l', stroke:'#16a34a', dash:'5 5', w:3, text:'A path anyone may walk along. On Explorer maps it is drawn with short green dashes.' },
+  bridleway: { g:'Paths and roads', name:'Bridleway', k:'l', stroke:'#16a34a', dash:'13 6', w:3, text:'A path for walkers, cyclists and horse riders. On Explorer maps the green dashes are longer than on a footpath.' },
+  road:      { g:'Paths and roads', name:'Road', k:'l', stroke:'#facc15', casing:'#78350f', w:7, text:'A road for cars. Bigger roads are drawn wider and in stronger colours.', chk:true },
+  track:     { g:'Paths and roads', name:'Track or drive', k:'l', stroke:'#111', dash:'7 4', w:2.5, text:'A rough road or a drive up to a house or farm, often with a gate at one end.', chk:true },
+  hedge:     { g:'Paths and roads', name:'Field boundary', k:'l', stroke:'#374151', w:1.6, text:'A thin line that shows where one field ends and the next begins, such as a hedge or fence.' },
+  river:     { g:'Water', name:'Stream or river', k:'l', stroke:'#2e9bdc', w:4, text:'Water in blue. Streams are thin lines. Follow the line to see which way it flows.' },
+  lake:      { g:'Water', name:'Pond or lake', k:'a', fill:'#a5d8f5', stroke:'#2e9bdc', text:'Still water. The shape on the map matches the shape of the pond on the ground.' },
+  wood:      { g:'Trees and land', name:'Woodland', k:'a', pat:'wood', stroke:'#4d9a3a', text:'A green area with small tree shapes. Round trees show broadleaf woods such as oak.' },
+  conifer:   { g:'Trees and land', name:'Coniferous trees', k:'a', pat:'conifer', stroke:'#4d9a3a', text:'Pointed tree shapes mean evergreen trees with needles, such as pine and spruce.' },
+  orchard:   { g:'Trees and land', name:'Orchard', k:'a', pat:'orchard', stroke:'#4d9a3a', text:'Fruit trees planted in tidy rows. Look for rows of little tree shapes.', chk:true },
+  rough:     { g:'Trees and land', name:'Rough grassland', k:'a', pat:'rough', stroke:'#8a9a3a', text:'Wild, uncut grass and scrub, shown with small tufts.', chk:true },
+  building:  { g:'Buildings and places', name:'Building', k:'p', text:'A black shape shows a building. Bigger buildings are bigger shapes.' },
+  worship:   { g:'Buildings and places', name:'Place of worship', k:'p', text:'A church or chapel is shown with a cross. Some are drawn with a tower or spire.', chk:true },
+  PH:        { g:'Buildings and places', name:'Public house', k:'p', text:'The letters PH stand for public house, or pub.' },
+  P:         { g:'Buildings and places', name:'Post office', k:'p', text:'A letter P beside a building stands for post office.' },
+  Sch:       { g:'Buildings and places', name:'School', k:'p', text:'Sch is short for school.' },
+  Fm:        { g:'Buildings and places', name:'Farm', k:'p', text:'Fm is short for farm.' },
+  contour:   { g:'Heights', name:'Contour line', k:'l', stroke:'#c2762b', w:1.8, text:'A line joining places at the same height above sea level. Lines close together mean a steep slope. Lines far apart mean gentle ground.' },
+  spot:      { g:'Heights', name:'Spot height', k:'p', text:'A dot with a number tells you the exact height in metres above sea level.' }
+};
+var GROUPS = ['Paths and roads','Water','Trees and land','Buildings and places','Heights'];
+
+var STAGES = [
+  {id:'intro', t:'What is a map?', s:'Bird\u2019s eye view, scale and north', k:'info'},
+  {id:'paths', t:'Paths and roads', s:'Symbols, then a quiz', k:'sym', g:'Paths and roads'},
+  {id:'water', t:'Water', s:'Symbols, then a quiz', k:'sym', g:'Water'},
+  {id:'land',  t:'Trees and land', s:'Symbols, then a quiz', k:'sym', g:'Trees and land'},
+  {id:'build', t:'Buildings and places', s:'Symbols, then a quiz', k:'sym', g:'Buildings and places'},
+  {id:'height',t:'Heights', s:'Contours and spot heights', k:'sym', g:'Heights'},
+  {id:'grid',  t:'Grid references', s:'Along the corridor, up the stairs', k:'grid'},
+  {id:'circle',t:'Build the 50 m circle', s:'Walk it and map it', k:'build', area:'circle'},
+  {id:'village',t:'Build the village', s:'The whole rectangle', k:'build', area:'village'},
+  {id:'ref',   t:'Reference map', s:'What an Explorer map shows', k:'ref'}
+];
+
+var INTRO = [
+  ['A view from above', 'A map shows the ground as if you were a bird flying straight above it. Roofs, fields and paths are all drawn flat, as shapes and lines.'],
+  ['Symbols and the key', 'There is too much on the ground to write it all down. Maps use small pictures called **symbols**. The **key** (also called the legend) lists every symbol and what it means.'],
+  ['North', 'Maps are usually drawn with **north** at the top. A compass needle points to north, so you can turn the map until it matches the ground around you.'],
+  ['Scale', 'An OS Explorer map has a scale of 1:25,000. That means 1 cm on the map is 250 m on the ground, and 4 cm on the map is 1 km. A 50 m circle is only 2 mm wide on an Explorer map.'],
+  ['Your places', 'You will practise on two places near Stoke Orchard. The first is a small circle with a 50 m radius. The second is the whole village rectangle, which is about 344 acres. First you will learn the symbols, one group at a time.']
+];
+
+// ---------------------------------------------------------------- state
+var S = { done:{}, circle:[], village:[] };
+try { var raw = localStorage.getItem('msk-v1'); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e){}
+function save(){ try { localStorage.setItem('msk-v1', JSON.stringify(S)); } catch(e){} }
+var $ = function(id){ return document.getElementById(id); };
+var app = $('app'), cur = null;
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function md(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>'); }
+
+// ---------------------------------------------------------------- symbols (drawn in a 40 x 40 box)
+function pointSvg(id){
+  switch(id){
+    case 'building': return '<rect x="9" y="11" width="22" height="18" fill="#111"/>';
+    case 'worship': return '<rect x="12" y="18" width="16" height="16" fill="#111"/><path d="M20 3v15M14 9h12" stroke="#111" stroke-width="3.5" fill="none"/>';
+    case 'spot': return '<circle cx="20" cy="22" r="3.2" fill="#111"/><text x="20" y="12" font-size="11" font-weight="800" text-anchor="middle" fill="#111" font-family="Arial">63</text>';
+    default: return '<rect x="6" y="9" width="28" height="22" rx="3" fill="#fff" stroke="#111" stroke-width="1.5"/><text x="20" y="25" font-size="' + (id.length>2?11:14) + '" font-weight="800" text-anchor="middle" fill="#111" font-family="Arial">' + id + '</text>';
+  }
+}
+function pats(sz){
+  var s = sz, h = s/2;
+  return '<defs>' +
+   '<pattern id="p-wood" width="'+s+'" height="'+s+'" patternUnits="userSpaceOnUse"><rect width="'+s+'" height="'+s+'" fill="#d3ecc6"/><circle cx="'+h/2+'" cy="'+h/2+'" r="'+s*.17+'" fill="none" stroke="#3f8a2e" stroke-width="1.3"/><circle cx="'+(h+h/2)+'" cy="'+(h+h/2)+'" r="'+s*.17+'" fill="none" stroke="#3f8a2e" stroke-width="1.3"/></pattern>' +
+   '<pattern id="p-conifer" width="'+s+'" height="'+s+'" patternUnits="userSpaceOnUse"><rect width="'+s+'" height="'+s+'" fill="#d3ecc6"/><path d="M'+h/2+' '+h*.25+'L'+h*.8+' '+h*.8+'L'+h*.2+' '+h*.8+'Z M'+(h+h/2)+' '+(h+h*.25)+'L'+(h+h*.8)+' '+(h+h*.8)+'L'+(h+h*.2)+' '+(h+h*.8)+'Z" fill="none" stroke="#2f6f23" stroke-width="1.3"/></pattern>' +
+   '<pattern id="p-orchard" width="'+s+'" height="'+s+'" patternUnits="userSpaceOnUse"><rect width="'+s+'" height="'+s+'" fill="#e3f2cf"/><circle cx="'+h/2+'" cy="'+h/2+'" r="'+s*.13+'" fill="none" stroke="#4d9a3a" stroke-width="1.2"/><circle cx="'+h/2+'" cy="'+h/2+'" r="1" fill="#4d9a3a"/><circle cx="'+(h+h/2)+'" cy="'+h/2+'" r="'+s*.13+'" fill="none" stroke="#4d9a3a" stroke-width="1.2"/><circle cx="'+(h+h/2)+'" cy="'+h/2+'" r="1" fill="#4d9a3a"/><circle cx="'+h/2+'" cy="'+(h+h/2)+'" r="'+s*.13+'" fill="none" stroke="#4d9a3a" stroke-width="1.2"/><circle cx="'+h/2+'" cy="'+(h+h/2)+'" r="1" fill="#4d9a3a"/><circle cx="'+(h+h/2)+'" cy="'+(h+h/2)+'" r="'+s*.13+'" fill="none" stroke="#4d9a3a" stroke-width="1.2"/><circle cx="'+(h+h/2)+'" cy="'+(h+h/2)+'" r="1" fill="#4d9a3a"/></pattern>' +
+   '<pattern id="p-rough" width="'+s+'" height="'+s+'" patternUnits="userSpaceOnUse"><rect width="'+s+'" height="'+s+'" fill="#f1f5c8"/><path d="M'+h*.3+' '+h*.7+'l'+h*.15+' -'+h*.35+'l'+h*.15+' '+h*.35 + 'M'+(h+h*.3)+' '+(h+h*.7)+'l'+h*.15+' -'+h*.35+'l'+h*.15+' '+h*.35+'" fill="none" stroke="#8a9a3a" stroke-width="1.2"/></pattern>' +
+   '</defs>';
+}
+function iconSvg(id, size){
+  var d = SYMS[id], size = size || 44, inner = '';
+  if (d.k === 'p') inner = pointSvg(id);
+  else if (d.k === 'l') {
+    var da = d.dash ? ' stroke-dasharray="' + d.dash + '"' : '';
+    inner = (d.casing ? '<path d="M3 31L37 9" stroke="' + d.casing + '" stroke-width="' + (d.w + 3) + '" stroke-linecap="round"/>' : '') +
+            '<path d="M3 31L37 9" stroke="' + d.stroke + '" stroke-width="' + d.w + '"' + da + ' fill="none" stroke-linecap="butt"/>';
+  } else {
+    var f = d.pat ? 'url(#i-' + d.pat + ')' : d.fill;
+    inner = (d.pat ? pats(10).replace(/id="p-/g,'id="i-') : '') + '<path d="M6 12Q14 4 26 8T35 20Q30 34 16 33T6 12Z" fill="' + f + '" stroke="' + d.stroke + '" stroke-width="1.5"/>';
+  }
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 40 40">' + inner + '</svg>';
+}
+
+// ---------------------------------------------------------------- navigation
+function show(id){
+  cur = id; window.scrollTo(0,0);
+  stopGps();
+  var st = STAGES.filter(function(s){ return s.id === id; })[0];
+  $('title').textContent = st ? st.t : 'Map Skills: Stoke Orchard';
+  if (!st) return home();
+  if (st.k === 'info') return info(st);
+  if (st.k === 'sym') return symStage(st);
+  if (st.k === 'grid') return gridStage(st);
+  if (st.k === 'build') return buildStage(st);
+  if (st.k === 'ref') return refStage(st);
+}
+function home(){
+  cur = null; $('title').textContent = 'Map Skills: Stoke Orchard'; stopGps();
+  var h = '<div class="card"><h2>Learn to read an OS map</h2><p>Work through the stages in order. By the end you will have drawn your own map of the 50 m circle and the village, and you can compare it with a real Explorer map.</p>' +
+          '<p class="note">The symbols here are drawn in the style of OS Explorer maps. Anything marked CHECK AGAINST OS LEGEND should be compared with the printed key on a real map.</p></div><div class="stages">';
+  STAGES.forEach(function(s, i){
+    h += '<button class="stage' + (S.done[s.id] ? ' done' : '') + '" data-s="' + s.id + '"><span class="n">' + (S.done[s.id] ? '\u2713' : (i+1)) + '</span><span><b>' + esc(s.t) + '</b><small>' + esc(s.s) + '</small></span></button>';
+  });
+  app.innerHTML = h + '</div>';
+  Array.prototype.forEach.call(app.querySelectorAll('[data-s]'), function(b){ b.onclick = function(){ show(b.getAttribute('data-s')); }; });
+}
+$('back').onclick = function(){ if (cur) home(); else location.href = 'index.html'; };
+function finish(id){ S.done[id] = true; save(); home(); }
+
+// ---------------------------------------------------------------- info stage
+function info(st){
+  var i = 0;
+  function draw(){
+    var p = INTRO[i];
+    app.innerHTML = '<div class="card"><h2>' + esc(p[0]) + '</h2><p>' + md(p[1]) + '</p>' +
+      '<button class="btn alt" id="pv"' + (i ? '' : ' disabled') + '>&#9664; Back</button><button class="btn" id="nx">' + (i === INTRO.length-1 ? 'Finished' : 'Next &#9654;') + '</button></div>';
+    $('pv').onclick = function(){ i--; draw(); };
+    $('nx').onclick = function(){ if (i === INTRO.length-1) finish(st.id); else { i++; draw(); } };
+  }
+  draw();
+}
+
+// ---------------------------------------------------------------- symbol stage: learn then quiz
+function shuffle(a){ a = a.slice(); for (var i = a.length-1; i > 0; i--){ var j = Math.floor(Math.random()*(i+1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function symStage(st){
+  var ids = Object.keys(SYMS).filter(function(k){ return SYMS[k].g === st.g; });
+  var h = '<div class="card"><h2>' + esc(st.g) + '</h2><p>Tap each symbol and read what it means. Then try the quiz.</p>';
+  ids.forEach(function(id){
+    var d = SYMS[id];
+    h += '<button class="sym" data-id="' + id + '">' + iconSvg(id, 56) + '<span><b>' + esc(d.name) + (d.chk ? '<span class="tag">CHECK AGAINST OS LEGEND</span>' : '') + '</b><span class="more" hidden>' + esc(d.text) + '</span><small style="color:#6b7280">Tap to read</small></span></button>';
+  });
+  h += '<button class="btn" id="qz">Start the quiz &#9654;</button></div>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(app.querySelectorAll('.sym'), function(b){
+    b.onclick = function(){ var m = b.querySelector('.more'); m.hidden = !m.hidden; b.querySelector('small').hidden = !m.hidden; };
+  });
+  $('qz').onclick = function(){ quiz(st, ids); };
+}
+function quiz(st, ids){
+  var pool = Object.keys(SYMS).filter(function(k){ return SYMS[k].k === 'p' || SYMS[k].k === 'l' || SYMS[k].k === 'a'; });
+  var qs = shuffle(ids).slice(0, 4), n = 0, score = 0, locked = false, pass = Math.max(1, qs.length - 1);
+  function ask(){
+    var id = qs[n], opts = [id];
+    var same = shuffle(pool.filter(function(k){ return k !== id && SYMS[k].g === st.g; }));
+    var other = shuffle(pool.filter(function(k){ return k !== id && SYMS[k].g !== st.g; }));
+    same.concat(other).slice(0, 3).forEach(function(k){ opts.push(k); });
+    opts = shuffle(opts); locked = false;
+    app.innerHTML = '<div class="card"><h2>Question ' + (n+1) + ' of ' + qs.length + '</h2><p>What does this symbol show?</p><div class="bigq">' + iconSvg(id, 120) + '</div><div class="choices">' +
+      opts.map(function(k){ return '<button data-k="' + k + '">' + esc(SYMS[k].name) + '</button>'; }).join('') + '</div><div class="fb" id="fb"></div><button class="btn" id="nq" hidden>Next &#9654;</button></div>';
+    Array.prototype.forEach.call(app.querySelectorAll('.choices button'), function(b){
+      b.onclick = function(){
+        if (locked) return; locked = true;
+        var ok = b.getAttribute('data-k') === id;
+        if (ok) score++;
+        b.className = ok ? 'good' : 'bad';
+        if (!ok) Array.prototype.forEach.call(app.querySelectorAll('.choices button'), function(c){ if (c.getAttribute('data-k') === id) c.className = 'good'; });
+        $('fb').textContent = ok ? 'Correct! ' + SYMS[id].text : 'Not quite. This is ' + SYMS[id].name.toLowerCase() + '. ' + SYMS[id].text;
+        $('nq').hidden = false; $('nq').textContent = n === qs.length-1 ? 'See my score' : 'Next \u25B6';
+      };
+    });
+    $('nq').onclick = function(){ n++; if (n < qs.length) ask(); else end(); };
+  }
+  function end(){
+    app.innerHTML = '<div class="card"><h2>You scored ' + score + ' out of ' + qs.length + '</h2><p>' + (score >= pass ? 'Well done! You are ready for the next stage.' : 'Have another look at the symbols, then try again.') + '</p>' +
+      '<button class="btn alt" id="rs">Look at symbols again</button><button class="btn alt" id="ag">Quiz again</button>' + (score >= pass ? '<button class="btn" id="dn">Finish this stage</button>' : '') + '</div>';
+    $('rs').onclick = function(){ symStage(st); };
+    $('ag').onclick = function(){ quiz(st, ids); };
+    if (score >= pass) $('dn').onclick = function(){ finish(st.id); };
+  }
+  ask();
+}
+
+// ---------------------------------------------------------------- grid references
+function pad5(n){ n = Math.round(n) % 100000; return ('00000' + n).slice(-5); }
+function gridRef(E, N){ return 'SO ' + pad5(E) + ' ' + pad5(N); }
+function gridStage(st){
+  var h = '<div class="card"><h2>Grid references</h2>' +
+   '<p>The blue lines on an OS map form a grid of 1 km squares. Each line has a number. To give a place, say <strong>along the corridor, then up the stairs</strong>: the number of the line going across (eastings) first, then the number going up (northings).</p>' +
+   '<p>Big areas of Britain are named by two letters. Stoke Orchard is in the square <strong>SO</strong>.</p>' +
+   '<h3>Worked example: the centre of the 50 m circle</h3>' +
+   '<table><tr><th>Type</th><th>Reference</th><th>How it works</th></tr>' +
+   '<tr><td>4 figure</td><td>SO 9228</td><td>Easting line 92, northing line 28. This names the whole 1 km square.</td></tr>' +
+   '<tr><td>6 figure</td><td>SO 924 281</td><td>Split the square into tenths. 4 tenths along from line 92, 1 tenth up from line 28.</td></tr>' +
+   '<tr><td>10 figure</td><td>SO 92400 28196</td><td>Accurate to 1 m. Easting 392,400 m and northing 228,196 m.</td></tr></table>' +
+   '<h3>The village rectangle</h3><p>The village corners, as 10 figure references, are:</p>' +
+   '<table><tr><th>Corner</th><th>Reference</th></tr><tr><td>Top left</td><td>SO 91387 28733</td></tr><tr><td>Top right</td><td>SO 92708 28737</td></tr><tr><td>Bottom right</td><td>SO 92689 27689</td></tr><tr><td>Bottom left</td><td>SO 91373 27692</td></tr></table>' +
+   '<p>These corners sit in four different 1 km squares: SO 9127, SO 9128, SO 9227 and SO 9228. The largest part of the village is in SO 9228.</p></div>' +
+   '<div class="card"><h2>Practice 1: tap the square</h2><div id="g1"></div></div>' +
+   '<div class="card"><h2>Practice 2: six figures</h2><p>The centre of the circle is SO 92400 28196. Write its 6 figure reference without the letters.</p><input type="text" id="g2" inputmode="numeric" placeholder="e.g. 123 456"> <button class="btn" id="g2b">Check</button><div class="fb" id="g2f"></div></div>' +
+   '<button class="btn" id="gd" disabled>Finish this stage</button>';
+  app.innerHTML = h;
+  var rounds = 0, target;
+  function newRound(){
+    var E = 90 + Math.floor(Math.random()*5), N = 26 + Math.floor(Math.random()*5);
+    target = [E, N];
+    var g = '<p>Tap the square <strong>SO ' + E + N + '</strong></p><div class="gridpick" style="grid-template-columns:repeat(6,1fr)">';
+    for (var y = 31; y >= 25; y--) {}
+    for (var yy = 30; yy >= 25; yy--) for (var xx = 89; xx <= 94; xx++) g += '<button data-x="' + xx + '" data-y="' + yy + '">' + xx + ',' + yy + '</button>';
+    g += '</div><p style="text-align:center;font-size:13px;color:#6b7280">Each button is labelled with its easting line, then its northing line (the lower left corner of the square).</p><div class="fb" id="g1f"></div>';
+    $('g1').innerHTML = g;
+    Array.prototype.forEach.call($('g1').querySelectorAll('button'), function(b){
+      b.onclick = function(){
+        var ok = +b.getAttribute('data-x') === target[0] && +b.getAttribute('data-y') === target[1];
+        b.className = ok ? 'good' : 'bad';
+        if (ok){ rounds++; $('g1f').textContent = 'Correct! ' + rounds + ' of 3.'; if (rounds >= 3){ chk(); } else setTimeout(newRound, 900); }
+        else $('g1f').textContent = 'Not that one. Along the corridor first, then up the stairs.';
+      };
+    });
+  }
+  var ok2 = false;
+  function chk(){ if (rounds >= 3 && ok2) $('gd').disabled = false; }
+  $('g2b').onclick = function(){
+    var v = $('g2').value.replace(/\D/g,'');
+    ok2 = v === '924281';
+    $('g2f').textContent = ok2 ? 'Correct! SO 924 281.' : 'Drop the first figure of each number and keep the next three. Easting 392,400 gives 924. Northing 228,196 gives 281.';
+    chk();
+  };
+  $('gd').onclick = function(){ finish(st.id); };
+  newRound();
+}
+
+// ---------------------------------------------------------------- GPS (OSGB36 Helmert, good to a few metres)
+function wgsToOs(lat, lon){
+  var R = Math.PI/180, a = 6378137, b = 6356752.3141, e2 = 1-(b*b)/(a*a), la = lat*R, lo = lon*R;
+  var nu = a/Math.sqrt(1-e2*Math.sin(la)*Math.sin(la));
+  var x = nu*Math.cos(la)*Math.cos(lo), y = nu*Math.cos(la)*Math.sin(lo), z = nu*(1-e2)*Math.sin(la);
+  var tx = -446.448, ty = 125.157, tz = -542.060, s = 20.4894e-6, rx = -0.1502/3600*R, ry = -0.2470/3600*R, rz = -0.8421/3600*R;
+  var x2 = tx+(1+s)*x-rz*y+ry*z, y2 = ty+rz*x+(1+s)*y-rx*z, z2 = tz-ry*x+rx*y+(1+s)*z;
+  a = 6377563.396; b = 6356256.909; e2 = 1-(b*b)/(a*a);
+  var p = Math.sqrt(x2*x2+y2*y2); la = Math.atan2(z2, p*(1-e2));
+  for (var i = 0; i < 10; i++){ nu = a/Math.sqrt(1-e2*Math.sin(la)*Math.sin(la)); la = Math.atan2(z2+e2*nu*Math.sin(la), p); }
+  lo = Math.atan2(y2, x2);
+  var F0 = 0.9996012717, la0 = 49*R, lo0 = -2*R, N0 = -100000, E0 = 400000, n = (a-b)/(a+b);
+  nu = a*F0/Math.sqrt(1-e2*Math.sin(la)*Math.sin(la)); var rho = a*F0*(1-e2)/Math.pow(1-e2*Math.sin(la)*Math.sin(la),1.5), eta2 = nu/rho-1;
+  var Ma = (1+n+5/4*n*n+5/4*n*n*n)*(la-la0), Mb = (3*n+3*n*n+21/8*n*n*n)*Math.sin(la-la0)*Math.cos(la+la0);
+  var Mc = (15/8*n*n+15/8*n*n*n)*Math.sin(2*(la-la0))*Math.cos(2*(la+la0)), Md = 35/24*n*n*n*Math.sin(3*(la-la0))*Math.cos(3*(la+la0));
+  var M = b*F0*(Ma-Mb+Mc-Md), c = Math.cos(la), sn = Math.sin(la), t = Math.tan(la);
+  var I = M+N0, II = nu/2*sn*c, III = nu/24*sn*Math.pow(c,3)*(5-t*t+9*eta2), IIIA = nu/720*sn*Math.pow(c,5)*(61-58*t*t+Math.pow(t,4));
+  var IV = nu*c, V = nu/6*Math.pow(c,3)*(nu/rho-t*t), VI = nu/120*Math.pow(c,5)*(5-18*t*t+Math.pow(t,4)+14*eta2-58*t*t*eta2), d = lo-lo0;
+  return { E: E0+IV*d+V*Math.pow(d,3)+VI*Math.pow(d,5), N: I+II*d*d+III*Math.pow(d,4)+IIIA*Math.pow(d,6) };
+}
+var gpsId = null;
+function stopGps(){ if (gpsId !== null && navigator.geolocation){ navigator.geolocation.clearWatch(gpsId); } gpsId = null; }
+
+// ---------------------------------------------------------------- map builder
+function buildStage(st){
+  var A = AREAS[st.area], items = S[st.area], tool = { sym: null, mode: 'pan' }, vb = { x: 0, y: 0, w: A.w, h: A.h };
+  var fitBox = st.area === 'village' ? { x: -140, y: -45, w: A.w + 180, h: A.h + 70 } : { x: -22, y: -12, w: A.w + 28, h: A.h + 20 };
+  var ptsz = A.size, gps = null;
+  var h = '<div class="card" style="padding:10px 14px"><details><summary style="font-weight:800;font-size:18px;color:var(--a)">' + esc(A.name) + ' (tap for instructions)</summary><p>' + (st.area === 'circle'
+    ? 'The circle has a 50 m radius and its centre is SO 92400 28196. Walk around it. When you find something, pick the matching symbol and tap or draw it on the map. Points are placed with a tap. Lines, woods and ponds are drawn with a finger. Use the hand tool to move the map and two fingers to zoom.'
+    : 'The rectangle is about 344 acres. Zoom in with two fingers and move with the hand tool. Add what you find as you walk and what you already know about the village. Points are placed with a tap. Lines and areas are drawn with a finger.') + '</p></details>' +
+    '<span class="readout" id="ro">Tap the map to read a grid reference</span> <button class="btn alt" id="gps">&#128205; Where am I?</button> <button class="btn alt" id="here" hidden>Place symbol here</button><div class="fb" id="gf"></div></div>' +
+    '<div class="builder"><div class="mapbox"><svg id="map"></svg></div>' +
+    '<div class="side"><div class="card"><div class="palette" id="tools"></div><div id="pal"></div>' +
+    '<button class="btn alt" id="undo">&#8630; Undo</button><button class="btn alt" id="clr">Clear all</button><button class="btn alt" id="zin">+ Zoom</button><button class="btn alt" id="zout">&minus; Zoom</button><button class="btn alt" id="png">Save picture</button>' +
+    '<p><button class="btn" id="dn">I have finished this map</button></p></div></div></div>';
+  app.innerHTML = h;
+
+  var svg = $('map'), NS = 'http://www.w3.org/2000/svg';
+  var ptSize = A.size;
+  function setVb(){ svg.setAttribute('viewBox', vb.x + ' ' + vb.y + ' ' + vb.w + ' ' + vb.h); }
+  function ref(x, y){ return gridRef(A.E0 + x, A.NT - y); }
+
+  function itemSvg(it, i){
+    var d = SYMS[it.s], o = '';
+    if (it.t === 'p'){
+      var sc = ptSize / 40;
+      return '<g data-i="' + i + '" transform="translate(' + (it.x - ptSize/2) + ' ' + (it.y - ptSize/2) + ') scale(' + sc + ')">' + pointSvg(it.s) + '<rect width="40" height="40" fill="transparent"/></g>';
+    }
+    var pts = it.pts.map(function(p){ return p[0] + ',' + p[1]; }).join(' ');
+    if (it.t === 'l'){
+      var da = d.dash ? ' stroke-dasharray="' + d.dash + '"' : '';
+      return '<g data-i="' + i + '">' + (d.casing ? '<polyline points="' + pts + '" fill="none" stroke="' + d.casing + '" stroke-width="' + (d.w+3) + '" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/>' : '') +
+        '<polyline points="' + pts + '" fill="none" stroke="' + d.stroke + '" stroke-width="' + d.w + '"' + da + ' vector-effect="non-scaling-stroke" stroke-linejoin="round"/>' +
+        '<polyline points="' + pts + '" fill="none" stroke="transparent" stroke-width="18" vector-effect="non-scaling-stroke"/></g>';
+    }
+    if (it.t === 'a') return '<polygon data-i="' + i + '" points="' + pts + '" fill="' + (d.pat ? 'url(#p-' + d.pat + ')' : d.fill) + '" stroke="' + d.stroke + '" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>';
+    if (it.t === 'x') return '<text data-i="' + i + '" x="' + it.x + '" y="' + it.y + '" font-size="' + (ptSize*.55) + '" font-weight="800" font-family="Arial" fill="#111" stroke="#fff" stroke-width="' + (ptSize*.08) + '" paint-order="stroke" text-anchor="middle">' + esc(it.s) + '</text>';
+    return o;
+  }
+  var inkLayer, tmp = null;
+  function render(){
+    var g = pats(A.size * 0.75), x, y, lab = A.lab || A.size * 0.34;
+    // area fills first, then lines, then points, so symbols stay readable
+    var order = { a: 0, l: 1, p: 2, x: 3 }, body = '';
+    // grid
+    var gl = '';
+    for (x = Math.ceil((A.E0)/A.grid)*A.grid; x <= A.E0 + A.w; x += A.grid){
+      var big = (x % 1000 === 0);
+      gl += '<line x1="' + (x-A.E0) + '" y1="0" x2="' + (x-A.E0) + '" y2="' + A.h + '" stroke="#3b82f6" stroke-opacity="' + (big ? .8 : .25) + '" stroke-width="' + (big ? 1.6 : 1) + '" vector-effect="non-scaling-stroke"/>';
+      if (x % A.label === 0) gl += '<text x="' + (x-A.E0) + '" y="' + (-lab*.3) + '" font-size="' + lab + '" fill="#1d4ed8" text-anchor="middle" font-family="Arial" font-weight="700">' + pad5(x) + '</text>';
+    }
+    for (y = Math.floor(A.NT/A.grid)*A.grid; y >= A.NT - A.h; y -= A.grid){
+      var bigy = (y % 1000 === 0), Y = A.NT - y;
+      gl += '<line x1="0" y1="' + Y + '" x2="' + A.w + '" y2="' + Y + '" stroke="#3b82f6" stroke-opacity="' + (bigy ? .8 : .25) + '" stroke-width="' + (bigy ? 1.6 : 1) + '" vector-effect="non-scaling-stroke"/>';
+      if (y % A.label === 0) gl += '<text x="' + (-lab*.2) + '" y="' + (Y + lab*.35) + '" font-size="' + lab + '" fill="#1d4ed8" text-anchor="end" font-family="Arial" font-weight="700">' + pad5(y) + '</text>';
+    }
+    var items2 = '';
+    ['a','l','p','x'].forEach(function(t){ items.forEach(function(it, i){ if (it.t === t) items2 += itemSvg(it, i); }); });
+    var focus = '';
+    if (st.area === 'circle'){
+      focus = '<path fill-rule="evenodd" fill="#fff" fill-opacity=".62" pointer-events="none" d="M-200 -200H' + (A.w+200) + 'V' + (A.h+200) + 'H-200Z M' + (A.cx-A.r) + ' ' + A.cy + 'a' + A.r + ' ' + A.r + ' 0 1 0 ' + (2*A.r) + ' 0a' + A.r + ' ' + A.r + ' 0 1 0 -' + (2*A.r) + ' 0Z"/>' +
+        '<circle cx="' + A.cx + '" cy="' + A.cy + '" r="' + A.r + '" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="6 4" vector-effect="non-scaling-stroke" pointer-events="none"/>' +
+        '<path d="M' + (A.cx-3) + ' ' + A.cy + 'h6M' + A.cx + ' ' + (A.cy-3) + 'v6" stroke="#dc2626" stroke-width="2" vector-effect="non-scaling-stroke" pointer-events="none"/>';
+    } else {
+      focus = '<polygon points="' + A.outline.map(function(p){ return p.join(','); }).join(' ') + '" fill="none" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="8 5" vector-effect="non-scaling-stroke" pointer-events="none"/>';
+    }
+    var me = '';
+    if (gps){ me = '<circle cx="' + gps.x + '" cy="' + gps.y + '" r="' + Math.max(gps.acc, 1) + '" fill="#2563eb" fill-opacity=".15" pointer-events="none"/><circle cx="' + gps.x + '" cy="' + gps.y + '" r="' + (ptSize*.2) + '" fill="#2563eb" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke" pointer-events="none"/>'; }
+    svg.innerHTML = g + '<rect x="0" y="0" width="' + A.w + '" height="' + A.h + '" fill="#fffef7"/>' + gl + '<g id="ink">' + items2 + '</g><g id="tmp"></g>' + focus + me;
+    inkLayer = $('ink');
+  }
+  function fit(){ var r = svg.getBoundingClientRect(), k = Math.max(fitBox.w / r.width, fitBox.h / r.height); vb.w = r.width * k; vb.h = r.height * k; vb.x = fitBox.x + fitBox.w/2 - vb.w/2; vb.y = fitBox.y + fitBox.h/2 - vb.h/2; setVb(); }
+  fit(); render();
+  window.addEventListener('resize', function(){ if (cur === st.id && $('map')) { clampVb(); setVb(); } });
+
+  // ----- tools
+  function buildPalette(){
+    var t = '<span class="grp" style="width:100%">Tools</span>';
+    [['pan','&#9995;','Move map'],['erase','&#128465;','Rub out'],['label','Aa','Add a name']].forEach(function(x){
+      t += '<button class="pal' + (tool.mode === x[0] ? ' on' : '') + '" data-m="' + x[0] + '"><span style="font-size:22px;line-height:44px">' + x[1] + '</span>' + x[2] + '</button>';
+    });
+    $('tools').innerHTML = t;
+    var p = '';
+    GROUPS.forEach(function(gp){
+      p += '<div class="grp">' + gp + '</div><div class="palette">';
+      Object.keys(SYMS).filter(function(k){ return SYMS[k].g === gp; }).forEach(function(k){
+        p += '<button class="pal' + (tool.sym === k && tool.mode !== 'pan' && tool.mode !== 'erase' && tool.mode !== 'label' ? ' on' : '') + '" data-k="' + k + '">' + iconSvg(k, 40) + SYMS[k].name + '</button>';
+      });
+      p += '</div>';
+    });
+    $('pal').innerHTML = p;
+    Array.prototype.forEach.call(document.querySelectorAll('#tools .pal'), function(b){ b.onclick = function(){ tool = { sym: null, mode: b.getAttribute('data-m') }; buildPalette(); }; });
+    Array.prototype.forEach.call(document.querySelectorAll('#pal .pal'), function(b){
+      b.onclick = function(){ var k = b.getAttribute('data-k'); tool = { sym: k, mode: SYMS[k].k }; buildPalette(); $('here').hidden = !(gps && SYMS[k].k === 'p'); };
+    });
+  }
+  buildPalette();
+
+  // ----- pointer handling
+  var ptrs = {}, stroke = null, moved = false, startPt = null, pinch = null;
+  function toMap(e){ var m = svg.getScreenCTM().inverse(), p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; p = p.matrixTransform(m); return [p.x, p.y]; }
+  function scaleOf(){ return svg.getBoundingClientRect().width / vb.w; }
+  function clampVb(){
+    vb.w = Math.min(Math.max(vb.w, A.w/40), A.w + 220); vb.h = vb.w * (svg.getBoundingClientRect().height / svg.getBoundingClientRect().width);
+    vb.x = Math.min(Math.max(vb.x, -90), A.w + 60 - vb.w); vb.y = Math.min(Math.max(vb.y, -60), A.h + 60 - vb.h);
+  }
+  function zoom(f, cx, cy){
+    var nx = cx === undefined ? vb.x + vb.w/2 : cx, ny = cy === undefined ? vb.y + vb.h/2 : cy;
+    vb.x = nx - (nx - vb.x) * f; vb.y = ny - (ny - vb.y) * f; vb.w *= f; vb.h *= f; clampVb(); setVb();
+  }
+  svg.addEventListener('pointerdown', function(e){
+    svg.setPointerCapture(e.pointerId);
+    ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var ids = Object.keys(ptrs);
+    if (ids.length === 2){
+      stroke = null; $('tmp') && ($('tmp').innerHTML = '');
+      var a = ptrs[ids[0]], b = ptrs[ids[1]];
+      pinch = { d: Math.hypot(a.x-b.x, a.y-b.y), mx: (a.x+b.x)/2, my: (a.y+b.y)/2 }; return;
+    }
+    moved = false; startPt = toMap(e);
+    if (tool.mode === 'erase'){
+      var t = e.target.closest ? e.target.closest('[data-i]') : null;
+      if (t){ items.splice(+t.getAttribute('data-i'), 1); save(); render(); }
+      return;
+    }
+    if (tool.mode === 'l' || tool.mode === 'a') stroke = [startPt];
+  });
+  svg.addEventListener('pointermove', function(e){
+    var p0 = ptrs[e.pointerId]; if (!p0) return;
+    var ids = Object.keys(ptrs);
+    if (ids.length === 2 && pinch){
+      ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+      var a = ptrs[ids[0]], b = ptrs[ids[1]], d = Math.hypot(a.x-b.x, a.y-b.y), mx = (a.x+b.x)/2, my = (a.y+b.y)/2, k = vb.w / svg.getBoundingClientRect().width;
+      var f = pinch.d / d; vb.x -= (mx - pinch.mx) * k; vb.y -= (my - pinch.my) * k;
+      var c = toMap({ clientX: mx, clientY: my }); zoom(f, c[0], c[1]); pinch = { d: d, mx: mx, my: my }; return;
+    }
+    var dx = e.clientX - p0.x, dy = e.clientY - p0.y;
+    if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+    if (tool.mode === 'pan' && ids.length === 1){
+      var kk = vb.w / svg.getBoundingClientRect().width; vb.x -= dx * kk; vb.y -= dy * kk; clampVb(); setVb();
+      ptrs[e.pointerId] = { x: e.clientX, y: e.clientY };
+    } else if (stroke){
+      var q = toMap(e), last = stroke[stroke.length-1];
+      if (Math.hypot(q[0]-last[0], q[1]-last[1]) > vb.w/180){ stroke.push(q);
+        var pts = stroke.map(function(p){ return p[0] + ',' + p[1]; }).join(' ');
+        $('tmp').innerHTML = '<polyline points="' + pts + '" fill="none" stroke="#0f766e" stroke-width="3" vector-effect="non-scaling-stroke"/>'; }
+    }
+  });
+  function endPtr(e){
+    var was = ptrs[e.pointerId]; delete ptrs[e.pointerId];
+    if (Object.keys(ptrs).length < 2) pinch = null;
+    if (!was) return;
+    var q = toMap(e);
+    $('ro').textContent = ref(q[0], q[1]) + (st.area === 'circle' ? '   (' + Math.round(Math.hypot(q[0]-A.cx, q[1]-A.cy)) + ' m from the centre)' : '');
+    if (stroke){
+      if (stroke.length > 2 || (tool.mode === 'l' && stroke.length > 1)){ items.push({ t: tool.mode, s: tool.sym, pts: stroke.map(function(p){ return [Math.round(p[0]*10)/10, Math.round(p[1]*10)/10]; }) }); save(); }
+      stroke = null; render(); return;
+    }
+    if (!moved){
+      if (tool.mode === 'p'){ items.push({ t: 'p', s: tool.sym, x: Math.round(q[0]*10)/10, y: Math.round(q[1]*10)/10 }); save(); render(); }
+      else if (tool.mode === 'label'){ var txt = prompt('Type the name to write on the map'); if (txt){ items.push({ t: 'x', s: txt.slice(0, 30), x: q[0], y: q[1] }); save(); render(); } }
+    }
+  }
+  svg.addEventListener('pointerup', endPtr);
+  svg.addEventListener('pointercancel', function(e){ delete ptrs[e.pointerId]; stroke = null; pinch = null; });
+  svg.addEventListener('wheel', function(e){ e.preventDefault(); var c = toMap(e); zoom(e.deltaY > 0 ? 1.15 : 0.87, c[0], c[1]); }, { passive: false });
+
+  $('undo').onclick = function(){ items.pop(); save(); render(); };
+  $('clr').onclick = function(){ if (confirm('Rub out the whole map and start again?')){ items.length = 0; save(); render(); } };
+  $('zin').onclick = function(){ zoom(0.7); };
+  $('zout').onclick = function(){ zoom(1.4); };
+  $('dn').onclick = function(){ finish(st.id); };
+  $('png').onclick = function(){
+    var xml = new XMLSerializer().serializeToString(svg), img = new Image(), W = 1600, Hh = Math.round(W * vb.h / vb.w);
+    var s2 = xml.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + Hh + '"');
+    img.onload = function(){ var c = document.createElement('canvas'); c.width = W; c.height = Hh; var x = c.getContext('2d'); x.fillStyle = '#fffef7'; x.fillRect(0,0,W,Hh); x.drawImage(img, 0, 0);
+      var a = document.createElement('a'); a.download = 'my-' + st.area + '-map.png'; a.href = c.toDataURL('image/png'); a.click(); };
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s2);
+  };
+
+  // ----- GPS
+  $('gps').onclick = function(){
+    if (!navigator.geolocation){ $('gf').textContent = 'This device cannot find its position.'; return; }
+    if (gpsId !== null){ stopGps(); gps = null; render(); $('gf').textContent = 'Location switched off.'; $('here').hidden = true; return; }
+    $('gf').textContent = 'Looking for you. Go outside for a better signal.';
+    gpsId = navigator.geolocation.watchPosition(function(pos){
+      var o = wgsToOs(pos.coords.latitude, pos.coords.longitude), x = o.E - A.E0, y = A.NT - o.N;
+      gps = { x: x, y: y, acc: pos.coords.accuracy };
+      var dist = Math.round(Math.hypot(o.E - CENTRE.E, o.N - CENTRE.N));
+      var inside = x >= 0 && x <= A.w && y >= 0 && y <= A.h;
+      $('gf').textContent = 'You are at ' + gridRef(o.E, o.N) + ', about ' + dist + ' m from the circle centre. Signal accuracy about ' + Math.round(pos.coords.accuracy) + ' m.' + (inside ? '' : ' You are outside this map.');
+      $('here').hidden = !(tool.mode === 'p' && inside);
+      if (inside && !(x > vb.x && x < vb.x + vb.w && y > vb.y && y < vb.y + vb.h)){ vb.x = x - vb.w/2; vb.y = y - vb.h/2; clampVb(); setVb(); }
+      render();
+    }, function(err){ $('gf').textContent = 'Could not find your position (' + err.message + '). Check that location is allowed for this page.'; gpsId = null; }, { enableHighAccuracy: true, maximumAge: 2000, timeout: 20000 });
+  };
+  $('here').onclick = function(){ if (gps && tool.mode === 'p'){ items.push({ t: 'p', s: tool.sym, x: Math.round(gps.x*10)/10, y: Math.round(gps.y*10)/10 }); save(); render(); } };
+}
+
+// ---------------------------------------------------------------- reference map
+function refStage(st){
+  var h = '<div class="card"><h2>Reference map</h2><p>This is how an OS Explorer map shows the same area. Compare it with your own map. Which symbols did you find? Which did you miss?</p>' +
+    '<div id="rf"><p class="note">REFERENCE MAP NOT ADDED YET. A screenshot or export of the area still needs to be added to the app, or you can choose one from this device below.</p></div>' +
+    '<p><input type="file" id="rfile" accept="image/*"></p>' +
+    '<p style="font-size:13px;color:#6b7280" id="cr">CREDIT LINE NOT ADDED. Add the licence wording that matches the source of the map image.</p>' +
+    '<h3>My maps</h3><div id="mine"></div>' +
+    '<button class="btn" id="dn">Finish</button></div>';
+  app.innerHTML = h;
+  var tryList = ['map-skills/reference-village.png', 'map-skills/reference-village.jpg'], i = 0;
+  (function next(){
+    if (i >= tryList.length) return;
+    var im = new Image(); im.className = 'refimg';
+    im.onload = function(){ $('rf').innerHTML = ''; $('rf').appendChild(im); };
+    im.onerror = next; im.src = tryList[i++];
+  })();
+  $('rfile').onchange = function(){
+    var f = this.files[0]; if (!f) return; var r = new FileReader();
+    r.onload = function(){ $('rf').innerHTML = '<img class="refimg" src="' + r.result + '" alt="Reference map">'; };
+    r.readAsDataURL(f);
+  };
+  $('mine').innerHTML = '<p>Circle: ' + S.circle.length + ' things placed. Village: ' + S.village.length + ' things placed.</p>';
+  $('dn').onclick = function(){ finish(st.id); };
+}
+
+home();
+</script>
+</body>
+</html>

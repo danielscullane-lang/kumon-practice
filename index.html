@@ -1233,6 +1233,28 @@
   .deep-card-desc { font-weight: 600; font-size: 0.85rem; color: #6b7280; margin-top: 2px; }
   .deep-card-arrow { font-size: 1.5rem; font-weight: 800; color: #c4b5fd; }
 
+
+  /* Badge passport */
+  .pp-wrap { position: fixed; inset: 0; z-index: 9000; background: rgba(15,23,42,0.88); display: none; align-items: center; justify-content: center; padding: 12px; font-family: 'Segoe UI', system-ui, sans-serif; }
+  .pp-wrap.on { display: flex; }
+  .pp-x { position: absolute; top: 10px; right: 12px; border: none; background: #fff; border-radius: 999px; padding: 8px 16px; font-weight: 800; font-size: 1rem; cursor: pointer; }
+  .pp-cover { width: min(86vw, 330px); aspect-ratio: 5 / 7; background: radial-gradient(circle at 30% 20%, #1f6b46, #0f3d2a 70%); border-radius: 10px 18px 18px 10px; box-shadow: 0 14px 40px rgba(0,0,0,.55), inset 6px 0 10px rgba(0,0,0,.35); display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 8% 6% 9%; color: #e6c35c; text-align: center; cursor: pointer; border: 2px solid #0a2a1d; }
+  .pp-cover h3 { margin: 0; font-size: 1.3rem; letter-spacing: .3em; font-weight: 800; }
+  .pp-cover .pp-sub { font-size: .85rem; letter-spacing: .2em; opacity: .9; font-weight: 700; }
+  .pp-cover svg { width: 56%; height: auto; filter: drop-shadow(0 1px 0 rgba(0,0,0,.5)); }
+  .pp-cover .pp-tap { font-size: .8rem; font-weight: 700; opacity: .85; }
+  .pp-book { width: min(94vw, 460px); background: #fdf6e3; border-radius: 6px 14px 14px 6px; box-shadow: 0 14px 40px rgba(0,0,0,.55); padding: 14px 14px 12px; border-left: 10px solid #0f3d2a; background-image: repeating-radial-gradient(circle at 50% 120%, rgba(15,61,42,.05) 0 2px, transparent 2px 9px); color: #3b2f1a; }
+  .pp-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: 800; border-bottom: 2px solid rgba(15,61,42,.3); padding-bottom: 6px; margin-bottom: 10px; color: #0f3d2a; }
+  .pp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; min-height: 330px; align-content: start; }
+  .pp-stamp { aspect-ratio: 1; border: 3px double var(--sc); border-radius: 50%; color: var(--sc); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.1; background: rgba(255,255,255,.35); }
+  .pp-stamp .e { font-size: 2.1rem; }
+  .pp-stamp .d { font-size: .62rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; margin-top: 2px; }
+  .pp-stamp .m { font-size: .56rem; font-weight: 700; max-width: 90%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .pp-empty { grid-column: 1 / -1; text-align: center; padding: 60px 10px; font-weight: 700; color: #6b5b3a; }
+  .pp-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+  .pp-nav button { border: 2px solid #0f3d2a; background: #fff; color: #0f3d2a; font-weight: 800; border-radius: 999px; padding: 6px 16px; cursor: pointer; font-size: .95rem; }
+  .pp-nav button:disabled { opacity: .3; cursor: default; }
+
   /* PIN screen */
   .pin-gate {
     position: fixed; inset: 0; z-index: 10000;
@@ -2256,6 +2278,7 @@ function smReplay() {
     <!-- Results dashboard -->
     <div id="results-dashboard" class="results-dashboard">
       <button class="btn-back" onclick="hideResults()">&#8592; Back</button>
+      <button class="btn-back" style="background:#0f3d2a;color:#e6c35c;border:none;margin-left:6px" onclick="openPassport()">&#128706; Alannah&#8217;s Badge Passport</button>
       <div class="results-overview" id="results-overview"></div>
       <div class="results-section" id="results-trend-section" style="display:none">
         <h3>Score Trend (Last 10)</h3>
@@ -3414,6 +3437,56 @@ var SUBJECT_COLORS = {
   'Maths': '#8b5cf6', 'English': '#3b82f6', 'Humanities': '#10b981',
   'French': '#002395', 'Music': '#ec4899', '11+': '#f59e0b', 'Decisions': '#14b8a6', 'Thinking': '#7c3aed', 'Mix': '#6b7280'
 };
+
+
+// ── Badge passport ───────────────────────────────────────────────────────────
+function harpSvg() {
+  function neck(t) { var u = 1 - t, x = u*u*u*38 + 3*u*u*t*60 + 3*u*t*t*80 + t*t*t*88, y = u*u*u*14 + 3*u*u*t*6 + 3*u*t*t*20 + t*t*t*44; return [x, y]; }
+  var strings = '';
+  for (var i = 1; i <= 14; i++) {
+    var t = 0.04 + i * 0.062, n = neck(t), bx = 40 + (88 - 40) * t, by = 112 + (44 - 112) * t;
+    strings += '<line x1="' + n[0].toFixed(1) + '" y1="' + n[1].toFixed(1) + '" x2="' + bx.toFixed(1) + '" y2="' + by.toFixed(1) + '" stroke-width="1.1"/>';
+  }
+  return '<svg viewBox="0 0 100 124" fill="none" stroke="#e6c35c" stroke-linecap="round" stroke-linejoin="round" aria-label="Harp">' +
+    '<path d="M22 108C12 70 22 34 38 14" stroke-width="5"/><path d="M38 14C60 6 80 20 88 44" stroke-width="5"/>' +
+    '<path d="M88 44L40 112" stroke-width="6"/><path d="M20 109L42 114" stroke-width="5"/>' + strings + '</svg>';
+}
+var PP_COLOURS = ['#1d4ed8', '#b91c1c', '#15803d', '#7e22ce', '#b45309', '#0e7490'];
+var ppPage = -1;
+function ppStamps() {
+  var out = [], mons = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  for (var i = 0; i < practiceHistory.length; i++) {
+    var h = practiceHistory[i], n = Math.min(h.badges || 0, BADGES.length);
+    var d = String(h.date || '').split('-'), ds = d.length === 3 ? (parseInt(d[2], 10) + ' ' + (mons[parseInt(d[1], 10) - 1] || '')) : '';
+    var m = String(h.mode || ''), subj = (m.match(/\(([^)]*)\)/) || [0, m])[1];
+    for (var b = 0; b < n; b++) out.push({ e: BADGES[b].emoji, d: ds, m: subj });
+  }
+  return out;
+}
+function ppDraw() {
+  var wrap = document.getElementById('pp-wrap'), st = ppStamps(), per = 9, pages = Math.max(1, Math.ceil(st.length / per));
+  var h = '<button class="pp-x" onclick="closePassport()">Close</button>';
+  if (ppPage < 0) {
+    h += '<div class="pp-cover" onclick="ppPage = 0; ppDraw()"><div><h3>PASSPORT</h3></div>' + harpSvg() +
+      '<div><div class="pp-sub">ALANNAH</div><div class="pp-sub" style="margin-top:4px">BADGE COLLECTION</div><div class="pp-tap" style="margin-top:12px">Tap to open</div></div></div>';
+  } else {
+    var items = st.slice(ppPage * per, ppPage * per + per), g = '';
+    for (var i = 0; i < items.length; i++) {
+      var k = ppPage * per + i, rot = ((k * 37) % 21) - 10, col = PP_COLOURS[k % PP_COLOURS.length];
+      g += '<div class="pp-stamp" style="--sc:' + col + ';transform:rotate(' + rot + 'deg)"><span class="e">' + items[i].e + '</span><span class="d">' + items[i].d + '</span><span class="m">' + items[i].m + '</span></div>';
+    }
+    if (!st.length) g = '<div class="pp-empty">No stamps yet. Earn badges in a practice session and they will appear here.</div>';
+    h += '<div class="pp-book"><div class="pp-head"><span>Badges collected: ' + st.length + '</span><span>Page ' + (ppPage + 1) + ' of ' + pages + '</span></div><div class="pp-grid">' + g + '</div>' +
+      '<div class="pp-nav"><button onclick="ppPage--; ppDraw()">' + (ppPage === 0 ? '&#9664; Cover' : '&#9664; Back') + '</button><button onclick="ppPage++; ppDraw()"' + (ppPage >= pages - 1 ? ' disabled' : '') + '>Next &#9654;</button></div></div>';
+  }
+  wrap.innerHTML = h;
+}
+function openPassport() {
+  var w = document.getElementById('pp-wrap');
+  if (!w) { w = document.createElement('div'); w.id = 'pp-wrap'; w.className = 'pp-wrap'; document.body.appendChild(w); }
+  ppPage = -1; w.className = 'pp-wrap on'; ppDraw();
+}
+function closePassport() { document.getElementById('pp-wrap').className = 'pp-wrap'; }
 
 var RESULTS_PIN = '1987';
 var rpinEntry = '', resultsUnlocked = false;

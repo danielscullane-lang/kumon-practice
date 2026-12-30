@@ -2161,6 +2161,7 @@ function smReplay() {
         <div style="display:flex;justify-content:center;gap:24px;margin-top:20px">
           <a class="results-link" onclick="showResults()" style="margin:0">📊 My Results</a>
           <a class="results-link" onclick="showDiceGame()" style="margin:0">🎲 Dice Game</a>
+          <a class="results-link" onclick="openPassport()" style="margin:0">🛂 My Passport</a>
         </div>
       </div>
     </div>
@@ -2278,7 +2279,6 @@ function smReplay() {
     <!-- Results dashboard -->
     <div id="results-dashboard" class="results-dashboard">
       <button class="btn-back" onclick="hideResults()">&#8592; Back</button>
-      <button class="btn-back" style="background:#0f3d2a;color:#e6c35c;border:none;margin-left:6px" onclick="openPassport()">&#128706; Alannah&#8217;s Badge Passport</button>
       <div class="results-overview" id="results-overview"></div>
       <div class="results-section" id="results-trend-section" style="display:none">
         <h3>Score Trend (Last 10)</h3>
@@ -3476,7 +3476,7 @@ function ppDraw() {
       g += '<div class="pp-stamp" style="--sc:' + col + ';transform:rotate(' + rot + 'deg)"><span class="e">' + items[i].e + '</span><span class="d">' + items[i].d + '</span><span class="m">' + items[i].m + '</span></div>';
     }
     if (!st.length) g = '<div class="pp-empty">No stamps yet. Earn badges in a practice session and they will appear here.</div>';
-    h += '<div class="pp-book"><div class="pp-head"><span>Badges collected: ' + st.length + '</span><span>Page ' + (ppPage + 1) + ' of ' + pages + '</span></div><div class="pp-grid">' + g + '</div>' +
+    h += '<div class="pp-book"><div class="pp-head"><span>My Badges</span><span>Page ' + (ppPage + 1) + '</span></div><div class="pp-grid">' + g + '</div>' +
       '<div class="pp-nav"><button onclick="ppPage--; ppDraw()">' + (ppPage === 0 ? '&#9664; Cover' : '&#9664; Back') + '</button><button onclick="ppPage++; ppDraw()"' + (ppPage >= pages - 1 ? ' disabled' : '') + '>Next &#9654;</button></div></div>';
   }
   wrap.innerHTML = h;

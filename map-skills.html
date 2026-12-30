@@ -512,27 +512,38 @@ function buildStage(st){
 }
 
 // ---------------------------------------------------------------- reference map
+var IDB = null;
+function idb(cb){
+  if (IDB) return cb(IDB);
+  try { var r = indexedDB.open('msk-ref', 1); r.onupgradeneeded = function(){ r.result.createObjectStore('img'); }; r.onsuccess = function(){ IDB = r.result; cb(IDB); }; r.onerror = function(){ cb(null); }; } catch(e){ cb(null); }
+}
+function idbGet(k, cb){ idb(function(d){ if (!d) return cb(null); var q = d.transaction('img').objectStore('img').get(k); q.onsuccess = function(){ cb(q.result || null); }; q.onerror = function(){ cb(null); }; }); }
+function idbPut(k, v, cb){ idb(function(d){ if (!d) return cb(false); var t = d.transaction('img', 'readwrite'); t.objectStore('img').put(v, k); t.oncomplete = function(){ cb(true); }; t.onerror = function(){ cb(false); }; }); }
+function idbDel(k, cb){ idb(function(d){ if (!d) return cb(); var t = d.transaction('img', 'readwrite'); t.objectStore('img').delete(k); t.oncomplete = cb; }); }
+
 function refStage(st){
-  var h = '<div class="card"><h2>Reference map</h2><p>This is how an OS Explorer map shows the same area. Compare it with your own map. Which symbols did you find? Which did you miss?</p>' +
-    '<div id="rf"><p class="note">REFERENCE MAP NOT ADDED YET. A screenshot or export of the area still needs to be added to the app, or you can choose one from this device below.</p></div>' +
-    '<p><input type="file" id="rfile" accept="image/*"></p>' +
-    '<p style="font-size:13px;color:#6b7280" id="cr">CREDIT LINE NOT ADDED. Add the licence wording that matches the source of the map image.</p>' +
-    '<h3>My maps</h3><div id="mine"></div>' +
-    '<button class="btn" id="dn">Finish</button></div>';
+  var slots = [['village', 'Village view'], ['close', 'Close-up view']];
+  var h = '<div class="card"><h2>Reference map</h2><p>This is how a real OS map shows the area. Compare it with your own map. Which symbols did you find? Which did you miss?</p>' +
+    '<p class="note">Screenshots are stored on this device only. They are not part of the app and are never uploaded.</p>';
+  slots.forEach(function(sl){
+    h += '<h3>' + sl[1] + '</h3><div id="rf-' + sl[0] + '"><p class="note">REFERENCE MAP NOT ADDED YET. Choose a screenshot from this device.</p></div>' +
+      '<p><input type="file" id="in-' + sl[0] + '" accept="image/*"> <button class="btn alt" id="rm-' + sl[0] + '" hidden>Remove</button></p>';
+  });
+  h += '<p style="font-size:13px;color:#6b7280">Map images from OS Maps, used privately for learning. Check the credit shown on the screenshot itself.</p><h3>My maps</h3><p>Circle: ' + S.circle.length + ' things placed. Village: ' + S.village.length + ' things placed.</p><button class="btn" id="dn">Finish</button></div>';
   app.innerHTML = h;
-  var tryList = ['map-skills/reference-village.png', 'map-skills/reference-village.jpg'], i = 0;
-  (function next(){
-    if (i >= tryList.length) return;
-    var im = new Image(); im.className = 'refimg';
-    im.onload = function(){ $('rf').innerHTML = ''; $('rf').appendChild(im); };
-    im.onerror = next; im.src = tryList[i++];
-  })();
-  $('rfile').onchange = function(){
-    var f = this.files[0]; if (!f) return; var r = new FileReader();
-    r.onload = function(){ $('rf').innerHTML = '<img class="refimg" src="' + r.result + '" alt="Reference map">'; };
-    r.readAsDataURL(f);
-  };
-  $('mine').innerHTML = '<p>Circle: ' + S.circle.length + ' things placed. Village: ' + S.village.length + ' things placed.</p>';
+  slots.forEach(function(sl){
+    var k = sl[0], box = $('rf-' + k);
+    function showBlob(blob){
+      var url = URL.createObjectURL(blob); box.innerHTML = '<img class="refimg" alt="Reference map: ' + sl[1] + '" src="' + url + '">'; $('rm-' + k).hidden = false;
+    }
+    idbGet(k, function(b){ if (b) showBlob(b); });
+    $('in-' + k).onchange = function(){
+      var f = this.files[0]; if (!f) return;
+      showBlob(f);
+      idbPut(k, f, function(ok){ if (!ok) box.insertAdjacentHTML('beforeend', '<p class="note">This device could not keep the picture, so it will need choosing again next time.</p>'); });
+    };
+    $('rm-' + k).onclick = function(){ idbDel(k, function(){ box.innerHTML = '<p class="note">REFERENCE MAP NOT ADDED YET. Choose a screenshot from this device.</p>'; $('rm-' + k).hidden = true; }); };
+  });
   $('dn').onclick = function(){ finish(st.id); };
 }
 

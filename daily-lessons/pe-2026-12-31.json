@@ -1,0 +1,82 @@
+{
+ "id": "pe-2026-12-31",
+ "title": "Warm Up Your Body",
+ "icon": "🏃",
+ "subject": "PE",
+ "date": "2026-12-31",
+ "desc": "Why athletes warm up before sport, and a simple routine you can try",
+ "subtitle": "What happens inside your body before you start to play",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "pe",
+  "warm up",
+  "heart",
+  "pulse",
+  "muscles",
+  "exercise",
+  "fitness",
+  "healthy habits"
+ ],
+ "visual": "🏃🫀💪",
+ "intro": {
+  "heading": "Ready, steady, warm",
+  "text": "Footballers, swimmers and runners all warm up before they play. Today you will find out what a warm up does inside your body, how to feel your own pulse, and how to make a warm up of your own."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "Which would stretch more easily: a cold toffee straight from the fridge, or a toffee that has been in your warm hand for a minute?",
+  "reveal": "The warm one. Muscles are a bit like that. When they are warm they stretch and move more easily, which is one reason we warm up."
+ },
+ "steps": [
+  {
+   "heading": "1. Why we warm up",
+   "text": "A warm up gets your body ready for harder exercise. It slowly makes you warmer, wakes up your muscles and gets your heart working a little faster. Doing it before a game helps you move well and lowers the chance of a pulled muscle."
+  },
+  {
+   "heading": "2. Your heart is a pump",
+   "text": "Your **heart** is a muscle that pumps blood around your body. Blood carries **oxygen** to your muscles, and working muscles need more of it. When you jog on the spot, your heart beats faster and your breathing gets quicker to deliver it."
+  },
+  {
+   "heading": "3. Find your pulse",
+   "text": "Each heartbeat makes a small push you can feel in your **pulse**. Use two fingers, not your thumb, on the inside of your wrist below the thumb side. Count the beats for 15 seconds. Do it again after 30 seconds of star jumps and see the difference."
+  },
+  {
+   "heading": "4. Year 4 stretch: build a routine",
+   "text": "A good warm up has three parts. First, a pulse raiser such as jogging or skipping for a couple of minutes. Second, moving stretches such as arm circles and leg swings. Third, a few moves like the sport you will play. Cooling down with slow walking afterwards helps your body settle."
+  }
+ ],
+ "words": [
+  {
+   "word": "warm up",
+   "meaning": "Gentle exercise done before sport to get your body ready"
+  },
+  {
+   "word": "pulse",
+   "meaning": "The beat you can feel as your heart pushes blood through your body"
+  },
+  {
+   "word": "oxygen",
+   "meaning": "A gas in the air that your blood carries to your muscles"
+  },
+  {
+   "word": "cool down",
+   "meaning": "Slow, easy movement after exercise to help your body settle"
+  }
+ ],
+ "think": [
+  {
+   "q": "Why does your heart beat faster when you run?",
+   "a": "Your muscles need more oxygen, so your heart pumps more blood to them."
+  },
+  {
+   "q": "You count 20 beats in 15 seconds. How many beats would that be in one minute?",
+   "a": "80 beats. There are four lots of 15 seconds in a minute, and 20 x 4 = 80."
+  },
+  {
+   "q": "Stretch: Design a three part warm up for a netball match.",
+   "a": "For example: jog and skip for two minutes, then arm circles and leg swings, then practise passing and dodging with a partner."
+  }
+ ],
+ "closing": "Time to try the PE questions!"
+}

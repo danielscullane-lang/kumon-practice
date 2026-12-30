@@ -101,6 +101,7 @@ var STAGES = [
   {id:'grid',  t:'Grid references', s:'Along the corridor, up the stairs', k:'grid'},
   {id:'circle',t:'Build the 50 m circle', s:'Walk it and map it', k:'build', area:'circle'},
   {id:'village',t:'Build the village', s:'The whole rectangle', k:'build', area:'village'},
+  {id:'walk', t:'Walk checklist', s:'Things to find and tick off', k:'walk'},
   {id:'ref',   t:'Reference map', s:'What an Explorer map shows', k:'ref'}
 ];
 
@@ -113,7 +114,7 @@ var INTRO = [
 ];
 
 // ---------------------------------------------------------------- state
-var S = { done:{}, circle:[], village:[] };
+var S = { done:{}, circle:[], village:[], walk:{} };
 try { var raw = localStorage.getItem('msk-v1'); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e){}
 function save(){ try { localStorage.setItem('msk-v1', JSON.stringify(S)); } catch(e){} }
 var $ = function(id){ return document.getElementById(id); };
@@ -164,6 +165,7 @@ function show(id){
   if (st.k === 'sym') return symStage(st);
   if (st.k === 'grid') return gridStage(st);
   if (st.k === 'build') return buildStage(st);
+  if (st.k === 'walk') return walkStage(st);
   if (st.k === 'ref') return refStage(st);
 }
 function home(){
@@ -512,6 +514,48 @@ function buildStage(st){
 }
 
 // ---------------------------------------------------------------- reference map
+
+var WALK = [
+ ['In the 50 m circle', [
+  'Stand at the centre. Which way is north? Check with a compass or the map.',
+  'Count the buildings inside the circle. Add each one to your map.',
+  'Find the nearest road or path. Is it a road, a footpath or a track?',
+  'Find any tree, hedge or fence. Which symbol would show it?',
+  'Is there any water? Is it moving or still?',
+  'Is the ground flat or does it slope? Which way does it go down?'
+ ]],
+ ['In the village (names read from the reference map)', [
+  'Stoke Road: a long road running through the village. Walk along part of it.',
+  'Mill Lane and Archers Lane: two lanes close together near the middle of the village. Which is longer?',
+  'Dean Lane and Banady Lane: two lanes on the east side. Which one has more houses?',
+  'Zura Drive: a road on the north side with houses either side.',
+  'Pennycress Gardens and Balladine Crescent: look at how the roads curve. Which symbol shows a road?',
+  'Find a stream. Follow it for a short way. Which direction does it flow?',
+  'Find a pond. How big is it compared with a house?',
+  'Find a footpath. On the map it is drawn with small dashes.',
+  'Find a strip of woodland or trees. Are the trees broadleaf or evergreen?',
+  'Find a farm. The map names Phillant Farm.',
+  'The M5 motorway is on the reference map. Can you hear it from where you are standing?'
+ ]]
+];
+function walkStage(st){
+  var h = '<div class="card"><h2>Walk checklist</h2><p>Tap each thing when you have found it. The village names come from the OS reference map, so check them against street signs as you go.</p></div>';
+  WALK.forEach(function(sec, si){
+    h += '<div class="card"><h3 style="margin-top:0">' + esc(sec[0]) + '</h3>';
+    sec[1].forEach(function(t, i){
+      var key = si + '-' + i, on = !!S.walk[key];
+      h += '<button class="sym" data-w="' + key + '" style="' + (on ? 'background:#dcfce7;border-color:#16a34a' : '') + '"><span style="font-size:24px">' + (on ? '\u2705' : '\u2B1C') + '</span><span>' + esc(t) + '</span></button>';
+    });
+    h += '</div>';
+  });
+  h += '<button class="btn" id="dn">Finish this stage</button>';
+  app.innerHTML = h;
+  Array.prototype.forEach.call(app.querySelectorAll('[data-w]'), function(b){
+    b.onclick = function(){ var k = b.getAttribute('data-w'); S.walk[k] = !S.walk[k]; save(); walkStage(st); };
+  });
+  $('dn').onclick = function(){ finish(st.id); };
+}
+
 var IDB = null;
 function idb(cb){
   if (IDB) return cb(IDB);

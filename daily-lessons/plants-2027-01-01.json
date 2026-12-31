@@ -1,0 +1,82 @@
+{
+ "id": "plants-2027-01-01",
+ "title": "How Seeds Travel",
+ "icon": "🌱",
+ "subject": "Plants",
+ "date": "2027-01-01",
+ "desc": "Plants cannot walk, so how do their seeds find a new home?",
+ "subtitle": "Wind, animals, water and a little pop",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "plants",
+  "seeds",
+  "dispersal",
+  "sycamore",
+  "burdock",
+  "coconut",
+  "wind",
+  "animals"
+ ],
+ "visual": "🍁🦔🥥",
+ "intro": {
+  "heading": "Seeds on the move",
+  "text": "A plant cannot walk to a new spot, but its seeds can travel a long way. Today you will meet four clever ways that seeds get around, and see why moving away from the parent plant helps."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "A big oak tree drops an acorn right under its own branches. Why might a new baby oak struggle to grow there?",
+  "reveal": "The big tree blocks the light and its roots take the water and food from the soil. A seed that lands far away has more space to grow."
+ },
+ "steps": [
+  {
+   "heading": "1. Why travel at all?",
+   "text": "Seeds that fall right beside the parent plant have to share light, water and soil with it. Seeds that travel can find a better spot. This is called **seed dispersal**, which just means spreading seeds around."
+  },
+  {
+   "heading": "2. Wind",
+   "text": "A sycamore seed has a papery wing. When it falls it spins like a tiny helicopter, so it drifts away from the tree instead of dropping straight down. A dandelion seed hangs under a fluffy parachute and the breeze carries it off."
+  },
+  {
+   "heading": "3. Animals",
+   "text": "Burdock fruits are covered in tiny hooks, so they cling to a dog's fur or your socks and get carried along. Berries work differently. A bird eats the berry, and the seeds pass out in its droppings somewhere new. Squirrels bury nuts and sometimes forget where they put them."
+  },
+  {
+   "heading": "4. Stretch: water and pop",
+   "text": "A coconut has a thick, fibrous husk that helps it float, so ocean currents can carry it to a faraway beach. Gorse, the spiky yellow bush, has pods that dry out in the sun and split open with a pop, flicking the seeds out. Which method would suit a seed that lands in a river?"
+  }
+ ],
+ "words": [
+  {
+   "word": "dispersal",
+   "meaning": "Spreading seeds away from the parent plant."
+  },
+  {
+   "word": "seed",
+   "meaning": "The part of a plant that can grow into a new plant."
+  },
+  {
+   "word": "parachute",
+   "meaning": "Fluffy hairs that let a dandelion seed float on the air."
+  },
+  {
+   "word": "hooks",
+   "meaning": "Tiny curved spikes that cling to fur and clothes."
+  }
+ ],
+ "think": [
+  {
+   "q": "Which seed spins like a helicopter?",
+   "a": "The sycamore seed, with its papery wing."
+  },
+  {
+   "q": "How does a burdock seed travel without wings or a parachute?",
+   "a": "Its hooks cling to fur or clothes, and the animal or person carries it away."
+  },
+  {
+   "q": "Stretch: why is floating a good trick for a coconut that grows near the sea?",
+   "a": "The water can carry it to a new beach far from the parent palm, where it has room to grow."
+  }
+ ],
+ "closing": "Time to try the Plants questions!"
+}

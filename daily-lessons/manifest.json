@@ -1,5 +1,23 @@
 [
  {
+  "id": "plants-2027-01-01",
+  "title": "How Seeds Travel",
+  "icon": "🌱",
+  "subject": "Plants",
+  "date": "2027-01-01",
+  "desc": "Plants cannot walk, so how do their seeds find a new home?",
+  "tags": [
+   "plants",
+   "seeds",
+   "dispersal",
+   "sycamore",
+   "burdock",
+   "coconut",
+   "wind",
+   "animals"
+  ]
+ },
+ {
   "id": "pe-2026-12-31",
   "title": "Warm Up Your Body",
   "icon": "🏃",

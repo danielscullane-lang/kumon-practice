@@ -1,0 +1,82 @@
+{
+ "id": "spellings-2027-01-02",
+ "title": "I Before E",
+ "icon": "✏️",
+ "subject": "Spellings",
+ "date": "2027-01-02",
+ "desc": "Learn the i before e rule, when it works and the words that break it",
+ "subtitle": "A famous spelling rule, and how to use it well",
+ "level": "Year 3 (stretch: Year 4)",
+ "badge": "Daily lesson",
+ "tags": [
+  "spelling",
+  "i before e",
+  "rule",
+  "ie",
+  "ei",
+  "receive",
+  "believe",
+  "words"
+ ],
+ "visual": "✏️🔤",
+ "intro": {
+  "heading": "A rule worth knowing",
+  "text": "Lots of words have the letters i and e side by side, and it is easy to mix them up. Today you will learn a short rhyme that helps you pick the right order, plus a few rebels to remember."
+ },
+ "puzzle": {
+  "heading": "A first puzzle",
+  "text": "Look at these two words: fr_ _nd and rec_ _ve. Each has a gap for the letters i and e. Which order goes in each gap?",
+  "reveal": "friend has ie, and receive has ei. One comes after the letter c and one does not, and that is the clue."
+ },
+ "steps": [
+  {
+   "heading": "1. The rhyme",
+   "text": "Here is the rule: **i before e, except after c**. Most of the time the letters go i then e, as in **field**, **piece**, **chief**, **believe** and **friend**."
+  },
+  {
+   "heading": "2. After c",
+   "text": "When the letter before is **c**, the order flips to **ei**. So we write **receive**, **ceiling**, **deceive** and **receipt**. Say each one out loud and listen for the long ee sound."
+  },
+  {
+   "heading": "3. Only for the ee sound",
+   "text": "The rule works for words that make an **ee** sound, like believe and ceiling. Words such as **eight**, **weigh** and **neighbour** say ay, so the rule does not cover them. They are spelt with **ei**."
+  },
+  {
+   "heading": "4. Stretch: the rebels",
+   "text": "A few words with an ee sound break the rule. Learn these by heart: **weird**, **seize**, **either**, **neither** and **protein**. A memory trick for weird: it is a weird word, so it has a weird spelling."
+  }
+ ],
+ "words": [
+  {
+   "word": "receive",
+   "meaning": "to get something that is given or sent to you"
+  },
+  {
+   "word": "believe",
+   "meaning": "to think that something is true"
+  },
+  {
+   "word": "ceiling",
+   "meaning": "the flat surface at the top of a room"
+  },
+  {
+   "word": "weird",
+   "meaning": "strange or unusual"
+  }
+ ],
+ "think": [
+  {
+   "q": "Which is right: cheif or chief?",
+   "a": "Chief. There is no c in front, so the order is i then e."
+  },
+  {
+   "q": "Which is right: decieve or deceive? Why?",
+   "a": "Deceive. The letter c comes just before, so we use e then i."
+  },
+  {
+   "q": "Stretch: why is neighbour spelt with ei even though there is no c?",
+   "a": "The rule only helps with the ee sound. Neighbour says ay, so the rule does not apply."
+  }
+ ],
+ "closing": "Nicely done! Time to try the Spellings questions!"
+}

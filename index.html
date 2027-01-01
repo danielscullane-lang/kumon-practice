@@ -1191,8 +1191,8 @@
   .ring-panel { display:flex; align-items:center; gap:16px; background:var(--card); border:2px solid var(--border); border-radius:var(--radius); padding:12px 16px; margin:0 auto 16px; max-width:520px; box-shadow:var(--shadow); }
   .ring-svg { width:170px; height:170px; flex-shrink:0; }
   .ring-seg { fill:#ece8f5; stroke:none; transition:fill 0.3s; }
-  .ring-seg-1 { fill:#a78bfa; }
-  .ring-seg-2 { fill:#5b21b6; }
+  .ring-seg-1 { fill:#22c55e; }
+  .ring-seg-2 { fill:#15803d; }
   .ring-ic { pointer-events:none; }
   .ring-ic-off { opacity:0.45; filter:grayscale(1); }
   .ring-centre { font-weight:800; fill:#5b21b6; font-size:17px; text-anchor:middle; dominant-baseline:central; }
@@ -1203,11 +1203,19 @@
   .ring-key { margin-top:6px; font-size:0.75rem; color:var(--muted); font-weight:700; }
   .ring-key i { display:inline-block; width:10px; height:10px; border-radius:3px; margin:0 3px 0 8px; vertical-align:middle; }
   .chooser-btn, .lessons-subj-btn, .lesson-card { position:relative; }
-  .ring-ticked::after { content:'✓ one go left'; position:absolute; top:6px; right:8px; font-size:0.65rem; font-weight:800; color:#6d28d9; background:#ede9fe; border-radius:999px; padding:2px 7px; }
-  .lessons-subj-btn.ring-ticked::after { content:'✓'; top:2px; right:4px; padding:0 5px; }
-  .ring-locked { opacity:0.5; filter:grayscale(0.8); cursor:not-allowed !important; }
-  .ring-locked::after { content:'🔒 Locked'; position:absolute; top:6px; right:8px; font-size:0.65rem; font-weight:800; color:#fff; background:#6b7280; border-radius:999px; padding:2px 7px; }
-  .lessons-subj-btn.ring-locked::after { content:'🔒'; top:2px; right:4px; padding:0 4px; }
+  .ring-ticked { border-color:#22c55e !important; background:linear-gradient(160deg,#f0fdf4,#dcfce7) !important; box-shadow:0 0 0 3px rgba(34,197,94,0.22), var(--shadow) !important; }
+  .ring-ticked::after { content:'\2713'; position:absolute; top:-9px; right:-9px; width:30px; height:30px; display:flex; align-items:center; justify-content:center; font-size:1.1rem; font-weight:900; color:#fff; background:linear-gradient(145deg,#4ade80,#16a34a); border:3px solid #fff; border-radius:50%; box-shadow:0 2px 8px rgba(22,163,74,0.5); animation:tick-pop 0.45s ease-out; }
+  .chooser-btn.ring-ticked .chooser-desc::after { content:'One go done, one left'; display:block; margin-top:4px; font-size:0.72rem; font-weight:800; color:#15803d; }
+  .lessons-subj-btn.ring-ticked::after { top:-8px; right:-8px; width:24px; height:24px; font-size:0.9rem; }
+  .ring-locked { opacity:0.85; filter:saturate(0.6); cursor:not-allowed !important; border-color:#d4a017 !important; background:linear-gradient(160deg,#fffbeb,#fef3c7) !important; }
+  .ring-locked::after { content:'\2713\2713 Done'; position:absolute; top:-9px; right:-9px; font-size:0.78rem; font-weight:900; color:#fff; background:linear-gradient(145deg,#f59e0b,#b45309); border:3px solid #fff; border-radius:999px; padding:3px 9px; box-shadow:0 2px 8px rgba(180,83,9,0.5); }
+  .lessons-subj-btn.ring-locked::after { content:'\2713\2713'; top:-8px; right:-8px; padding:1px 6px; font-size:0.7rem; }
+  @keyframes tick-pop { 0% { transform:scale(0) rotate(-90deg); } 70% { transform:scale(1.25); } 100% { transform:scale(1); } }
+  .ring-chips { display:flex; flex-wrap:wrap; gap:5px; margin-top:8px; }
+  .ring-chip { display:inline-flex; align-items:center; gap:3px; font-size:0.78rem; font-weight:800; padding:3px 8px; border-radius:999px; background:#f1eff7; color:#8b86a0; border:2px solid #e2def0; }
+  .ring-chip.on { background:#dcfce7; color:#15803d; border-color:#4ade80; }
+  .ring-chip.two { background:#fef3c7; color:#92400e; border-color:#f59e0b; }
+  .ring-chip .tk { font-weight:900; }
   @media (hover: hover) { .chooser-btn.ring-locked:hover { transform:none; box-shadow:var(--shadow); border-color:var(--border); background:var(--card); } }
   .ring-toast { position:fixed; left:50%; bottom:28px; transform:translate(-50%,20px); background:#1e1b4b; color:#fff; padding:12px 18px; border-radius:12px; font-weight:700; font-size:0.9rem; opacity:0; pointer-events:none; transition:opacity 0.25s, transform 0.25s; z-index:99999; max-width:90vw; text-align:center; }
   .ring-toast.show { opacity:1; transform:translate(-50%,0); }
@@ -1247,6 +1255,8 @@
   .pp-head { display: flex; justify-content: space-between; align-items: baseline; font-weight: 800; border-bottom: 2px solid rgba(15,61,42,.3); padding-bottom: 6px; margin-bottom: 10px; color: #0f3d2a; }
   .pp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; min-height: 330px; align-content: start; }
   .pp-stamp { aspect-ratio: 1; border: 3px double var(--sc); border-radius: 50%; color: var(--sc); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.1; background: rgba(255,255,255,.35); }
+  .pp-stamp.pp-theme { border-style: solid; border-width: 3px; background: radial-gradient(circle, rgba(250,204,21,.28), rgba(21,128,61,.10)); box-shadow: 0 0 0 2px #15803d inset; }
+  .pp-stamp .t { font-size: .5rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: #15803d; }
   .pp-stamp .e { font-size: 2.1rem; }
   .pp-stamp .d { font-size: .62rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; margin-top: 2px; }
   .pp-stamp .m { font-size: .56rem; font-weight: 700; max-width: 90%; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
@@ -2062,7 +2072,7 @@ function smReplay() {
           <span class="section-banner-icon">🔬</span> DEEP LEARNING IS HERE IF YOU DARE
           <span class="section-banner-sub">Immersive adventures that go deeper</span>
         </button>
-        <button class="section-banner xmas-banner" onclick="showXmas()" id="xm-main-btn" style="display:none">
+        <button class="section-banner xmas-banner" onclick="showXmas()" id="xm-main-btn" style="display:none" hidden>
           <span class="section-banner-icon">🎄</span> CHRISTMAS CHALLENGE
           <span class="section-banner-sub" id="xm-banner-sub">Collect a sticker every day</span>
         </button>
@@ -3461,6 +3471,15 @@ function ppStamps() {
     var m = String(h.mode || ''), subj = (m.match(/\(([^)]*)\)/) || [0, m])[1];
     for (var b = 0; b < n; b++) out.push({ e: BADGES[b].emoji, d: ds, m: subj });
   }
+  // Themed stamps: Christmas 2026 stickers, in date order at the end of the passport
+  try {
+    var got = xmCollected();
+    XMAS_DAYS.forEach(function(x) {
+      if (!got[x.date]) return;
+      var p = x.date.split('-');
+      out.push({ e: x.emoji, d: parseInt(p[2], 10) + ' ' + mons[parseInt(p[1], 10) - 1], m: x.name, theme: 'xmas' });
+    });
+  } catch(e) {}
   return out;
 }
 function ppDraw() {
@@ -3473,7 +3492,8 @@ function ppDraw() {
     var items = st.slice(ppPage * per, ppPage * per + per), g = '';
     for (var i = 0; i < items.length; i++) {
       var k = ppPage * per + i, rot = ((k * 37) % 21) - 10, col = PP_COLOURS[k % PP_COLOURS.length];
-      g += '<div class="pp-stamp" style="--sc:' + col + ';transform:rotate(' + rot + 'deg)"><span class="e">' + items[i].e + '</span><span class="d">' + items[i].d + '</span><span class="m">' + items[i].m + '</span></div>';
+      if (items[i].theme) col = '#b91c1c';
+      g += '<div class="pp-stamp' + (items[i].theme ? ' pp-theme' : '') + '" style="--sc:' + col + ';transform:rotate(' + rot + 'deg)">' + (items[i].theme ? '<span class="t">Christmas 2026</span>' : '') + '<span class="e">' + items[i].e + '</span><span class="d">' + items[i].d + '</span><span class="m">' + items[i].m + '</span></div>';
     }
     if (!st.length) g = '<div class="pp-empty">No stamps yet. Earn badges in a practice session and they will appear here.</div>';
     h += '<div class="pp-book"><div class="pp-head"><span>My Badges</span><span>Page ' + (ppPage + 1) + '</span></div><div class="pp-grid">' + g + '</div>' +
@@ -15357,8 +15377,9 @@ function ringPanel(kind, items, sizes) {
   var ticked = names.filter(function(n) { return st.counts[n] >= 1; }).length;
   return '<div class="ring-panel">' + ringSvg(items, sizes, st.counts, ticked + ' of ' + items.length + ' subjects ticked') +
     '<div class="ring-info"><div class="ring-title">' + ticked + ' of ' + items.length + ' ticked</div>' +
-    '<div class="ring-sub">Do every subject once to close the ring. Each subject can be done twice, then it locks. Everything resets on Monday 04:00 GMT.</div>' +
-    '<div class="ring-key"><i style="background:#ece8f5"></i>not yet<i style="background:#a78bfa"></i>one go<i style="background:#5b21b6"></i>locked</div>' +
+    '<div class="ring-sub">Do every subject once to close the ring. Each subject can be done twice, then it is complete. Everything resets on Monday 04:00 GMT.</div>' +
+    '<div class="ring-chips">' + items.map(function(it) { var c = st.counts[it.s] || 0; return '<span class="ring-chip' + (c >= 2 ? ' two' : c === 1 ? ' on' : '') + '" title="' + it.s + '">' + it.icon + (c ? '<span class="tk">' + (c >= 2 ? '\u2713\u2713' : '\u2713') + '</span>' : '') + '</span>'; }).join('') + '</div>' +
+    '<div class="ring-key"><i style="background:#ece8f5"></i>not yet<i style="background:#22c55e"></i>one go<i style="background:#15803d"></i>done twice</div>' +
     (st.rings ? '<div class="ring-done">🎉 Ring closed ' + st.rings + ' time' + (st.rings === 1 ? '' : 's') + ' this week</div>' : '') +
     '</div></div>';
 }
@@ -15412,7 +15433,7 @@ function ringToast(msg) {
 // Each question is [question, correct answer, wrong answer, wrong answer]; options are shuffled on screen.
 var XMAS_CATCH_UP = true;            // missed days stay playable until the end of 31 Dec
 var XMAS_LAST_PLAY = '2026-12-31';
-var XMAS_HIDE_AFTER = '2027-01-10';
+var XMAS_HIDE_AFTER = '2026-12-31';   // banner hidden from 1 Jan 2027; earned stickers now live in the passport
 var XMAS_DAYS = [
   { date:'2026-12-21', label:'21 Dec', emoji:'🎄', name:'Christmas Tree', qs:[
     ['You hang 4 baubles on the tree and then 3 more. How many baubles?','7','6','8'],
@@ -15538,8 +15559,8 @@ function xmUpdateBanner() {
   var btn = document.getElementById('xm-main-btn');
   if (!btn) return;
   var t = xmToday();
-  if (t > XMAS_HIDE_AFTER) { btn.style.display = 'none'; return; }
-  btn.style.display = '';
+  if (t > XMAS_HIDE_AFTER) { btn.style.display = 'none'; btn.hidden = true; return; }
+  btn.hidden = false; btn.style.display = '';
   var got = xmCollected();
   var n = XMAS_DAYS.filter(function(d) { return got[d.date]; }).length;
   var sub = document.getElementById('xm-banner-sub');

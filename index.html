@@ -1721,6 +1721,8 @@
 // Add ?preview=supermoon to the address to look through it at any time without it being saved as done.
 var smOpen = false;
 var SM_ARCHIVED = Date.UTC(2026, 11, 27);
+// Hidden from the Deep Learning list until the closest and biggest full Moon of 2027 (22 January 2027).
+var SM_RETURNS = Date.UTC(2027, 0, 22);
 var smGate = (function() {
   var ID = 'supermoon-2026', DONE = 'mb_gate_' + ID, STEP = DONE + '_step';
   var STARTS = new Date(2026, 11, 24);
@@ -5316,7 +5318,7 @@ var DEEP_LESSONS = [
     subject: 'Science',
     desc: 'Wake up the Moon, slide it round its orbit, bust some myths and catch 10 supermoons',
     tags: ['science', 'space', 'moon', 'supermoon', 'orbit', 'perigee', 'tides'],
-    from: SM_ARCHIVED,
+    from: SM_RETURNS,
     open: smReplay
   }
 ];

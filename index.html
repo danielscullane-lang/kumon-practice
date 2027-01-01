@@ -1721,8 +1721,8 @@
 // Add ?preview=supermoon to the address to look through it at any time without it being saved as done.
 var smOpen = false;
 var SM_ARCHIVED = Date.UTC(2026, 11, 27);
-// Hidden from the Deep Learning list until the closest and biggest full Moon of 2027 (22 January 2027).
-var SM_RETURNS = Date.UTC(2027, 0, 22);
+// Hidden from the Deep Learning list until 3 days before the closest and biggest full Moon of 2027 (22 January 2027).
+var SM_RETURNS = Date.UTC(2027, 0, 19);
 var smGate = (function() {
   var ID = 'supermoon-2026', DONE = 'mb_gate_' + ID, STEP = DONE + '_step';
   var STARTS = new Date(2026, 11, 24);
@@ -1738,7 +1738,7 @@ var smGate = (function() {
     return actLoad().some(function(e) { return e.k === 'gate' && e.s === ID; });
   }
   function nearUrl() { return getComputedStyle(document.getElementById('sm')).getPropertyValue('--sm-near').trim().replace(/^url\(["']?|["']?\)$/g, ''); }
-  function onTheDay() { return new Date() < new Date(2026, 11, 25); }
+  function moonDay() { var n = new Date(); return n < new Date(2027, 0, 22) ? 'before' : n < new Date(2027, 0, 23) ? 'today' : 'after'; }
   function $(s) { return page.querySelector(s); }
   function each(s, fn) { Array.prototype.forEach.call(page.querySelectorAll(s), fn); }
   function moon(size) { return '<span class="sm-moon" style="width:' + size + 'px;height:' + size + 'px" aria-hidden="true"></span>'; }
@@ -1783,7 +1783,7 @@ var smGate = (function() {
   var STEPS = [
     function() {
       page.innerHTML = '<h2>Wake up the supermoon!</h2>' +
-        '<p>' + (onTheDay() ? 'Today is a very special Moon day, Alannah.' : 'Christmas Eve was a very special Moon day, Alannah.') + ' Tap the Moon 5 times.</p>' +
+        '<p>' + ({ before: 'Friday 22 January is going to be a very special Moon day, Alannah.', today: 'Today is a very special Moon day, Alannah.', after: '22 January was a very special Moon day, Alannah.' }[moonDay()]) + ' Tap the Moon 5 times.</p>' +
         '<div class="sm-hero"><button class="sm-moon" type="button" aria-label="Tap the Moon"></button></div><p class="sm-say" aria-live="polite"></p>';
       lock('Tap the Moon first');
       var n = 0, m = $('.sm-moon'), words = ['Yawn... who is there? 😴', 'Ooh, that tickles! 😄', 'I am getting closer... 👀', 'Nearly there! 🚀'];
@@ -1792,7 +1792,7 @@ var smGate = (function() {
         n++;
         m.style.width = m.style.height = 120 + n * 26 + 'px';
         m.style.boxShadow = '0 0 ' + (28 + n * 12) + 'px ' + (6 + n * 4) + 'px rgba(255,232,165,0.6)';
-        $('.sm-say').textContent = n < 5 ? words[n - 1] : 'SUPERMOON! The full Moon of 24 December 2026 is the closest full Moon since January 2018. That was nearly 9 years ago!';
+        $('.sm-say').textContent = n < 5 ? words[n - 1] : 'SUPERMOON! The full Moon of 22 January 2027 is the closest full Moon of the whole year!';
         if (n === 5) unlock('Let’s explore! 🚀');
       };
     },
@@ -1897,7 +1897,7 @@ var smGate = (function() {
       ask([
         { pic: '<p class="sm-earths" aria-hidden="true">' + new Array(29).join('🌍') + '</p>', q: 'Usually about 30 Earths fit between us and the Moon. For this supermoon it is about 28. How many fewer is that?', o: ['2', '8', '58'], a: '2', hint: 'Start at 28 and count up to 30.', yes: '30 − 28 = 2. The Moon is about 2 Earths closer!' },
         { q: 'You can jump 20 cm high on Earth. On the Moon you could go about 6 times higher. How high is that?', o: ['26 cm', '80 cm', '120 cm'], a: '120 cm', hint: 'Work out 6 × 2 first, then make it 10 times bigger.', yes: '6 × 20 = 120 cm. That could be nearly as tall as you!' },
-        { q: 'This supermoon is on 24 December. The next one is on 22 January. How many days between them?', o: ['22 days', '29 days', '46 days'], a: '29 days', hint: 'It is 7 days to 31 December. Then add 22 more.', yes: '7 + 22 = 29. Full Moons come about every 29 and a half days.' }
+        { q: 'This supermoon is on 22 January. The next full Moon is on 20 February. How many days between them?', o: ['22 days', '29 days', '46 days'], a: '29 days', hint: 'It is 9 days to 31 January. Then add 20 more.', yes: '9 + 20 = 29. Full Moons come about every 29 and a half days.' }
       ], function() { unlock('Blast off! 🚀'); });
     },
     function() {
@@ -1936,7 +1936,7 @@ var smGate = (function() {
     function() {
       page.innerHTML = '<h2>Be a Moon watcher</h2>' + (onTheDay()
         ? '<div class="sm-card">' + (new Date().getHours() < 9 ? '<p>🌅 <b>This morning:</b> the Moon is low in the sky, on the opposite side from the sunrise. It sets at about 9 o’clock, so be quick!</p>' : '') + '<p>🌆 <b>This evening:</b> look from about quarter past 4. It comes up on the opposite side of the sky from the sunset.</p></div><p>If it is cloudy, look tomorrow. It will still look almost full.</p>'
-        : '<div class="sm-card"><p>This supermoon was on <b>24 December 2026</b>.</p><p>The next one after it: <b>22 January 2027</b>. To see a full Moon come up, look on the opposite side of the sky from the sunset.</p></div>') +
+        : '<div class="sm-card"><p>This supermoon is on <b>22 January 2027</b>.</p><p>The next full Moon after it: <b>20 February 2027</b>. To see a full Moon come up, look on the opposite side of the sky from the sunset.</p></div>') +
         '<p>What will you look for? Pick one.</p><div class="sm-opts">' +
         '<button type="button" class="sm-opt" data-m="Good choice! The dark patches are old lava that went hard long ago. They are called seas, but they have no water.">🌑 The dark patches</button>' +
         '<button type="button" class="sm-opt" data-m="Good choice! Some people see a face, and some people see a rabbit. What will you see?">🐇 A face or a rabbit</button>' +

@@ -3139,7 +3139,33 @@ var WEEKLY_CHALLENGES_V2 = WEEKLY_CHALLENGES.map(function(set, i) {
   var easy = WC_EASY[i].map(function(e) { return { q: e[0], a: e[1], topic: 'Warm-up', ctx: ctx }; });
   return easy.concat(WC_V2_ORDER[i].map(function(j) { return set[j]; }));
 });
+// New sets from weekly-challenges.json, one per week. A copy is kept on the device for offline use.
+var wcExtra = [];
+try { wcExtra = JSON.parse(localStorage.getItem('wc_extra_sets') || '[]'); } catch(e) {}
+async function wcLoadExtra() {
+  try {
+    var res = await fetch('weekly-challenges.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    wcExtra = await res.json();
+    localStorage.setItem('wc_extra_sets', JSON.stringify(wcExtra));
+    wcUpdateBanner();
+  } catch(e) {}
+}
+function wcExtraSet() {
+  var week = wcGetWeekId();
+  return wcExtra.filter(function(s) { return s.week === week; })[0];
+}
+function wcName() {
+  var s = wcExtraSet();
+  return s ? s.name : WC_NAMES[wcGetChallengeIndex()];
+}
+function wcNumber() {
+  var s = wcExtraSet();
+  return s ? 11 + wcExtra.indexOf(s) : wcGetChallengeIndex() + 1;
+}
 function wcGetQuestionSet() {
+  var s = wcExtraSet();
+  if (s) return s.questions.map(function(x) { return { q: x.q, a: x.a, topic: x.topic, ctx: s.icon }; });
   var idx = wcGetChallengeIndex();
   return wcGetWeekId() >= WC_V2_FROM_WEEK ? WEEKLY_CHALLENGES_V2[idx] : WEEKLY_CHALLENGES[idx];
 }
@@ -15315,6 +15341,7 @@ document.addEventListener('keydown', function(e) {
 loadHistory();
 dailyLessonsInit();
 fetchRemoteHistory();
+wcLoadExtra();
 wcCheckRemoteCompletion();
 loadData();
 flushResultQueue();
@@ -15993,7 +16020,7 @@ function wcHasAttempted() {
 }
 function wcSaveResult(score) {
   var weekId = wcGetWeekId();
-  var data = { score: score, total: 10, date: new Date().toISOString(), challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()], weekId: weekId };
+  var data = { score: score, total: 10, date: new Date().toISOString(), challenge: wcGetChallengeIndex(), name: wcName(), weekId: weekId };
   localStorage.setItem('wc_week_' + weekId, JSON.stringify(data));
   var hist = JSON.parse(localStorage.getItem('wc_history') || '[]');
   hist.push(data);
@@ -16027,7 +16054,7 @@ async function wcCheckRemoteCompletion() {
       // mode is col 2, rating (col 8) encodes weekId as 'wk<n>'
       if (row[2] === 'Weekly Challenge' && row[8] === 'wk' + weekId) {
         // Reconstruct local record from sheet row
-        var data = { score: parseInt(row[3]) || 0, total: 10, date: row[0], challenge: wcGetChallengeIndex(), name: WC_NAMES[wcGetChallengeIndex()], weekId: weekId };
+        var data = { score: parseInt(row[3]) || 0, total: 10, date: row[0], challenge: wcGetChallengeIndex(), name: wcName(), weekId: weekId };
         localStorage.setItem('wc_week_' + weekId, JSON.stringify(data));
         wcUpdateBanner();
         break;
@@ -16099,7 +16126,7 @@ function showWeeklyChallenge() {
   wcUpdateStreakUI();
 
   var ci = wcGetChallengeIndex();
-  document.getElementById('wc-challenge-name').textContent = 'Challenge #' + (ci + 1) + ': ' + WC_NAMES[ci];
+  document.getElementById('wc-challenge-name').textContent = 'Challenge #' + wcNumber() + ': ' + wcName();
   document.getElementById('wc-days-left').textContent = wcGetDaysLeft();
 
   if (wcHasAttempted()) {
@@ -16251,7 +16278,7 @@ function wcFinish() {
 
   // Also log into the main session history so My Results shows weekly challenges
   var pct = Math.round(wcScore / 10 * 100);
-  var challengeName = WC_NAMES[wcGetChallengeIndex()];
+  var challengeName = wcName();
   practiceHistory.push({
     date: new Date().toISOString().substring(0, 10),
     mode: 'Weekly Challenge (' + challengeName + ')',

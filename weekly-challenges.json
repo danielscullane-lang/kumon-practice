@@ -1,0 +1,274 @@
+[
+ {
+  "week": 109,
+  "added": "2027-01-02",
+  "name": "Zoo Visit",
+  "icon": "🦁",
+  "questions": [
+   {
+    "q": "You see 2 lions and then 4 more lions. How many lions did you see?",
+    "a": "6",
+    "check": "2+4",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "There are 9 penguins and 3 dive into the pool. How many are left on the rocks?",
+    "a": "6",
+    "check": "9-3",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "You give 2 carrots to each of 4 rabbits. How many carrots do you give?",
+    "a": "8",
+    "check": "2*4",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "The zoo shop sold 136 lion badges and 48 tiger badges. How many badges altogether?",
+    "a": "184",
+    "check": "136+48",
+    "topic": "Addition"
+   },
+   {
+    "q": "A giraffe is 520cm tall and a zebra is 145cm tall. How many cm taller is the giraffe?",
+    "a": "375",
+    "check": "520-145",
+    "topic": "Subtraction"
+   },
+   {
+    "q": "There are 7 meerkat burrows with 6 meerkats in each. How many meerkats?",
+    "a": "42",
+    "check": "7*6",
+    "topic": "Multiplication"
+   },
+   {
+    "q": "A keeper shares 72 fish equally between 8 seals. How many fish does each seal get?",
+    "a": "9",
+    "check": "72/8",
+    "topic": "Division"
+   },
+   {
+    "q": "There are 24 flamingos and 3/4 of them are standing on one leg. How many is that?",
+    "a": "18",
+    "check": "24/4*3",
+    "topic": "Fractions"
+   },
+   {
+    "q": "For every 3 monkeys there are 2 parrots. There are 18 monkeys. How many parrots?",
+    "a": "12",
+    "check": "18/3*2",
+    "topic": "Ratio"
+   },
+   {
+    "q": "A £60 family ticket has 20% off. How much do you pay in pounds?",
+    "a": "48",
+    "check": "60-60*20/100",
+    "topic": "Percentage"
+   }
+  ]
+ },
+ {
+  "week": 110,
+  "added": "2027-01-02",
+  "name": "Sports Day",
+  "icon": "🏅",
+  "questions": [
+   {
+    "q": "Your team wins 3 races and then 2 more. How many races has your team won?",
+    "a": "5",
+    "check": "3+2",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "There are 8 beanbags and you throw 5. How many are left?",
+    "a": "3",
+    "check": "8-5",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "There are 3 teams with 3 runners in each. How many runners?",
+    "a": "9",
+    "check": "3*3",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "The red team scores 278 points and then 165 points. What is the total?",
+    "a": "443",
+    "check": "278+165",
+    "topic": "Addition"
+   },
+   {
+    "q": "The running track is 400m. You have run 237m. How many metres are left?",
+    "a": "163",
+    "check": "400-237",
+    "topic": "Subtraction"
+   },
+   {
+    "q": "Each of 9 relay teams has 4 runners. How many runners altogether?",
+    "a": "36",
+    "check": "9*4",
+    "topic": "Multiplication"
+   },
+   {
+    "q": "96 children are split into 8 equal teams. How many children are in each team?",
+    "a": "12",
+    "check": "96/8",
+    "topic": "Division"
+   },
+   {
+    "q": "There are 45 medals and 2/5 of them are gold. How many are gold?",
+    "a": "18",
+    "check": "45/5*2",
+    "topic": "Fractions"
+   },
+   {
+    "q": "Water is mixed with squash in the ratio 5:1. You use 750ml of water. How many ml of squash?",
+    "a": "150",
+    "check": "750/5",
+    "topic": "Ratio"
+   },
+   {
+    "q": "40 children ran the sack race and 75% finished without falling. How many is that?",
+    "a": "30",
+    "check": "40*75/100",
+    "topic": "Percentage"
+   }
+  ]
+ },
+ {
+  "week": 111,
+  "added": "2027-01-02",
+  "name": "Garden Centre",
+  "icon": "🌻",
+  "questions": [
+   {
+    "q": "You pick up 5 bulbs and then 2 more. How many bulbs do you have?",
+    "a": "7",
+    "check": "5+2",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "There are 10 flower pots and 6 are filled. How many are still empty?",
+    "a": "4",
+    "check": "10-6",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "You plant 3 seeds in each of 2 pots. How many seeds?",
+    "a": "6",
+    "check": "3*2",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "A bench costs £189 and a table costs £246. What is the total in pounds?",
+    "a": "435",
+    "check": "189+246",
+    "topic": "Addition"
+   },
+   {
+    "q": "A sunflower is 213cm tall and the fence is 150cm tall. How many cm taller is the sunflower?",
+    "a": "63",
+    "check": "213-150",
+    "topic": "Subtraction"
+   },
+   {
+    "q": "Bulbs come in bags of 12. You buy 6 bags. How many bulbs?",
+    "a": "72",
+    "check": "12*6",
+    "topic": "Multiplication"
+   },
+   {
+    "q": "84 seedlings are planted in 7 equal rows. How many are in each row?",
+    "a": "12",
+    "check": "84/7",
+    "topic": "Division"
+   },
+   {
+    "q": "5/6 of 54 tulips have opened. How many tulips have opened?",
+    "a": "45",
+    "check": "54/6*5",
+    "topic": "Fractions"
+   },
+   {
+    "q": "Compost and sand are mixed 4:3. You use 28 scoops of compost. How many scoops of sand?",
+    "a": "21",
+    "check": "28/4*3",
+    "topic": "Ratio"
+   },
+   {
+    "q": "A £35 watering can is reduced by 40%. What is the new price in pounds?",
+    "a": "21",
+    "check": "35-35*40/100",
+    "topic": "Percentage"
+   }
+  ]
+ },
+ {
+  "week": 112,
+  "added": "2027-01-02",
+  "name": "Library Day",
+  "icon": "📚",
+  "questions": [
+   {
+    "q": "You borrow 4 books and then 4 more. How many books have you borrowed?",
+    "a": "8",
+    "check": "4+4",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "A shelf holds 7 books and you take 2. How many are left?",
+    "a": "5",
+    "check": "7-2",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "You read 5 pages on Monday and 5 pages on Tuesday. How many pages?",
+    "a": "10",
+    "check": "5+5",
+    "topic": "Warm-up"
+   },
+   {
+    "q": "The library has 365 story books and 487 fact books. How many books is that?",
+    "a": "852",
+    "check": "365+487",
+    "topic": "Addition"
+   },
+   {
+    "q": "A book has 324 pages. You have read 178. How many pages are left?",
+    "a": "146",
+    "check": "324-178",
+    "topic": "Subtraction"
+   },
+   {
+    "q": "There are 8 shelves with 25 books on each. How many books?",
+    "a": "200",
+    "check": "8*25",
+    "topic": "Multiplication"
+   },
+   {
+    "q": "132 books are packed equally into 11 boxes. How many books go in each box?",
+    "a": "12",
+    "check": "132/11",
+    "topic": "Division"
+   },
+   {
+    "q": "7/8 of 64 library books have been returned. How many is that?",
+    "a": "56",
+    "check": "64/8*7",
+    "topic": "Fractions"
+   },
+   {
+    "q": "Story books and comics are in the ratio 7:2. There are 63 story books. How many comics?",
+    "a": "18",
+    "check": "63/7*2",
+    "topic": "Ratio"
+   },
+   {
+    "q": "A £24 book set is 25% off. How much do you save in pounds?",
+    "a": "6",
+    "check": "24*25/100",
+    "topic": "Percentage"
+   }
+  ]
+ }
+]

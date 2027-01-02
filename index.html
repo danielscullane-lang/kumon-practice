@@ -3189,31 +3189,89 @@ function askedKey(q) {
   var m = t.match(/^(?:what is )?(\d+) ?([+×x*]) ?(\d+) ?[=?]?$/);
   if (m) { var op = m[2] === '+' ? '+' : '×', n = [Number(m[1]), Number(m[3])].sort(function(a, b) { return a - b; }); t = n[0] + op + n[1]; }
   var img = String(q.notes || '').match(/IMG:\w+/);
-  return q.subject + '|' + t + '|' + String(q.answer).toLowerCase().trim() + (img ? '|' + img[0] : '');
+  return askedHash(q.subject + '|' + t + '|' + String(q.answer).toLowerCase().trim() + (img ? '|' + img[0] : ''));
 }
-function loadAsked() {
-  try { return JSON.parse(localStorage.getItem('question-asked') || '{}'); } catch(e) { return {}; }
+function askedHash(text) {
+  var h = 2166136261;
+  for (var i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
+  return (h >>> 0).toString(36);
 }
-function markAsked(q) {
-  var a = loadAsked();
-  a[askedKey(q)] = Date.now();
+function saveAsked(a) {
   try { localStorage.setItem('question-asked', JSON.stringify(a)); } catch(e) {}
 }
+function loadAsked() {
+  var a = {};
+  try { a = JSON.parse(localStorage.getItem('question-asked') || '{}'); } catch(e) {}
+  var old = Object.keys(a).filter(function(k) { return k.indexOf('|') !== -1; });
+  if (old.length) {
+    var moved = old.map(function(k) { var h = askedHash(k); a[h] = a[k]; delete a[k]; return h; });
+    saveAsked(a);
+    queueAsked(moved);
+  }
+  return a;
+}
+// Asked questions waiting to reach the Google Sheet; kept on the device until a send succeeds, so offline goes are not lost
+function loadUnsent() {
+  try { return JSON.parse(localStorage.getItem('question-asked-unsent') || '[]'); } catch(e) { return []; }
+}
+function saveUnsent(list) {
+  try { localStorage.setItem('question-asked-unsent', JSON.stringify(list)); } catch(e) {}
+}
+function queueAsked(keys) {
+  var list = loadUnsent();
+  keys.forEach(function(k) { if (list.indexOf(k) === -1) list.push(k); });
+  saveUnsent(list);
+}
+var askedSending = false;
+function flushAsked() {
+  var batch = loadUnsent().slice(0, 100);
+  if (askedSending || !batch.length || !SCRIPT_URL || !navigator.onLine) return;
+  askedSending = true;
+  var iso = new Date().toISOString();
+  fetch(SCRIPT_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+    body: JSON.stringify({ date: iso.slice(0, 10), time: iso.slice(11, 16), mode: 'Activity:asked:' + batch.join('.'),
+      correct: 0, wrong: 0, score: 0, badges: 0, questions: 0, rating: '' }) })
+    .then(function() {
+      saveUnsent(loadUnsent().filter(function(k) { return batch.indexOf(k) === -1; }));
+      askedSending = false;
+      flushAsked();
+    })
+    .catch(function() { askedSending = false; });
+}
+// Questions asked on other devices, read back from the Sheet
+function mergeAsked(row) {
+  var a = loadAsked(), t = Date.parse(row[0]) || 1;
+  String(row[2]).slice('Activity:asked:'.length).split('.').forEach(function(k) {
+    if (k && !(a[k] >= t)) a[k] = t;
+  });
+  saveAsked(a);
+}
+window.addEventListener('online', flushAsked);
+document.addEventListener('visibilitychange', flushAsked);
+function markAsked(q) {
+  var a = loadAsked(), k = askedKey(q);
+  a[k] = Date.now();
+  saveAsked(a);
+  queueAsked([k]);
+  if (loadUnsent().length >= 20) flushAsked();
+}
 // Questions answered before this log existed are known only by paper and number; trust that where it is unique
-function askedBefore() {
-  var asked = loadAsked(), mastery = loadMastery(), ids = {};
+function askedSeed() {
+  var asked = loadAsked(), mastery = loadMastery(), ids = {}, added = [];
   allQuestions.forEach(function(q) {
     var id = getMasteryKey(q);
     (ids[id] = ids[id] || {})[askedKey(q)] = 1;
   });
   Object.keys(mastery).forEach(function(id) {
     var keys = Object.keys(ids[id] || {});
-    if (keys.length === 1 && !asked[keys[0]]) asked[keys[0]] = 1;
+    if (keys.length === 1 && !asked[keys[0]]) { asked[keys[0]] = 1; added.push(keys[0]); }
   });
-  return asked;
+  saveAsked(asked);
+  queueAsked(added);
+  flushAsked();
 }
 function freshSelect(pool, batchSize) {
-  var asked = askedBefore(), seen = {};
+  var asked = loadAsked(), seen = {};
   var unique = pool.filter(function(q) {
     var k = askedKey(q);
     if (seen[k]) return false;
@@ -3399,6 +3457,7 @@ async function fetchRemoteHistory() {
     for (var r = 1; r < rows.length; r++) {
       var row = rows[r];
       if (!row[0]) continue;
+      if (row[2] && row[2].indexOf('Activity:asked:') === 0) { mergeAsked(row); continue; }
       if (row[2] && row[2].indexOf('Activity:') === 0) { actMergeRemote(row); continue; }
       if (row[2] === 'Language Lesson' || row[2] === 'Language Exam') continue;
       if (row[2] && row[2].indexOf('Weekly Challenge') === 0 && /^wk\d+$/.test(row[8] || '')) wcNoteDoneWeek(parseInt(row[8].slice(2), 10));
@@ -3716,6 +3775,7 @@ async function loadData() {
       if (extra.ok) allQuestions = allQuestions.concat(await extra.json());
     } catch (e) {}
 
+    askedSeed();
     populateFilters();
     document.getElementById('loading').style.display = 'none';
     showChooser();
@@ -4319,6 +4379,7 @@ function updateStats() {
 }
 
 function showSummary() {
+  flushAsked();
   if (chosenSubject && chosenSubject !== 'Mix' && !ringEntryCounted && ringTestSubjects().indexOf(chosenSubject) !== -1) {
     ringEntryCounted = true;
     logActivity('test', chosenSubject);

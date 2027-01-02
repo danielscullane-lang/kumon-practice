@@ -5,7 +5,7 @@ var RESULTS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQbsDqmsP
 self.addEventListener('install', function(e) {
   e.waitUntil(
     caches.open(CACHE_NAME).then(function(cache) {
-      return cache.addAll(['./', './index.html']);
+      return cache.addAll(['./', './index.html', './languages/languages.js', './languages/manifest.json']);
     })
   );
   self.skipWaiting();
@@ -57,5 +57,20 @@ self.addEventListener('fetch', function(e) {
       })
     );
     return;
+  }
+
+  // The app's other files (languages, lessons, new questions): network-first, fall back to the saved copy
+  if (e.request.method === 'GET' && url.indexOf(self.location.origin + '/') === 0) {
+    e.respondWith(
+      fetch(e.request).then(function(res) {
+        if (res.status === 200) {
+          var clone = res.clone();
+          caches.open(CACHE_NAME).then(function(cache) { cache.put(e.request, clone); });
+        }
+        return res;
+      }).catch(function() {
+        return caches.match(e.request);
+      })
+    );
   }
 });

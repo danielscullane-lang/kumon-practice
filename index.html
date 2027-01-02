@@ -3183,34 +3183,50 @@ function recordMastery(q, isCorrect) {
   saveMastery(m);
 }
 
-function smartSelect(pool, batchSize) {
-  var mastery = loadMastery();
-  var today = new Date().toISOString().slice(0, 10);
-  var scored = pool.map(function(q) {
-    var key = getMasteryKey(q);
-    var m = mastery[key];
-    if (!m) return { q: q, score: 0 };
-    var correctRate = m.seen > 0 ? m.correct / m.seen : 0;
-    var daysSince = m.lastSeen ? Math.floor((new Date(today) - new Date(m.lastSeen)) / 86400000) : 999;
-    // Higher score = lower priority (will be sorted to the end)
-    // Mastered questions (3+ correct, high rate) get a big penalty
-    var score = 0;
-    if (m.correct >= 3 && correctRate >= 0.8) score += 50;
-    // Recently seen questions get a moderate penalty
-    if (daysSince === 0) score += 30;
-    else if (daysSince <= 1) score += 15;
-    else if (daysSince <= 3) score += 5;
-    // Questions answered wrong get a bonus (negative = higher priority)
-    if (m.seen > 0 && correctRate < 0.5) score -= 20;
-    return { q: q, score: score };
+// ── Asked questions: a test never repeats one until the unseen ones run out ──
+function askedKey(q) {
+  var t = String(q.question).toLowerCase().replace(/\s+/g, ' ').trim();
+  var m = t.match(/^(?:what is )?(\d+) ?([+×x*]) ?(\d+) ?[=?]?$/);
+  if (m) { var op = m[2] === '+' ? '+' : '×', n = [Number(m[1]), Number(m[3])].sort(function(a, b) { return a - b; }); t = n[0] + op + n[1]; }
+  var img = String(q.notes || '').match(/IMG:\w+/);
+  return q.subject + '|' + t + '|' + String(q.answer).toLowerCase().trim() + (img ? '|' + img[0] : '');
+}
+function loadAsked() {
+  try { return JSON.parse(localStorage.getItem('question-asked') || '{}'); } catch(e) { return {}; }
+}
+function markAsked(q) {
+  var a = loadAsked();
+  a[askedKey(q)] = Date.now();
+  try { localStorage.setItem('question-asked', JSON.stringify(a)); } catch(e) {}
+}
+// Questions answered before this log existed are known only by paper and number; trust that where it is unique
+function askedBefore() {
+  var asked = loadAsked(), mastery = loadMastery(), ids = {};
+  allQuestions.forEach(function(q) {
+    var id = getMasteryKey(q);
+    (ids[id] = ids[id] || {})[askedKey(q)] = 1;
   });
-  // Sort by score ascending (lowest = highest priority), then shuffle within same score
-  scored.sort(function(a, b) {
-    if (a.score !== b.score) return a.score - b.score;
-    return Math.random() - 0.5;
+  Object.keys(mastery).forEach(function(id) {
+    var keys = Object.keys(ids[id] || {});
+    if (keys.length === 1 && !asked[keys[0]]) asked[keys[0]] = 1;
   });
-  var selected = scored.slice(0, batchSize).map(function(s) { return s.q; });
-  return shuffle(selected);
+  return asked;
+}
+function freshSelect(pool, batchSize) {
+  var asked = askedBefore(), seen = {};
+  var unique = pool.filter(function(q) {
+    var k = askedKey(q);
+    if (seen[k]) return false;
+    return (seen[k] = true);
+  });
+  var fresh = shuffle(unique.filter(function(q) { return !asked[askedKey(q)]; })).slice(0, batchSize);
+  if (fresh.length < batchSize) {
+    // All used up: bring back the ones asked longest ago
+    var old = unique.filter(function(q) { return asked[askedKey(q)]; })
+      .sort(function(a, b) { return asked[askedKey(a)] - asked[askedKey(b)]; });
+    fresh = shuffle(fresh.concat(old.slice(0, batchSize - fresh.length)));
+  }
+  return fresh;
 }
 
 var PRACTICE_NUDGE = [
@@ -3228,6 +3244,9 @@ function loadHistory() {
   try {
     var data = localStorage.getItem('alannah-history');
     if (data) practiceHistory = JSON.parse(data);
+    // Activity log rows are not practice sessions; drop any an older copy of the app stored
+    var kept = practiceHistory.filter(function(h) { return String(h.mode || '').indexOf('Activity:') !== 0; });
+    if (kept.length !== practiceHistory.length) { practiceHistory = kept; saveHistory(); }
   } catch(e) {}
   updateAlltimeStats();
 }
@@ -3686,6 +3705,10 @@ async function loadData() {
     allQuestions = allQuestions.concat(LEAVES_QUESTIONS);
     allQuestions = allQuestions.concat(SPELLINGS_QUESTIONS);
     allQuestions = allQuestions.concat(THINKING_QUESTIONS);
+    try {
+      var extra = await fetch('thinking-scenarios.json');
+      if (extra.ok) allQuestions = allQuestions.concat(await extra.json());
+    } catch (e) {}
 
     populateFilters();
     document.getElementById('loading').style.display = 'none';
@@ -3983,7 +4006,7 @@ function startSession() {
     var pool = getFiltered();
     if (!pool.length) pool = allQuestions;
     var batchSize = chosenSubject === 'Decisions' ? 5 : (chosenSubject === '11+' || chosenSubject === 'Humanities' || chosenSubject === 'African Animals' || chosenSubject === 'County Clare & Ireland' || chosenSubject === 'Computing' || chosenSubject === 'Science' || chosenSubject === 'Thinking') ? 10 : 20;
-    sessionQueue = smartSelect(pool, batchSize);
+    sessionQueue = freshSelect(pool, batchSize);
   }
 
   sessionIndex = 0;
@@ -4040,6 +4063,7 @@ function showQuestion() {
   if (sessionIndex >= sessionQueue.length) { showSummary(); return; }
   var q = sessionQueue[sessionIndex];
   answered = false;
+  markAsked(q);
 
   document.getElementById('tag-age').textContent = q.age;
   document.getElementById('tag-topic').textContent = q.topic;

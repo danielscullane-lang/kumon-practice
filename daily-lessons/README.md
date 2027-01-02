@@ -18,10 +18,26 @@ so every subject gets a new lesson every 15 days.
 2. Write the lesson as JSON (shape below) to a temporary file outside the repo, for example `/tmp/lesson.json`.
 3. `python3 daily_lessons.py add /tmp/lesson.json`. If it lists problems, fix them and run it again.
 4. `python3 daily_lessons.py validate` must report 0 problems.
-5. Commit only the new `daily-lessons/<id>.json` and `daily-lessons/manifest.json`, then push to `main`.
+5. On a Thinking day (`next` shows `also_add_test_scenarios`), also write 5 test scenarios (see below) to a file outside
+   the repo, run `python3 daily_lessons.py scenarios /tmp/scenarios.json`, then `validate` again.
+6. Commit only the new `daily-lessons/<id>.json`, `daily-lessons/manifest.json` and, on Thinking days,
+   `thinking-scenarios.json`, then push to `main`.
 
 Subject order (fixed): Science, Maths, English, Humanities, Computing, French, Music, 11+, Decisions, PE, Plants,
 Spellings, Thinking, African Animals, County Clare & Ireland.
+
+## Thinking test scenarios
+
+A list of 5 objects, each with `topic`, `question`, `answer` and `notes`:
+
+```json
+[{"topic": "The Title", "question": "Part A: ... Part B: ... Part C: ... Part D: Which ...? A) ... B) ... C) ... D) ...",
+  "answer": "B", "notes": "The skill being practised"}]
+```
+
+Part A sets the scene, B adds what happens, C adds a new fact, D asks one question with one clearly best answer.
+The answer must follow from Parts A to C. Vary the answer letter. Use new situations, not reworded old ones, and avoid
+every title in `existing_scenario_topics_to_avoid`. The style rules below apply.
 
 ## Lesson shape
 

@@ -3,6 +3,7 @@
 
   python3 daily_lessons.py next             what to write next (subject, release date, topics to avoid)
   python3 daily_lessons.py add FILE.json    validate a lesson spec, save it and update the manifest
+  python3 daily_lessons.py scenarios FILE.json   add 5 Thinking test scenarios (Thinking days only)
   python3 daily_lessons.py validate         check every lesson already in daily-lessons/
 
 Lesson specs are plain JSON, see daily-lessons/README.md. The app renders them; no HTML or code is written.
@@ -74,6 +75,71 @@ def next_subject(items):
     return sorted(SUBJECTS, key=lambda s: (last[s], SUBJECTS.index(s)))[0]
 
 
+SCENARIOS = os.path.join(ROOT, 'thinking-scenarios.json')
+SCENARIOS_PER_NIGHT = 5
+
+
+def load_scenarios():
+    if not os.path.exists(SCENARIOS):
+        return []
+    with open(SCENARIOS, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def scenario_topics():
+    with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as f:
+        built_in = re.findall(r"\{subject:'Thinking',[^\n]*?topic:'((?:[^'\\]|\\.)*)'", f.read())
+    return [t.replace("\\'", "'") for t in built_in] + [x['topic'] for x in load_scenarios()]
+
+
+def validate_scenario(x):
+    e = []
+    if not isinstance(x, dict):
+        return ['each scenario must be a JSON object']
+    check_text(e, 'topic', x.get('topic'), 3, 60)
+    check_text(e, 'question', x.get('question'), 200, 1200)
+    check_text(e, 'notes', x.get('notes'), 10, 140)
+    q = str(x.get('question'))
+    if not re.fullmatch(r'Part A: .+ Part B: .+ Part C: .+ Part D: .+ A\) .+ B\) .+ C\) .+ D\) .+', q):
+        e.append('question must run Part A to Part D, then options A) to D), all on one line')
+    elif re.findall(r'[A-D]\)', q) != ['A)', 'B)', 'C)', 'D)']:
+        e.append('"A)" to "D)" may only be used to mark the four options')
+    if x.get('answer') not in ('A', 'B', 'C', 'D'):
+        e.append('answer must be A, B, C or D')
+    return e
+
+
+def cmd_scenarios(path):
+    with open(path, encoding='utf-8') as f:
+        new = json.load(f)
+    errors = []
+    if not (isinstance(new, list) and len(new) == SCENARIOS_PER_NIGHT):
+        errors.append('the file must be a list of %d scenarios' % SCENARIOS_PER_NIGHT)
+    else:
+        used = {t.lower() for t in scenario_topics()}
+        for i, x in enumerate(new):
+            errs = validate_scenario(x)
+            if not errs and x['topic'].lower() in used:
+                errs.append('topic "%s" is already used' % x['topic'])
+            if not errs:
+                used.add(x['topic'].lower())
+            errors += ['scenario %d: %s' % (i + 1, m) for m in errs]
+    if errors:
+        print('NOT ADDED. Fix these and run again:')
+        for m in errors:
+            print(' -', m)
+        return 1
+    items = load_scenarios()
+    for x in new:
+        items.append({'subject': 'Thinking', 'age': '9-11', 'paper': 'TQ%d' % (11 + len(items)), 'qnum': '1',
+                      'topic': x['topic'], 'question': x['question'], 'answer': x['answer'], 'marks': '1', 'notes': x['notes']})
+    with open(SCENARIOS, 'w', encoding='utf-8') as f:
+        json.dump(items, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    print('Added %d scenarios. %d Thinking scenarios in total.' % (len(new), len(scenario_topics())))
+    return 0
+
+
 def cmd_next():
     items = load_manifest()
     date = release_date()
@@ -81,9 +147,13 @@ def cmd_next():
         print(json.dumps({'skip': True, 'reason': 'a lesson for %s already exists' % date}))
         return 0
     subject = next_subject(items)
-    print(json.dumps({'skip': False, 'date': date, 'subject': subject,
-                      'id_to_use': '%s-%s' % (re.sub(r'[^a-z0-9]+', '-', subject.lower()).strip('-'), date),
-                      'existing_titles_to_avoid': existing_titles(subject)}, indent=1, ensure_ascii=False))
+    out = {'skip': False, 'date': date, 'subject': subject,
+           'id_to_use': '%s-%s' % (re.sub(r'[^a-z0-9]+', '-', subject.lower()).strip('-'), date),
+           'existing_titles_to_avoid': existing_titles(subject)}
+    if subject == 'Thinking':
+        out['also_add_test_scenarios'] = SCENARIOS_PER_NIGHT
+        out['existing_scenario_topics_to_avoid'] = scenario_topics()
+    print(json.dumps(out, indent=1, ensure_ascii=False))
     return 0
 
 
@@ -237,12 +307,18 @@ def cmd_validate():
     for orphan in sorted(files - seen):
         print('file not in manifest:', orphan)
         bad += 1
+    for x in load_scenarios():
+        errs = validate_scenario(x)
+        for m in errs:
+            print('scenario', x.get('paper'), '-', m)
+        bad += bool(errs)
     print('%d lessons checked, %d with problems' % (len(items), bad))
     return 1 if bad else 0
 
 
 if __name__ == '__main__':
     cmds = {'next': lambda: cmd_next(), 'validate': lambda: cmd_validate(),
+            'scenarios': lambda: cmd_scenarios(sys.argv[2]) if len(sys.argv) > 2 else (print(__doc__) or 2),
             'add': lambda: cmd_add(sys.argv[2]) if len(sys.argv) > 2 else (print(__doc__) or 2)}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
         print(__doc__)

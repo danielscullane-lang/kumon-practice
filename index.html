@@ -3572,6 +3572,12 @@ function hideResults() {
   showChooser();
 }
 
+function resultSubject(mode) {
+  var m = String(mode || '');
+  if (m.indexOf('Weekly Challenge') === 0) return 'Weekly Challenge';
+  return m.replace(/.*\(/, '').replace(/\).*/, '');
+}
+
 function renderResults() {
   var total = practiceHistory.length;
   var totalCorrect = 0, totalWrong = 0, totalBadges = 0, bestScore = 0;
@@ -3601,7 +3607,7 @@ function renderResults() {
     for (var t = 0; t < last10.length; t++) {
       var pct = last10[t].score || 0;
       var color = pct >= 80 ? 'var(--success)' : pct >= 50 ? 'var(--primary)' : 'var(--danger)';
-      var subj = (last10[t].mode || '').replace(/.*\(/, '').replace(/\).*/, '');
+      var subj = resultSubject(last10[t].mode);
       trendHtml += '<div class="trend-bar" style="height:' + Math.max(pct, 5) + '%;background:' + color + '" data-tip="' + pct + '% — ' + subj + '"></div>';
       labelHtml += '<span>' + (last10[t].date || '').substring(5) + '</span>';
     }
@@ -3615,7 +3621,7 @@ function renderResults() {
   var subjectsSection = document.getElementById('results-subjects-section');
   var subjectMap = {};
   for (var s = 0; s < total; s++) {
-    var subj = (practiceHistory[s].mode || '').replace(/.*\(/, '').replace(/\).*/, '');
+    var subj = resultSubject(practiceHistory[s].mode);
     if (!subj) continue;
     if (!subjectMap[subj]) subjectMap[subj] = { correct: 0, wrong: 0, sessions: 0 };
     subjectMap[subj].correct += (practiceHistory[s].correct || 0);
@@ -3652,7 +3658,7 @@ function renderResults() {
     var logHtml = '<table class="recent-log"><thead><tr><th>Date</th><th>Subject</th><th>Score</th><th>Correct</th></tr></thead><tbody>';
     for (var r = 0; r < recent.length; r++) {
       var rec = recent[r];
-      var rSubj = (rec.mode || '').replace(/.*\(/, '').replace(/\).*/, '');
+      var rSubj = resultSubject(rec.mode);
       var rTotal = (rec.correct || 0) + (rec.wrong || 0);
       logHtml += '<tr><td>' + (rec.date || '') + '</td><td>' + rSubj + '</td><td><strong>' + (rec.score || 0) + '%</strong></td><td>' + (rec.correct || 0) + '/' + rTotal + '</td></tr>';
     }
